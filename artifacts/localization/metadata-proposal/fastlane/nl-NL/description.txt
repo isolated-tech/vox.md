@@ -2,6 +2,9 @@ Vox.md is een lokale vastlegapp voor Obsidian en Markdown. Stuur tekst, links, f
 
 Vastlegvoorinstellingen onthouden bestemming, sjabloon, metadata, bijlagen en plaatsing. Gebruik Vox.md vanuit de app, het deelmenu, het aangepaste toetsenbord, widgets, Opdrachten of Apple Watch. Wachtende leveringen blijven beschikbaar om opnieuw te proberen.
 
-Spraak-naar-tekst draait op het apparaat met Apple Speech, Whisper of Parakeet. Audio, transcripties, getypte inhoud, bestandspaden en bladwijzers worden niet naar Vox.md-servers gestuurd. Vox.md schrijft standaard-Markdown naar gekozen mappen en Obsidian-kluizen; een account of bedrijfseigen notitiedatabase is niet nodig.
+Spraak-naar-tekst draait op het apparaat met Apple Speech, Whisper of Parakeet. Audio, transcripties, getypte inhoud, bestandspaden en bladwijzers worden niet naar Vox.md-servers gestuurd. De apps versturen alleen anonieme installatietellingen zonder identificatoren; uitzetten kan in Instellingen. Er is geen advertentieattributie. Vox.md schrijft standaard-Markdown naar gekozen mappen en Obsidian-kluizen; een account of bedrijfseigen notitiedatabase is niet nodig.
 
-Nieuwe gebruikers krijgen 15 gratis transcriptieminuten en 10 geslaagde leveringen. Een eenmalige aankoop ontgrendelt onbeperkt gebruik.
+Op iPhone en iPad zijn uw eerste 3 notities gratis. Daarna vereisen nieuwe vastleggingen en transcripties betaalde toegang. Het toetsenbord, de Apple Watch en de Mac-app vereisen vanaf het begin betaalde toegang. Kies individuele of gezinstoegang: wekelijks, jaarlijks of levenslang. In aanmerking komende abonnementen bieden zeven gratis proefdagen en worden daarna automatisch verlengd tegen de getoonde prijs totdat u ze opzegt in de instellingen van uw Apple Account. Bestaande aankopen blijven geldig. Uw bestaande geschiedenis bekijken en exporteren vereist geen nieuwe aankoop.
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://vox.isolated.tech/privacy.html

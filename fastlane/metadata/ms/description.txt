@@ -4,11 +4,11 @@ Pratetap tangkapan mengingati destinasi, templat, metadata dan folder lampiran. 
 
 Tangkap kandungan daripada aplikasi, menu perkongsian, papan kekunci tersuai, widget, Pintasan atau Apple Watch. Pengimbas dokumen mengenali teks pada peranti. Penghantaran yang tertunda atau gagal boleh dicuba semula.
 
-Transkripsi suara diproses pada peranti menggunakan Apple Speech, Whisper atau Parakeet, bergantung pada tetapan dan peranti anda. Kandungan tangkapan, audio, transkrip, ketukan kekunci, laluan fail dan penanda buku tidak dihantar ke pelayan Vox.md. Data analitik yang terhad tentang persediaan awal dikumpulkan untuk mengenal pasti masalah.
+Transkripsi suara diproses pada peranti menggunakan Apple Speech, Whisper atau Parakeet, bergantung pada tetapan dan peranti anda. Kandungan tangkapan, audio, transkrip, ketukan kekunci, laluan fail dan penanda buku tidak dihantar ke pelayan Vox.md. Aplikasi hanya menghantar kiraan persediaan tanpa nama, tanpa pengecam, dan anda boleh mematikannya dalam Tetapan. Tiada atribusi pengiklanan.
 
 Vox.md menulis fail Markdown standard dalam folder yang anda pilih. Tiada akaun atau pangkalan data nota proprietari diperlukan.
 
-Tangkapan dan transkripsi baharu memerlukan akses berbayar. Pilih akses individu atau keluarga: mingguan, tahunan atau seumur hidup. Langganan yang layak termasuk percubaan percuma tujuh hari, kemudian diperbaharui secara automatik pada harga yang dipaparkan sehingga dibatalkan dalam tetapan Akaun Apple. Pembelian sedia ada kekal sah. Melihat dan mengeksport sejarah sedia ada tidak memerlukan pembelian baharu.
+Pada iPhone dan iPad, 3 nota pertama anda adalah percuma. Selepas itu, tangkapan dan transkripsi baharu memerlukan akses berbayar. Papan kekunci, Apple Watch dan aplikasi Mac memerlukan akses berbayar dari awal. Pilih akses individu atau keluarga: mingguan, tahunan atau seumur hidup. Langganan yang layak termasuk percubaan percuma tujuh hari, kemudian diperbaharui secara automatik pada harga yang dipaparkan sehingga dibatalkan dalam tetapan Akaun Apple. Pembelian sedia ada kekal sah. Melihat dan mengeksport sejarah sedia ada tidak memerlukan pembelian baharu.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

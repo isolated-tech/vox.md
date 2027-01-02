@@ -4,11 +4,11 @@ As predefinições de captura memorizam o destino, o modelo, os metadados e a pa
 
 Capture conteúdo a partir da aplicação, do menu de partilha, do teclado personalizado, dos widgets, dos Atalhos ou do Apple Watch. O digitalizador de documentos reconhece texto no dispositivo. As entregas pendentes ou falhadas podem ser repetidas.
 
-A transcrição de voz é processada no dispositivo com Apple Speech, Whisper ou Parakeet, consoante as definições e o dispositivo. O conteúdo capturado, o áudio, as transcrições, as teclas premidas, os caminhos dos ficheiros e os marcadores não são enviados para os servidores do Vox.md. São recolhidos dados analíticos limitados sobre a configuração inicial para identificar problemas.
+A transcrição de voz é processada no dispositivo com Apple Speech, Whisper ou Parakeet, consoante as definições e o dispositivo. O conteúdo capturado, o áudio, as transcrições, as teclas premidas, os caminhos dos ficheiros e os marcadores não são enviados para os servidores do Vox.md. As aplicações enviam apenas contagens anónimas da configuração inicial, sem identificadores, e pode desativá-las nas Definições. Não há atribuição de publicidade.
 
 O Vox.md escreve ficheiros Markdown padrão nas pastas que escolher. Não precisa de uma conta nem de uma base de dados de notas proprietária.
 
-Novas capturas e transcrições exigem acesso pago. Escolha um plano individual ou familiar: semanal, anual ou vitalício. As assinaturas elegíveis incluem sete dias de avaliação gratuita e depois renovam-se automaticamente ao preço apresentado até serem canceladas nas definições da Conta Apple. As compras existentes continuam válidas. Consultar e exportar o histórico existente não exige uma nova compra.
+No iPhone e no iPad, as suas 3 primeiras notas são gratuitas. Depois disso, novas capturas e transcrições exigem acesso pago. O teclado, o Apple Watch e a aplicação para Mac exigem acesso pago desde o início. Escolha um plano individual ou familiar: semanal, anual ou vitalício. As assinaturas elegíveis incluem sete dias de avaliação gratuita e depois renovam-se automaticamente ao preço apresentado até serem canceladas nas definições da Conta Apple. As compras existentes continuam válidas. Consultar e exportar o histórico existente não exige uma nova compra.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

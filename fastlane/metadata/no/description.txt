@@ -4,11 +4,11 @@ Forhåndsinnstillinger husker mål, mal, metadata og mappe for vedlegg. Opprett 
 
 Samle innhold fra appen, delingsmenyen, det tilpassede tastaturet, widgeter, Snarveier eller Apple Watch. Dokumentskanneren gjenkjenner tekst på enheten. Ventende og mislykkede overføringer kan forsøkes på nytt.
 
-Tale transkriberes på enheten med Apple Speech, Whisper eller Parakeet, avhengig av innstillingene og enheten din. Innsamlet innhold, lyd, transkripsjoner, tastetrykk, filbaner og bokmerker sendes ikke til Vox.md-servere. Begrensede analysedata om førstegangsoppsett samles inn for å finne problemer.
+Tale transkriberes på enheten med Apple Speech, Whisper eller Parakeet, avhengig av innstillingene og enheten din. Innsamlet innhold, lyd, transkripsjoner, tastetrykk, filbaner og bokmerker sendes ikke til Vox.md-servere. Appene sender bare anonyme oppsettstall uten identifikatorer, og du kan slå dem av i Innstillinger. Det gjøres ingen annonseattribusjon.
 
 Vox.md skriver vanlige Markdown-filer i mappene du velger. Du trenger ingen konto eller egen notedatabase fra appen.
 
-Nye registreringer og transkripsjoner krever betalt tilgang. Velg individuell tilgang eller familietilgang: ukentlig, årlig eller livsvarig. Kvalifiserte abonnementer inkluderer sju dagers gratis prøveperiode og fornyes deretter automatisk til den viste prisen til de sies opp i innstillingene for Apple-kontoen. Eksisterende kjøp er fortsatt gyldige. Visning og eksport av eksisterende historikk krever ikke et nytt kjøp.
+På iPhone og iPad er de første 3 notatene gratis. Deretter krever nye registreringer og transkripsjoner betalt tilgang. Tastaturet, Apple Watch og Mac-appen krever betalt tilgang fra starten. Velg individuell tilgang eller familietilgang: ukentlig, årlig eller livsvarig. Kvalifiserte abonnementer inkluderer sju dagers gratis prøveperiode og fornyes deretter automatisk til den viste prisen til de sies opp i innstillingene for Apple-kontoen. Eksisterende kjøp er fortsatt gyldige. Visning og eksport av eksisterende historikk krever ikke et nytt kjøp.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

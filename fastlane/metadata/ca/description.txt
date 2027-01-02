@@ -4,11 +4,11 @@ Els preajustos de captura recorden la destinació, la plantilla, les metadades i
 
 Captura contingut des de l'app, el menú de compartir, el teclat personalitzat, els ginys, les Dreceres o l'Apple Watch. L'escàner inclou reconeixement de text al dispositiu. Els enviaments pendents o fallits es poden tornar a provar.
 
-Transcriu la veu al dispositiu amb Apple Speech, Whisper o Parakeet, segons la configuració i el dispositiu. El contingut capturat, l'àudio, les transcripcions, les pulsacions de tecles, les rutes dels fitxers i els marcadors no s'envien als servidors de Vox.md. Es recullen dades analítiques limitades sobre la configuració inicial per detectar problemes.
+Transcriu la veu al dispositiu amb Apple Speech, Whisper o Parakeet, segons la configuració i el dispositiu. El contingut capturat, l'àudio, les transcripcions, les pulsacions de tecles, les rutes dels fitxers i els marcadors no s'envien als servidors de Vox.md. Les apps només envien recomptes anònims de la configuració inicial, sense identificadors, i els pots desactivar a Configuració. No hi ha atribució publicitària.
 
 Vox.md escriu fitxers Markdown estàndard a les carpetes que triïs. No cal cap compte ni una base de dades de notes pròpia.
 
-Les captures i transcripcions noves requereixen accés de pagament. Triï accés individual o familiar: setmanal, anual o de per vida. Les subscripcions elegibles inclouen set dies de prova gratuïta i després es renoven automàticament al preu indicat fins que es cancel·len a la configuració del compte d’Apple. Les compres existents continuen sent vàlides. Consultar i exportar l’historial existent no requereix una nova compra.
+A l’iPhone i l’iPad, les 3 primeres notes són gratuïtes. Després, les captures i transcripcions noves requereixen accés de pagament. El teclat, l’Apple Watch i l’app per a Mac requereixen accés de pagament des del principi. Triï accés individual o familiar: setmanal, anual o de per vida. Les subscripcions elegibles inclouen set dies de prova gratuïta i després es renoven automàticament al preu indicat fins que es cancel·len a la configuració del compte d’Apple. Les compres existents continuen sent vàlides. Consultar i exportar l’historial existent no requereix una nova compra.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

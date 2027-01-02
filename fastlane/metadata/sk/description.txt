@@ -4,11 +4,11 @@ Predvoľby ukladania si pamätajú cieľ, šablónu, metadáta a priečinok prí
 
 Ukladajte obsah z aplikácie, ponuky zdieľania, vlastnej klávesnice, widgetov, Skratiek alebo Apple Watch. Skener dokumentov rozpoznáva text priamo v zariadení. Čakajúce alebo neúspešné prenosy môžete zopakovať.
 
-Hlas sa prepisuje v zariadení pomocou Apple Speech, Whisper alebo Parakeet podľa nastavení a zariadenia. Zachytený obsah, zvuk, prepisy, stlačenia klávesov, cesty k súborom ani záložky sa neposielajú na servery Vox.md. Na odhalenie problémov pri úvodnom nastavení sa zhromažďujú obmedzené analytické údaje.
+Hlas sa prepisuje v zariadení pomocou Apple Speech, Whisper alebo Parakeet podľa nastavení a zariadenia. Zachytený obsah, zvuk, prepisy, stlačenia klávesov, cesty k súborom ani záložky sa neposielajú na servery Vox.md. Aplikácie odosielajú iba anonymné počty krokov úvodného nastavenia bez identifikátorov a môžete ich vypnúť v Nastaveniach. Nevykonáva sa žiadna reklamná atribúcia.
 
 Vox.md zapisuje štandardné súbory Markdown do priečinkov, ktoré si vyberiete. Nepotrebujete účet ani vlastnú databázu poznámok aplikácie.
 
-Nové záznamy a prepisy vyžadujú platený prístup. Vyberte si individuálny alebo rodinný prístup: týždenný, ročný alebo doživotný. Oprávnené predplatné zahŕňa sedemdňové bezplatné skúšobné obdobie a potom sa automaticky obnovuje za zobrazenú cenu až do zrušenia v nastaveniach účtu Apple. Existujúce nákupy zostávajú platné. Zobrazenie a export doterajšej histórie nevyžadujú nový nákup.
+Na iPhone a iPade sú prvé 3 poznámky zadarmo. Potom nové záznamy a prepisy vyžadujú platený prístup. Klávesnica, Apple Watch a aplikácia pre Mac vyžadujú platený prístup od začiatku. Vyberte si individuálny alebo rodinný prístup: týždenný, ročný alebo doživotný. Oprávnené predplatné zahŕňa sedemdňové bezplatné skúšobné obdobie a potom sa automaticky obnovuje za zobrazenú cenu až do zrušenia v nastaveniach účtu Apple. Existujúce nákupy zostávajú platné. Zobrazenie a export doterajšej histórie nevyžadujú nový nákup.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

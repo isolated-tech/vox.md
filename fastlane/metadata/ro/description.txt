@@ -4,11 +4,11 @@ Presetările de captură rețin destinația, șablonul, metadatele și dosarul p
 
 Capturează conținut din aplicație, meniul de partajare, tastatura personalizată, widgeturi, Scurtături sau Apple Watch. Scanerul de documente recunoaște textul pe dispozitiv. Transferurile în așteptare sau eșuate pot fi reîncercate.
 
-Transcrierea vocii are loc pe dispozitiv cu Apple Speech, Whisper sau Parakeet, în funcție de setări și de dispozitiv. Conținutul capturat, înregistrările audio, transcrierile, apăsările de taste, căile fișierelor și marcajele nu sunt trimise către serverele Vox.md. Se colectează date analitice limitate despre configurarea inițială pentru identificarea problemelor.
+Transcrierea vocii are loc pe dispozitiv cu Apple Speech, Whisper sau Parakeet, în funcție de setări și de dispozitiv. Conținutul capturat, înregistrările audio, transcrierile, apăsările de taste, căile fișierelor și marcajele nu sunt trimise către serverele Vox.md. Aplicațiile trimit doar contorizări anonime ale configurării inițiale, fără identificatori, și le poți dezactiva în Configurări. Nu există atribuire publicitară.
 
 Vox.md scrie fișiere Markdown standard în dosarele alese. Nu ai nevoie de un cont sau de o bază de date de note proprietară.
 
-Capturile și transcrierile noi necesită acces plătit. Alegeți acces individual sau pentru familie: săptămânal, anual sau pe viață. Abonamentele eligibile includ șapte zile de probă gratuită, apoi se reînnoiesc automat la prețul afișat până la anularea din configurările contului Apple. Achizițiile existente rămân valabile. Vizualizarea și exportarea istoricului existent nu necesită o nouă achiziție.
+Pe iPhone și iPad, primele 3 note sunt gratuite. După aceea, capturile și transcrierile noi necesită acces plătit. Tastatura, Apple Watch și aplicația pentru Mac necesită acces plătit de la început. Alegeți acces individual sau pentru familie: săptămânal, anual sau pe viață. Abonamentele eligibile includ șapte zile de probă gratuită, apoi se reînnoiesc automat la prețul afișat până la anularea din configurările contului Apple. Achizițiile existente rămân valabile. Vizualizarea și exportarea istoricului existent nu necesită o nouă achiziție.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

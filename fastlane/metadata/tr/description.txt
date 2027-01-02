@@ -2,9 +2,9 @@ Vox.md, Obsidian ve Markdown için yerel çalışan bir yakalama uygulamasıdır
 
 Yakalama Ön Ayarları hedefi, şablonu, meta verileri, ekleri ve yerleşimi hatırlar. Vox.md’yi uygulamadan, Paylaşım Sayfasından, özel klavyeden, araç takımlarından, Kestirmelerden veya Apple Watch’tan kullanın. Bekleyen teslimler yeniden denenebilir.
 
-Konuşmayı metne dönüştürme Apple Speech, Whisper veya Parakeet ile aygıtta çalışır. Ses, transkriptler, yazılan içerik, dosya yolları ve yer imleri Vox.md sunucularına gönderilmez. Vox.md, seçtiğiniz klasörlere ve Obsidian kasalarına standart Markdown yazar; hesap veya özel bir not veritabanı gerekmez.
+Konuşmayı metne dönüştürme Apple Speech, Whisper veya Parakeet ile aygıtta çalışır. Ses, transkriptler, yazılan içerik, dosya yolları ve yer imleri Vox.md sunucularına gönderilmez. Uygulamalar yalnızca tanımlayıcı içermeyen anonim kurulum sayıları gönderir ve bunları Ayarlar’dan kapatabilirsiniz. Reklam atfı yapılmaz. Vox.md, seçtiğiniz klasörlere ve Obsidian kasalarına standart Markdown yazar; hesap veya özel bir not veritabanı gerekmez.
 
-Yeni yakalamalar ve transkripsiyonlar ücretli erişim gerektirir. Bireysel veya aile erişimini haftalık, yıllık ya da ömür boyu seçenekleriyle seçebilirsiniz. Uygun abonelikler yedi günlük ücretsiz deneme içerir; ardından Apple Hesabı ayarlarından iptal edilene kadar gösterilen fiyat üzerinden otomatik yenilenir. Mevcut satın alımlar geçerliliğini korur. Mevcut geçmişi görüntülemek ve dışa aktarmak yeni satın alma gerektirmez.
+iPhone ve iPad’de ilk 3 notunuz ücretsizdir. Ardından yeni yakalamalar ve transkripsiyonlar ücretli erişim gerektirir. Klavye, Apple Watch ve Mac uygulaması en baştan ücretli erişim gerektirir. Bireysel veya aile erişimini haftalık, yıllık ya da ömür boyu seçenekleriyle seçebilirsiniz. Uygun abonelikler yedi günlük ücretsiz deneme içerir; ardından Apple Hesabı ayarlarından iptal edilene kadar gösterilen fiyat üzerinden otomatik yenilenir. Mevcut satın alımlar geçerliliğini korur. Mevcut geçmişi görüntülemek ve dışa aktarmak yeni satın alma gerektirmez.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

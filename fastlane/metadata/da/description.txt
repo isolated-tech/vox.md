@@ -4,11 +4,11 @@ Forudindstillinger husker destination, skabelon, metadata og mappe til vedhæftn
 
 Indsaml indhold fra appen, delingsmenuen, det tilpassede tastatur, widgets, Genveje eller Apple Watch. Dokumentscanneren genkender tekst på enheden. Ventende og mislykkede overførsler kan prøves igen.
 
-Tale transskriberes på enheden med Apple Speech, Whisper eller Parakeet afhængigt af dine indstillinger og din enhed. Indsamlet indhold, lyd, transskriptioner, tastetryk, filstier og bogmærker sendes ikke til Vox.md-servere. Der indsamles begrænsede analysedata om den første opsætning for at finde problemer.
+Tale transskriberes på enheden med Apple Speech, Whisper eller Parakeet afhængigt af dine indstillinger og din enhed. Indsamlet indhold, lyd, transskriptioner, tastetryk, filstier og bogmærker sendes ikke til Vox.md-servere. Appene sender kun anonyme opsætningstal uden identifikatorer, og du kan slå dem fra i Indstillinger. Der foretages ingen annonceattribuering.
 
 Vox.md skriver almindelige Markdown-filer i de mapper, du vælger. Du behøver ingen konto eller appens egen notedatabase.
 
-Nye registreringer og transskriptioner kræver betalt adgang. Vælg individuel adgang eller familieadgang: ugentligt, årligt eller livsvarigt. Berettigede abonnementer omfatter syv gratis prøvedage og fornyes derefter automatisk til den viste pris, indtil de opsiges i indstillingerne for Apple-kontoen. Eksisterende køb er fortsat gyldige. Visning og eksport af eksisterende historik kræver ikke et nyt køb.
+På iPhone og iPad er dine første 3 noter gratis. Derefter kræver nye registreringer og transskriptioner betalt adgang. Tastaturet, Apple Watch og Mac-appen kræver betalt adgang fra starten. Vælg individuel adgang eller familieadgang: ugentligt, årligt eller livsvarigt. Berettigede abonnementer omfatter syv gratis prøvedage og fornyes derefter automatisk til den viste pris, indtil de opsiges i indstillingerne for Apple-kontoen. Eksisterende køb er fortsat gyldige. Visning og eksport af eksisterende historik kræver ikke et nyt køb.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

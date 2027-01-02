@@ -2,6 +2,9 @@ Vox.md ist eine lokal arbeitende Erfassungs-App für Obsidian und Markdown. Send
 
 Aufnahmevoreinstellungen merken sich Ziel, Vorlage, Metadaten, Anhänge und Position. Nutze Vox.md über die App, das Teilen-Menü, die eigene Tastatur, Widgets, Kurzbefehle oder die Apple Watch. Ausstehende Übertragungen können erneut versucht werden.
 
-Die Spracherkennung läuft mit Apple Speech, Whisper oder Parakeet auf dem Gerät. Audio, Transkripte, eingegebene Inhalte, Dateipfade und Lesezeichen werden nicht an Vox.md-Server gesendet. Vox.md schreibt Standard-Markdown in ausgewählte Ordner und Obsidian-Vaults; ein Konto oder eine proprietäre Notizdatenbank ist nicht erforderlich.
+Die Spracherkennung läuft mit Apple Speech, Whisper oder Parakeet auf dem Gerät. Audio, Transkripte, eingegebene Inhalte, Dateipfade und Lesezeichen werden nicht an Vox.md-Server gesendet. Die Apps senden nur anonyme Einrichtungszahlen ohne Kennungen, die du in den Einstellungen ausschalten kannst. Es gibt keine Werbeattribution. Vox.md schreibt Standard-Markdown in ausgewählte Ordner und Obsidian-Vaults; ein Konto oder eine proprietäre Notizdatenbank ist nicht erforderlich.
 
-Neue Nutzer erhalten 15 kostenlose Transkriptionsminuten und 10 erfolgreiche Übertragungen. Ein einmaliger Kauf schaltet die unbegrenzte Nutzung frei.
+Auf iPhone und iPad sind Ihre ersten 3 Notizen kostenlos. Danach erfordern neue Erfassungen und Transkriptionen kostenpflichtigen Zugriff. Die Tastatur, die Apple Watch und die Mac-App erfordern von Anfang an kostenpflichtigen Zugriff. Wählen Sie Einzel- oder Familienzugriff: wöchentlich, jährlich oder auf Lebenszeit. Berechtigte Abonnements enthalten sieben kostenlose Testtage und verlängern sich danach automatisch zum angezeigten Preis, bis Sie sie in den Einstellungen Ihres Apple Accounts kündigen. Bestehende Käufe bleiben gültig. Das Anzeigen und Exportieren des bisherigen Verlaufs erfordert keinen neuen Kauf.
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://vox.isolated.tech/privacy.html

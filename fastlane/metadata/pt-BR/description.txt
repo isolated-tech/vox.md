@@ -2,9 +2,9 @@ Vox.md é um app de captura local para Obsidian e Markdown. Envie texto, links, 
 
 As predefinições de captura lembram o destino, o modelo, os metadados, os anexos e a posição. Use o Vox.md pelo app, Folha de Compartilhamento, teclado personalizado, widgets, Atalhos ou Apple Watch. Os envios pendentes continuam disponíveis para nova tentativa.
 
-A conversão de voz em texto é executada no dispositivo com Apple Speech, Whisper ou Parakeet. Áudio, transcrições, conteúdo digitado, caminhos de arquivos e favoritos não são enviados aos servidores do Vox.md. O Vox.md grava Markdown padrão nas pastas e cofres do Obsidian escolhidos; não exige conta nem banco de notas proprietário.
+A conversão de voz em texto é executada no dispositivo com Apple Speech, Whisper ou Parakeet. Áudio, transcrições, conteúdo digitado, caminhos de arquivos e favoritos não são enviados aos servidores do Vox.md. Os apps enviam apenas contagens anônimas de configuração, sem identificadores, e você pode desativá-las em Ajustes. Não há atribuição de publicidade. O Vox.md grava Markdown padrão nas pastas e cofres do Obsidian escolhidos; não exige conta nem banco de notas proprietário.
 
-Novas capturas e transcrições exigem acesso pago. Escolha um plano individual ou familiar: semanal, anual ou vitalício. As assinaturas elegíveis incluem sete dias de teste grátis e depois são renovadas automaticamente pelo preço exibido até serem canceladas nos ajustes da Conta Apple. As compras existentes continuam válidas. Consultar e exportar o histórico existente não exige uma nova compra.
+No iPhone e no iPad, suas 3 primeiras notas são grátis. Depois disso, novas capturas e transcrições exigem acesso pago. O teclado, o Apple Watch e o app para Mac exigem acesso pago desde o início. Escolha um plano individual ou familiar: semanal, anual ou vitalício. As assinaturas elegíveis incluem sete dias de teste grátis e depois são renovadas automaticamente pelo preço exibido até serem canceladas nos ajustes da Conta Apple. As compras existentes continuam válidas. Consultar e exportar o histórico existente não exige uma nova compra.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

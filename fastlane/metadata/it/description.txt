@@ -2,9 +2,9 @@ Vox.md è un’app di acquisizione locale per Obsidian e Markdown. Invia testo, 
 
 Le preimpostazioni di acquisizione ricordano destinazione, modello, metadati, allegati e posizione. Usa Vox.md dall’app, dal foglio di condivisione, dalla tastiera personalizzata, dai widget, da Comandi Rapidi o da Apple Watch. Gli invii in sospeso restano disponibili per un nuovo tentativo.
 
-La conversione da voce a testo avviene sul dispositivo con Apple Speech, Whisper o Parakeet. Audio, trascrizioni, contenuti digitati, percorsi dei file e segnalibri non vengono inviati ai server Vox.md. Vox.md scrive Markdown standard nelle cartelle e nei vault Obsidian scelti; non servono un account o un database di note proprietario.
+La conversione da voce a testo avviene sul dispositivo con Apple Speech, Whisper o Parakeet. Audio, trascrizioni, contenuti digitati, percorsi dei file e segnalibri non vengono inviati ai server Vox.md. Le app inviano solo conteggi anonimi della configurazione, senza identificatori, e puoi disattivarli in Impostazioni. Non c’è alcuna attribuzione pubblicitaria. Vox.md scrive Markdown standard nelle cartelle e nei vault Obsidian scelti; non servono un account o un database di note proprietario.
 
-Le nuove acquisizioni e trascrizioni richiedono un accesso a pagamento. Scelga un piano individuale o famiglia: settimanale, annuale o a vita. Gli abbonamenti idonei includono sette giorni di prova gratuita, poi si rinnovano automaticamente al prezzo indicato fino alla disdetta nelle impostazioni dell’Apple Account. Gli acquisti esistenti restano validi. Consultare ed esportare la cronologia esistente non richiede nuovi acquisti.
+Su iPhone e iPad, le prime 3 note sono gratuite. In seguito, le nuove acquisizioni e trascrizioni richiedono un accesso a pagamento. La tastiera, Apple Watch e l’app per Mac richiedono un accesso a pagamento fin dall’inizio. Scelga un piano individuale o famiglia: settimanale, annuale o a vita. Gli abbonamenti idonei includono sette giorni di prova gratuita, poi si rinnovano automaticamente al prezzo indicato fino alla disdetta nelle impostazioni dell’Apple Account. Gli acquisti esistenti restano validi. Consultare ed esportare la cronologia esistente non richiede nuovi acquisti.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

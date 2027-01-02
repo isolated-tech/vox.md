@@ -118,19 +118,19 @@ Proposal root: `artifacts/localization/metadata-proposal/`.
   the original Fastlane tree were not changed or deleted.
 - App names/subtitles and version description, keywords, promotional text,
   release notes, support URL, and marketing URL satisfy current Apple limits.
-- The current comprehensive `en-US` description is authoritative. Stale
-  non-English voice-keyboard-only descriptions were not reused as source.
+- Descriptions are copied unchanged from `fastlane/metadata/<locale>/description.txt`,
+  which holds the approved copy. Change the text there, then rerun
+  `scripts/localization/prepare_asc_metadata.py --reviewed-only`.
 - iOS and Mac proposal matrices are identical: all 25 safe-default ASC locales.
 - IAP proposals satisfy 30-character display-name and 45-character description
   limits. Proposed English source copy:
   - Individual: `Vox.md Individual Unlimited` — `Unlimited Capture and transcription`.
   - Family: `Vox.md Family Unlimited` — `Unlimited access with Family Sharing`.
   - Upgrade: `Vox.md Family Upgrade` — `Add Family Sharing to Unlimited`.
-- Non-English descriptions, promotional text, release notes, and all three IAP
-  products now use the reviewed remediation copy instead of the defective raw
-  machine translations. Other proposal fields remain draft material. Upload
-  readiness depends on field validation, structured translation review, and
-  user approval.
+- Non-English promotional text, release notes, and all three IAP products now
+  use the reviewed remediation copy instead of the defective raw machine
+  translations. Other proposal fields remain draft material. Upload readiness
+  depends on field validation, structured translation review, and user approval.
 
 Apple currently limits name/subtitle to 30 characters, promotional text to
 170, description to 4,000, keywords to 100 UTF-8 bytes, IAP display name to 30,

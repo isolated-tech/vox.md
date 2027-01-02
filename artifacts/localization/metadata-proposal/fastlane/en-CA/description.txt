@@ -22,10 +22,11 @@ PLAIN FILES, NO LOCK-IN
 
 Vox.md writes standard Markdown to the folders and Obsidian vaults you choose. You do not need an account or a proprietary notes database. Your files remain readable in any Markdown app.
 
-FREE TO TRY
-
-New users receive 15 minutes of free transcription and 10 successful Capture deliveries. A single one-time purchase unlocks unlimited use. There is no recurring subscription.
+On iPhone and iPad, your first 3 notes are free. After that, new Capture and transcription require paid access. The keyboard, Apple Watch and Mac app require paid access from the start. Choose Individual or Family: weekly, yearly, or lifetime. Eligible subscriptions include a seven-day free trial, then renew automatically at the displayed price until canceled in Apple Account settings. Existing purchases remain valid. Viewing and exporting existing history require no new purchase.
 
 PRIVACY
 
-Capture contents, exported notes, audio, transcripts, keystrokes, file paths, and bookmarks are not sent to Vox.md servers. Vox.md collects limited, privacy-safe onboarding analytics to understand setup problems. Microphone, camera, photo, and file access are used only when you choose those capture types.
+Capture contents are processed on your device and saved or sent only to destinations you explicitly configure. The apps send only anonymous setup counts, with no identifiers, and you can turn them off in Settings. There is no advertising attribution. Optional HTTP delivery sends the capture payload to your chosen endpoint; model downloads, quotes, and other connected features are described in the Privacy Policy. Permissions are requested for the capture features you choose. Earlier versions and retained service records are covered separately.
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://vox.isolated.tech/privacy.html

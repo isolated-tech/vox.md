@@ -4,11 +4,11 @@ Předvolby ukládání si pamatují cíl, šablonu, metadata a složku příloh.
 
 Ukládejte obsah z aplikace, nabídky sdílení, vlastní klávesnice, widgetů, Zkratek nebo Apple Watch. Skener dokumentů rozpoznává text přímo v zařízení. Nevyřízená nebo neúspěšná uložení můžete opakovat.
 
-Hlas se přepisuje přímo v zařízení pomocí Apple Speech, Whisper nebo Parakeet podle nastavení a zařízení. Zachycený obsah, zvuk, přepisy, stisky kláves, cesty k souborům ani záložky se neposílají na servery Vox.md. Pro odhalování potíží při úvodním nastavení se shromažďují omezené analytické údaje.
+Hlas se přepisuje přímo v zařízení pomocí Apple Speech, Whisper nebo Parakeet podle nastavení a zařízení. Zachycený obsah, zvuk, přepisy, stisky kláves, cesty k souborům ani záložky se neposílají na servery Vox.md. Aplikace odesílají pouze anonymní počty kroků úvodního nastavení bez identifikátorů a můžete je vypnout v Nastavení. Neprovádí se žádná reklamní atribuce.
 
 Vox.md zapisuje standardní soubory Markdown do složek, které si vyberete. Nepotřebujete účet ani vlastní databázi poznámek aplikace.
 
-Nové záznamy a přepisy vyžadují placený přístup. Zvolte individuální nebo rodinný přístup: týdenní, roční či doživotní. Způsobilá předplatná zahrnují sedmidenní bezplatnou zkušební dobu a poté se automaticky obnovují za zobrazenou cenu až do zrušení v nastavení účtu Apple. Stávající nákupy zůstávají platné. Zobrazení a export dosavadní historie nevyžadují nový nákup.
+Na iPhonu a iPadu jsou první 3 poznámky zdarma. Poté nové záznamy a přepisy vyžadují placený přístup. Klávesnice, Apple Watch a aplikace pro Mac vyžadují placený přístup od začátku. Zvolte individuální nebo rodinný přístup: týdenní, roční či doživotní. Způsobilá předplatná zahrnují sedmidenní bezplatnou zkušební dobu a poté se automaticky obnovují za zobrazenou cenu až do zrušení v nastavení účtu Apple. Stávající nákupy zůstávají platné. Zobrazení a export dosavadní historie nevyžadují nový nákup.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html
