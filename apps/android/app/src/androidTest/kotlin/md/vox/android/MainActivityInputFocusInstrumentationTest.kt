@@ -3,7 +3,6 @@ package md.vox.android
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
-import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
@@ -30,8 +29,7 @@ class MainActivityInputFocusInstrumentationTest {
             // MainActivity uses edge-to-edge content, so its Compose and decor roots share an origin.
             injectSearchPointer(search, compose.activity.window.decorView, stylus)
             search.assertIsFocused()
-            InstrumentationRegistry.getInstrumentation().sendStringSync("qa")
-            search.assertTextContains("qa")
+            typeAndAwaitText(compose, search, "qa")
         } finally {
             runCatching { search.performTextClearance() }
         }
