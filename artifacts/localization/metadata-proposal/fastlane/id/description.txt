@@ -2,6 +2,9 @@ Vox.md adalah aplikasi tangkapan lokal untuk Obsidian dan Markdown. Kirim teks, 
 
 Preset Tangkapan mengingat tujuan, templat, metadata, lampiran, dan penempatan. Gunakan Vox.md dari aplikasi, lembar berbagi, papan ketik khusus, widget, Pintasan, atau Apple Watch. Pengiriman tertunda tetap tersedia untuk dicoba lagi.
 
-Ucapan-ke-teks berjalan di perangkat dengan Apple Speech, Whisper, atau Parakeet. Audio, transkrip, konten ketikan, jalur file, dan penanda tidak dikirim ke server Vox.md. Vox.md menulis Markdown standar ke folder dan vault Obsidian yang Anda pilih; akun atau basis data catatan milik vendor tidak diperlukan.
+Ucapan-ke-teks berjalan di perangkat dengan Apple Speech, Whisper, atau Parakeet. Audio, transkrip, konten ketikan, jalur file, dan penanda tidak dikirim ke server Vox.md. Aplikasi hanya mengirim hitungan penyiapan anonim, tanpa pengenal, dan Anda dapat mematikannya di Pengaturan. Tidak ada atribusi iklan. Vox.md menulis Markdown standar ke folder dan vault Obsidian yang Anda pilih; akun atau basis data catatan milik vendor tidak diperlukan.
 
-Pengguna baru memperoleh 15 menit transkripsi gratis dan 10 pengiriman berhasil. Satu pembelian membuka penggunaan tanpa batas.
+Tangkapan dan transkripsi baru memerlukan akses berbayar. Pilih akses individu atau keluarga: mingguan, tahunan, atau seumur hidup. Langganan yang memenuhi syarat mencakup uji coba gratis tujuh hari, lalu diperpanjang otomatis dengan harga yang ditampilkan hingga dibatalkan di pengaturan Akun Apple. Pembelian sebelumnya tetap berlaku. Melihat dan mengekspor riwayat yang sudah ada tidak memerlukan pembelian baru.
+
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://vox.isolated.tech/privacy.html
