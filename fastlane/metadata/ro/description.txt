@@ -4,7 +4,7 @@ Presetările de captură rețin destinația, șablonul, metadatele și dosarul p
 
 Capturează conținut din aplicație, meniul de partajare, tastatura personalizată, widgeturi, Scurtături sau Apple Watch. Scanerul de documente recunoaște textul pe dispozitiv. Transferurile în așteptare sau eșuate pot fi reîncercate.
 
-Transcrierea vocii are loc pe dispozitiv cu Apple Speech, Whisper sau Parakeet, în funcție de setări și de dispozitiv. Conținutul capturat, înregistrările audio, transcrierile, apăsările de taste, căile fișierelor și marcajele nu sunt trimise către serverele Vox.md. Se colectează date analitice limitate despre configurarea inițială pentru identificarea problemelor.
+Transcrierea vocii are loc pe dispozitiv cu Apple Speech, Whisper sau Parakeet, în funcție de setări și de dispozitiv. Conținutul capturat, înregistrările audio, transcrierile, apăsările de taste, căile fișierelor și marcajele nu sunt trimise către serverele Vox.md. Aplicațiile trimit doar contorizări anonime ale configurării inițiale, fără identificatori, și le poți dezactiva în Configurări. Nu există atribuire publicitară.
 
 Vox.md scrie fișiere Markdown standard în dosarele alese. Nu ai nevoie de un cont sau de o bază de date de note proprietară.
 

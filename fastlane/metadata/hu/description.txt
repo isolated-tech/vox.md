@@ -4,7 +4,7 @@ A mentési beállításprofilok megjegyzik a célhelyet, a sablont, a metaadatok
 
 Rögzíts tartalmat az alkalmazásból, a megosztási menüből, az egyéni billentyűzetről, widgetekből, a Parancsokkal vagy Apple Watchról. A dokumentumszkenner a készüléken ismeri fel a szöveget. A függőben lévő és sikertelen átvitelek újrapróbálhatók.
 
-A beszéd átírása a készüléken történik az Apple Speech, a Whisper vagy a Parakeet segítségével, a beállításoktól és a készüléktől függően. A rögzített tartalom, a hang, az átiratok, a billentyűleütések, a fájlútvonalak és a könyvjelzők nem kerülnek a Vox.md szervereire. A kezdeti beállítás problémáinak feltárásához korlátozott elemzési adatokat gyűjtünk.
+A beszéd átírása a készüléken történik az Apple Speech, a Whisper vagy a Parakeet segítségével, a beállításoktól és a készüléktől függően. A rögzített tartalom, a hang, az átiratok, a billentyűleütések, a fájlútvonalak és a könyvjelzők nem kerülnek a Vox.md szervereire. Az alkalmazások csak névtelen beállítási számlálókat küldenek, azonosítók nélkül, és ezeket a Beállításokban kikapcsolhatod. Hirdetési attribúció nincs.
 
 A Vox.md szabványos Markdown-fájlokat ír a kiválasztott mappákba. Nincs szükség fiókra vagy az alkalmazás saját jegyzet-adatbázisára.
 

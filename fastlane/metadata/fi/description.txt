@@ -4,7 +4,7 @@ Tallennuksen esiasetukset muistavat kohteen, mallipohjan, metatiedot ja liitekan
 
 Tallenna sisältöä sovelluksesta, jakovalikosta, omalta näppäimistöltä, widgeteistä, Pikakomennoista tai Apple Watchista. Asiakirjaskanneri tunnistaa tekstin laitteessa. Odottavia tai epäonnistuneita siirtoja voi yrittää uudelleen.
 
-Puhe litteroidaan laitteessa Apple Speechin, Whisperin tai Parakeetin avulla asetusten ja laitteen mukaan. Tallennettua sisältöä, ääntä, litterointeja, näppäinpainalluksia, tiedostopolkuja tai kirjanmerkkejä ei lähetetä Vox.md:n palvelimille. Alkuasetusten ongelmien selvittämiseksi kerätään rajallisia analytiikkatietoja.
+Puhe litteroidaan laitteessa Apple Speechin, Whisperin tai Parakeetin avulla asetusten ja laitteen mukaan. Tallennettua sisältöä, ääntä, litterointeja, näppäinpainalluksia, tiedostopolkuja tai kirjanmerkkejä ei lähetetä Vox.md:n palvelimille. Sovellukset lähettävät vain nimettömiä käyttöönottomääriä ilman tunnisteita, ja voit poistaa ne käytöstä asetuksissa. Mainonnan attribuutiota ei tehdä.
 
 Vox.md kirjoittaa tavallisia Markdown-tiedostoja valitsemiisi kansioihin. Et tarvitse käyttäjätiliä tai sovelluksen omaa muistiinpanotietokantaa.
 
