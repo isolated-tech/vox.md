@@ -8,7 +8,7 @@ Tal transkriberas på enheten med Apple Speech, Whisper eller Parakeet beroende 
 
 Vox.md skriver vanliga Markdown-filer i de mappar du väljer. Du behöver inget konto eller någon egen anteckningsdatabas från appen.
 
-Nya insamlingar och transkriptioner kräver betald åtkomst. Välj individuell åtkomst eller familjeåtkomst: veckovis, årsvis eller livstid. Berättigade abonnemang omfattar sju kostnadsfria provdagar och förnyas sedan automatiskt till det visade priset tills de sägs upp i inställningarna för Apple-kontot. Befintliga köp fortsätter att gälla. Att visa och exportera befintlig historik kräver inget nytt köp.
+På iPhone och iPad är dina första 3 anteckningar gratis. Därefter kräver nya insamlingar och transkriptioner betald åtkomst. Tangentbordet, Apple Watch och Mac-appen kräver betald åtkomst från början. Välj individuell åtkomst eller familjeåtkomst: veckovis, årsvis eller livstid. Berättigade abonnemang omfattar sju kostnadsfria provdagar och förnyas sedan automatiskt till det visade priset tills de sägs upp i inställningarna för Apple-kontot. Befintliga köp fortsätter att gälla. Att visa och exportera befintlig historik kräver inget nytt köp.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

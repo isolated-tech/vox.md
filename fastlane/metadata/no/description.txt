@@ -8,7 +8,7 @@ Tale transkriberes på enheten med Apple Speech, Whisper eller Parakeet, avhengi
 
 Vox.md skriver vanlige Markdown-filer i mappene du velger. Du trenger ingen konto eller egen notedatabase fra appen.
 
-Nye registreringer og transkripsjoner krever betalt tilgang. Velg individuell tilgang eller familietilgang: ukentlig, årlig eller livsvarig. Kvalifiserte abonnementer inkluderer sju dagers gratis prøveperiode og fornyes deretter automatisk til den viste prisen til de sies opp i innstillingene for Apple-kontoen. Eksisterende kjøp er fortsatt gyldige. Visning og eksport av eksisterende historikk krever ikke et nytt kjøp.
+På iPhone og iPad er de første 3 notatene gratis. Deretter krever nye registreringer og transkripsjoner betalt tilgang. Tastaturet, Apple Watch og Mac-appen krever betalt tilgang fra starten. Velg individuell tilgang eller familietilgang: ukentlig, årlig eller livsvarig. Kvalifiserte abonnementer inkluderer sju dagers gratis prøveperiode og fornyes deretter automatisk til den viste prisen til de sies opp i innstillingene for Apple-kontoen. Eksisterende kjøp er fortsatt gyldige. Visning og eksport av eksisterende historikk krever ikke et nytt kjøp.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

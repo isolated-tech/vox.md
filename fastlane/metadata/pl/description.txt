@@ -4,7 +4,7 @@ Ustawienia przechwytywania zapamiętują miejsce docelowe, szablon, metadane, za
 
 Zamiana mowy na tekst działa na urządzeniu z Apple Speech, Whisper lub Parakeet. Dźwięk, transkrypcje, wpisana treść, ścieżki plików i zakładki nie są wysyłane na serwery Vox.md. Aplikacje wysyłają tylko anonimowe liczniki konfiguracji, bez identyfikatorów, i można je wyłączyć w Ustawieniach. Nie ma atrybucji reklamowej. Vox.md zapisuje standardowy Markdown w wybranych folderach i magazynach Obsidian; konto ani własnościowa baza notatek nie są wymagane.
 
-Nowe przechwytywanie i transkrypcja wymagają płatnego dostępu. Proszę wybrać dostęp indywidualny lub rodzinny: tygodniowy, roczny albo dożywotni. Uprawnione subskrypcje obejmują siedem dni bezpłatnego okresu próbnego, a następnie odnawiają się automatycznie po wyświetlonej cenie do czasu anulowania w ustawieniach konta Apple. Dotychczasowe zakupy pozostają ważne. Przeglądanie i eksport dotychczasowej historii nie wymagają nowego zakupu.
+Na iPhonie i iPadzie pierwsze 3 notatki są bezpłatne. Później nowe przechwytywanie i transkrypcja wymagają płatnego dostępu. Klawiatura, Apple Watch i aplikacja na Maca wymagają płatnego dostępu od samego początku. Proszę wybrać dostęp indywidualny lub rodzinny: tygodniowy, roczny albo dożywotni. Uprawnione subskrypcje obejmują siedem dni bezpłatnego okresu próbnego, a następnie odnawiają się automatycznie po wyświetlonej cenie do czasu anulowania w ustawieniach konta Apple. Dotychczasowe zakupy pozostają ważne. Przeglądanie i eksport dotychczasowej historii nie wymagają nowego zakupu.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

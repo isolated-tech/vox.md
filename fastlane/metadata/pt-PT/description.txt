@@ -8,7 +8,7 @@ A transcrição de voz é processada no dispositivo com Apple Speech, Whisper ou
 
 O Vox.md escreve ficheiros Markdown padrão nas pastas que escolher. Não precisa de uma conta nem de uma base de dados de notas proprietária.
 
-Novas capturas e transcrições exigem acesso pago. Escolha um plano individual ou familiar: semanal, anual ou vitalício. As assinaturas elegíveis incluem sete dias de avaliação gratuita e depois renovam-se automaticamente ao preço apresentado até serem canceladas nas definições da Conta Apple. As compras existentes continuam válidas. Consultar e exportar o histórico existente não exige uma nova compra.
+No iPhone e no iPad, as suas 3 primeiras notas são gratuitas. Depois disso, novas capturas e transcrições exigem acesso pago. O teclado, o Apple Watch e a aplicação para Mac exigem acesso pago desde o início. Escolha um plano individual ou familiar: semanal, anual ou vitalício. As assinaturas elegíveis incluem sete dias de avaliação gratuita e depois renovam-se automaticamente ao preço apresentado até serem canceladas nas definições da Conta Apple. As compras existentes continuam válidas. Consultar e exportar o histórico existente não exige uma nova compra.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

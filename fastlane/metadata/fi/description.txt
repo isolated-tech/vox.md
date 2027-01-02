@@ -8,7 +8,7 @@ Puhe litteroidaan laitteessa Apple Speechin, Whisperin tai Parakeetin avulla ase
 
 Vox.md kirjoittaa tavallisia Markdown-tiedostoja valitsemiisi kansioihin. Et tarvitse käyttäjätiliä tai sovelluksen omaa muistiinpanotietokantaa.
 
-Uudet tallennukset ja litteroinnit edellyttävät maksullista käyttöoikeutta. Valitse henkilökohtainen tai perheen käyttöoikeus: viikko-, vuosi- tai elinikäinen käyttöoikeus. Ehdot täyttävät tilaukset sisältävät seitsemän päivän maksuttoman kokeilun ja uusiutuvat sen jälkeen automaattisesti näytetyllä hinnalla, kunnes ne perutaan Apple-tilin asetuksissa. Aiemmat ostot pysyvät voimassa. Aiemman historian katselu ja vienti eivät edellytä uutta ostoa.
+iPhonessa ja iPadissa 3 ensimmäistä muistiinpanoa ovat maksuttomia. Sen jälkeen uudet tallennukset ja litteroinnit edellyttävät maksullista käyttöoikeutta. Näppäimistö, Apple Watch ja Mac-sovellus edellyttävät maksullista käyttöoikeutta alusta alkaen. Valitse henkilökohtainen tai perheen käyttöoikeus: viikko-, vuosi- tai elinikäinen käyttöoikeus. Ehdot täyttävät tilaukset sisältävät seitsemän päivän maksuttoman kokeilun ja uusiutuvat sen jälkeen automaattisesti näytetyllä hinnalla, kunnes ne perutaan Apple-tilin asetuksissa. Aiemmat ostot pysyvät voimassa. Aiemman historian katselu ja vienti eivät edellytä uutta ostoa.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html
