@@ -4,7 +4,7 @@ Forudindstillinger husker destination, skabelon, metadata og mappe til vedhæftn
 
 Indsaml indhold fra appen, delingsmenuen, det tilpassede tastatur, widgets, Genveje eller Apple Watch. Dokumentscanneren genkender tekst på enheden. Ventende og mislykkede overførsler kan prøves igen.
 
-Tale transskriberes på enheden med Apple Speech, Whisper eller Parakeet afhængigt af dine indstillinger og din enhed. Indsamlet indhold, lyd, transskriptioner, tastetryk, filstier og bogmærker sendes ikke til Vox.md-servere. Der indsamles begrænsede analysedata om den første opsætning for at finde problemer.
+Tale transskriberes på enheden med Apple Speech, Whisper eller Parakeet afhængigt af dine indstillinger og din enhed. Indsamlet indhold, lyd, transskriptioner, tastetryk, filstier og bogmærker sendes ikke til Vox.md-servere. Appene sender kun anonyme opsætningstal uden identifikatorer, og du kan slå dem fra i Indstillinger. Der foretages ingen annonceattribuering.
 
 Vox.md skriver almindelige Markdown-filer i de mapper, du vælger. Du behøver ingen konto eller appens egen notedatabase.
 

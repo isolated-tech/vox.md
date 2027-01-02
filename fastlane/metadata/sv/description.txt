@@ -4,7 +4,7 @@ Förinställningar kommer ihåg mål, mall, metadata och mapp för bilagor. Skap
 
 Samla innehåll från appen, delningsmenyn, det anpassade tangentbordet, widgetar, Genvägar eller Apple Watch. Dokumentskannern känner igen text på enheten. Väntande och misslyckade överföringar kan försökas igen.
 
-Tal transkriberas på enheten med Apple Speech, Whisper eller Parakeet beroende på dina inställningar och din enhet. Insamlat innehåll, ljud, transkriptioner, tangenttryckningar, filsökvägar och bokmärken skickas inte till Vox.md-servrar. Begränsade analysdata om den första konfigurationen samlas in för att upptäcka problem.
+Tal transkriberas på enheten med Apple Speech, Whisper eller Parakeet beroende på dina inställningar och din enhet. Insamlat innehåll, ljud, transkriptioner, tangenttryckningar, filsökvägar och bokmärken skickas inte till Vox.md-servrar. Apparna skickar bara anonyma konfigurationsräkningar utan identifierare, och du kan stänga av dem i Inställningar. Ingen annonsattribuering görs.
 
 Vox.md skriver vanliga Markdown-filer i de mappar du väljer. Du behöver inget konto eller någon egen anteckningsdatabas från appen.
 

@@ -4,7 +4,7 @@ Pratetap tangkapan mengingati destinasi, templat, metadata dan folder lampiran. 
 
 Tangkap kandungan daripada aplikasi, menu perkongsian, papan kekunci tersuai, widget, Pintasan atau Apple Watch. Pengimbas dokumen mengenali teks pada peranti. Penghantaran yang tertunda atau gagal boleh dicuba semula.
 
-Transkripsi suara diproses pada peranti menggunakan Apple Speech, Whisper atau Parakeet, bergantung pada tetapan dan peranti anda. Kandungan tangkapan, audio, transkrip, ketukan kekunci, laluan fail dan penanda buku tidak dihantar ke pelayan Vox.md. Data analitik yang terhad tentang persediaan awal dikumpulkan untuk mengenal pasti masalah.
+Transkripsi suara diproses pada peranti menggunakan Apple Speech, Whisper atau Parakeet, bergantung pada tetapan dan peranti anda. Kandungan tangkapan, audio, transkrip, ketukan kekunci, laluan fail dan penanda buku tidak dihantar ke pelayan Vox.md. Aplikasi hanya menghantar kiraan persediaan tanpa nama, tanpa pengecam, dan anda boleh mematikannya dalam Tetapan. Tiada atribusi pengiklanan.
 
 Vox.md menulis fail Markdown standard dalam folder yang anda pilih. Tiada akaun atau pangkalan data nota proprietari diperlukan.
 
