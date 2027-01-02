@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel | Vox.md</title>
+  <meta name="description" content="Ingyenes, böngészőben futó eszköz, amely a beillesztett listából Markdown-feladatlistát készít az Obsidian vagy a GitHub számára, igény szerint határidőkkel Tasks-, Dataview- vagy Reminder-formátumban. Semmi sem töltődik fel.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/markdown-checklist-maker/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel">
+  <meta property="og:description" content="Ingyenes, böngészőben futó eszköz, amely a beillesztett listából Markdown-feladatlistát készít az Obsidian vagy a GitHub számára, igény szerint határidőkkel Tasks-, Dataview- vagy Reminder-formátumban. Semmi sem töltődik fel.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/markdown-checklist-maker/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+  <meta property="article:published_time" content="2026-11-24">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel">
+  <meta name="twitter:description" content="Ingyenes, böngészőben futó eszköz, amely a beillesztett listából Markdown-feladatlistát készít az Obsidian vagy a GitHub számára, igény szerint határidőkkel Tasks-, Dataview- vagy Reminder-formátumban. Semmi sem töltődik fel.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel",
+  "description": "Ingyenes, böngészőben futó eszköz, amely a beillesztett listából Markdown-feladatlistát készít az Obsidian vagy a GitHub számára, igény szerint határidőkkel Tasks-, Dataview- vagy Reminder-formátumban. Semmi sem töltődik fel.",
+  "image": "https://vox.isolated.tech/screenshots/01-route-heading-light.png",
+  "datePublished": "2026-11-24",
+  "dateModified": "2026-11-24",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/markdown-checklist-maker/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel",
+      "item": "https://vox.isolated.tech/hu/blog/markdown-checklist-maker/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel | Vox.md",
+  "description": "Ingyenes, böngészőben futó eszköz, amely a beillesztett listából Markdown-feladatlistát készít az Obsidian vagy a GitHub számára, igény szerint határidőkkel Tasks-, Dataview- vagy Reminder-formátumban. Semmi sem töltődik fel."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/markdown-checklist-maker/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/markdown-checklist-maker/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_7d9ef8e50226">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/markdown-checklist-maker/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/markdown-checklist-maker/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/markdown-checklist-maker/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/markdown-checklist-maker/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/markdown-checklist-maker/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/markdown-checklist-maker/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/markdown-checklist-maker/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/markdown-checklist-maker/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/markdown-checklist-maker/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/markdown-checklist-maker/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/markdown-checklist-maker/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/markdown-checklist-maker/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/markdown-checklist-maker/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/markdown-checklist-maker/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/markdown-checklist-maker/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/markdown-checklist-maker/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/markdown-checklist-maker/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/markdown-checklist-maker/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/markdown-checklist-maker/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/markdown-checklist-maker/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/markdown-checklist-maker/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/markdown-checklist-maker/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/markdown-checklist-maker/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/markdown-checklist-maker/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/markdown-checklist-maker/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/markdown-checklist-maker/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/markdown-checklist-maker/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/markdown-checklist-maker/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/markdown-checklist-maker/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Ingyenes eszköz</div>
+        <h1 class="hero-title">Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel</h1>
+        <p class="hero-subtitle">Illessz be egyszerű sorokat, felsorolást, számozott elemeket vagy meglévő feladatlistát, és másold ki az érvényes - [ ] feladatokat, a beágyazás megtartásával, igény szerint határidővel és az elkészültek számával.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-11-24">2026. november 24.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Bármilyen modern böngésző, az iPhone Safariját is beleértve. Nem kötelező: Obsidian az ellenőrzőlistákhoz, és Vox.md iPhone-ra vagy Macre a feladatok hanggal való rögzítéséhez.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p>Egy Markdown-feladat egy kötőjelből, egy szóközből, szögletes zárójelekből, egy szóközből és a szövegből áll. Ezt írd: <code>- [ ] task</code>, ha a feladat nyitott, és ezt: <code>- [x] done</code>, ha kész. Ha egy egész listát alakítanál feladatokká, illeszd be ide: <a href="#tool">ellenőrzőlista-készítő</a> (lentebb).</p>
+      </div>
+      <pre class="guide-code" id="default-checklist"><code>- [ ] buy milk
+	- [ ] oat
+- [ ] call Sam
+- [x] send invoice
+</code></pre>
+      <p>A készítő eltávolítja a meglévő felsorolásjeleket, számokat és jelölőnégyzeteket, hogy semmi se duplázódjon, a behúzást beágyazásként megőrzi, és határidőt is hozzáadhat abban a formátumban, amelyet az Obsidian-bővítményed olvas. Teljes egészében ezen az oldalon fut: a lista soha nem töltődik fel, és az oldal nem indít hálózati kérést.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#tool">Készítsd el az ellenőrzőlistádat</a></li>
+        <li><a href="#syntax">A Markdown-ellenőrzőlista szintaxisa</a></li>
+        <li><a href="#obsidian">Ellenőrzőlisták az Obsidianban</a></li>
+        <li><a href="#due-dates">Határidők: Tasks, Dataview vagy Reminder</a></li>
+        <li><a href="#github">Különbségek a GitHub és az Obsidian között</a></li>
+        <li><a href="#capture">Feladatok rögzítése hanggal vagy szöveggel a Vox.md-ben</a></li>
+        <li><a href="#faq">Kérdések</a></li>
+      </ol></nav>
+
+      <h2 id="tool">1. Készítsd el az ellenőrzőlistádat</h2>
+      <p class="mt-nojs" id="cl-nojs">Az ellenőrzőlista-készítőhöz JavaScript kell. Nélküle a lenti szintaxis referenciaként továbbra is használható.</p>
+      <form class="cl-tool" id="cl-tool" aria-label="Markdown-ellenőrzőlista-készítő" hidden>
+        <fieldset class="mt-group">
+          <legend>A listád</legend>
+          <label class="mt-field" for="cl-input">Illessz be sorokat, felsorolást, számozott elemeket vagy feladatokat <textarea id="cl-input" rows="9" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea></label>
+          <div class="mt-actions">
+            <button type="button" class="btn-secondary" id="cl-example">Példa betöltése</button>
+            <button type="button" class="btn-secondary" id="cl-clear">Törlés</button>
+          </div>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>Mi történjen?</legend>
+          <label class="mt-option"><input type="radio" name="mode" value="make" checked> <span>Ellenőrzőlista készítése</span></label>
+          <label class="mt-option"><input type="radio" name="mode" value="strip"> <span>Jelölőnégyzetek eltávolítása</span></label>
+          <label class="mt-option" data-show="make"><input type="checkbox" name="resetall"> <span>Minden feladat visszaállítása erre: [ ]</span></label>
+          <label class="mt-field" data-show="strip" for="cl-strip-to">Mivé alakuljanak a feladatok? <select id="cl-strip-to" name="stripto">
+            <option value="bullets" selected>Egyszerű felsorolás (- szöveg)</option>
+            <option value="plain">Egyszerű sorok (felsorolásjel és beágyazás nélkül)</option>
+          </select></label>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>Beágyazás</legend>
+          <label class="mt-field" for="cl-unit">Szóközök szintenként a listádban <select id="cl-unit" name="unit">
+            <option value="auto" selected>Felismerés a listámból</option>
+            <option value="2">2 szóköz</option>
+            <option value="4">4 szóköz</option>
+          </select></label>
+          <label class="mt-field" for="cl-indent">Az eredmény behúzása <select id="cl-indent" name="indent">
+            <option value="tab" selected>Szintenként egy tabulátor</option>
+            <option value="2">Szintenként 2 szóköz</option>
+            <option value="4">Szintenként 4 szóköz</option>
+          </select></label>
+          <p class="mt-hint">A listádban egy tabulátor mindig egy szintnek számít. A címsorok címsorok maradnak.</p>
+        </fieldset>
+        <fieldset class="mt-group" data-show="make">
+          <legend>Határidő minden feladathoz</legend>
+          <label class="mt-field" for="cl-due">Formátum <select id="cl-due" name="due">
+            <option value="none" selected>Nincs</option>
+            <option value="tasks-due">Tasks bővítmény: határidő (📅 2026-11-25)</option>
+            <option value="tasks-scheduled">Tasks bővítmény: ütemezett (⏳ 2026-11-25)</option>
+            <option value="tasks-start">Tasks bővítmény: kezdés (🛫 2026-11-25)</option>
+            <option value="dataview">Dataview soron belüli mező ([due:: 2026-11-25])</option>
+            <option value="reminder">Reminder bővítmény / Vox.md ((@2026-11-25))</option>
+            <option value="reminder-time">Reminder bővítmény időponttal ((@2026-11-25 09:30))</option>
+          </select></label>
+          <label class="mt-field" for="cl-date">Dátum <input type="date" id="cl-date" name="date"></label>
+          <label class="mt-field" id="cl-time-field" for="cl-time" hidden>Idő <input type="time" id="cl-time" name="time" value="09:00"></label>
+        </fieldset>
+      </form>
+      <p class="mt-status" id="cl-progress" role="status"></p>
+      <div class="mt-output-head" id="cl-output-head" hidden>
+        <h3 id="cl-output-title">Az ellenőrzőlistád</h3>
+        <div class="mt-actions">
+          <button type="button" class="btn-primary" id="cl-copy">Másolás</button>
+        </div>
+      </div>
+      <p class="mt-status" id="cl-status" role="status"></p>
+      <p class="mt-hint" id="cl-warning" role="status" hidden></p>
+      <pre class="guide-code cl-output" id="cl-output" aria-labelledby="cl-output-title" tabindex="0" hidden><code id="cl-output-code"></code></pre>
+      <h3 id="cl-preview-title" hidden>Előnézet</h3>
+      <div class="cl-preview" id="cl-preview" role="group" aria-labelledby="cl-preview-title" hidden></div>
+      <div hidden id="cl-messages">
+        <span data-message="waiting">Illessz be egy listát az eredmény megtekintéséhez.</span>
+        <span data-message="progress">{done} / {total} kész</span>
+        <span data-message="no-tasks">Ebben a listában nincsenek feladatok.</span>
+        <span data-message="copied">A vágólapra másolva.</span>
+        <span data-message="copy-failed">A másolás nem sikerült. Jelöld ki a szöveget, és másold ki kézzel.</span>
+        <span data-message="loaded">Példa betöltve.</span>
+        <span data-message="cleared">Törölve.</span>
+        <span data-message="title-make">Az ellenőrzőlistád</span>
+        <span data-message="title-strip">A listád jelölőnégyzetek nélkül</span>
+        <span data-message="bad-date">A határidőkhöz válassz érvényes dátumot. Nem került be dátum.</span>
+        <span data-message="bad-time">Adj meg egy időpontot, például 09:30. A dátum időpont nélkül került be.</span>
+        <span data-message="skipped">Azok a feladatok, amelyekben már van ilyen dátum, változatlanok maradtak.</span>
+        <span data-message="paren">A GitHubon a kerek zárójellel kezdődő feladatleírás elé fordított perjelet kell tenni.</span>
+      </div>
+
+      <h2 id="syntax">2. A Markdown-ellenőrzőlista szintaxisa</h2>
+      <pre class="guide-code"><code>- [ ] unchecked task
+- [x] checked task
+- [ ] parent task
+	- [ ] nested task</code></pre>
+      <p>Minden feladat egy listaelem: egy kötőjel és egy szóköz, majd <code>[ ]</code>, a zárójelek között szóközzel, végül a szöveg. <a href="https://obsidian.md/help/syntax" target="_blank" rel="noopener">Az Obsidian súgóoldala</a> és <a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#task-lists" target="_blank" rel="noopener">a GitHub Docs oldala</a> egyaránt úgy írja le, mint egy kötőjelet és egy szóközt, amelyet ez követ: <code>[ ]</code>. Egy feladat késznek jelöléséhez a GitHub Docs szerint ezt kell használni: <code>[x]</code>.</p>
+      <p>A szóközök számítanak. A <a href="https://github.github.com/gfm/#task-list-items-extension-" target="_blank" rel="noopener">GitHub Flavored Markdown specifikációja</a> a jelölőnégyzet jelét így határozza meg: egy nyitó szögletes zárójel, egy szóköz jellegű karakter vagy ez a betű: <code>x</code>, majd egy záró szögletes zárójel, és az utána következő szöveg előtt is szóköz jellegű karakternek kell állnia. Ezért a <code>[]</code>, amelyben nincs semmi, vagy a <code>- [ ]text</code>, amelynél a zárójel után nincs szóköz, nem felel meg a meghatározásnak. A sort egyáltalán a kötőjel és az utána álló szóköz teszi listaelemmé.</p>
+      <p>A feladatlisták nem részei az alap Markdown szintaxisnak. Ugyanez a specifikáció a CommonMark kiterjesztéseként jelöli őket, és a bevezetője szerint az eredeti CommonMark-specifikációban nem szereplő funkciók kiterjesztésként vannak megjelölve. Az a megjelenítő, amely nem valósítja meg a kiterjesztést, a zárójeleket szó szerinti szövegként mutatja; általában ezért jelenik meg egy jelölőnégyzet így: <code>[ ]</code> az oldalon.</p>
+
+      <h2 id="obsidian">3. Ellenőrzőlisták az Obsidianban</h2>
+      <p>Az Obsidian súgójának <a href="https://obsidian.md/help/syntax" target="_blank" rel="noopener">alapvető formázási szintaxisról</a> szóló oldala a feladatlistákra is kitér:</p>
+      <ul>
+        <li>A feladat egy kötőjellel és egy szóközzel kezdődik, amelyet ez követ: <code>[ ]</code>.</li>
+        <li>A zárójelek között bármilyen karakterrel késznek jelölheted a feladatot, így a <code>[x]</code>, <code>[-]</code> és <code>[?]</code> mind annak számít.</li>
+        <li>A feladatlistát a listaelemek behúzásával ágyazhatod be. Használd ezt: <code>Tab</code> vagy <code>Shift+Tab</code> a kijelölt elemek behúzásához vagy kihúzásához.</li>
+        <li>Olvasó nézetben a jelölőnégyzetre kattintva kapcsolhatod át a feladatot.</li>
+      </ul>
+      <p>A súgóoldal azt dokumentálja, hogy bármely karakter késznek jelöli a feladatot. Azt nem írja, hogy az egyes karakterek eltérően néznének ki. Ha a <code>[-]</code> vagy <code>[?]</code> a tárolódban másképp néz ki, mint a <code>[x]</code>, az egy telepített témából vagy CSS-kódrészletből ered, nem magából a Markdown-szövegből.</p>
+      <p>A készítő állapotsora ugyanígy számol: a zárójelek között a szóközön kívül bármely karakter késznek számít, tehát a <code>[x]</code>, <code>[X]</code>, <code>[-]</code> és <code>[?]</code> kész, ez viszont: <code>[ ]</code> nyitott. A „done:” vagy „x ” kezdetű sorok közönséges szövegek; az eszköz nem találgatja, hogy befejezett feladatot jelentenek-e.</p>
+
+      <h2 id="due-dates">4. Határidők: Tasks, Dataview vagy Reminder</h2>
+      <p>Az Obsidian feladatlista-szintaxisának nincs saját határideje: a súgóoldal nem dokumentál ilyet. Három bővítmény olvas ki dátumot a feladat szövegéből, mindegyik a saját formátumában. A készítő a dátumot ISO-formátumban írja: <code>YYYY-MM-DD</code>, mindegyikben. A bővítmény nélkül a dátum csak szöveg.</p>
+      <div class="docs-table-wrap">
+        <table class="docs-table">
+          <thead><tr><th>Formátum</th><th>Mi olvassa?</th><th>Példasor</th></tr></thead>
+          <tbody>
+            <tr><td>Határidő: <code>📅 YYYY-MM-DD</code></td><td><a href="https://publish.obsidian.md/tasks/Getting+Started/Dates" target="_blank" rel="noopener">Tasks bővítmény</a>, amely szerint a dátumnak ilyen formátumúnak kell lennie: <code>YYYY-MM-DD</code> formátum</td><td><code>- [ ] send invoice 📅 2026-11-25</code></td></tr>
+            <tr><td>Ütemezett: <code>⏳ YYYY-MM-DD</code></td><td>Tasks bővítmény</td><td><code>- [ ] send invoice ⏳ 2026-11-25</code></td></tr>
+            <tr><td>Kezdés: <code>🛫 YYYY-MM-DD</code></td><td>Tasks bővítmény</td><td><code>- [ ] send invoice 🛫 2026-11-25</code></td></tr>
+            <tr><td>Soron belüli mező: <code>[due:: YYYY-MM-DD]</code></td><td><a href="https://blacksmithgu.github.io/obsidian-dataview/annotation/metadata-tasks/" target="_blank" rel="noopener">Dataview-dokumentáció</a>, amely a feladatba írt mezőket olvassa, például: <code>[completion:: 2021-08-15]</code></td><td><code>- [ ] send invoice [due:: 2026-11-25]</code></td></tr>
+            <tr><td>Emlékeztető: <code>(@YYYY-MM-DD)</code> vagy <code>(@YYYY-MM-DD HH:mm)</code></td><td><a href="https://github.com/uphy/obsidian-reminder" target="_blank" rel="noopener">obsidian-reminder bővítmény</a>, amelynek README-je ezt mutatja: <code>(@2021-08-14)</code> és <code>(@2021-08-14 09:37)</code> a még ki nem pipált feladatokon</td><td><code>- [ ] send invoice (@2026-11-25 09:30)</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ha a feladatokban már van <code>📅</code> dátum, az <a href="/hu/blog/obsidian-tasks-query-builder/">Obsidian Tasks-lekérdezéskészítő</a> megírja azt a <code>tasks</code> lekérdezést, amely kilistázza őket, például: <code>due today</code> vagy <code>due before today</code>.</p>
+      <p>A feladatok Dataview-val való lekérdezéséhez készítsd el a lekérdezést ezzel: <a href="/hu/blog/obsidian-dataview-query-builder/">Obsidian Dataview-lekérdezéskészítő</a>. Azt az egy bővítményt válaszd, amelyiket használod. A Dataview oldala saját emojis dátumrövidítéseket is felsorol, és azt írja, hogy csak ezeket a rövidítéseket támogatja; a készítő helyettük a Dataview zárójeles formáját írja. A Reminder README-je szerint a már kipipált feladatok emlékeztetőiről nem kapsz értesítést.</p>
+
+      <h2 id="github">5. Különbségek a GitHub és az Obsidian között</h2>
+      <p>A GitHub Docs szerint ezt írd: <code>[ ]</code>, ha a feladat nyitott, és ezt: <code>[x]</code>, ha kész. A GFM-specifikáció a jelet szóköz jellegű karakterként vagy ezzel a betűvel határozza meg: <code>x</code> a zárójelek között. Az Obsidian bármilyen karaktert elfogad. Ezért egy ilyen feladat: <code>- [-] skipped</code> vagy <code>- [?] unsure</code> az Obsidianban késznek számít, de kívül esik a specifikáció meghatározásán, és a specifikációt követő megjelenítő szó szerinti szövegként mutathatja. Ha a fájlt a GitHubon is olvassák, csak ezt a kettőt használd: <code>[ ]</code> és <code>[x]</code>, mást ne.</p>
+      <p>A GitHub Docs még egy szabályt ad hozzá: ha egy feladat leírása kerek zárójellel kezdődik, tegyél elé fordított perjelet, így: <code>- [ ] \(Optional) Open a followup issue</code>. A készítő nem írja be helyetted a fordított perjelet; figyelmeztet, ha egy feladat kerek zárójellel kezdődik.</p>
+      <p>A táblázat a másik olyan szintaxis, ahol számítanak az Obsidian és a GitHub részletszabályai. Ha táblázatkezelőből származó cellákból vagy CSV-ből készítenél olyan táblázatot, amely az Obsidianban és a GitHubon is működik, használd ezt: <a href="/hu/blog/markdown-table-maker/">Markdown-táblázatkészítő</a>.</p>
+      <p>Emelj ki egy összefoglalót vagy figyelmeztetést a feladatlista fölött callouttal: az <a href="/hu/blog/obsidian-callout-generator/">Obsidian calloutgenerátor</a> elkészíti ezt: <code>&gt; [!type]</code> Markdown-szöveget, az összecsukható változatokat is.</p>
+
+      <p>A feladatlista csak egy a sok formátum közül, amelyet ez tartalmaz: <a href="/hu/blog/obsidian-markdown-cheat-sheet/">Obsidian Markdown puskalap</a>, ahol az is jelölve van, mi működik csak az Obsidianban.</p>
+
+      <h2 id="capture">6. Feladatok rögzítése hanggal vagy szöveggel iPhone-on és Macen a Vox.md-vel</h2>
+      <p>A Vox.md Teendőlista feldolgozási módja a rögzített tartalomból Markdown-formátumú <code>- [ ]</code> feladatokat készít, tartalék megoldása pedig egy determinisztikus ellenőrzőlista-formázó. A hang átírása a készülékeden történik. A rögzítősávon az <strong>Ellenőrzőlista</strong> gomb beszúrja a <code>- [ ]</code> előtagot, a <strong>Határidő beállítása</strong> gomb pedig ezt szúrja be: <code>(@yyyy-MM-dd)</code>, vagy egy időpontot is tartalmazó formát. Lásd: <a href="/hu/docs/#quick-capture">Gyorsrögzítés</a> és <a href="/hu/docs/#presets">Route-ok és feldolgozási módok</a> a dokumentációban.</p>
+      <p>Egy Route a napi jegyzeted egyik címsora alá is teheti az elemeket, például ez alá: <code>## Tasks</code>; <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Hozzáfűzés egy Obsidian napi jegyzethez</a> végigvezet a beállításon, a <a href="/hu/blog/obsidian-daily-note-template/">napijegyzetsablon-generátor</a> pedig megírja a jegyzet szerkezetét. Egy megbeszélés teendőihez lásd: <a href="/hu/blog/obsidian-meeting-notes-template/">megbeszélésjegyzet-sablon</a>; feladatlista-előtag recepthez lásd: <a href="/hu/blog/obsidian-capture-templates/">rögzítési sablonok</a>.</p>
+      <p>A Vox.md a dokumentációjában bemutatott <code>(@yyyy-MM-dd)</code> formát írja. Nem ír Tasks-féle emojis dátumokat és Dataview-mezőket. Ha valamelyiket használod, illeszd be a rögzített feladatokat a fenti készítőbe, és válaszd azt a formátumot, vagy utólag szerkeszd a dátumot. A jegyzet tetején álló tulajdonságok elkészítéséhez használd ezt: <a href="/hu/blog/obsidian-properties-generator/">tulajdonsággenerátor</a>.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Rögzíts feladatokat hanggal iPhone-on, iPaden vagy Macen.</h2>
+        <p>A Vox.md a készüléken Markdown-ellenőrzőlistává alakítja, amit mondasz, és hozzáadja az Obsidian-jegyzetedhez. iPhone-on és iPaden az első 3 jegyzeted ingyenes. Utána a felvételhez, az átíráshoz és a Capture funkcióhoz Vox.md Korlátlan kell: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. A helyi áradat az App Store mutatja.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_7d9ef8e50226">Feladatok rögzítése hanggal</a></p>
+        <p>A fenti ellenőrzőlista-készítő az alkalmazás nélkül is teljes értékűen működik.</p>
+      </section>
+
+      <h2 id="faq">7. Kérdések</h2>
+      <h3>Miért [ ] szövegként jelenik meg a jelölőnégyzetem?</h3>
+      <p>A megjelenítő nem rajzolja ki a feladatlistákat. A feladatlista a CommonMark kiterjesztése, ezért az ezt nem ismerő megjelenítő a zárójeleket mutatja. Ellenőrizd, hogy a sor kötőjellel és szóközzel kezdődik-e, hogy a zárójelek között szóköz vagy <code>x</code> áll-e, és hogy a záró zárójelet szóköz követi-e. Az Obsidianban a kódblokkban vagy táblázatcellában lévő feladat nem biztos, hogy úgy jelenik meg jelölőnégyzetként, mint egy listaelem.</p>
+      <h3>Hogyan ágyazhatok be feladatokat?</h3>
+      <p>Húzd be az alárendelt feladatot. Az Obsidianban a kijelölt elemek behúzásához nyomd meg ezt: <code>Tab</code>, a kihúzásukhoz pedig ezt: <code>Shift+Tab</code>. A készítő a listádban lévő 2 vagy 4 szóközt szintenként egy tabulátorrá alakítja, vagy ha inkább azt szeretnéd, 2 vagy 4 szóközzé.</p>
+      <h3>Hogyan pipálhatok ki egy négyzetet az x-től eltérő karakterrel?</h3>
+      <p>Az Obsidian súgója szerint a zárójelek közötti bármely karakter késznek jelöli a feladatot, így a <code>- [-] task</code> és <code>- [?] task</code> kész. A készítő megtartja a beillesztett karaktert, hacsak vissza nem állítod a listát. A GitHubon is olvasott fájlokhoz használd ezt: <code>[x]</code>.</p>
+      <h3>Hogyan adhatok meg olyan határidőt, amelyet a Tasks bővítmény olvas?</h3>
+      <p>Írd ezt: <code>📅</code> és egy <code>YYYY-MM-DD</code> formátumú dátumot a feladat végére, például: <code>- [ ] send invoice 📅 2026-11-25</code>. Ha minden feladathoz hozzáadnád, válaszd fent a „Tasks bővítmény: határidő” lehetőséget. Használd ezt: <code>⏳</code> az ütemezett dátumhoz, és ezt: <code>🛫</code> a kezdő dátumhoz.</p>
+      <h3>Feltölti a készítő a listámat?</h3>
+      <p>Nem. A listát egy ezen az oldalon lévő szkript alakítja át a készülékeden, és az oldal nem indít hálózati kérést. A listádat nem menti el: az oldal bezárása vagy újratöltése törli.</p>
+
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytasd a beállítást</div><ul>
+        <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Hozzáfűzés egy Obsidian napi jegyzethez</a></li>
+        <li><a href="/hu/blog/obsidian-daily-note-template/">Obsidian napijegyzetsablon-generátor</a></li>
+        <li><a href="/hu/blog/obsidian-meeting-notes-template/">Obsidian-megbeszélésjegyzetsablon-generátor</a></li>
+        <li><a href="/hu/blog/obsidian-capture-templates/">Útvonal- és sablonreceptek</a></li>
+        <li><a href="/hu/blog/obsidian-properties-generator/">Obsidian-tulajdonságok generátora és ellenőrzője</a></li>
+        <li><a href="/hu/docs/#quick-capture">Gyorsrögzítés-referencia</a></li>
+        <li><a href="/hu/docs/#presets">Route-referencia</a></li>
+        <li><a href="/hu/blog/brain-dump-app-iphone/">Gondolatürítés hanggal egy feladatlistába</a></li>
+      </ul></nav>
+<style>
+.cl-tool:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.cl-tool [hidden] { display: none; }
+.mt-output-head[hidden], .cl-output[hidden], #cl-preview-title[hidden] { display: none; }
+.cl-tool .mt-field input, .cl-tool .mt-field textarea, .cl-tool .mt-field select { font: inherit; font-family: var(--font-mono); font-size: 16px; color: var(--ink); background: var(--paper); border: 1.5px solid var(--ink); border-radius: 10px; padding: 8px 10px; width: 100%; box-sizing: border-box; min-height: 44px; }
+.cl-tool .mt-field textarea { resize: vertical; min-height: 160px; }
+.cl-tool input:focus-visible, .cl-tool textarea:focus-visible, .cl-tool select:focus-visible, .cl-output:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.cl-tool .mt-option { min-height: 44px; }
+.cl-tool .mt-option input { width: 22px; height: 22px; }
+.mt-actions button { font: inherit; font-size: 15px; min-height: 44px; padding: 0 18px; cursor: pointer; }
+.cl-output { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 28rem; overflow: auto; tab-size: 4; }
+.cl-preview { padding: 14px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; display: flex; flex-direction: column; gap: 4px; overflow-wrap: anywhere; }
+.cl-preview[hidden] { display: none; }
+.cl-row { display: flex; align-items: flex-start; gap: 10px; }
+.cl-row input { width: 18px; height: 18px; margin: 3px 0 0; flex: none; accent-color: var(--accent); }
+.cl-row.is-heading { font-weight: 700; margin-top: 6px; }
+</style>
+<script>
+/* Markdown checklist maker. Runs locally: no network requests. */
+(function () {
+  var HEADING = /^#{1,6}(?:\s|$)/;
+  var RULE = /^(?:-{3,}|\*{3,}|_{3,})$/;
+  var DONE_ITEM = /^\s*(?:[-*+]|\d+[.)])\s+\[(.)\](?:\s|$)/;
+  var DUE = {
+    'tasks-due': { mark: '📅', has: /📅/ },
+    'tasks-scheduled': { mark: '⏳', has: /⏳/ },
+    'tasks-start': { mark: '🛫', has: /🛫/ },
+    'dataview': { has: /\[due::/ },
+    'reminder': { has: /\(@\d{4}-\d{2}-\d{2}/ },
+    'reminder-time': { has: /\(@\d{4}-\d{2}-\d{2}/ }
+  };
+
+  function pad(n, len) { var s = String(n); while (s.length < len) s = '0' + s; return s; }
+  function isoDate(d) { return pad(d.getFullYear(), 4) + '-' + pad(d.getMonth() + 1, 2) + '-' + pad(d.getDate(), 2); }
+  function validDate(value) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value || '');
+    if (!m) return false;
+    var d = new Date(+m[1], +m[2] - 1, +m[3], 12);
+    return d.getFullYear() === +m[1] && d.getMonth() === +m[2] - 1 && d.getDate() === +m[3];
+  }
+  function validTime(value) { return /^([01]\d|2[0-3]):[0-5]\d$/.test(value || ''); }
+  function isDone(mark) { return mark !== null && /\S/.test(mark); }
+
+  /* Remove bullets, numbers and checkboxes from the start of a line. */
+  function peel(s) {
+    var state = null, m;
+    for (;;) {
+      m = /^(?:[-*+]|\d+[.)])(?:\s+|$)/.exec(s);
+      if (m) { s = s.slice(m[0].length); continue; }
+      m = /^\[(.)\](?:\s+|$)/.exec(s);
+      if (m) { if (state === null) state = m[1]; s = s.slice(m[0].length); continue; }
+      break;
+    }
+    return { state: state, text: s.trim() };
+  }
+
+  function progress(text) {
+    var done = 0, total = 0;
+    String(text || '').replace(/\r\n?/g, '\n').split('\n').forEach(function (line) {
+      var m = DONE_ITEM.exec(line);
+      if (!m) return;
+      total++;
+      if (/\S/.test(m[1])) done++;
+    });
+    return { done: done, total: total };
+  }
+
+  function dateText(opts, warnings) {
+    var kind = opts.due || 'none';
+    if (kind === 'none' || !DUE[kind]) return null;
+    if (!validDate(opts.date)) { warnings.push('bad-date'); return null; }
+    if (kind === 'dataview') return '[due:: ' + opts.date + ']';
+    if (kind === 'reminder') return '(@' + opts.date + ')';
+    if (kind === 'reminder-time') {
+      if (validTime(opts.time)) return '(@' + opts.date + ' ' + opts.time + ')';
+      warnings.push('bad-time');
+      return '(@' + opts.date + ')';
+    }
+    return DUE[kind].mark + ' ' + opts.date;
+  }
+
+  /* Convert pasted text. Returns {output, items, progress, warnings}. */
+  function run(input, opts) {
+    opts = opts || {};
+    var strip = opts.mode === 'strip';
+    var lines = String(input || '').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').split('\n');
+    var parsed = [];
+    var minSpaces = 0;
+    lines.forEach(function (raw) {
+      if (!raw.trim()) return;
+      var lead = /^[ \t]*/.exec(raw)[0];
+      var rest = raw.slice(lead.length).replace(/\s+$/, '');
+      if (HEADING.test(rest)) { parsed.push({ heading: true, text: rest }); return; }
+      if (RULE.test(rest)) return;
+      var p = peel(rest);
+      if (!p.text) return;
+      var tabs = lead.replace(/ /g, '').length;
+      var spaces = lead.length - tabs;
+      if (spaces && (!minSpaces || spaces < minSpaces)) minSpaces = spaces;
+      parsed.push({ heading: false, tabs: tabs, spaces: spaces, state: p.state, text: p.text });
+    });
+    var unit = opts.unit === '2' ? 2 : opts.unit === '4' ? 4 : (minSpaces || 2);
+    var step = opts.indent === '2' ? '  ' : opts.indent === '4' ? '    ' : '\t';
+    var warnings = [];
+    var suffix = strip ? null : dateText(opts, warnings);
+    var dueKind = opts.due || 'none';
+    var prev = -1, skipped = false, paren = false;
+    var items = [];
+    parsed.forEach(function (p) {
+      if (p.heading) { items.push({ kind: 'heading', level: 0, mark: null, text: p.text }); prev = -1; return; }
+      var level = p.tabs + (p.spaces ? Math.max(1, Math.floor(p.spaces / unit)) : 0);
+      level = Math.min(level, prev + 1);
+      prev = level;
+      var text = p.text;
+      if (suffix) {
+        if (DUE[dueKind].has.test(text)) skipped = true; else text += ' ' + suffix;
+      }
+      var mark = null;
+      if (!strip) mark = opts.reset || p.state === null || !/\S/.test(p.state) ? ' ' : p.state;
+      if (!strip && /^\(/.test(p.text)) paren = true;
+      items.push({ kind: 'item', level: level, mark: mark, text: text, had: p.state });
+    });
+    if (skipped) warnings.push('skipped');
+    if (paren) warnings.push('paren');
+    var output = items.map(function (it) {
+      if (it.kind === 'heading') return it.text;
+      var indent = new Array(it.level + 1).join(step);
+      if (strip) return opts.stripto === 'plain' ? it.text : indent + '- ' + it.text;
+      return indent + '- [' + it.mark + '] ' + it.text;
+    }).join('\n');
+    var done = 0, total = 0;
+    items.forEach(function (it) {
+      if (it.kind !== 'item') return;
+      var mark = strip ? it.had : it.mark;
+      if (mark === null || mark === undefined) return;
+      total++;
+      if (isDone(mark)) done++;
+    });
+    return { output: output, items: items, progress: { done: done, total: total }, warnings: warnings };
+  }
+
+  if (typeof window !== 'undefined') {
+    window.voxChecklist = { run: run, progress: progress, isoDate: isoDate };
+  }
+
+  var form = document.getElementById('cl-tool');
+  if (!form) return;
+  var input = document.getElementById('cl-input');
+  var code = document.getElementById('cl-output-code');
+  var pre = document.getElementById('cl-output');
+  var head = document.getElementById('cl-output-head');
+  var title = document.getElementById('cl-output-title');
+  var preview = document.getElementById('cl-preview');
+  var previewTitle = document.getElementById('cl-preview-title');
+  var progressEl = document.getElementById('cl-progress');
+  var status = document.getElementById('cl-status');
+  var warning = document.getElementById('cl-warning');
+  var dateInput = document.getElementById('cl-date');
+  var timeField = document.getElementById('cl-time-field');
+  var EXAMPLE = '- buy milk\n  - oat\n  - bread\n1. call Sam\n* [x] send invoice\n\n## Later\nbook flights\n- [ ] renew passport';
+
+  function message(name, fill) {
+    var el = document.querySelector('#cl-messages [data-message="' + name + '"]');
+    var text = el ? el.textContent : '';
+    if (fill) Object.keys(fill).forEach(function (key) { text = text.split('{' + key + '}').join(fill[key]); });
+    return text;
+  }
+  function say(text) {
+    status.textContent = '';
+    window.setTimeout(function () { status.textContent = text; }, 30);
+  }
+  function options() {
+    return {
+      mode: form.elements.mode.value, reset: form.elements.resetall.checked, stripto: form.elements.stripto.value,
+      unit: form.elements.unit.value, indent: form.elements.indent.value,
+      due: form.elements.due.value, date: dateInput.value, time: form.elements.time.value
+    };
+  }
+
+  function renderPreview(result, strip) {
+    preview.textContent = '';
+    result.items.forEach(function (it) {
+      var row = document.createElement('div');
+      row.className = 'cl-row' + (it.kind === 'heading' ? ' is-heading' : '');
+      if (!(strip && form.elements.stripto.value === 'plain')) row.style.paddingInlineStart = (it.level * 1.6) + 'em';
+      if (it.kind === 'item' && !strip) {
+        var box = document.createElement('input');
+        box.type = 'checkbox';
+        box.disabled = true;
+        box.checked = isDone(it.mark);
+        box.setAttribute('aria-label', isDone(it.mark) ? '[' + it.mark + ']' : '[ ]');
+        row.appendChild(box);
+      } else if (it.kind === 'item' && form.elements.stripto.value === 'bullets') {
+        var dot = document.createElement('span');
+        dot.setAttribute('aria-hidden', 'true');
+        dot.textContent = '•';
+        row.appendChild(dot);
+      }
+      var label = document.createElement('span');
+      label.textContent = it.kind === 'heading' ? it.text.replace(/^#{1,6}\s*/, '') : it.text;
+      row.appendChild(label);
+      preview.appendChild(row);
+    });
+  }
+
+  function update() {
+    var opts = options();
+    var strip = opts.mode === 'strip';
+    Array.prototype.forEach.call(form.querySelectorAll('[data-show]'), function (el) {
+      el.hidden = el.getAttribute('data-show') !== opts.mode;
+    });
+    timeField.hidden = strip || opts.due !== 'reminder-time';
+    var empty = !input.value.trim();
+    var result = run(input.value, opts);
+    code.textContent = result.output;
+    title.textContent = message(strip ? 'title-strip' : 'title-make');
+    var has = !empty && result.items.length > 0;
+    head.hidden = pre.hidden = preview.hidden = previewTitle.hidden = !has;
+    if (has) renderPreview(result, strip);
+    if (!has) progressEl.textContent = message('waiting');
+    else if (!result.progress.total) progressEl.textContent = message('no-tasks');
+    else progressEl.textContent = message('progress', { done: result.progress.done, total: result.progress.total });
+    warning.textContent = result.warnings.map(function (w) { return message(w); }).join(' ');
+    warning.hidden = !result.warnings.length;
+  }
+
+  dateInput.value = isoDate(new Date());
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  form.addEventListener('submit', function (event) { event.preventDefault(); });
+  document.getElementById('cl-example').addEventListener('click', function () {
+    input.value = EXAMPLE;
+    update();
+    say(message('loaded'));
+  });
+  document.getElementById('cl-clear').addEventListener('click', function () {
+    input.value = '';
+    update();
+    input.focus();
+    say(message('cleared'));
+  });
+  document.getElementById('cl-copy').addEventListener('click', function () {
+    var text = code.textContent;
+    function fallback() {
+      var range = document.createRange();
+      range.selectNodeContents(code);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      say(message(ok ? 'copied' : 'copy-failed'));
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say(message('copied')); }, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  document.getElementById('cl-nojs').hidden = true;
+  form.hidden = false;
+  update();
+})();
+</script>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_7d9ef8e50226">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/markdown-checklist-maker/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/markdown-checklist-maker/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/markdown-checklist-maker/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/markdown-checklist-maker/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/markdown-checklist-maker/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/markdown-checklist-maker/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/markdown-checklist-maker/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/markdown-checklist-maker/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/markdown-checklist-maker/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/markdown-checklist-maker/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/markdown-checklist-maker/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/markdown-checklist-maker/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/markdown-checklist-maker/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/markdown-checklist-maker/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/markdown-checklist-maker/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/markdown-checklist-maker/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/markdown-checklist-maker/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/markdown-checklist-maker/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/markdown-checklist-maker/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/markdown-checklist-maker/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/markdown-checklist-maker/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/markdown-checklist-maker/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/markdown-checklist-maker/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/markdown-checklist-maker/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/markdown-checklist-maker/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/markdown-checklist-maker/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/markdown-checklist-maker/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/markdown-checklist-maker/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/markdown-checklist-maker/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

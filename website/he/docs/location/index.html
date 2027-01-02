@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-search-section="מקטע" data-search-guide="מדריך" data-search-empty="אין תוצאות עבור ״{query}״">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מיקום נוכחי, {location} ומטא-נתונים — התיעוד של Vox.md</title>
+  <meta name="description" content="הגדירו ב-Routes של Vox.md מיקום נוכחי חד-פעמי, את טוקן ה-Markdown {location}, מטא-נתוני מיקום אופציונליים ב-frontmatter או בתוך הטקסט, דיוק, פרטיות ושחזור.">
+  <link rel="canonical" href="https://vox.isolated.tech/he/docs/location/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="התיעוד של Vox.md למודלי שפה">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="מיקום נוכחי, {location} ומטא-נתונים — התיעוד של Vox.md">
+  <meta property="og:description" content="השתמשו במיקום חד-פעמי בתבניות Markdown בלי להוסיף אוטומטית מטא-נתוני מיקום לפתקים שלכם.">
+  <meta property="og:url" content="https://vox.isolated.tech/he/docs/location/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="מדריך המיקום הנוכחי של Vox.md">
+  <meta name="twitter:description" content="מדריך מלא למיקום חד-פעמי, ל-{location}, לפלט מטא-נתונים, לדיוק, לפרטיות ולמעבר גרסה.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "מיקום נוכחי, {location} ומטא-נתוני מיקום ב־Vox.md",
+  "description": "מדריך מלא לאיתור המיקום הנוכחי לפי פריסט, לטוקן ה-Markdown {location}, לפלט מטא-נתונים אופציונלי, לפרטיות, למעבר גרסה ולפתרון בעיות.",
+  "dateModified": "2026-08-21",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "mainEntityOfPage": "https://vox.isolated.tech/he/docs/location/",
+  "inLanguage": "he",
+  "name": "מיקום נוכחי, {location} ומטא-נתונים — התיעוד של Vox.md"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/he/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "תיעוד",
+      "item": "https://vox.isolated.tech/he/docs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "מיקום נוכחי",
+      "item": "https://vox.isolated.tech/he/docs/location/"
+    }
+  ],
+  "inLanguage": "he",
+  "name": "מיקום נוכחי, {location} ומטא-נתונים — התיעוד של Vox.md",
+  "description": "הגדירו ב-Routes של Vox.md מיקום נוכחי חד-פעמי, את טוקן ה-Markdown {location}, מטא-נתוני מיקום אופציונליים ב-frontmatter או בתוך הטקסט, דיוק, פרטיות ושחזור."
+}
+</script>
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/geist.css">
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" title="ממשק ה-API של Vox.md למידע ציבורי">
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/docs/location/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/docs/location/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/docs/location/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/docs/location/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/docs/location/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/docs/location/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/docs/location/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/docs/location/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/docs/location/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/docs/location/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/docs/location/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/docs/location/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/docs/location/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/docs/location/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/docs/location/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/docs/location/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/docs/location/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/docs/location/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/docs/location/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/docs/location/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/docs/location/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/docs/location/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/docs/location/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/docs/location/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/docs/location/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/docs/location/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/docs/location/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/docs/location/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/docs/location/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/docs/location/">
+</head>
+<body>
+
+<header class="docs-header">
+<nav aria-label="ניווט ראשי">
+  <div class="nav-inner docs-header-inner">
+    <a href="/he/" class="logo" aria-label="דף הבית של Vox.md">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md <span class="logo-sub">/ תיעוד</span></span>
+    </a>
+    <form class="docs-search" role="search" action="../" onsubmit="return false">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+      <input id="docs-search-input" type="search" placeholder="חיפוש בתיעוד" aria-label="חיפוש בתיעוד" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="docs-search-results" aria-keyshortcuts="/">
+      <kbd aria-hidden="true">/</kbd>
+      <ul class="docs-search-results" id="docs-search-results" role="listbox" aria-label="תוצאות חיפוש" hidden></ul>
+    </form>
+    <ul class="docs-header-links">
+      <li><a href="/he/blog/">בלוג</a></li>
+      <li><a href="/he/privacy">פרטיות</a></li>
+      <li><a class="mono" href="/llms.txt">llms.txt</a></li>
+    </ul>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/docs/location/" lang="en" hreflang="en">English</a></li><li><a href="/ar/docs/location/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/docs/location/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/docs/location/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/docs/location/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/docs/location/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/docs/location/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/docs/location/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/docs/location/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/docs/location/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/docs/location/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/docs/location/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/docs/location/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/docs/location/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/docs/location/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/docs/location/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/docs/location/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/docs/location/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/docs/location/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/docs/location/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/docs/location/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/docs/location/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/docs/location/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/docs/location/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/docs/location/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/docs/location/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/docs/location/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/docs/location/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/docs/location/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+</header>
+
+<main>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" aria-label="בדף הזה">
+      <div class="docs-sidebar-title">בדף הזה</div>
+      <ol>
+        <li><a href="#overview">שתי בחירות עצמאיות</a></li>
+        <li><a href="#setup">הגדרת Route</a></li>
+        <li><a href="#configurations">תצורות נפוצות</a></li>
+        <li><a href="#location-token"><code>{location}</code> טוקן</a></li>
+        <li><a href="#metadata-output">פלט מטא-נתונים</a></li>
+        <li><a href="#precision">דיוק ותוויות</a></li>
+        <li><a href="#capture-sources">מקורות שמירה</a></li>
+        <li><a href="#unavailable">מיקום לא זמין ושחזור</a></li>
+        <li><a href="#migration">Routes קיימים</a></li>
+        <li><a href="#privacy">פרטיות ושמירת נתונים</a></li>
+        <li><a href="#troubleshooting">פתרון בעיות</a></li>
+      </ol>
+    </aside>
+
+    <div class="docs-main">
+      <header class="docs-intro" aria-labelledby="location-guide-title">
+      <div class="page-eyebrow">תיעוד · Routes</div>
+      <h1 class="page-title" id="location-guide-title">מיקום נוכחי, <code>{location}</code>, ומטא-נתונים</h1>
+      <p class="docs-hero-copy">השתמשו במיקום אחד מרגע השמירה בעיצוב הרשומה בלי להוסיף אוטומטית YAML או שדות בתוך הטקסט. איתור המיקום ופלט המטא-נתונים הם בחירות נפרדות ומפורשות בכל Route.</p>
+      <div class="docs-meta-row" aria-label="עובדות על המדריך">
+        <span>עודכן ב-21 באוגוסט 2026</span>
+        <span>איתור חד-פעמי</span>
+        <span>אין מעקב ברקע</span>
+        <a href="/he/docs/">מדריך התכונות המלא</a>
+      </div>
+      </header>
+
+
+    <article class="docs-content">
+      <section class="docs-section" id="overview">
+        <div class="docs-section-label">01 / סקירה</div>
+        <h2>איתור מיקום לא מחייב פלט של מטא-נתונים</h2>
+        <p>לכל Route יש שני פקדי מיקום נפרדים. <strong>שימוש במיקום הנוכחי</strong> קובע אם ה-Route מבקש מיקום אחד מרגע השמירה. <strong>כתיבת מטא-נתוני מיקום</strong> קובע אם תמונת המצב שהתקבלה תיכתב גם כ-frontmatter או כשדות בתוך הטקסט.</p>
+
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>פקד</th><th>מה זה אומר</th><th>מה זה לא אומר</th></tr></thead>
+            <tbody>
+              <tr><td>הרשאת המיקום של המערכת</td><td>מאפשרת ל־Vox.md לבקש מיקום בזמן שהאפליקציה או ממשק שמירה נתמך נמצאים בשימוש.</td><td>היא לא מפעילה מיקום באף Route.</td></tr>
+              <tr><td>שימוש במיקום הנוכחי</td><td>מבקש מיקום אחד עבור ה-Route הזה ומעמיד אותו לרשות <code>{location}</code>.</td><td>הוא לא כותב אוטומטית YAML או מטא-נתונים בתוך הטקסט.</td></tr>
+              <tr><td>כתיבת מטא-נתוני מיקום</td><td>כותב שדות מובנים שנבחרו או YAML מתקדם מאומת מתמונת המצב שהתקבלה.</td><td>הוא לא קובע אם <code>{location}</code> יכול להיות מוצג.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="docs-callout">
+          <strong>האות לכוונה הוא ה-Route, לא ההרשאה</strong>
+          <p>מתן הרשאת ״בזמן השימוש״ רק פותח את השער של מערכת ההפעלה. Vox.md עדיין מבקשת מיקום רק עבור הפעולה העצמאית ״מיקום נוכחי״ בסרגל Capture או עבור Route שבו הפעלתם ״שימוש במיקום הנוכחי״.</p>
+        </div>
+      </section>
+
+      <section class="docs-section" id="setup">
+        <div class="docs-section-label">02 / הגדרה</div>
+        <h2>הגדרת מיקום נוכחי עבור Route אחד</h2>
+        <ol class="docs-steps">
+          <li><strong>פתחו את Routes.</strong><span>ב-iPhone או ב-iPad, פתחו הגדרות ← Routes. ב-Mac, פתחו את ההגדרות ובחרו Routes.</span></li>
+          <li><strong>ערכו את ה-Route.</strong><span>בחרו את ה-Route שישתמש במיקום של מקור השמירה. ההגדרה שייכת לאותו Route ולא משפיעה על האחרים.</span></li>
+          <li><strong>פתחו את ״מיקום״.</strong><span>הפעילו <em>שימוש במיקום הנוכחי</em>. השאירו את <em>כתיבת מטא-נתוני מיקום</em> במצב כבוי כדי לקבל טוקן בלבד.</span></li>
+          <li><strong>בחרו דיוק.</strong><span>השתמשו ב״מדויק״ עבור המיקום המקורי, או ב״עיר״ עבור קואורדינטות מעוגלות לשתי ספרות אחרי הנקודה ללא תווית של נקודת עניין.</span></li>
+          <li><strong>בחרו מה יקרה כשהמיקום לא זמין.</strong><span>״שאלה״, ״שליחה ללא מיקום״ או ״ביטול השמירה״ קובעים מה קורה כשאי אפשר להשיג את המיקום המקורי.</span></li>
+          <li><strong>הוסיפו <code>{location}</code> אם תרצו.</strong><span>הציבו את הטוקן בתבנית רשומה, בקידומת או בסיומת מותאמת אישית של רשומה, או בתבנית Markdown מהכספת.</span></li>
+        </ol>
+        <p>בשימוש הראשון עשויה להופיע בקשת הרשאת המיקום של מערכת ההפעלה. אם ההרשאה נדחתה בעבר, הפעילו גישה למיקום עבור Vox.md בהגדרות המערכת של iOS, iPadOS או macOS.</p>
+      </section>
+
+      <section class="docs-section" id="configurations">
+        <div class="docs-section-label">03 / תצורות נפוצות</div>
+        <h2>בחרו את היקף המיקום הקטן ביותר שאתם צריכים</h2>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>התוצאה הרצויה</th><th>שימוש במיקום הנוכחי</th><th>כתיבת מטא-נתוני מיקום</th><th>תבנית</th></tr></thead>
+            <tbody>
+              <tr><td>ללא מיקום ב-Route</td><td>כבוי</td><td>כבוי</td><td>אל תשתמשו ב-<code>{location}</code>, אחרת הוא יוצג ריק.</td></tr>
+              <tr><td>קישור לחיץ בלבד</td><td>מופעל</td><td>כבוי</td><td>הוסיפו <code>{location}</code>. לא נכתבים שדות מיקום.</td></tr>
+              <tr><td>מטא-נתונים בלבד</td><td>מופעל</td><td>מופעל</td><td>השמיטו את <code>{location}</code>. נכתבים רק השדות שהוגדרו.</td></tr>
+              <tr><td>קישור ומטא-נתונים</td><td>מופעל</td><td>מופעל</td><td>הוסיפו <code>{location}</code> והגדירו את שדות המטא-נתונים.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>כיבוי ״שימוש במיקום הנוכחי״ מונע גם את הצגת הטוקן וגם את פלט המטא-נתונים עבור אותו Route, אפילו אם בחירות קודמות של עיצוב מטא-נתונים נשארות מוגדרות לשימוש עתידי.</p>
+      </section>
+
+      <section class="docs-section" id="location-token">
+        <div class="docs-section-label">04 / טוקן בתבנית</div>
+        <h2>השתמשו באפשרות <code>{location}</code> בלי לשנות את המטא-נתונים של הפתק</h2>
+        <p>כש״שימוש במיקום הנוכחי״ מופעל ותמונת המצב המקורית זמינה, <code>{location}</code> מציג קישור Markdown מאומת ל-Google Maps:</p>
+        <pre class="docs-code-block"><code>[Location](https://www.google.com/maps/search/?api=1&amp;query=45.501235%2C-73.567890)</code></pre>
+        <p>הטוקן פועל בתבניות רשומה לשימוש חוזר, בקידומות ובסיומות מותאמות אישית של רשומות ובתבניות Markdown מהכספת. הוא משתמש באותן קואורדינטות, ״מדויק״ או ״עיר״, שנבחרו עבור ה-Route.</p>
+
+        <h3 id="token-example">דוגמה לטוקן בלבד</h3>
+        <p>עבור סיומת כמו:</p>
+        <pre class="docs-code-block"><code>Captured from {location}</code></pre>
+        <p>Vox.md יכולה להפיק:</p>
+        <pre class="docs-code-block"><code>Captured from [Location](https://www.google.com/maps/search/?api=1&amp;query=45.501235%2C-73.567890)</code></pre>
+        <p>כש״כתיבת מטא-נתוני מיקום״ כבויה, הקישור הזה הוא תוכן המיקום היחיד שה-Route מוסיף. האוסף <code>locations:</code> לא נכתב, וגם השדות <code>location.*::</code> לא נכתבים.</p>
+
+        <h3 id="composer-fix">תיקון בהקשה אחת בעורך</h3>
+        <p>אם קידומת, סיומת או תבנית רשומה לשימוש חוזר שבתוקף משתמשת ב-<code>{location}</code> בזמן שהמיקום הנוכחי כבוי ב-Route שנבחר, העורך מסביר שהטוקן יוצג ריק ומציע <strong>שימוש במיקום הנוכחי עבור [Route]</strong>. הפעולה הזאת מפעילה את המיקום הנוכחי עבור ה-Route ומשאירה בכוונה את ״כתיבת מטא-נתוני מיקום״ כבויה, כך שהשליחה הבאה יכולה להמיר את הטוקן בלי לשנות את המטא-נתונים של הפתק. קובצי תבנית חיים מהכספת נקראים רק בזמן המסירה, ולכן התוכן שלהם לא יכול להפעיל את הרמז הזה בעורך; הפעילו את המיקום הנוכחי ידנית כשתבנית מהכספת משתמשת בטוקן.</p>
+
+        <div class="docs-callout docs-callout-neutral">
+          <strong>מתי הטוקן ריק</strong>
+          <p><code>{location}</code> הופך למחרוזת ריקה כשהמיקום הנוכחי כבוי, כשהמיקום לא זמין או כשהשמירה ממשיכה ללא מיקום. קחו בחשבון את סימני הפיסוק והתוויות שמסביב כשאתם מעצבים שורות אופציונליות בתבנית.</p>
+        </div>
+
+        <h3 id="capture-bar-location">פעולה עצמאית בסרגל Capture</h3>
+        <p>בשמירה המהירה, הפעולה <strong>מיקום נוכחי</strong> מוסיפה ישירות לטיוטה הנוכחית קישור חד-פעמי ל-Google Maps. היא אינה תלויה ב-Routes ולא משנה את ״שימוש במיקום הנוכחי״ או את ״כתיבת מטא-נתוני מיקום״.</p>
+      </section>
+
+      <section class="docs-section" id="metadata-output">
+        <div class="docs-section-label">05 / פלט מטא-נתונים</div>
+        <h2>כתבו שדות מובנים רק כשאתם בוחרים בכך</h2>
+        <p>הפעילו ״כתיבת מטא-נתוני מיקום״ כשהפתק צריך לקבל שדות מיקום שמכונה יכולה לקרוא, בנוסף או במקום הקישור של <code>{location}</code> בתבנית.</p>
+
+        <div class="docs-feature-grid">
+          <div><strong>frontmatter של הפתק</strong><p>מוסיף כל מיקום לאוסף, ששמו <code>locations</code> כברירת מחדל, לפי מזהה Capture. frontmatter קיים שאינו קשור נשמר.</p></div>
+          <div><strong>שדות בתוך הרשומה</strong><p>כותב בסגנון Dataview <code>location.key:: value</code> שורות לצד הרשומה שנשמרה. לא נוסף אוסף frontmatter.</p></div>
+          <div><strong>שדות מובנים</strong><p>בחרו ושנו את השמות של קואורדינטות, קו רוחב, קו אורך, מקום, עיר, אזור, מדינה, קישורי ספקים, geo URI, דיוק, חותמת זמן, מקור ומזהה.</p></div>
+          <div><strong>YAML מתקדם</strong><p>משתמש בתבנית YAML מאומתת ומוגבלת עבור ה-frontmatter של הפתק. YAML מתקדם אינו זמין לשדות בתוך הרשומה.</p></div>
+        </div>
+
+        <h3 id="frontmatter-example">דוגמה ל-frontmatter מובנה</h3>
+        <pre class="docs-code-block"><code>---
+title: Field Notes
+locations:
+  - id: "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee"
+    coordinates: [45.501235, -73.567890]
+    place: "Café &amp; Main"
+    appleMapsURL: "https://maps.apple.com/?ll=45.501235%2C-73.567890&amp;q=Caf%C3%A9%20%26%20Main"
+    timestamp: "2023-11-14T22:13:20.000Z"
+    source: "app"
+---</code></pre>
+        <p>פתקים מתגלגלים יכולים להחזיק באוסף כמה פריטים שנשמרו. ההגנה בניסיון חוזר מובנית במיזוג המיקומים: ניסיון חוזר עם אותו מזהה Capture לא יכול להוסיף את אותו מיקום פעמיים. אם מפתח האוסף שנבחר כבר מכיל ערך לא תואם שכתב המשתמש, Vox.md עוצרת ולא דורסת אותו.</p>
+
+        <h3 id="inline-example">דוגמה לרשומה עם שדות בתוך הטקסט</h3>
+        <pre class="docs-code-block"><code>location.id:: aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee
+location.coordinates:: [45.501235, -73.567890]
+location.place:: "Café &amp; Main"
+
+Captured text</code></pre>
+
+        <h3 id="advanced-yaml">מצייני מיקום ב-YAML מתקדם</h3>
+        <p>תבניות מתקדמות יכולות להשתמש במצייני מיקום כמו <code>{{coordinates}}</code>, <code>{{latitude}}</code>, <code>{{longitude}}</code>, <code>{{place}}</code>, <code>{{city}}</code>, <code>{{region}}</code>, <code>{{country}}</code>, <code>{{appleMapsURL}}</code>, <code>{{googleMapsURL}}</code>, <code>{{openStreetMapURL}}</code>, <code>{{geoURI}}</code>, <code>{{accuracy}}</code>, <code>{{timestamp}}</code>, <code>{{source}}</code>, וגם <code>{{id}}</code>. בדקו את התצורה בתצוגה מקדימה בהגדרות ה-Route לפני השמירה.</p>
+      </section>
+
+      <section class="docs-section" id="precision">
+        <div class="docs-section-label">06 / דיוק ותוויות</div>
+        <h2>״מדויק״ ו״עיר״ משתמשים בתמונת מצב אחת עקבית</h2>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>דיוק</th><th>קואורדינטות</th><th>תוויות</th><th>קישורים ושדות</th></tr></thead>
+            <tbody>
+              <tr><td>מדויק</td><td>שומר את המיקום המקורי עם שש ספרות מוצגות אחרי הנקודה.</td><td>יכול לכלול תווית של נקודת עניין כששדה מטא-נתונים שנבחר זקוק לה.</td><td>כל ערך נגזר משתמש בקואורדינטות המדויקות.</td></tr>
+              <tr><td>עיר</td><td>מעגל את קו הרוחב וקו האורך לשתי ספרות אחרי הנקודה לפני שתמונת המצב נשמרת.</td><td>מסיר תוויות של נקודות עניין; עיר, אזור ומדינה עשויים להישאר.</td><td>כל כתובת URL של ספק, geo URI, טוקן ושדה משתמשים בקואורדינטות המעוגלות.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>שירות המערכת של Apple להמרת קואורדינטות לכתובת מופעל רק כש״כתיבת מטא-נתוני מיקום״ מופעלת ושדה מובנה או מציין מיקום מתקדם שנבחר זקוק למקום, עיר, אזור או מדינה. Route עם טוקן בלבד מדלג על ההמרה. אם חיפוש התווית נכשל, פלט שמבוסס על קואורדינטות נשאר זמין.</p>
+      </section>
+
+      <section class="docs-section" id="capture-sources">
+        <div class="docs-section-label">07 / מקורות שמירה</div>
+        <h2>תמונת המצב שייכת למקור השמירה</h2>
+        <p>המיקום הנוכחי נבדק בנקודה שבה השמירה מתחילה. ניסיון חוזר ושחזור משתמשים באותה תוצאה שנשמרה, ולא מאתרים בשקט מיקום חדש יותר.</p>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>מקור השמירה</th><th>נקודת האיתור</th></tr></thead>
+            <tbody>
+              <tr><td>שמירה מהירה ב-iPhone וב-iPad</td><td>שליחה</td></tr>
+              <tr><td>תפריט השיתוף</td><td>שליחה בהרחבת השיתוף</td></tr>
+              <tr><td>פעולות טקסט, קישור וקובץ שנכנסות ישירות לתור</td><td>הפעלת הפעולה</td></tr>
+              <tr><td>קיצורי דרך, ווידג׳טים, פקדים וקישורי עומק שפותחים את השמירה המהירה</td><td>שליחה בעורך</td></tr>
+              <tr><td>הקלטת Route מקיצור דרך, מווידג׳ט, מפקד, בקול מיידי או מהמקלדת</td><td>עצירת ההקלטה</td></tr>
+              <tr><td>מסירת Capture רגילה מ-Apple Watch</td><td>עצירת ההקלטה בשעון; ה-iPhone לא מחליף אותו במיקום שלו</td></tr>
+              <tr><td>Capture ב-Mac</td><td>שליחה, או עצירת ההקלטה במסירה קולית מיידית</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>הקלטה בלבד בשעון</strong> מייצאת אודיו M4A גולמי ל״קבצים״ ללא Markdown, ולכן לא מבקשת מיקום גם כשה-Route משתמש במיקום הנוכחי במקרים אחרים.</p>
+      </section>
+
+      <section class="docs-section" id="unavailable">
+        <div class="docs-section-label">08 / מיקום לא זמין ושחזור</div>
+        <h2>בחרו איך כל Route מטפל במיקום לא זמין</h2>
+        <ul>
+          <li><strong>שאלה:</strong> בשמירות אינטראקטיביות אפשר לנסות שוב, לבטל, לשלוח פעם אחת ללא מיקום או לבחור ״שליחה תמיד ללא מיקום״ עבור אותו Route.</li>
+          <li><strong>שליחה ללא מיקום:</strong> ממשיכה במסירה ללא ערך לטוקן וללא פלט מטא-נתונים.</li>
+          <li><strong>ביטול השמירה:</strong> עוצר את המסירה במקום ליצור פתק ללא מיקום המקור שהתבקש.</li>
+          <li><strong>איפוס בחירה שמורה:</strong> השתמשו ב״איפוס הבחירה למיקום לא זמין״ בהגדרות המיקום של ה-Route.</li>
+        </ul>
+        <p>בקשה ללא השגחה במצב ״שאלה״ שומרת את תוצאת המיקום הלא זמין מרגע השמירה לבדיקה מאוחרת יותר. ניסיון חוזר של פריט בתור או של פריט שנכשל אף פעם לא מחליף אותה במיקום מאוחר יותר. פריטים ממתינים שומרים רק את תמונת המצב לאחר התאמת הפרטיות או את התוצאה הלא זמינה שנחוצה לשחזור מקומי.</p>
+      </section>
+
+      <section class="docs-section" id="migration">
+        <div class="docs-section-label">09 / Routes קיימים</div>
+        <h2>שדרוגים שומרים על התנהגות המטא-נתונים הקודמת</h2>
+        <p>ההפרדה בין האיתור לפלט בטוחה במעבר גרסה:</p>
+        <ul>
+          <li><strong>Routes חדשים:</strong> ״שימוש במיקום הנוכחי״ ו״כתיבת מטא-נתוני מיקום״ מתחילים שניהם כבויים.</li>
+          <li><strong>Routes שהמיקום הופעל בהם בעבר:</strong> שני הפקדים נשארים מופעלים אחרי השדרוג, והמטא-נתונים שה-Routes האלה כבר כתבו נשמרים.</li>
+          <li><strong>Routes שהמיקום הושבת בהם בעבר:</strong> שני הפקדים נשארים כבויים; השדרוג לא מוסיף פלט מטא-נתונים חדש.</li>
+        </ul>
+        <p>כדי להעביר Route קיים שכותב מטא-נתונים למצב של טוקן בלבד, השאירו את ״שימוש במיקום הנוכחי״ מופעל וכבו את ״כתיבת מטא-נתוני מיקום״. Markdown קיים לא נכתב מחדש ולא מוסר.</p>
+      </section>
+
+      <section class="docs-section" id="privacy">
+        <div class="docs-section-label">10 / פרטיות ושמירת נתונים</div>
+        <h2>תמונת מצב מפורשת אחת, אף פעם לא מעקב ברקע</h2>
+        <ul>
+          <li>Vox.md לא עוקבת אחר המיקום ברציפות ולא מפעילה מעקב מיקום ברקע.</li>
+          <li>המיקום לא נשלח לשרתים של Vox.md, לניתוח נתונים, למערכות פרסום או לשירותי AI של צד שלישי.</li>
+          <li>הטוקן וכתובות ה-URL של הספקים מעוצבים מקומית. Apple Maps, Google Maps או OpenStreetMap מקבלים את הקואורדינטות רק כשאתם פותחים את הקישור שלהם.</li>
+          <li>שירות המערכת של Apple להמרת קואורדינטות לכתובת עשוי לשלוח בקשת רשת רק כשמטא-נתונים שנבחרו זקוקים לתווית מקום. מיקום עם טוקן בלבד מדלג על החיפוש הזה.</li>
+          <li>אחרי מסירה מוצלחת, בקשות שניתנות לשחזור מצטמצמות לקבלות ללא תוכן, והיסטוריית ה-Capture שהושלמה לא שומרת קואורדינטות, תוויות, כתובות URL של ספקים או תבניות מיקום.</li>
+          <li>אם מטא-נתוני מיקום או קישור מטוקן נכתבים ל-Markdown, הם הופכים לחלק מהקובץ שבחרתם. ספק סנכרון הקבצים שלכם עשוי לעבד את הקובץ הזה לפי התנאים שלו.</li>
+        </ul>
+        <div class="docs-callout">
+          <strong>ההרשאה יכולה להישאר מופעלת בזמן שה-Routes נשארים פרטיים</strong>
+          <p>אפשר להשאיר את הרשאת המערכת זמינה עבור הפעולה העצמאית ״מיקום נוכחי״ ועדיין להשאיר את ״שימוש במיקום הנוכחי״ כבוי בכל ה-Routes.</p>
+        </div>
+        <p>ראו את <a href="/he/privacy">מדיניות הפרטיות</a> לפרטים המלאים על הטיפול בנתונים ועל שמירתם.</p>
+      </section>
+
+      <section class="docs-section" id="troubleshooting">
+        <div class="docs-section-label">11 / פתרון בעיות</div>
+        <h2>תיקון בעיות נפוצות במיקום ובתבניות</h2>
+        <div class="docs-troubleshooting">
+          <details>
+            <summary><code>{location}</code> מוצג ריק</summary>
+            <p>ודאו שתבנית הרשומה, הקידומת, הסיומת או התבנית מהכספת שבתוקף משתמשת בדיוק בטוקן באותיות קטנות <code>{location}</code>. לאחר מכן הפעילו ״שימוש במיקום הנוכחי״ עבור ה-Route שמבצע את המסירה. התיקון בהקשה אחת בעורך יכול לעשות זאת עבור עיצוב רשומה שזוהה, בלי להפעיל מטא-נתונים; קובצי תבנית חיים מהכספת דורשים הגדרה ידנית של ה-Route. אם ההרשאה נדחתה או שהמיקום לא זמין, בדקו מה מוגדר ב-Route למצב של מיקום לא זמין ואת הגדרות המיקום של המערכת.</p>
+          </details>
+          <details>
+            <summary>הקישור עובד, אבל לא מופיעים מטא-נתונים</summary>
+            <p>זה צפוי בתצורה של טוקן בלבד. פתחו את הגדרות המיקום של ה-Route והפעילו ״כתיבת מטא-נתוני מיקום״, ואז בחרו ״frontmatter של הפתק״ או ״שדות בתוך הרשומה״ וסמנו את השדות הרצויים.</p>
+          </details>
+          <details>
+            <summary>מופיעים מטא-נתונים, אבל אין קישור ברשומה</summary>
+            <p>פלט המטא-נתונים לא מוסיף קישור אוטומטית. הוסיפו <code>{location}</code> לעיצוב הרשומה שבתוקף או לתבנית ה-Markdown מהכספת.</p>
+          </details>
+          <details>
+            <summary>המקום או העיר חסרים</summary>
+            <p>ודאו ששדה התווית נבחר. שירות ההמרה לכתובת של Apple יכול להיכשל בזמן שהקואורדינטות נשארות זמינות. הדיוק ברמת עיר מסיר בכוונה תוויות של נקודות עניין.</p>
+          </details>
+          <details>
+            <summary>מסירת ה-frontmatter מדווחת על התנגשות</summary>
+            <p>מפתח האוסף שהוגדר, <code>locations</code> כברירת מחדל, חייב להיות רשימת מיקומים תואמת. שנו את שם האוסף בהגדרות ה-Route או התאימו את ה-frontmatter הקיים שכתבתם. Vox.md לא תדרוס ערך לא תואם.</p>
+          </details>
+          <details>
+            <summary>בניסיון חוזר מופיע מיקום ישן יותר או לא זמין</summary>
+            <p>זה מכוון. הבקשה שומרת את התוצאה מרגע השמירה, כדי שניסיון חוזר מאוחר יותר לא יוכל לטעון בשקט למיקום שמירה אחר. התחילו שמירה חדשה כשאתם צריכים תמונת מצב חדשה.</p>
+          </details>
+          <details>
+            <summary>הרשאת המיקום ניתנה, אבל ה-Route לא מבקש אותו</summary>
+            <p>הרשאת המערכת היא רק שער. ערכו את אותו Route והפעילו ״שימוש במיקום הנוכחי״. ההרשאה לבדה אף פעם לא מפעילה מיקום ב-Route.</p>
+          </details>
+        </div>
+      </section>
+    </article>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/he/developers">מפתחים</a></li>
+        <li><a href="/he/about">אודות</a></li>
+        <li><a href="/he/contact">יצירת קשר</a></li>
+        <li><a href="/he/">דף הבית</a></li>
+        <li><a href="/he/docs/">תיעוד</a></li>
+        <li><a href="/he/blog/">בלוג</a></li>
+        <li><a href="/he/privacy">פרטיות</a></li>
+        <li><a href="/he/terms">תנאים</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · שמירה מקומית · קבצים בשליטת המשתמש.</div>
+    </div>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/docs/location/" lang="en" hreflang="en">English</a></li><li><a href="/ar/docs/location/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/docs/location/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/docs/location/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/docs/location/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/docs/location/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/docs/location/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/docs/location/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/docs/location/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/docs/location/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/docs/location/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/docs/location/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/docs/location/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/docs/location/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/docs/location/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/docs/location/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/docs/location/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/docs/location/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/docs/location/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/docs/location/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/docs/location/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/docs/location/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/docs/location/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/docs/location/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/docs/location/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/docs/location/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/docs/location/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/docs/location/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/docs/location/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<script src="/site.js" defer></script>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  function checkAnalyticsGate() {
+    fetch('https://img-host.costream.workers.dev/analytics-gate', {
+      cache: 'no-store',
+      priority: 'low',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then(function (response) {
+        return response.ok ? response.json() : { track: false };
+      })
+      .then(function (gate) {
+        if (gate && gate.track) {
+          loadCloudflareBeacon();
+        }
+      })
+      .catch(function () {
+        // Fail closed so excluded IPs are not accidentally tracked.
+      });
+  }
+
+  // Analytics must not compete with the content visitors came to read.
+  function scheduleAnalytics() {
+    requestAnimationFrame(function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(checkAnalyticsGate, { timeout: 2000 });
+      } else {
+        setTimeout(checkAnalyticsGate, 0);
+      }
+    });
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -22,6 +22,12 @@ class ExtractionTests(unittest.TestCase):
         self.assertIn('訳 Text &amp; more {location}.',html)
         self.assertIn('<p>訳 After.</p>',html)
 
+    def test_inline_spacing_follows_the_translation_not_the_english_word_order(self):
+        source = '<p>Uses <code>x</code> in notes. Or <code>.y</code></p><p><b>A</b> and B</p>'
+        words = {'Uses':'משתמש ב-','in notes. Or':'. או','A':'א','and B':'ו-ב'}
+        html = locales.transform(source,{locales.key(k):v for k,v in words.items()})
+        self.assertEqual(html,'<p>משתמש ב-<code>x</code>. או <code>.y</code></p><p><b>א</b> ו-ב</p>')
+
     def test_sample_code_scripts_styles_and_svg_are_not_translated(self):
         source = '<main><pre><code>GET /api/v1/product\n{location}</code></pre><script>const thing = "English";</script><style>.label {content:"English"}</style><svg><text>English</text></svg><p>Actual prose</p></main>'
         strings = {}
@@ -58,7 +64,7 @@ class ExtractionTests(unittest.TestCase):
         ios = json.loads((locales.ROOT/'Voxboard/Localizable.xcstrings').read_text())
         ios_languages = {language for unit in ios['strings'].values() for language in unit.get('localizations',{})}
         # The site may offer languages the apps do not ship yet; it must never offer fewer.
-        site_only = {'da','fi'}
+        site_only = {'da','fi','he','hu','nb','sv'}
         self.assertEqual(set(locales.LANGUAGES)-site_only,ios_languages)
         resource_names = {'ar':'ar','bn':'bn','de':'de','es':'es','fr':'fr','hi':'hi','id':'b+id','it':'it','ja':'ja','ko':'ko','nl':'nl','pl':'pl','pt-BR':'pt-rBR','ru':'ru','ta':'ta','th':'th','tr':'tr','uk':'uk','ur':'ur','vi':'vi','zh-Hans':'b+zh+Hans','zh-Hant':'b+zh+Hant'}
         resources = locales.ROOT/'apps/android/app/src/main/res'
@@ -212,7 +218,7 @@ class RenderingTests(unittest.TestCase):
         self.assertEqual(locales.route('terms.html'),'/terms')
         self.assertEqual(locales.localized(locales.route('contact.html'),'ar'),'/ar/contact')
 
-    def test_danish_is_offered_ltr_and_hebrew_is_reserved_rtl(self):
+    def test_danish_is_offered_ltr(self):
         self.assertEqual(locales.LANGUAGES['da'],'Dansk')
         self.assertEqual(locales.localized(locales.route('docs/index.html'),'da'),'/da/docs/')
         self.assertEqual(locales.RTL,{'ar','he','ur'})
@@ -221,6 +227,22 @@ class RenderingTests(unittest.TestCase):
         home = (locales.ROOT/'website/da/index.html').read_text()
         self.assertIn('<html lang="da" dir="ltr"',home)
         self.assertIn('hreflang="da" href="https://vox.isolated.tech/da/"',home)
+
+    def test_newer_languages_are_offered_everywhere_in_their_direction(self):
+        names = {'he':'עברית','hu':'Magyar','nb':'Norsk bokmål','sv':'Svenska'}
+        for code,name in names.items():
+            self.assertEqual(locales.LANGUAGES[code],name)
+            direction = 'rtl' if code == 'he' else 'ltr'
+            self.assertEqual(locales.localized(locales.route('docs/index.html'),code),f'/{code}/docs/')
+            self.assertEqual(locales.validate(code)['metadata']['locale'],code)
+            home = (locales.ROOT/f'website/{code}/index.html').read_text()
+            self.assertIn(f'<html lang="{code}" dir="{direction}"',home)
+            self.assertIn(f'<link rel="canonical" href="https://vox.isolated.tech/{code}/">',home)
+            self.assertIn(f'<a href="/{code}/" lang="{code}" hreflang="{code}" aria-current="page">{name}</a>',home)
+            english = (locales.ROOT/'website/index.html').read_text()
+            self.assertIn(f'hreflang="{code}" href="https://vox.isolated.tech/{code}/"',english)
+            self.assertIn(f'### {name} ({code})',(locales.ROOT/'website/llms.txt').read_text())
+            self.assertNotIn(f'/{code}/',(locales.ROOT/'website/sitemap.xml').read_text())
 
     def test_finnish_is_offered_ltr(self):
         self.assertEqual(locales.LANGUAGES['fi'],'Suomi')
@@ -287,7 +309,7 @@ class RenderingTests(unittest.TestCase):
             site = root/'website'
             with patch.object(locales,'CATALOGS',root), patch.object(locales,'SITE',site), patch.object(locales,'sources',return_value=originals), patch.object(locales,'_PATHS',list(originals)), patch.object(locales,'active_locales',return_value=languages), patch('download_links.load_config',return_value=config):
                 outputs = locales.output_files()
-            self.assertEqual(len(outputs),1652)
+            self.assertEqual(len(outputs),1916)
             self.assertFalse(site.exists())
             from check_site import Page
             canonical_pages = {}
@@ -335,7 +357,7 @@ class RenderingTests(unittest.TestCase):
                 self.assertEqual(page.languages,['en'])
             # Translations are left out of the sitemap but stay discoverable in llms.txt.
             indexable = {url: page for url,(target,page) in canonical_pages.items() if target.name != '404.html'}
-            self.assertEqual(len(indexable),1625)
+            self.assertEqual(len(indexable),1885)
             for url in indexable:
                 self.assertIn(f']({url})',outputs[site/'llms.txt'])
             self.assertEqual(len(submitted),65)
@@ -359,7 +381,7 @@ class RenderingTests(unittest.TestCase):
 
     def test_production_language_set_never_depends_on_catalog_presence(self):
         with patch.dict('os.environ',{},clear=True):
-            self.assertEqual(len(locales.active_locales()),25)
+            self.assertEqual(len(locales.active_locales()),29)
         with patch.dict('os.environ',{'VOX_WEBSITE_PILOT':'ja'}):
             self.assertEqual(locales.active_locales(),['en','ja'])
 

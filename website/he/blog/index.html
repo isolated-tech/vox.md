@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-search-section="מקטע" data-search-guide="מדריך" data-search-empty="אין תוצאות עבור ״{query}״">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הבלוג של Vox.md: שמירה מהירה, Obsidian ופתקים מקומיים</title>
+  <meta name="description" content="מדריכים ועדכוני מוצר על שמירה מהירה, תהליכי עבודה ב-Obsidian, Markdown מקומי ותמלול קולי פרטי במכשיר.">
+  <link rel="canonical" href="https://vox.isolated.tech/he/blog/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="התיעוד של Vox.md למודלי שפה">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="הבלוג של Vox.md: שמירה מהירה ו-Markdown מקומי">
+  <meta property="og:description" content="מאמרים מעשיים על הכנסת טקסט, קישורים, מדיה וקול ל-Obsidian או לקובצי Markdown מקומיים.">
+  <meta property="og:url" content="https://vox.isolated.tech/he/blog/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="הבלוג של Vox.md: שמירה מהירה ופתקים מקומיים">
+  <meta name="twitter:description" content="תהליכי עבודה ב-Obsidian, שמירה ב-Markdown, עדכוני מוצר וכלים קוליים פרטיים.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "הבלוג של Vox.md",
+  "description": "מדריכים ועדכוני מוצר על שמירה מהירה, תהליכי עבודה ב-Obsidian, Markdown מקומי וכלים קוליים פרטיים.",
+  "url": "https://vox.isolated.tech/he/blog/",
+  "publisher": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "blogPost": [
+    {
+      "@type": "BlogPosting",
+      "headline": "בונה שאילתות Dataview ל-Obsidian: TABLE, LIST, TASK ו-CALENDAR",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-dataview-query-builder/",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-tasks-query-builder/",
+      "datePublished": "2026-11-29"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "דף עזר ל-Templater ב-Obsidian: הגדרה, תחביר ודוגמאות מוכנות להעתקה",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-templater/",
+      "datePublished": "2026-11-28"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "מחולל Obsidian Bases: מסננים, תצוגות ונוסחאות",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-bases-generator/",
+      "datePublished": "2026-11-28"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "אפליקציה לפריקת מחשבות ב-iPhone: דברו וקבלו רשימת משימות ב-Markdown",
+      "url": "https://vox.isolated.tech/he/blog/brain-dump-app-iphone/",
+      "datePublished": "2026-11-27"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "בונה ובודק URI של Obsidian: קישורי פתיחה, יצירה, הוספה ופתק יומי",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-uri-builder/",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "מחולל callout ל-Obsidian: כל סוג, כינוי ואפשרות קיפול",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-callout-generator/",
+      "datePublished": "2026-11-27"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך להקליט שיחת טלפון ב-iPhone ולתמלל אותה בפרטיות",
+      "url": "https://vox.isolated.tech/he/blog/record-phone-call-iphone/",
+      "datePublished": "2026-11-27"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך להקליט ולתמלל הרצאות ב-iPhone, ב-iPad או ב-Mac",
+      "url": "https://vox.isolated.tech/he/blog/record-and-transcribe-lectures/",
+      "datePublished": "2026-11-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך להקליט אודיו ב-Mac: הקול שלכם או הצליל של אפליקציה",
+      "url": "https://vox.isolated.tech/he/blog/record-audio-on-mac/",
+      "datePublished": "2026-11-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "M4A לטקסט: תמלול קובץ אודיו ב-iPhone או ב-Mac, בלי להעלות אותו",
+      "url": "https://vox.isolated.tech/he/blog/m4a-to-text/",
+      "datePublished": "2026-12-19"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "תמלול סרטון לטקסט ב-iPhone או ב-Mac, בלי להעלות אותו",
+      "url": "https://vox.isolated.tech/he/blog/transcribe-video-to-text/",
+      "datePublished": "2026-11-25"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "מחשבון זמן דיבור: ממילים לדקות, והקצב האמיתי שלכם",
+      "url": "https://vox.isolated.tech/he/blog/speech-time-calculator/",
+      "datePublished": "2026-11-25"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך לתמלל ריאיון בפרטיות, עם תוויות דוברים",
+      "url": "https://vox.isolated.tech/he/blog/transcribe-interview/",
+      "datePublished": "2026-11-24"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "יוצר טבלאות Markdown ל-Obsidian: הדבקה מ-Excel, Sheets או CSV",
+      "url": "https://vox.isolated.tech/he/blog/markdown-table-maker/",
+      "datePublished": "2026-11-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "יוצר רשימות משימות ב-Markdown: הפכו כל רשימה למשימות, עם תאריכי יעד",
+      "url": "https://vox.isolated.tech/he/blog/markdown-checklist-maker/",
+      "datePublished": "2026-11-24"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך להשתמש בהמרת דיבור לטקסט ב-Android, עם אפשרות מקומית פרטית",
+      "url": "https://vox.isolated.tech/he/blog/speech-to-text-android/",
+      "datePublished": "2026-12-11"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך להשתמש בהמרת דיבור לטקסט ב-iPad, עם אפשרות מקומית פרטית",
+      "url": "https://vox.isolated.tech/he/blog/speech-to-text-ipad/",
+      "datePublished": "2026-11-24"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "ממיר SRT ו-VTT לטקסט או ל-Markdown",
+      "url": "https://vox.isolated.tech/he/blog/srt-vtt-to-text-markdown/",
+      "datePublished": "2026-11-23"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך להשתמש בהמרת דיבור לטקסט ב-iPhone, עם אפשרות מקומית פרטית",
+      "url": "https://vox.isolated.tech/he/blog/speech-to-text-iphone/",
+      "datePublished": "2026-11-23"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "מחולל ובודק מאפייני פתק ב-Obsidian (frontmatter ב-YAML)",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-properties-generator/",
+      "datePublished": "2026-11-22"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "דף עזר ל-Markdown ב-Obsidian: כל התחביר עם כפתורי העתקה",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-markdown-cheat-sheet/",
+      "datePublished": "2026-12-04"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "סנכרון Obsidian ב-iPhone: iCloud, Obsidian Sync או Git (ואיפה הכספת שלכם נמצאת)",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-sync-iphone/",
+      "datePublished": "2026-12-04"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "תמלול אודיו ב-Obsidian, בפרטיות: מקליט, תוספים או במכשיר",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-transcribe-audio/",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "תמלול קובץ אודיו ב-Mac, מקומית, ל-Markdown",
+      "url": "https://vox.isolated.tech/he/blog/transcribe-audio-file-mac/",
+      "datePublished": "2026-11-22"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך מכתיבים ב-Mac, ואפשרות מקומית פרטית",
+      "url": "https://vox.isolated.tech/he/blog/dictation-on-mac/",
+      "datePublished": "2026-11-22"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "מחולל תבניות הפתק היומי ל-Obsidian",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-daily-note-template/",
+      "datePublished": "2026-11-22"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "פתקים בכתב יד אל Obsidian מ-iPhone (כטקסט Markdown)",
+      "url": "https://vox.isolated.tech/he/blog/handwritten-notes-to-obsidian-iphone/",
+      "datePublished": "2026-11-20"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "ניהול יומן קולי פרטי ב-iPhone (נשמר כ-Markdown)",
+      "url": "https://vox.isolated.tech/he/blog/private-voice-journal-iphone/",
+      "datePublished": "2026-11-20"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "חלופה ל-Granola שמתמללת פגישות ב-Mac שלכם: השוואה ל־Vox.md",
+      "url": "https://vox.isolated.tech/he/compare/granola-alternative/",
+      "datePublished": "2026-12-06"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "השוואת חלופות ל-AudioPen: אפליקציות פתקים קוליים במכשיר ובענן (2026)",
+      "url": "https://vox.isolated.tech/he/compare/audiopen-alternative/",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "חלופה ל-Just Press Record ששומרת ב-Markdown וב-Obsidian: השוואה ל־Vox.md",
+      "url": "https://vox.isolated.tech/he/compare/just-press-record-alternative/",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "חלופה ל-Otter.ai שמתמללת במכשיר שלכם: השוואה ל־Vox.md",
+      "url": "https://vox.isolated.tech/he/compare/otter-ai-alternative/",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "השוואת חלופות ל-Superwhisper: אפליקציות הכתבה מקומיות ובענן (2026)",
+      "url": "https://vox.isolated.tech/he/compare/superwhisper-alternative/",
+      "datePublished": "2026-11-30"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "פתקים קוליים ב-Obsidian: השוואת אפליקציות ותוספים (2026)",
+      "url": "https://vox.isolated.tech/he/compare/obsidian-voice-notes-apps/",
+      "datePublished": "2026-12-06"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "השוואת אפליקציות שמירה מהירה ל-Obsidian ב-iPhone (2026)",
+      "url": "https://vox.isolated.tech/he/compare/obsidian-quick-capture-apps/",
+      "datePublished": "2026-12-09"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "השוואת אפליקציות תמלול ללא חיבור ל-iPhone (2026)",
+      "url": "https://vox.isolated.tech/he/compare/offline-transcription-apps-iphone/",
+      "datePublished": "2026-12-10"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "השוואת חלופות ל-Whisper Notes: אפליקציות תמלול ללא חיבור ל-iPhone, ל-Mac ול-Android (2026)",
+      "url": "https://vox.isolated.tech/he/compare/whisper-notes-alternative/",
+      "datePublished": "2026-12-19"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "השוואת אפליקציות שהופכות פתקים קוליים ל-Markdown (2026)",
+      "url": "https://vox.isolated.tech/he/compare/voice-notes-to-markdown-apps/",
+      "datePublished": "2026-12-10"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "חלופה ל-MacWhisper עבור iPhone ו-Obsidian: השוואה ל־Vox.md",
+      "url": "https://vox.isolated.tech/he/compare/macwhisper-alternative/",
+      "datePublished": "2026-11-29"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "השוואת חלופות ל-Wispr Flow: אפליקציות הכתבה מקומיות ובענן (2026)",
+      "url": "https://vox.isolated.tech/he/compare/wispr-flow-alternative/",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-12-07"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Whisper מול Parakeet ב-iPhone וב-Mac: איזה מודל מקומי?",
+      "url": "https://vox.isolated.tech/he/compare/whisper-vs-parakeet/",
+      "datePublished": "2026-11-20"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "מחולל תבניות פתקי פגישה ל-Obsidian",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-meeting-notes-template/",
+      "datePublished": "2026-11-19"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "תמלול פגישות Mac בלי להעלות את האודיו",
+      "url": "https://vox.isolated.tech/he/blog/transcribe-meetings-mac-obsidian/",
+      "datePublished": "2026-11-18"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך לתמלל לטקסט תזכורות קוליות מ-iPhone",
+      "url": "https://vox.isolated.tech/he/blog/transcribe-voice-memos-iphone/",
+      "datePublished": "2026-10-30"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "שמירה מהירה ל-Obsidian ב-iPhone: בחרו שיטה",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-quick-capture-iphone/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "איך לשמור פתקים קוליים מ-iPhone ב-Obsidian",
+      "url": "https://vox.isolated.tech/he/blog/voice-notes-to-obsidian-iphone/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "שליחת פתקים קוליים מ-Apple Watch ל-Obsidian",
+      "url": "https://vox.isolated.tech/he/blog/apple-watch-obsidian-voice-notes/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "הוספת טקסט וקול לפתק יומי ב-Obsidian מ-iPhone",
+      "url": "https://vox.isolated.tech/he/blog/append-to-obsidian-daily-note-iphone/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "אפליקציות המרת קול לטקסט הטובות ביותר ל-iPhone: השוואת מקלדות (2026)",
+      "url": "https://vox.isolated.tech/he/blog/best-voice-to-text-keyboard-iphone/",
+      "datePublished": "2026-06-13"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "תמלול אודיו ל-Markdown ללא חיבור ב-iPhone",
+      "url": "https://vox.isolated.tech/he/blog/offline-transcription-iphone-markdown/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "שמירת קישורים, תמונות וסריקות ב-Obsidian מ-iPhone",
+      "url": "https://vox.isolated.tech/he/blog/save-links-photos-obsidian-iphone/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "תבניות שמירה ל-Obsidian לתיבת נכנסים, ליומן ולרשימת משימות",
+      "url": "https://vox.isolated.tech/he/blog/obsidian-capture-templates/",
+      "datePublished": "2026-10-26"
+    }
+  ],
+  "inLanguage": "he"
+}
+</script>
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/geist.css">
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" title="ממשק ה-API של Vox.md למידע ציבורי">
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/">
+</head>
+<body>
+
+<nav aria-label="ניווט ראשי">
+  <div class="nav-inner">
+    <a href="/he/" class="logo" aria-label="דף הבית של Vox.md">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/he/#how">איך זה עובד</a></li>
+      <li><a href="/he/docs/">תיעוד</a></li>
+      <li><a href="/he/blog/" aria-current="page">בלוג</a></li>
+      <li><a href="/he/privacy">פרטיות</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_he_68a120ac7e20">הורדת Vox.md</a>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/blog/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/blog/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/blog/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+<main>
+  <section class="blog-hero" aria-labelledby="blog-title">
+    <div class="wrap">
+      <p class="hero-label">המאמרים של Vox.md · תהליכי עבודה ב-Obsidian · עדכוני מוצר</p>
+      <h1 class="hero-title" id="blog-title">מאמרים על שמירה מהירה יותר</h1>
+      <p class="hero-subtitle">עדכוני מוצר ומדריכים מעשיים להכנסת רעיונות ל-Markdown מקומי עם פחות מיון, הקשות ומעבר בין אפליקציות.</p>
+      <p class="mono-note"><strong>בחרו את תהליך השמירה שלכם.</strong> בחרו בין Obsidian המובנית, קיצורי דרך ו־Vox.md, ואז עקבו אחר מדריך הגדרה לקול ב-iPhone, להקלטות מהשעון או לניתוב לפתק היומי.</p>
+    </div>
+  </section>
+
+  <section class="blog-section" aria-labelledby="latest-posts">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 56px; padding-top: 16px; padding-bottom: 96px">
+      <div class="section-head">
+        <p class="section-label">01 / מדריכים</p>
+        <h2 class="section-title" id="latest-posts">תהליכי השמירה מתחילים כאן</h2>
+        <p class="section-kicker">מדריכים לשימוש ב־Vox.md עם Obsidian, תיקיות Markdown מקומיות, כלי שמירה של המערכת וקול פרטי במכשיר.</p>
+      </div>
+
+      <div class="post-grid">
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-12-03">3 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-uri-builder/">בונה ובודק URI של Obsidian: קישורי פתיחה, יצירה, הוספה ופתק יומי</a></h3>
+          <p class="post-desc">בנו קישורי obsidian:// לפתיחה, ליצירה, להוספה ולפתק היומי, כשכל ערך מקודד, ובדקו קישורים שהדבקתם לאיתור טעויות. שום דבר לא מועלה.</p>
+          <span class="post-more" aria-hidden="true">בניית הקישור ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-12-01">1 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-dataview-query-builder/">בונה שאילתות Dataview ל-Obsidian: TABLE, LIST, TASK ו-CALENDAR</a></h3>
+          <p class="post-desc">בנו שאילתת Dataview מטופס: סוג השאילתה, FROM, WHERE, SORT, GROUP BY ו-LIMIT. בדקו את הסדר והעתיקו את בלוק הקוד. שום דבר לא מועלה.</p>
+          <span class="post-more" aria-hidden="true">בניית השאילתה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-29">29 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-tasks-query-builder/">בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ</a></h3>
+          <p class="post-desc">בנו שאילתה לתוסף Tasks בעזרת פקדים: סטטוס, תאריכים, מיקום, עדיפות, מיון וקיבוץ. בדקו אם יש טעויות והעתיקו את בלוק הקוד. שום דבר לא מועלה.</p>
+          <span class="post-more" aria-hidden="true">בניית השאילתה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">מדריך · <time datetime="2026-11-28">28 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-templater/">דף עזר ל-Templater ב-Obsidian: הגדרה, תחביר ודוגמאות מוכנות להעתקה</a></h3>
+          <p class="post-desc">הגדירו את התוסף Templater, הבינו את התגים שלו והעתיקו שמונה תבניות עם הפלט שלהן: יומית, פגישה, שבועית, הנחיות, סמן והכללות.</p>
+          <span class="post-more" aria-hidden="true">שימוש ב-Templater ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-28">28 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-bases-generator/">מחולל Obsidian Bases: מסננים, תצוגות ונוסחאות</a></h3>
+          <p class="post-desc">בנו YAML תקין ל-Obsidian Bases עם מסננים, נוסחאות, תצוגות וסיכומים, ואז העתיקו קובץ ‎.base או בלוק קוד base. שום דבר לא מועלה.</p>
+          <span class="post-more" aria-hidden="true">בניית ה-base ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">מדריך · <time datetime="2026-11-27">27 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/brain-dump-app-iphone/">אפליקציה לפריקת מחשבות ב-iPhone: דברו וקבלו רשימת משימות ב-Markdown</a></h3>
+          <p class="post-desc">שיטה לפריקת מחשבות ב-10 דקות שעובדת עם כל אפליקציה, ואז Route של Vox.md שהופך את הקול שלכם לתיבות סימון של Markdown ב-Obsidian או בתיקייה ב״קבצים״.</p>
+          <span class="post-more" aria-hidden="true">פריקת מחשבות בקול ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-27">27 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-callout-generator/">מחולל callout ל-Obsidian: כל סוג, כינוי ואפשרות קיפול</a></h3>
+          <p class="post-desc">בחרו סוג, כותרת, גוף, קיפול וקינון והעתיקו callout תקין מסוג &gt; [!type]. כולל רשימה של כל הסוגים והכינויים המובנים. שום דבר לא מועלה.</p>
+          <span class="post-more" aria-hidden="true">יצירת ה-callout ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">iPhone · <time datetime="2026-11-27">27 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/record-phone-call-iphone/">איך להקליט שיחת טלפון ב-iPhone ולתמלל אותה בפרטיות</a></h3>
+          <p class="post-desc">הקלטת השיחות המובנית של Apple, צעד אחר צעד, ואז שמירת האודיו מ״פתקים״ ותמלולו ב-iPhone עם Vox.md כפתק Markdown.</p>
+          <span class="post-more" aria-hidden="true">הקלטת שיחת טלפון ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">סטודנטים · <time datetime="2026-11-26">26 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/record-and-transcribe-lectures/">איך להקליט ולתמלל הרצאות ב-iPhone, ב-iPad או ב-Mac</a></h3>
+          <p class="post-desc">בדקו שמותר לכם להקליט, השיגו אודיו שמיש מאולם הרצאות והפכו את התמליל לפתק לימוד ב-Markdown. Vox.md מתמללת במכשיר שלכם.</p>
+          <span class="post-more" aria-hidden="true">הקלטה ותמלול של הרצאות ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-26">26 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/markdown-table-maker/">יוצר טבלאות Markdown ל-Obsidian: הדבקה מ-Excel, Sheets או CSV</a></h3>
+          <p class="post-desc">הדביקו תאים מגיליון אלקטרוני, CSV או TSV והעתיקו טבלת Markdown תקינה, כולל טיפול בקווים אנכיים של כינויי קישורי ויקי וגודלי תמונות עבור Obsidian ובשבירות שורה בתאים. שום דבר לא מועלה.</p>
+          <span class="post-more" aria-hidden="true">יצירת הטבלה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Mac · <time datetime="2026-11-26">26 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/record-audio-on-mac/">איך להקליט אודיו ב-Mac: הקול שלכם או הצליל של אפליקציה</a></h3>
+          <p class="post-desc">הקליטו עם QuickTime Player, עם ״תזכורות קוליות״ או עם Shift-Command-5, ואז הקליטו מקומית את הצליל של אפליקציה אחת יחד עם המיקרופון ושמרו את האודיו ליד פתק Markdown.</p>
+          <span class="post-more" aria-hidden="true">הקלטת אודיו ב-Mac ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">אודיו · <time datetime="2026-12-19">19 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/m4a-to-text/">M4A לטקסט: תמלול קובץ אודיו ב-iPhone או ב-Mac, בלי להעלות אותו</a></h3>
+          <p class="post-desc">ייבאו קובץ M4A או MP3 אל Vox.md, תמללו אותו במכשיר וקבלו פתק Markdown שבבעלותכם. מתחיל באפשרויות החינמיות של Apple ובמה שהן לא מתעדות.</p>
+          <span class="post-more" aria-hidden="true">M4A לטקסט ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">וידאו · <time datetime="2026-11-25">25 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/transcribe-video-to-text/">תמלול סרטון לטקסט ב-iPhone או ב-Mac, בלי להעלות אותו</a></h3>
+          <p class="post-desc">ייבאו קובץ MP4 או MOV אל Vox.md, תמללו אותו במכשיר וקבלו פתק Markdown שבבעלותכם. כולל מה לעשות עם סרטונים ב״תמונות״.</p>
+          <span class="post-more" aria-hidden="true">תמלול סרטון ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-25">25 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/speech-time-calculator/">מחשבון זמן דיבור: ממילים לדקות, והקצב האמיתי שלכם</a></h3>
+          <p class="post-desc">הפכו תסריט לדקות, דקות למילים, או מדדו את הקצב שלכם מתמליל של חזרה. ספירת מילים שמכירה Markdown; שום דבר לא מועלה.</p>
+          <span class="post-more" aria-hidden="true">חישוב זמן הדיבור ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">ראיונות · <time datetime="2026-11-24">24 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/transcribe-interview/">איך לתמלל ריאיון בפרטיות, עם תוויות דוברים</a></h3>
+          <p class="post-desc">שיטה להסכמה, להקלטה, לטקסט מילולי או נקי ולבדיקה, ואז מסלול במכשיר עם תוויות דוברים אנונימיות אופציונליות ופתק Markdown שבבעלותכם.</p>
+          <span class="post-more" aria-hidden="true">תמלול ריאיון ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">הכתבה ב-Android · <time datetime="2026-12-11">11 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/speech-to-text-android/">איך להשתמש בהמרת דיבור לטקסט ב-Android, עם אפשרות מקומית פרטית</a></h3>
+          <p class="post-desc">הפעילו הקלדה קולית ב-Gboard או במקלדת של Samsung, תקנו אותה כשהיא נכשלת, ואז השוו אותה למקלדת ול-Routes של Vox.md שמתמללים בטלפון.</p>
+          <span class="post-more" aria-hidden="true">הגדרת הכתבה ב-Android ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-24">24 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/markdown-checklist-maker/">יוצר רשימות משימות ב-Markdown: הפכו כל רשימה למשימות, עם תאריכי יעד</a></h3>
+          <p class="post-desc">הדביקו רשימה והעתיקו משימות - [ ] תקינות ל-Obsidian או ל-GitHub, תוך שמירה על הקינון ועם תאריכי יעד אופציונליים של Tasks, Dataview או Reminder. שום דבר לא מועלה.</p>
+          <span class="post-more" aria-hidden="true">יצירת רשימת המשימות ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">הכתבה ב-iPad · <time datetime="2026-11-24">24 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/speech-to-text-ipad/">איך להשתמש בהמרת דיבור לטקסט ב-iPad, עם אפשרות מקומית פרטית</a></h3>
+          <p class="post-desc">הפעילו את ההכתבה, הכתיבו עם Magic Keyboard, תקנו אותה כשהיא נכשלת, ואז השוו אותה למקלדת ול-Routes של Vox.md שמשתמשים במודלים מקומיים.</p>
+          <span class="post-more" aria-hidden="true">הגדרת הכתבה ב-iPad ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-23">23 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/srt-vtt-to-text-markdown/">ממיר SRT ו-VTT לטקסט או ל-Markdown</a></h3>
+          <p class="post-desc">הפכו קובץ כתוביות מ-Zoom, מ-Teams או מ-YouTube לטקסט רגיל או לתמליל Markdown עם חילופי דוברים, או המירו בין SRT ל-VTT. שום דבר לא מועלה.</p>
+          <span class="post-more" aria-hidden="true">פתיחת הממיר ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">הכתבה ב-iPhone · <time datetime="2026-11-23">23 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/speech-to-text-iphone/">איך להשתמש בהמרת דיבור לטקסט ב-iPhone, עם אפשרות מקומית פרטית</a></h3>
+          <p class="post-desc">הפעילו את ההכתבה צעד אחר צעד, תקנו אותה כשהיא נכשלת, ואז השוו אותה למקלדת ול-Routes של Vox.md שמשתמשים במודלים מקומיים ושומרים בפתקים.</p>
+          <span class="post-more" aria-hidden="true">הגדרת הכתבה ב-iPhone ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-22">22 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-properties-generator/">מחולל ובודק מאפייני פתק ב-Obsidian (frontmatter ב-YAML)</a></h3>
+          <p class="post-desc">בנו מאפיינים תקינים לכל סוג, או הדביקו frontmatter וקבלו תיקונים לפי מספרי שורות, על סמך הכללים בעזרה של Obsidian.</p>
+          <span class="post-more" aria-hidden="true">פתיחת הכלי ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Obsidian Markdown · <time datetime="2026-12-04">4 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-markdown-cheat-sheet/">דף עזר ל-Markdown ב-Obsidian: כל התחביר עם כפתורי העתקה</a></h3>
+          <p class="post-desc">טבלה אחת להדגשה, סימון, קישורי ויקי, הטמעות, הערות שוליים, הערות, מתמטיקה ועוד, עם סימון של מה ייחודי ל-Obsidian ומה Markdown תקני, ותיקונים למה שלא מוצג.</p>
+          <span class="post-more" aria-hidden="true">פתיחת דף העזר ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">סנכרון Obsidian · <time datetime="2026-12-04">4 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-sync-iphone/">סנכרון Obsidian ב-iPhone: iCloud, Obsidian Sync או Git (ואיפה הכספת שלכם נמצאת)</a></h3>
+          <p class="post-desc">טבלת החלטה לפי העזרה של Obsidian, המקום של הכספת באפליקציה ״קבצים״ בכל שיטה, תיקונים לכספת חסרה, ואיך אפליקציות אחרות מוסיפות לה פתקים.</p>
+          <span class="post-more" aria-hidden="true">בחירת שיטת סנכרון ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">תמלול ב-Obsidian · <time datetime="2026-12-01">1 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-transcribe-audio/">תמלול אודיו ב-Obsidian, בפרטיות: מקליט, תוספים או במכשיר</a></h3>
+          <p class="post-desc">מה עושה תוסף הליבה Audio recorder, וגם תוספים עם API בענן, תוספים מקומיים ואפליקציה במכשיר, ממוינים לפי המקום שאליו האודיו מגיע.</p>
+          <span class="post-more" aria-hidden="true">השוואת האפשרויות ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">קובצי אודיו ב-Mac · <time datetime="2026-11-22">22 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/transcribe-audio-file-mac/">תמלול קובץ אודיו ב-Mac, מקומית, ל-Markdown</a></h3>
+          <p class="post-desc">הכירו את האפשרויות החינמיות ב״תזכורות קוליות״ וב״פתקים״, ואז ייבאו קובץ אל Vox.md ושמרו תמליל מקומי כפתק Markdown.</p>
+          <span class="post-more" aria-hidden="true">תמלול קובץ ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">הכתבה ב-Mac · <time datetime="2026-11-22">22 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/dictation-on-mac/">איך מכתיבים ב-Mac, ואפשרות מקומית פרטית</a></h3>
+          <p class="post-desc">הפעילו את ההכתבה של Apple צעד אחר צעד, תקנו אותה כשהיא נכשלת, ואז השוו אותה לקיצור של Vox.md שמתמלל מקומית ומעתיק את הטקסט.</p>
+          <span class="post-more" aria-hidden="true">הגדרת הכתבה ב-Mac ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-22">22 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-daily-note-template/">מחולל תבניות הפתק היומי ל-Obsidian</a></h3>
+          <p class="post-desc">בנו תבנית פתק יומי לתבניות הליבה או ל-Templater, וראו מראש את שם הקובץ ואת התיקייה שפורמט התאריך שלכם יוצר.</p>
+          <span class="post-more" aria-hidden="true">בניית התבנית ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">פתקים מנייר · <time datetime="2026-11-20">20 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/handwritten-notes-to-obsidian-iphone/">פתקים בכתב יד אל Obsidian מ-iPhone (כטקסט Markdown)</a></h3>
+          <p class="post-desc">צלמו דפי נייר, בדקו את זיהוי הטקסט במכשיר ושלחו את הטקסט לפתק Obsidian שבחרתם. שמרו את תמונת הדף עם ״סריקת מסמך״.</p>
+          <span class="post-more" aria-hidden="true">הפיכת הפתקים לדיגיטליים ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">יומן קולי · <time datetime="2026-11-20">20 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/private-voice-journal-iphone/">ניהול יומן קולי פרטי ב-iPhone (נשמר כ-Markdown)</a></h3>
+          <p class="post-desc">השוו דרכים לנהל יומן קולי, ואז תמללו ב-iPhone והוסיפו כל רשומה לקובץ Markdown עם תאריך שבבעלותכם.</p>
+          <span class="post-more" aria-hidden="true">הגדרת יומן קולי ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-12-06">6 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/granola-alternative/">חלופה ל-Granola שמתמללת פגישות ב-Mac שלכם: השוואה ל־Vox.md</a></h3>
+          <p class="post-desc">הדפים של Granola עצמה על ספקי התמלול, האודיו והאחסון בענן, טבלת החלטה ולמי כדאי להישאר. Vox.md מתמללת שיחת Mac במכשיר וכותבת Markdown.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-12-03">3 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/audiopen-alternative/">השוואת חלופות ל-AudioPen: אפליקציות פתקים קוליים במכשיר ובענן (2026)</a></h3>
+          <p class="post-desc">אפליקציות פתקים קוליים זו לצד זו: איפה כל אחת מתמללת ומשכתבת, פלטפורמות, שמירה ב-Markdown וב-Obsidian ומחיר, מהדפים של כל ספק. מאת Vox.md.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-12-02">2 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/just-press-record-alternative/">חלופה ל-Just Press Record ששומרת ב-Markdown וב-Obsidian: השוואה ל־Vox.md</a></h3>
+          <p class="post-desc">הדפים של Just Press Record עצמה על העברה מהשעון, מקום אחסון התמלילים והייצוא, טבלת החלטה, ומתי פתקי ה-Markdown של Vox.md מתאימים ומתי להישאר.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-12-01">1 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/otter-ai-alternative/">חלופה ל-Otter.ai שמתמללת במכשיר שלכם: השוואה ל־Vox.md</a></h3>
+          <p class="post-desc">הדפים של Otter עצמה על מגבלות, בוט הפגישות ועיבוד בענן, טבלת החלטה, ומתי פתקי ה-Markdown של Vox.md במכשיר מתאימים ומתי להישאר עם Otter.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-11-30">30 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/superwhisper-alternative/">השוואת חלופות ל-Superwhisper: אפליקציות הכתבה מקומיות ובענן (2026)</a></h3>
+          <p class="post-desc">תשע אפליקציות הכתבה ממוינות לפי המקום שבו התמלול פועל, עם פלטפורמות, מודל מחיר והאם הן שומרות בפתקים, כל אחת עם מקור מהדפים של הספק.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-12-06">6 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/obsidian-voice-notes-apps/">פתקים קוליים ב-Obsidian: השוואת אפליקציות ותוספים (2026)</a></h3>
+          <p class="post-desc">השמירה המהירה המובנית, תוספי קהילה ואפליקציות סנכרון, ממוינים לפי המקום שאליו האודיו מגיע, עם מקור ותאריך בדיקה לכל אחד.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-12-09">9 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/obsidian-quick-capture-apps/">השוואת אפליקציות שמירה מהירה ל-Obsidian ב-iPhone (2026)</a></h3>
+          <p class="post-desc">השמירה המהירה המובנית, אפליקציות ייעודיות, Drafts, קיצורי דרך ו־Vox.md, ממוינים לפי האופן שבו כל אחד מגיע לכספת, עם מקור ותאריך בדיקה לכל אחד.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-12-10">10 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/offline-transcription-apps-iphone/">השוואת אפליקציות תמלול ללא חיבור ל-iPhone (2026)</a></h3>
+          <p class="post-desc">״תזכורות קוליות״, ״פתקים״, ההכתבה, Whisper Notes, Aiko, Superwhisper ו־Vox.md, ממוינות לפי המשמעות של ״ללא חיבור״, עם מקור ותאריך בדיקה לכל אחת.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-12-19">19 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/whisper-notes-alternative/">השוואת חלופות ל-Whisper Notes: אפליקציות תמלול ללא חיבור ל-iPhone, ל-Mac ול-Android (2026)</a></h3>
+          <p class="post-desc">איזו ״Whisper Notes״ היא איזו, ואז שבע אפליקציות ממוינות לפי פלטפורמה, מקום עיבוד האודיו והפלט, עם מקור ותאריך בדיקה לכל אחת.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-12-10">10 בדצמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/voice-notes-to-markdown-apps/">השוואת אפליקציות שהופכות פתקים קוליים ל-Markdown (2026)</a></h3>
+          <p class="post-desc">אחת-עשרה אפליקציות ממוינות לפי הפלט (קובץ שבבעלותכם, ייצוא או טקסט שנשאר באפליקציה) ולפי מקום עיבוד האודיו, עם מקור ותאריך בדיקה לכל אחת.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-11-29">29 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/macwhisper-alternative/">חלופה ל-MacWhisper עבור iPhone ו-Obsidian: השוואה ל־Vox.md</a></h3>
+          <p class="post-desc">שתיהן מפעילות את Whisper במכשיר שלכם. ראו מה כתוב בדפים של MacWhisper עצמה, איפה היא הבחירה הטובה יותר, ואיך Vox.md שומרת קול בפתקי Markdown.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-11-28">28 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/wispr-flow-alternative/">השוואת חלופות ל-Wispr Flow: אפליקציות הכתבה מקומיות ובענן (2026)</a></h3>
+          <p class="post-desc">תשע אפליקציות הכתבה בטבלה אחת, ממוינות לפי המקום שאליו האודיו מגיע, עם הפניות מתוארכות לדפים של כל ספק. מאת Vox.md, שהיא אחת מהן.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-11-20">20 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/whisper-vs-parakeet/">Whisper מול Parakeet ב-iPhone וב-Mac: איזה מודל מקומי?</a></h3>
+          <p class="post-desc">Apple Speech, Whisper או Parakeet? השוו גדלים, שפות ותמלול בזמן אמת מול תמלול לאחר ההקלטה, ואז בדקו שני מודלים על האודיו שלכם.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">כלי חינמי · <time datetime="2026-11-19">19 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-meeting-notes-template/">מחולל תבניות פתקי פגישה ל-Obsidian</a></h3>
+          <p class="post-desc">בחרו מאפיינים ומקטעים, ואז העתיקו תבנית פתקי פגישה לתבניות הליבה, ל-Templater או ל-Markdown רגיל. פריטי הפעולה יוצאים כמשימות.</p>
+          <span class="post-more" aria-hidden="true">בניית התבנית ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">פגישות ב-Mac · <time datetime="2026-11-18">18 בנובמבר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/transcribe-meetings-mac-obsidian/">תמלול פגישות Mac בלי להעלות את האודיו</a></h3>
+          <p class="post-desc">תמללו שיחה ב-Mac עם מודל מקומי וללא בוט פגישות. השוו בין Vox.md, MacWhisper, Superwhisper, ״תזכורות קוליות״ ו-whisper.cpp, ואז שמרו פתק Markdown.</p>
+          <span class="post-more" aria-hidden="true">למדריך לפגישות ב-Mac ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">הקלטות קיימות · <time datetime="2026-10-30">30 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/transcribe-voice-memos-iphone/">איך לתמלל לטקסט תזכורות קוליות מ-iPhone</a></h3>
+          <p class="post-desc">השתמשו ב״הצגת תמליל״ של Apple ב-iPhone 12 ואילך, בדקו מה לעשות כשהאפשרות חסרה, או ייבאו את ההקלטה אל Vox.md לפתק Markdown פרטי.</p>
+          <span class="post-more" aria-hidden="true">למדריך הייבוא ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">התחילו כאן · <time datetime="2026-10-26">26 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-quick-capture-iphone/">שמירה מהירה ל-Obsidian ב-iPhone: בחרו שיטה</a></h3>
+          <p class="post-desc">השוו בין השמירה המובנית, קיצורי דרך ו־Vox.md, ואז בחרו מדריך הגדרה מפורט לפתק שאתם רוצים לשמור.</p>
+          <span class="post-more" aria-hidden="true">בחירת שיטת שמירה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">השוואה · <time datetime="2026-10-26">26 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/compare/vox-md-vs-obsidian-quick-capture/">Vox.md מול השמירה המהירה של Obsidian</a></h3>
+          <p class="post-desc">מתי האפשרות המובנית מספיקה, איפה Vox.md משתלבת ואיזו הגדרה כל תהליך דורש.</p>
+          <span class="post-more" aria-hidden="true">קריאת ההשוואה ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">תהליך עבודה ב-Obsidian · <time datetime="2026-10-26">26 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/voice-notes-to-obsidian-iphone/">איך לשמור פתקים קוליים מ-iPhone ב-Obsidian</a></h3>
+          <p class="post-desc">חברו את הכספת, בחרו תמלול מקומי ושלחו הקלטה לפתק חדש או לפתק היומי. כולל דוגמת Markdown, מגבלות הגדרה והאפשרות המובנית של Obsidian.</p>
+          <span class="post-more" aria-hidden="true">למדריך לפתקים קוליים ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">תהליך עבודה ב-Obsidian · <time datetime="2026-10-26">26 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/apple-watch-obsidian-voice-notes/">שליחת פתקים קוליים מ-Apple Watch ל-Obsidian</a></h3>
+          <p class="post-desc">הקליטו ב-Apple Watch ושלחו פתקים קוליים ל-Obsidian דרך ה-iPhone שלכם. הגדירו Capture Preset, הבינו את התור ופתרו בעיות מסירה.</p>
+          <span class="post-more" aria-hidden="true">קריאת המדריך ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">תהליך עבודה ב-Obsidian · <time datetime="2026-10-26">26 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/append-to-obsidian-daily-note-iphone/">הוספת טקסט וקול לפתק יומי ב-Obsidian מ-iPhone</a></h3>
+          <p class="post-desc">הגדירו פריסט ב־Vox.md שמוסיף טקסט או קול לפתק יומי ב-Obsidian. התאימו שמות קבצים, הוסיפו מתחת לכותרות ועצבו משימות בלי קידומות כפולות.</p>
+          <span class="post-more" aria-hidden="true">קריאת המדריך ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">תמלול פרטי · <time datetime="2026-10-26">26 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/offline-transcription-iphone-markdown/">תמלול אודיו ל-Markdown ללא חיבור ב-iPhone</a></h3>
+          <p class="post-desc">הכינו תמלול מקומי ב־Vox.md, הקליטו או ייבאו אודיו ושמרו Markdown ב-iPhone. הבינו את הורדות המודלים, זמינות התיקיות והבדיקות ללא חיבור.</p>
+          <span class="post-more" aria-hidden="true">קריאת המדריך ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">שמירת מדיה · <time datetime="2026-10-26">26 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/save-links-photos-obsidian-iphone/">שמירת קישורים, תמונות וסריקות ב-Obsidian מ-iPhone</a></h3>
+          <p class="post-desc">שמרו כתובות URL, תמונות, קבצים וסריקות מסמכים בכספת Obsidian עם Vox.md. הבינו קישורי Markdown, נתיבי קבצים מצורפים, זיהוי טקסט וגישה דרך ספק הקבצים.</p>
+          <span class="post-more" aria-hidden="true">קריאת המדריך ←</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">תבניות · <time datetime="2026-10-26">26 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-capture-templates/">תבניות שמירה ל-Obsidian לתיבת נכנסים, ליומן ולרשימת משימות</a></h3>
+          <p class="post-desc">העתיקו מבני Markdown והגדירו קידומות ב־Vox.md לתיבת נכנסים, ליומן יומי ולרשימת משימות ב-Obsidian. כולל מתכוני נתיבים, טוקנים של חותמות זמן ודוגמאות פלט.</p>
+          <span class="post-more" aria-hidden="true">קריאת המדריך ←</span>
+        </article>
+
+        <article class="post-card">
+          <dl class="post-preview" aria-label="דוגמה ל-Route של שמירה">
+            <div><dt>Route</dt><dd>Daily Inbox</dd></div>
+            <div><dt>פתק</dt><dd>Journal/{period}.md</dd></div>
+            <div><dt>כותרת</dt><dd>## Inbox</dd></div>
+          </dl>
+          <p class="post-meta">מדריך לתהליך עבודה · <time datetime="2026-10-25">25 באוקטובר 2026</time></p>
+          <h3 class="post-title"><a href="/he/blog/obsidian-daily-note-iphone/">שמירה בפתק יומי ב-Obsidian מ-iPhone</a></h3>
+          <p class="post-desc">הגדירו Route, בחרו פתק יומי וכותרת, בדקו את ה-Markdown שנשמר ושחזרו מסירות שנכשלו.</p>
+          <span class="post-more" aria-hidden="true">למדריך לפתק היומי ←</span>
+        </article>
+
+        <article class="post-card">
+          <div class="post-preview post-preview-rec" aria-hidden="true">
+            <span class="rec-dot"></span>
+            <span class="rec-text">ורשימת הפריסטים המעודכנת…</span>
+          </div>
+          <p class="post-meta">מדריך · <time datetime="2026-06-13">13 ביוני 2026</time> · 6 דקות קריאה</p>
+          <h3 class="post-title"><a href="/he/blog/best-voice-to-text-keyboard-iphone/">אפליקציות המרת קול לטקסט הטובות ביותר ל-iPhone: השוואת מקלדות (2026)</a></h3>
+          <p class="post-desc">השוואת אפליקציות ומקלדות להמרת קול לטקסט ל-iPhone לפי שימוש ללא חיבור, גישה מלאה, מחיר וגרסת iOS, עם מקור לכל אחת. מאת Vox.md.</p>
+          <span class="post-more" aria-hidden="true">קריאת המדריך ←</span>
+        </article>
+      </div>
+
+      <div class="start-here">
+        <div>
+          <p class="section-label">התחילו כאן</p>
+          <h2>קראו את ההסברים על המוצר ועל הפרטיות</h2>
+          <p>דף הבית והדפים המשפטיים מסבירים איך Vox.md מטפלת בטיוטות שמירה, ביעדי Markdown, בקבצים מצורפים, בתמלול מקומי ובסנכרון של ספקי קבצים.</p>
+        </div>
+        <div class="btn-row" aria-label="קישורים להתחלה">
+          <a class="btn-secondary" href="/he/docs/">תיעוד התכונות</a>
+          <a class="btn-secondary" href="/he/#how">סיור במוצר</a>
+          <a class="btn-secondary" href="/he/privacy">מדיניות הפרטיות</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/he/developers">מפתחים</a></li>
+        <li><a href="/he/about">אודות</a></li>
+        <li><a href="/he/contact">יצירת קשר</a></li>
+        <li><a href="/he/">דף הבית</a></li>
+        <li><a href="/he/docs/">תיעוד</a></li>
+        <li><a href="/he/blog/" aria-current="page">בלוג</a></li>
+        <li><a href="/he/privacy">פרטיות</a></li>
+        <li><a href="/he/terms">תנאים</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">תמיכה</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_he_68a120ac7e20">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · התוכן לא מועלה</div>
+    </div>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/blog/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/blog/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/blog/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  function checkAnalyticsGate() {
+    fetch('https://img-host.costream.workers.dev/analytics-gate', {
+      cache: 'no-store',
+      priority: 'low',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then(function (response) {
+        return response.ok ? response.json() : { track: false };
+      })
+      .then(function (gate) {
+        if (gate && gate.track) {
+          loadCloudflareBeacon();
+        }
+      })
+      .catch(function () {
+        // Fail closed so excluded IPs are not accidentally tracked.
+      });
+  }
+
+  // Analytics must not compete with the content visitors came to read.
+  function scheduleAnalytics() {
+    requestAnimationFrame(function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(checkAnalyticsGate, { timeout: 2000 });
+      } else {
+        setTimeout(checkAnalyticsGate, 0);
+      }
+    });
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

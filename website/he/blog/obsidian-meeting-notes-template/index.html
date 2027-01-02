@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-search-section="מקטע" data-search-guide="מדריך" data-search-empty="אין תוצאות עבור ״{query}״">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מחולל תבניות לפתקי פגישה ב-Obsidian | Vox.md</title>
+  <meta name="description" content="בנו בדפדפן תבנית לפתקי פגישה ב-Obsidian. בחרו מאפיינים ומקטעים, כולל פריטי פעולה כמשימות, והעתיקו אותה עבור תוסף הליבה Templates, עבור Templater או כ-Markdown רגיל.">
+  <link rel="canonical" href="https://vox.isolated.tech/he/blog/obsidian-meeting-notes-template/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="התיעוד של Vox.md למודלי שפה">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="מחולל תבניות פתקי פגישה ל-Obsidian">
+  <meta property="og:description" content="בנו בדפדפן תבנית לפתקי פגישה ב-Obsidian. בחרו מאפיינים ומקטעים, כולל פריטי פעולה כמשימות, והעתיקו אותה עבור תוסף הליבה Templates, עבור Templater או כ-Markdown רגיל.">
+  <meta property="og:url" content="https://vox.isolated.tech/he/blog/obsidian-meeting-notes-template/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-11-19">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="מחולל תבניות פתקי פגישה ל-Obsidian">
+  <meta name="twitter:description" content="בנו בדפדפן תבנית לפתקי פגישה ב-Obsidian. בחרו מאפיינים ומקטעים, כולל פריטי פעולה כמשימות, והעתיקו אותה עבור תוסף הליבה Templates, עבור Templater או כ-Markdown רגיל.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "מחולל תבניות פתקי פגישה ל-Obsidian",
+  "description": "בנו בדפדפן תבנית לפתקי פגישה ב-Obsidian. בחרו מאפיינים ומקטעים, כולל פריטי פעולה כמשימות, והעתיקו אותה עבור תוסף הליבה Templates, עבור Templater או כ-Markdown רגיל.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-11-19",
+  "dateModified": "2026-11-19",
+  "mainEntityOfPage": "https://vox.isolated.tech/he/blog/obsidian-meeting-notes-template/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "he",
+  "name": "מחולל תבניות לפתקי פגישה ב-Obsidian | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/he/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "מדריכים",
+      "item": "https://vox.isolated.tech/he/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "מחולל תבניות פתקי פגישה ל-Obsidian",
+      "item": "https://vox.isolated.tech/he/blog/obsidian-meeting-notes-template/"
+    }
+  ],
+  "inLanguage": "he",
+  "name": "מחולל תבניות לפתקי פגישה ב-Obsidian | Vox.md",
+  "description": "בנו בדפדפן תבנית לפתקי פגישה ב-Obsidian. בחרו מאפיינים ומקטעים, כולל פריטי פעולה כמשימות, והעתיקו אותה עבור תוסף הליבה Templates, עבור Templater או כ-Markdown רגיל."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-meeting-notes-template/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">דילוג למדריך</a>
+<nav aria-label="ניווט ראשי">
+  <div class="nav-inner">
+    <a href="/he/" class="logo" aria-label="דף הבית של Vox.md">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/he/#how">איך זה עובד</a></li>
+      <li><a href="/he/docs/">תיעוד</a></li>
+      <li><a href="/he/blog/">מדריכים</a></li>
+      <li><a href="/he/compare/">השוואה</a></li>
+      <li><a href="/he/privacy">פרטיות</a></li>
+      <li><a href="/he/terms">תנאים</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_he_f599543e8b13">הורדת Vox.md</a>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/blog/obsidian-meeting-notes-template/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-meeting-notes-template/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-meeting-notes-template/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-meeting-notes-template/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-meeting-notes-template/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-meeting-notes-template/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-meeting-notes-template/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-meeting-notes-template/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-meeting-notes-template/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/blog/obsidian-meeting-notes-template/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-meeting-notes-template/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/blog/obsidian-meeting-notes-template/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-meeting-notes-template/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-meeting-notes-template/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-meeting-notes-template/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-meeting-notes-template/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-meeting-notes-template/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-meeting-notes-template/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-meeting-notes-template/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-meeting-notes-template/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-meeting-notes-template/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-meeting-notes-template/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-meeting-notes-template/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-meeting-notes-template/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-meeting-notes-template/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-meeting-notes-template/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-meeting-notes-template/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-meeting-notes-template/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-meeting-notes-template/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">כלי חינמי</div>
+        <h1 class="hero-title">מחולל תבניות פתקי פגישה ל-Obsidian</h1>
+        <p class="hero-subtitle">בחרו את המאפיינים והמקטעים הרצויים, ואז העתיקו או הורידו תבנית שכתובה בתחביר של מערכת התבניות שבה אתם משתמשים.</p>
+      </div>
+      <aside class="meta-card" aria-label="על המדריך הזה">
+        <dl>
+          <div><dt>מאת</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>עודכן</dt><dd><time datetime="2026-11-19">19 בנובמבר 2026</time></dd></div>
+          <div><dt>דורש</dt><dd>Obsidian (בכל פלטפורמה). אופציונלי: Vox.md ל-iPhone, ל-iPad או ל-Mac כדי למלא פתקים מהקלטה.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="מחולל תבניות פתקי פגישה ל-Obsidian">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">התשובה הקצרה</div>
+        <p>שמרו זאת בשם <code>Meeting.md</code> בתיקיית התבניות שלכם, ואז הכניסו אותה לפתק חדש באמצעות התוסף Templates. היא משתמשת בתחביר של תוסף הליבה Templates, ולכן התאריך והכותרת מתמלאים כשאתם מכניסים אותה.</p>
+      </div>
+      <pre class="guide-code" id="default-template"><code>---
+date: {{date:YYYY-MM-DD}}
+type: meeting
+attendees: []
+tags:
+  - meeting
+---
+# {{title}}
+
+## Agenda
+-&#32;
+
+## Notes
+
+
+## Decisions
+-&#32;
+
+## Action Items
+- [ ]&#32;
+</code></pre>
+      <p>משתמשים ב-Templater או רוצים מקטעים אחרים? המחולל שלמטה כותב את אותו מבנה עבור תוסף הליבה Templates, עבור Templater, או כ-Markdown רגיל עבור Vox.md. הוא פועל כולו בתוך העמוד הזה: שום דבר שאתם בוחרים לא נשלח לשום מקום.</p>
+      <nav class="toc" aria-label="במדריך הזה"><div class="toc-title">במדריך הזה</div><ol>
+        <li><a href="#generator">צרו את התבנית שלכם</a></li>
+        <li><a href="#install">הוסיפו את התבנית ל-Obsidian</a></li>
+        <li><a href="#one-note-per-meeting">פתק אחד לכל פגישה</a></li>
+        <li><a href="#action-items">פריטי פעולה ומעקב</a></li>
+        <li><a href="#fill-automatically">מלאו את הפתק מהקלטה</a></li>
+        <li><a href="#faq">שאלות</a></li>
+      </ol></nav>
+
+      <h2 id="generator">1. צרו את התבנית שלכם</h2>
+      <p class="mt-nojs" id="mt-nojs">המחולל דורש JavaScript. בלעדיו, תבנית ברירת המחדל שלמעלה ושלמטה עובדת כמות שהיא.</p>
+      <form class="mt-tool" id="mt-tool" aria-label="מחולל תבניות לפתקי פגישה">
+        <fieldset class="mt-group">
+          <legend>מערכת תבניות</legend>
+          <label class="mt-option"><input type="radio" name="system" value="core" checked> <span>תוסף הליבה Templates של Obsidian</span></label>
+          <label class="mt-option"><input type="radio" name="system" value="templater"> <span>תוסף הקהילה Templater</span></label>
+          <label class="mt-option"><input type="radio" name="system" value="plain"> <span>Markdown רגיל עבור Vox.md או כל אפליקציה אחרת</span></label>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>מאפיינים (YAML frontmatter)</legend>
+          <label class="mt-option"><input type="checkbox" name="prop" value="date" checked> <span>תאריך</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="time"> <span>שעה</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="type" checked> <span><code>type: meeting</code></span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="attendees" checked> <span>משתתפים (רשימה)</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="project"> <span>פרויקט (קישור לפתק)</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="tags" checked> <span>תגיות</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="status"> <span>סטטוס</span></label>
+          <label class="mt-field" for="mt-tag">שם התגית <input type="text" id="mt-tag" name="tag" value="meeting" autocomplete="off" spellcheck="false"></label>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>מקטעים</legend>
+          <p class="mt-hint" id="mt-order-hint">השתמשו בלחצנים ״למעלה״ ו״למטה״ כדי לשנות את הסדר.</p>
+          <ol class="mt-sections" id="mt-sections" aria-describedby="mt-order-hint">
+            <li data-section="agenda"><label class="mt-option"><input type="checkbox" name="section" value="agenda" checked> <span>סדר יום</span></label></li>
+            <li data-section="attendees"><label class="mt-option"><input type="checkbox" name="section" value="attendees"> <span>משתתפים</span></label></li>
+            <li data-section="notes"><label class="mt-option"><input type="checkbox" name="section" value="notes" checked> <span>הערות</span></label></li>
+            <li data-section="decisions"><label class="mt-option"><input type="checkbox" name="section" value="decisions" checked> <span>החלטות</span></label></li>
+            <li data-section="actions"><label class="mt-option"><input type="checkbox" name="section" value="actions" checked> <span>פריטי פעולה כמשימות</span></label></li>
+            <li data-section="questions"><label class="mt-option"><input type="checkbox" name="section" value="questions"> <span>שאלות והמשך טיפול</span></label></li>
+            <li data-section="daily"><label class="mt-option"><input type="checkbox" name="section" value="daily"> <span>קישור לפתק היומי</span></label></li>
+            <li data-section="transcript"><label class="mt-option"><input type="checkbox" name="section" value="transcript"> <span>תמליל (כותרת ריקה להקלטה)</span></label></li>
+          </ol>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>סגנון פריט פעולה</legend>
+          <label class="mt-option"><input type="radio" name="actions" value="plain" checked> <span>משימה רגילה</span></label>
+          <label class="mt-option"><input type="radio" name="actions" value="owner"> <span>אחראי, משימה ותאריך יעד של תוסף Tasks (אופציונלי)</span></label>
+        </fieldset>
+      </form>
+      <div class="mt-output-head">
+        <h3 id="mt-output-title">התבנית שלכם</h3>
+        <div class="mt-actions" id="mt-actions" hidden>
+          <button type="button" class="btn-primary" id="mt-copy">העתקה</button>
+          <button type="button" class="btn-secondary" id="mt-download">הורדת ‎.md</button>
+          <button type="button" class="btn-secondary" id="mt-reset">איפוס</button>
+        </div>
+      </div>
+      <p class="mt-status" id="mt-status" role="status"></p>
+      <pre class="guide-code" id="mt-output" aria-labelledby="mt-output-title" aria-live="polite" tabindex="0"><code id="mt-output-code">---
+date: {{date:YYYY-MM-DD}}
+type: meeting
+attendees: []
+tags:
+  - meeting
+---
+# {{title}}
+
+## Agenda
+-&#32;
+
+## Notes
+
+
+## Decisions
+-&#32;
+
+## Action Items
+- [ ]&#32;
+</code></pre>
+      <div class="mt-notes">
+        <p data-system-note="core"><strong>תוסף הליבה Templates:</strong> שמרו את הקובץ בתיקיית התבניות שלכם והכניסו אותו באמצעות <code>Templates: Insert template</code>. <code>{{title}}</code> הופך לשם הפתק, והתאריכים משתמשים בפורמטים של Moment.js שבתוך הסוגריים המסולסלים.</p>
+        <p data-system-note="templater" hidden><strong>התוסף Templater:</strong> שמרו את הקובץ בתיקיית התבניות של Templater והכניסו אותו באמצעות <code>Templater: Open insert template modal</code>, או השתמשו בו כתבנית תיקייה. תוסף הליבה Templates אינו מריץ את <code>&lt;% %&gt;</code> כפקודות.</p>
+        <p data-system-note="plain" hidden><strong>Markdown רגיל:</strong> כותרות ושדות עם אסימונים של Vox.md בסוגריים מסולסלים בודדים. Obsidian משאירה את האסימונים האלה כפי שהוקלדו. Vox.md ממלאת אותם כאשר Route משתמש בקובץ הזה כתבנית מהכספת. ראו <a href="#fill-automatically">מילוי הפתק מהקלטה</a>.</p>
+        <p>הכותרות ושמות המאפיינים נשארים באנגלית כדי להתאים לדוגמאות בעמוד הזה. שנו את השמות אחרי ההדבקה.</p>
+      </div>
+      <dl class="mt-filenames">
+        <div><dt>שם קובץ מוצע ב-Obsidian</dt><dd><code>Meetings/YYYY-MM-DD HHmm Title.md</code></dd></div>
+        <div><dt>נתיב פתק חדש של Vox.md</dt><dd><code>Meetings/{date}-{hour}{minute}.md</code></dd></div>
+      </dl>
+      <div hidden id="mt-messages">
+        <span data-message="copied">התבנית הועתקה ללוח.</span>
+        <span data-message="copy-failed">ההעתקה נכשלה. בחרו את התבנית והעתיקו אותה בעצמכם.</span>
+        <span data-message="downloaded">הקובץ meeting-template.md הורד.</span>
+        <span data-message="reset">הבחירות אופסו לתבנית ברירת המחדל.</span>
+        <span data-message="moved-up">המקטע {section} הועבר למעלה.</span>
+        <span data-message="moved-down">המקטע {section} הועבר למטה.</span>
+        <span data-message="up">העברת {section} למעלה</span>
+        <span data-message="down">העברת {section} למטה</span>
+        <span data-message="up-text">למעלה</span>
+        <span data-message="down-text">למטה</span>
+      </div>
+
+      <h2 id="install">2. הוסיפו את התבנית ל-Obsidian</h2>
+      <p><strong>תוסף הליבה Templates.</strong> הפעילו את Templates ב״הגדרות ← תוספי ליבה״, ואז הגדירו את <code>Template folder location</code>, לדוגמה <code>Templates</code>. שמרו שם את התבנית כקובץ <code>.md</code>. בפתק חדש, הפעילו את <code>Templates: Insert template</code> מלוח הפקודות ובחרו אותה. Obsidian מחליפה את <code>{{title}}</code>, <code>{{date}}</code> וגם <code>{{time}}</code> כשאתם מכניסים את התבנית. פורמט אחרי נקודתיים, למשל <code>{{date:YYYY-MM-DD}}</code>, משתמש באסימוני Moment.js. ראו <a href="https://obsidian.md/help/plugins/templates" target="_blank" rel="noopener">העזרה של התוסף Templates</a> וכן <a href="https://momentjs.com/docs/#/displaying/format/" target="_blank" rel="noopener">אסימוני הפורמט של Moment.js</a>.</p>
+      <p><strong>התוסף Templater.</strong> התקינו את Templater מתוך תוספי הקהילה והגדירו בו את <code>Template folder location</code>. הכניסו את התבנית באמצעות <code>Templater: Open insert template modal</code>. כדי שכל פתק חדש בתיקייה <code>Meetings/</code> יקבל את התבנית הזו, הפעילו את <code>Trigger Templater on new file creation</code>, הגדירו את <code>Template matching mode</code> לתבניות תיקייה, ושייכו את התיקייה <code>Meetings</code> לקובץ. <a href="https://silentvoid13.github.io/Templater/settings.html" target="_blank" rel="noopener">התיעוד של הגדרות Templater</a> מסביר על תבניות תיקייה, וכן <a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/date-module.html" target="_blank" rel="noopener">מודול התאריכים</a> מתעד את <code>tp.date.now</code>. לתחביר ולדוגמאות נוספות, ראו <a href="/he/blog/obsidian-templater/">דף עזר ל-Templater ב-Obsidian</a>.</p>
+      <p><strong>מאפיינים.</strong> ה-frontmatter שבין שורות <code>---</code> הופך למאפייני הפתק. קישור במאפיין חייב להיות במירכאות, ולכן שדה הפרויקט נכתב <code>"[[Project name]]"</code>. ראו <a href="https://obsidian.md/help/properties" target="_blank" rel="noopener">מאפיינים</a> בעזרה של Obsidian. כדי לבדוק frontmatter שכבר יש לכם, השתמשו בכלי <a href="/he/blog/obsidian-properties-generator/">מחולל ובודק מאפיינים</a>. אחרי שלפתקים יש מאפיינים, אפשר לשלוף אותם באמצעות base: הכלי <a href="/he/blog/obsidian-bases-generator/">מחולל Obsidian Bases</a> בונה את המסננים ואת התצוגות.</p>
+
+      <h2 id="one-note-per-meeting">3. פתק אחד לכל פגישה</h2>
+      <p>שמרו את הפגישות בתיקייה אחת, למשל <code>Meetings/</code>, וכתבו את התאריך ואת שעת ההתחלה בשם הקובץ: <code>Meetings/2026-11-19 1430 Design review.md</code>. שמות בסדר הזה ממוינים לפי תאריך, ושתי פגישות באותו יום לעולם לא חולקות קובץ.</p>
+      <p>הפעילו <strong>קישור לפתק היומי</strong> במחולל כדי להוסיף שורת <code>Daily note:</code> שמקשרת לפתק של אותו יום. הקישור משתמש בפורמט <code>YYYY-MM-DD</code>. אם הפתקים היומיים שלכם משתמשים בפורמט תאריך אחר, שנו אותו בהתאם. הכלי <a href="/he/blog/obsidian-daily-note-template/">מחולל תבניות לפתק יומי</a> מציג מראש את שם הקובץ שפורמט יוצר. כדי להציג את הפגישות של היום גם בפתק היומי, קשרו אליהן משם. המדריך <a href="/he/blog/append-to-obsidian-daily-note-iphone/">הוספה לפתק יומי ב-Obsidian</a> מראה איך Vox.md יכולה להוסיף אליו רשומות.</p>
+
+      <h2 id="action-items">4. פריטי פעולה ומעקב</h2>
+      <p>כתבו כל פריט פעולה כמשימה של Obsidian, <code>- [ ] Send the release notes</code>, וסמנו אותו כ-<code>- [x]</code> כשהוא מסתיים. ראו <a href="https://obsidian.md/help/syntax" target="_blank" rel="noopener">תחביר עיצוב בסיסי</a>. כתבו קודם את האחראי, כך שכל שורה תגיד מי עושה מה.</p>
+      <p>כדי לרכז ברשימה אחת את פריטי הפעולה הפתוחים מכל פתקי הפגישה, בנו שאילתה באמצעות <a href="/he/blog/obsidian-tasks-query-builder/">בונה השאילתות של Obsidian Tasks</a>.</p>
+      <p>אם פריטי הפעולה שלכם כבר נמצאים ברשימה רגילה, הכלי <a href="/he/blog/markdown-checklist-maker/">יוצר רשימות המשימות ב-Markdown</a> הופך אותם למשימות ומוסיף תאריך יעד בפורמט Tasks,‏ Dataview או Reminder.</p>
+      <p>לטבלה של החלטות ואחראים במקום רשימת משימות, הדביקו את השורות מגיליון אלקטרוני בכלי <a href="/he/blog/markdown-table-maker/">מחולל טבלאות Markdown</a> והעתיקו את התוצאה לפתק.</p>
+      <p>הדגישו סיכום או אזהרה בפתק באמצעות callout: הכלי <a href="/he/blog/obsidian-callout-generator/">מחולל callouts ל-Obsidian</a> כותב את <code>&gt; [!type]</code>, התחביר של callout, עם קיפול אופציונלי.</p>
+      <p>הסגנון האופציונלי מוסיף תאריך יעד בפורמט של תוסף הקהילה <a href="https://publish.obsidian.md/tasks/Getting+Started/Dates" target="_blank" rel="noopener">תוסף Tasks</a>: <code>📅</code> ואחריו <code>YYYY-MM-DD</code>. המחולל ממלא את תאריך הפגישה. שנו אותו לתאריך היעד האמיתי. בלי תוסף Tasks, האמוג׳י והתאריך הם טקסט רגיל והמשימה עדיין עובדת.</p>
+      <p>כדי לרכז במקום אחד פריטים פתוחים מכל הפגישות, הוסיפו לפתק שאילתת Tasks:</p>
+      <pre class="guide-code"><code>```tasks
+not done
+path includes Meetings
+```</code></pre>
+      <p>השאילתה מציגה משימות שלא הושלמו מפתקים שהנתיב שלהם מכיל <code>Meetings</code>. ‏Dataview יכול לבנות רשימות דומות אם אתם כבר משתמשים בו. ראו <a href="/he/blog/obsidian-dataview-query-builder/">בונה שאילתות Dataview ל-Obsidian</a>.</p>
+
+      <h2 id="fill-automatically">5. מלאו את הפתק מהקלטה</h2>
+      <p>תבנית נותנת לכם את הכותרות. Vox.md יכולה לכתוב את הפתק עצמו: היא מקליטה את הפגישה, מתמללת אותה במכשיר שלכם ושומרת קובץ Markdown בכספת שלכם דרך Route.</p>
+      <ol>
+        <li><strong>הקליטו.</strong> ב-Mac, ‏Vox.md יכולה להקליט אפליקציית שיחות אחת ואת המיקרופון שלכם כרצועות נפרדות. המדריך הוא <a href="/he/blog/transcribe-meetings-mac-obsidian/">תמללו פגישות Mac מקומית ל-Obsidian</a>. אם אתם עוברים מ-Granola, ראו את ההשוואה <a href="/he/compare/granola-alternative/">חלופה ל-Granola</a>. לפגישה בחדר, הקליטו עם המיקרופון ב-iPhone או ב-iPad. ראו <a href="/he/blog/voice-notes-to-obsidian-iphone/">שמירת פתקים קוליים מה-iPhone אל Obsidian</a>.</li>
+        <li><strong>בחרו את היעד.</strong> ב-Route, בחרו את הכספת שלכם, בחרו <strong>פתק חדש</strong>, והזינו נתיב כמו <code>Meetings/{date}-{hour}{minute}.md</code>. <code>{date}</code> נכתב בתור <code>2026-11-19</code> וגם <code>{hour}{minute}</code> בתור <code>1430</code>. אלה אסימונים של Vox.md, ולא פורמטים של Moment.js. ראו <a href="/he/blog/obsidian-capture-templates/">תבניות שמירה ל-Obsidian</a> למתכוני נתיבים נוספים.</li>
+        <li><strong>בחרו את המצב.</strong> הגדירו את מצב העיבוד של ה-Route למצב <strong>פתקי פגישה</strong>. הוא יוצר מקטע <code>## Notes</code>, וכשהתמליל מכיל פריטי פעולה, גם רשימת משימות תחת <code>## Action Items</code>. הוא משתמש ב-Apple Intelligence בחומרה תואמת עם macOS 26 או iOS 26. אחרת, מעצב דטרמיניסטי בונה את המבנה.</li>
+      </ol>
+      <p>המצב ״פתקי פגישה״ אינו ממלא בשבילכם סדר יום, משתתפים או החלטות. אם אתם רוצים את הכותרות האלה מעל ההערות, בחרו <strong>Markdown רגיל</strong> במחולל, בטלו את הסימון של ״הערות״ ושל ״פריטי פעולה״, ושמרו את התוצאה בכספת שלכם. לאחר מכן בחרו את הקובץ הזה כתבנית מהכספת של ה-Route. Vox.md ממלאת בתבנית את האסימונים שלה בסוגריים מסולסלים בודדים וכותבת מתחתיה את התמליל המעובד. בדקו את הפתק הראשון לפני שתסתמכו על הפריסה. <a href="/he/docs/#presets">התיעוד של Routes</a> עוסק ביעדים ובתבניות.</p>
+      <p>אם הפגישה התקיימה ב-Zoom או ב-Teams והורדתם את התמליל שלה כקובץ ‎.srt או ‎.vtt, המירו אותו ל-Markdown עם חילופי הדוברים באמצעות <a href="/he/blog/srt-vtt-to-text-markdown/">ממיר SRT ו-VTT</a>, ואז הדביקו אותו מתחת לכותרת <code>## Transcript</code> שבתבנית הזו.</p>
+      <p>אמרו לכל המשתתפים בפגישה שאתם מקליטים ומתמללים, וקבלו קודם את הסכמתם. הכללים משתנים לפי מקום ומקום עבודה. ראו <a href="/he/blog/transcribe-meetings-mac-obsidian/#consent">איך לומר לאנשים שאתם מקליטים</a>.</p>
+
+      <h2 id="faq">6. שאלות</h2>
+      <h3>להשתמש בתוסף הליבה Templates או ב-Templater?</h3>
+      <p>תוסף הליבה Templates מגיע עם Obsidian ומכסה את הכותרת, התאריך והשעה. Templater הוא תוסף קהילה שמוסיף סקריפטים, היסטים של תאריכים ותבניות תיקייה, כך שפתק חדש בתיקייה <code>Meetings/</code> יכול לקבל את התבנית אוטומטית. אם אתם צריכים רק את השדות שבעמוד הזה, תוסף הליבה Templates מספיק.</p>
+      <h3>למה הערך של <code>{{date}}</code> לא משתנה אחר כך?</h3>
+      <p>Obsidian מחליפה משתני תבנית פעם אחת, כשאתם מכניסים את התבנית. מאותו רגע הפתק מכיל טקסט רגיל, למשל <code>2026-11-19</code>, ושומר עליו. זה מה שרוצים בתיעוד של פגישה.</p>
+      <h3>האם Vox.md יכולה להשתמש בתבנית שלי מ-Obsidian?</h3>
+      <p>באופן חלקי. Route יכול להשתמש בקובץ Markdown מהכספת שלכם כתבנית. Vox.md ממלאת את האסימונים שלה בסוגריים מסולסלים בודדים, למשל <code>{date}</code>, ואת פקודות התאריך של Templater: <code>tp.date.now</code> וגם <code>tp.file.creation_date</code>. היא אינה מריצה פקודות אחרות של Templater, למשל <code>tp.file.title</code>, ואינה ממירה משתנים של תוסף הליבה Templates כמו <code>{{title}}</code>, לכן אל תכללו אותם בתבנית של Route. ל-Route של Vox.md, השתמשו בפלט ה-Markdown הרגיל.</p>
+      <h3>האם המחולל שולח את הבחירות שלי לשום מקום?</h3>
+      <p>לא. התבנית נבנית באמצעות סקריפט בעמוד הזה. הוא שומר את הבחירות האחרונות שלכם באחסון המקומי של הדפדפן, כך שהן יהיו שם גם בפעם הבאה, ו״איפוס״ מוחק אותן.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">דלגו על ההקלדה.</h2>
+        <p>הקליטו את הפגישה ותנו לאפליקציית Vox.md לכתוב את הפתק לכספת שלכם.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_he_f599543e8b13">הורדת Vox.md בחינם</a></p>
+        <p>תקופת ניסיון בחינם של 7 ימים · אין צורך בחשבון. מגדירים שיחה ב-Mac? היעזרו במדריך: <a href="/he/blog/transcribe-meetings-mac-obsidian/">המדריך לפגישות ב-Mac</a>.</p>
+      </section>
+      <nav class="toc" aria-label="מדריכים קשורים" id="related"><div class="toc-title">המשך ההגדרה</div><ul>
+        <li><a href="/he/blog/transcribe-meetings-mac-obsidian/">תמלול פגישות Mac מקומית ל-Obsidian</a></li>
+        <li><a href="/he/blog/obsidian-capture-templates/">מתכונים לנתיבים ולתבניות</a></li>
+        <li><a href="/he/blog/voice-notes-to-obsidian-iphone/">שמירת פתקים קוליים מה-iPhone ל-Obsidian</a></li>
+        <li><a href="/he/blog/append-to-obsidian-daily-note-iphone/">הוספה לפתק יומי ב-Obsidian</a></li>
+        <li><a href="/he/docs/#presets">תיעוד Routes</a></li>
+        <li><a href="/he/docs/#mac">תיעוד אפליקציית ה-Mac</a></li>
+      </ul></nav>
+<script>
+/* Meeting notes template generator. Runs locally: no network requests. */
+(function () {
+  var form = document.getElementById('mt-tool');
+  if (!form) return;
+  var STORAGE_KEY = 'vox-meeting-template-v1';
+  var list = document.getElementById('mt-sections');
+  var code = document.getElementById('mt-output-code');
+  var status = document.getElementById('mt-status');
+  var tagInput = document.getElementById('mt-tag');
+  var defaultOrder = Array.prototype.map.call(list.children, function (li) { return li.getAttribute('data-section'); });
+  var defaults = snapshot();
+
+  var SYNTAX = {
+    core: { date: '{{date:YYYY-MM-DD}}', time: '{{time:HH:mm}}', title: '# {{title}}' },
+    templater: { date: '<% tp.date.now("YYYY-MM-DD") %>', time: "<% tp.date.now('HH:mm') %>", title: '# <% tp.file.title %>' },
+    plain: { date: '{date}', time: '{hour}:{minute}', title: '# Meeting {date}' }
+  };
+  var HEADINGS = {
+    agenda: ['## Agenda', '- '],
+    attendees: ['## Attendees', '- '],
+    notes: ['## Notes', ''],
+    decisions: ['## Decisions', '- '],
+    questions: ['## Questions and Follow-ups', '- '],
+    transcript: ['## Transcript', '']
+  };
+
+  function message(name, section) {
+    var el = document.querySelector('#mt-messages [data-message="' + name + '"]');
+    var text = el ? el.textContent : '';
+    return section === undefined ? text : text.split('{section}').join(section);
+  }
+  function sectionName(li) { return li.querySelector('label span').textContent; }
+  function checked(name) {
+    return Array.prototype.filter.call(form.elements[name], function (i) { return i.checked; }).map(function (i) { return i.value; });
+  }
+  function radio(name) { return checked(name)[0]; }
+  function cleanTag(value) {
+    var tag = value.trim().replace(/^#+/, '').replace(/\s+/g, '-').replace(/[^\w\/-]/g, '');
+    return tag || 'meeting';
+  }
+
+  function build(state) {
+    var s = SYNTAX[state.system];
+    var lines = [];
+    var props = state.props;
+    if (props.length) {
+      lines.push('---');
+      props.forEach(function (p) {
+        if (p === 'date') lines.push('date: ' + s.date);
+        if (p === 'time') lines.push('time: "' + s.time + '"');
+        if (p === 'type') lines.push('type: meeting');
+        if (p === 'attendees') lines.push('attendees: []');
+        if (p === 'project') lines.push('project: "[[Project name]]"');
+        if (p === 'tags') { lines.push('tags:'); lines.push('  - ' + cleanTag(state.tag)); }
+        if (p === 'status') lines.push('status: open');
+      });
+      lines.push('---');
+    }
+    lines.push(s.title);
+    state.order.forEach(function (id) {
+      if (state.sections.indexOf(id) === -1) return;
+      lines.push('');
+      if (id === 'daily') { lines.push('Daily note: [[' + s.date + ']]'); return; }
+      if (id === 'actions') {
+        lines.push('## Action Items');
+        lines.push(state.actions === 'owner' ? '- [ ] Owner — task 📅 ' + s.date : '- [ ] ');
+        return;
+      }
+      lines.push(HEADINGS[id][0]);
+      lines.push(HEADINGS[id][1]);
+    });
+    while (lines.length && lines[lines.length - 1] === '') lines.pop();
+    return lines.join('\n') + '\n';
+  }
+
+  function snapshot() {
+    return {
+      system: radio('system'), props: checked('prop'), tag: tagInput.value,
+      sections: checked('section'), actions: radio('actions'),
+      order: Array.prototype.map.call(list.children, function (li) { return li.getAttribute('data-section'); })
+    };
+  }
+  function apply(state) {
+    Array.prototype.forEach.call(form.elements.system, function (i) { i.checked = i.value === state.system; });
+    Array.prototype.forEach.call(form.elements.actions, function (i) { i.checked = i.value === state.actions; });
+    Array.prototype.forEach.call(form.elements.prop, function (i) { i.checked = state.props.indexOf(i.value) !== -1; });
+    Array.prototype.forEach.call(form.elements.section, function (i) { i.checked = state.sections.indexOf(i.value) !== -1; });
+    tagInput.value = state.tag;
+    state.order.forEach(function (id) {
+      var li = list.querySelector('[data-section="' + id + '"]');
+      if (li) list.appendChild(li);
+    });
+  }
+  function valid(state) {
+    return state && SYNTAX[state.system] && (state.actions === 'plain' || state.actions === 'owner') &&
+      Array.isArray(state.props) && Array.isArray(state.sections) && typeof state.tag === 'string' &&
+      Array.isArray(state.order) && state.order.length === defaultOrder.length &&
+      defaultOrder.every(function (id) { return state.order.indexOf(id) !== -1; });
+  }
+  function save(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) { /* storage unavailable */ }
+  }
+
+  function update(store) {
+    var state = snapshot();
+    code.textContent = build(state);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-system-note]'), function (p) {
+      p.hidden = p.getAttribute('data-system-note') !== state.system;
+    });
+    Array.prototype.forEach.call(list.children, function (li, index) {
+      var name = sectionName(li);
+      var up = li.querySelector('.mt-up');
+      var down = li.querySelector('.mt-down');
+      up.setAttribute('aria-label', message('up', name));
+      down.setAttribute('aria-label', message('down', name));
+      up.disabled = index === 0;
+      down.disabled = index === list.children.length - 1;
+    });
+    if (store) save(state);
+  }
+  function say(text) {
+    status.textContent = '';
+    window.setTimeout(function () { status.textContent = text; }, 30);
+  }
+
+  Array.prototype.forEach.call(list.children, function (li) {
+    var controls = document.createElement('span');
+    controls.className = 'mt-move';
+    [['mt-up', 'up-text', -1], ['mt-down', 'down-text', 1]].forEach(function (spec) {
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'mt-move-button ' + spec[0];
+      button.textContent = message(spec[1]);
+      button.addEventListener('click', function () {
+        var sibling = spec[2] < 0 ? li.previousElementSibling : li.nextElementSibling;
+        if (!sibling) return;
+        list.insertBefore(li, spec[2] < 0 ? sibling : sibling.nextElementSibling);
+        update(true);
+        var target = button.disabled ? li.querySelector(spec[2] < 0 ? '.mt-down' : '.mt-up') : button;
+        target.focus();
+        say(message(spec[2] < 0 ? 'moved-up' : 'moved-down', sectionName(li)));
+      });
+      controls.appendChild(button);
+    });
+    li.appendChild(controls);
+  });
+
+  try {
+    var stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    if (valid(stored)) apply(stored);
+  } catch (e) { /* ignore unreadable saved choices */ }
+
+  form.addEventListener('change', function () { update(true); });
+  form.addEventListener('input', function () { update(true); });
+  form.addEventListener('submit', function (event) { event.preventDefault(); });
+
+  document.getElementById('mt-copy').addEventListener('click', function () {
+    var text = code.textContent;
+    function fallback() {
+      var range = document.createRange();
+      range.selectNodeContents(code);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      say(message(ok ? 'copied' : 'copy-failed'));
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say(message('copied')); }, fallback);
+    } else {
+      fallback();
+    }
+  });
+  document.getElementById('mt-download').addEventListener('click', function () {
+    var blob = new Blob([code.textContent], { type: 'text/markdown;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'meeting-template.md';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    say(message('downloaded'));
+  });
+  document.getElementById('mt-reset').addEventListener('click', function () {
+    apply(defaults);
+    try { localStorage.removeItem(STORAGE_KEY); } catch (e) { /* storage unavailable */ }
+    update(false);
+    say(message('reset'));
+  });
+
+  document.getElementById('mt-nojs').hidden = true;
+  document.getElementById('mt-actions').hidden = false;
+  form.classList.add('is-ready');
+  update(false);
+})();
+</script>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/he/">דף הבית</a></li>
+        <li><a href="/he/docs/">תיעוד</a></li>
+        <li><a href="/he/blog/">מדריכים</a></li>
+        <li><a href="/he/compare/">השוואה</a></li>
+        <li><a href="/he/privacy">פרטיות</a></li>
+        <li><a href="/he/terms">תנאים</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">תמיכה</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_he_f599543e8b13">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · שמירה מהירה לפתקים מקומיים · התוכן לא מועלה.</div>
+    </div>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/blog/obsidian-meeting-notes-template/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-meeting-notes-template/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-meeting-notes-template/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-meeting-notes-template/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-meeting-notes-template/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-meeting-notes-template/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-meeting-notes-template/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-meeting-notes-template/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-meeting-notes-template/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/blog/obsidian-meeting-notes-template/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-meeting-notes-template/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/blog/obsidian-meeting-notes-template/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-meeting-notes-template/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-meeting-notes-template/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-meeting-notes-template/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-meeting-notes-template/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-meeting-notes-template/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-meeting-notes-template/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-meeting-notes-template/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-meeting-notes-template/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-meeting-notes-template/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-meeting-notes-template/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-meeting-notes-template/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-meeting-notes-template/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-meeting-notes-template/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-meeting-notes-template/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-meeting-notes-template/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-meeting-notes-template/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-meeting-notes-template/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

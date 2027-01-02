@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beszédből szöveg Androidon, privát helyi lehetőséggel | Vox.md</title>
+  <meta name="description" content="Kapcsold be a hangalapú gépelést a Gboardon vagy a Samsung Billentyűzeten, nézd meg, mit írnak az egyes oldalak az offline használatról, majd vesd össze a Vox.md Android-billentyűzetével és a Route-okkal, amelyek a készüléken írnak át, és Markdown-jegyzetekbe mentenek.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/speech-to-text-android/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Hogyan alakíts beszédet szöveggé Androidon, egy privát helyi lehetőséggel">
+  <meta property="og:description" content="Kapcsold be a hangalapú gépelést a Gboardon vagy a Samsung Billentyűzeten, nézd meg, mit írnak az egyes oldalak az offline használatról, majd vesd össze a Vox.md Android-billentyűzetével és a Route-okkal, amelyek a készüléken írnak át, és Markdown-jegyzetekbe mentenek.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/speech-to-text-android/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-12-11">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hogyan alakíts beszédet szöveggé Androidon, egy privát helyi lehetőséggel">
+  <meta name="twitter:description" content="Kapcsold be a hangalapú gépelést a Gboardon vagy a Samsung Billentyűzeten, nézd meg, mit írnak az egyes oldalak az offline használatról, majd vesd össze a Vox.md Android-billentyűzetével és a Route-okkal, amelyek a készüléken írnak át, és Markdown-jegyzetekbe mentenek.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hogyan alakíts beszédet szöveggé Androidon, egy privát helyi lehetőséggel",
+  "description": "Kapcsold be a hangalapú gépelést a Gboardon vagy a Samsung Billentyűzeten, nézd meg, mit írnak az egyes oldalak az offline használatról, majd vesd össze a Vox.md Android-billentyűzetével és a Route-okkal, amelyek a készüléken írnak át, és Markdown-jegyzetekbe mentenek.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-30",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/speech-to-text-android/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Beszédből szöveg Androidon, privát helyi lehetőséggel | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hogyan alakíts beszédet szöveggé Androidon, egy privát helyi lehetőséggel",
+      "item": "https://vox.isolated.tech/hu/blog/speech-to-text-android/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Beszédből szöveg Androidon, privát helyi lehetőséggel | Vox.md",
+  "description": "Kapcsold be a hangalapú gépelést a Gboardon vagy a Samsung Billentyűzeten, nézd meg, mit írnak az egyes oldalak az offline használatról, majd vesd össze a Vox.md Android-billentyűzetével és a Route-okkal, amelyek a készüléken írnak át, és Markdown-jegyzetekbe mentenek."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/speech-to-text-android/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/speech-to-text-android/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_2425750ed783">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/speech-to-text-android/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/speech-to-text-android/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/speech-to-text-android/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/speech-to-text-android/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/speech-to-text-android/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/speech-to-text-android/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/speech-to-text-android/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/speech-to-text-android/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/speech-to-text-android/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/speech-to-text-android/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/speech-to-text-android/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/speech-to-text-android/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/speech-to-text-android/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/speech-to-text-android/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/speech-to-text-android/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/speech-to-text-android/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/speech-to-text-android/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/speech-to-text-android/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/speech-to-text-android/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/speech-to-text-android/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/speech-to-text-android/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/speech-to-text-android/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/speech-to-text-android/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/speech-to-text-android/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/speech-to-text-android/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/speech-to-text-android/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/speech-to-text-android/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/speech-to-text-android/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/speech-to-text-android/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Android · Beszédből szöveg · Helyi átírás</div>
+        <h1 class="hero-title">Hogyan alakíts beszédet szöveggé Androidon, egy privát helyi lehetőséggel</h1>
+        <p class="hero-subtitle">Kapcsold be a hangalapú gépelést, keresd meg a mikrofont egy Samsung Galaxy készüléken, javítsd meg, ha nem működik, és döntsd el, hogy helyette inkább helyi modellt vagy Markdown-jegyzetet szeretnél-e.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-12-30">2026. december 30.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Vox.md: Android 9 vagy újabb a Google Play áruházból; az órás társalkalmazáshoz Wear OS 3+. A Gboard hangalapú gépelésének elérhetősége a készüléktől, az Android verziójától és a nyelvtől függ.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Hogyan alakíts beszédet szöveggé Androidon, egy privát helyi lehetőséggel">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p>Nyiss meg egy szövegmezőt, koppints a mikrofonra a Gboard billentyűzet tetején, és beszélj; ha nincs ott a mikrofon, nyisd meg a Gboard beállításait, és kapcsold be a Hangalapú gépelést. Ha privát, helyi megoldást keresel, a Vox.md Android-billentyűzete és a Vox.md Route-jai a telefonon írnak át a mellékelt Whisper Small modellel vagy egy másik, általad letöltött modellel, a Route pedig az átiratot Markdown- vagy Obsidian-jegyzetbe mentheti. Samsung Billentyűzetet használó Samsung Galaxyn a billentyűzet eszközsorán lévő mikrofonikonra koppints.</p>
+      </div>
+      <p>A Google alábbi lépései a Gboard súgójából származnak: <a href="https://support.google.com/gboard/answer/2781851">Gépelés a hangoddal</a>. A Samsung-lépések forrása a Samsung támogatási oldala: <a href="https://www.samsung.com/us/support/answer/ANS10001592/">A billentyűzet beállításainak módosítása Galaxy telefonon vagy táblagépen</a>. Mindkettőt 2026. december 11-én olvastam. A Google oldalát csak részben tudtam elolvasni, ezért ez az útmutató csak azt idézi, amit ott meg tudtam erősíteni, a többihez pedig az oldalra hivatkozik. A menünevek Android-verziónként és telefongyártónként eltérnek, ezért a saját készülékedhez tartozó oldalakat nézd meg. A Vox.md adatainak forrásai: <a href="/hu/docs/#platform-availability">platformelérhetőségi</a> táblázat, a <a href="/hu/docs/#pricing-limits">csomagok és árak</a> dokumentációja, az <a href="/hu/privacy">adatvédelmi irányelvek</a> és <a href="https://github.com/codybontecou/vox.md#readme">nyilvános README</a>. Apple-készüléket használsz? Lásd: <a href="/hu/blog/speech-to-text-iphone/">iPhone</a>, <a href="/hu/blog/speech-to-text-ipad/">iPad</a> vagy <a href="/hu/blog/dictation-on-mac/">Mac</a>.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#turn-on-voice-typing">A beszédből szöveg bekapcsolása Androidon</a></li>
+        <li><a href="#samsung">Beszédből szöveg Samsung Galaxyn</a></li>
+        <li><a href="#punctuation">Írásjelek és hangparancsok</a></li>
+        <li><a href="#offline">Működik offline az Android beszédből szöveg funkciója?</a></li>
+        <li><a href="#which-to-use">Gboard, a Vox.md billentyűzete vagy egy Vox.md Route</a></li>
+        <li><a href="#vox-keyboard">Helyi modell használata bármely alkalmazásban a Vox.md billentyűzetével</a></li>
+        <li><a href="#dictate-to-notes">Beszédből szöveg egyenesen az Obsidianba vagy egy Markdown-fájlba</a></li>
+        <li><a href="#privacy">Mi marad a telefonon</a></li>
+        <li><a href="#pricing">Mi ingyenes Androidon</a></li>
+        <li><a href="#troubleshooting">Nem működik az Android hangalapú gépelése</a></li>
+        <li><a href="#faq">Kérdések</a></li>
+      </ol></nav>
+
+      <h2 id="turn-on-voice-typing">A beszédből szöveg bekapcsolása Androidon</h2>
+      <p>Az Android beépített hangalapú gépelése a Gboard billentyűzet része. A Gboard súgójának „Írás beszéddel” lépései Android-telefonra vagy -táblagépre:</p>
+      <ol>
+        <li>Telepítsd a Gboardot az Android-telefonodra vagy -táblagépedre.</li>
+        <li>Nyiss meg egy olyan alkalmazást, amelybe gépelni lehet, például a Gmailt vagy a Keepet.</li>
+        <li>Koppints egy olyan területre, ahová szöveget lehet beírni.</li>
+        <li>Koppints erre: <strong>Mikrofon</strong> a billentyűzet tetején. Amikor megjelenik a „Beszéljen most” felirat, mondd ki, amit le szeretnél íratni.</li>
+      </ol>
+      <p>A Google oldala szerint nem minden nyelven működik, egyes lépések csak Android 7.0 vagy újabb verzión érhetők el, és egyes Pixel készülékek helyette a speciális hangalapú gépelést használhatják. Egy szó cseréjéhez tartsd rajta az ujjad, koppints a mikrofonra, és mondd ki az új szót. Ha nem találod a mikrofont, nyisd meg a billentyűzet beállításait a fogaskerék ikonnal, és keresd ezt: <strong>Hangalapú gépelés</strong>; a pontos menüútvonal telefononként eltér, ezért a sajátodhoz a Google oldalát használd.</p>
+
+      <h2 id="samsung">Beszédből szöveg Samsung Galaxyn</h2>
+      <p>A Samsung támogatási oldala szerint egy Galaxy telefonon vagy táblagépen két beépített hangból szöveg lehetőség van, a Samsung hangbevitel és a Google hangalapú gépelés, a Samsung hangbevitel pedig csak a Samsung Billentyűzettel érhető el. Az oldal 2026. december 11-i állapota szerint:</p>
+      <ol>
+        <li>Nyisd meg: <strong>Beállítások</strong>, koppints erre: <strong>Általános kezelés</strong>, majd ide: <strong>Billentyűzetlista és alapértelmezés</strong>, és kapcsold be ezt: <strong>Google hangalapú gépelés</strong> (kapcsoló).</li>
+        <li>Koppints erre: <strong>Samsung Billentyűzet</strong>, görgess ide, és koppints rá: <strong>Hangbevitel</strong>, majd válaszd ki a használni kívánt hangbevitelt.</li>
+        <li>Válassz nyelvet itt: <strong>Offline hangbevitel</strong> (szakasz), vagy koppints erre: <strong>Offline nyelvi csomag telepítése</strong> – ha új nyelvet töltenél le.</li>
+        <li>Koppints erre: <strong>Mikrofon</strong> ikonra a billentyűzet eszközsorán, majd beszélj, amíg az ikon aktív.</li>
+      </ol>
+      <p>A Samsung szerint a Samsung hangbevitel első használatakor előfordulhat, hogy el kell fogadnod a feltételeket, vagy engedélyeket kell adnod; az oldal a mikrofonikont a Samsung billentyűzet bal alsó részén mutatja. Ez az útmutató nem írja le, hogyan viselkedik a Vox.md egy adott Samsung-modellen.</p>
+
+      <h2 id="punctuation">Írásjelek és hangparancsok</h2>
+      <p>A Gboard hangparancsainak teljes listáját nem tudtam elolvasni, ezért itt nem sorolom fel őket. A Google oldala szerint egy táblagép hangeszközsorán úgy használhatsz hangparancsokat, hogy kimondasz egy parancsot, vagy az eszközsor egyik javaslatára koppintasz. Nyisd meg ezt: <a href="https://support.google.com/gboard/answer/2781851">Gépelés a hangoddal</a> – itt megtalálod a készülékeden és a nyelveden támogatott parancsokat. A Vox.md dokumentációja nem ír le kimondható írásjelparancsokat Androidra, ezért egy próbajegyzetben ellenőrizd az eredményt, mielőtt számítanál rá.</p>
+
+      <p>A Whisper Notes saját oldala szerint nincs Android-verziója; más offline átíróalkalmazások összehasonlításához lásd: <a href="/hu/compare/whisper-notes-alternative/">Whisper Notes-alternatívák összehasonlítva</a>.</p>
+      <h2 id="offline">Működik offline az Android beszédből szöveg funkciója?</h2>
+      <p>A billentyűzettől és a nyelvtől függ. A Samsung fenti oldala egy Offline hangbevitel szakaszt mutat, ahol nyelvet választhatsz, vagy offline nyelvi csomagot telepíthetsz, így a Samsung hangbevitel letöltött nyelveket is tud használni. A Gboardról a Google oldala azt írja, hogy a hangalapú gépelés nem minden nyelven működik; az offline használatra vonatkozó szövegét nem tudtam elolvasni, ezért a telefonod Hangalapú gépelés beállításaiban és a Google oldalán nézd meg, mely nyelvek érhetők el offline. Ha tudnod kell, hová kerül a hangod, olvasd el a használt hangszolgáltatás adatvédelmi feltételeit.</p>
+      <p>A Vox.md eleve másképp működik. Az <a href="/hu/privacy">adatvédelmi irányelvek</a> szerint Androidon az átírás az alkalmazáshoz mellékelt Whisper Small modellt vagy egy másik, általad letöltött beszédmodellt használja, és a mikrofonnal rögzített hang soha nem kerül továbbításra hálózati kapcsolaton. Egy másik modell letöltéséhez kell hálózati kapcsolat, és a szabályzat szerint a modellkérések soha nem tartalmaznak hangot, átiratot vagy begépelt szöveget. A modellválasztáshoz lásd: <a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a>.</p>
+      <p>Ha nem egy mezőbe szeretnél szöveget, hanem egy beszélgetés feliratozását, a Google <a href="https://www.android.com/accessibility/live-transcribe/">Élő átírás</a> oldala azonnali, beszédből készülő feliratként írja le ezt a funkciót.</p>
+
+      <h2 id="which-to-use">Gboard, a Vox.md billentyűzete vagy egy Vox.md Route</h2>
+      <p>A Gboard és a Samsung Billentyűzet beépített, és sokaknak elég. Akkor nézd meg a Vox.md-t, ha azt szeretnéd, hogy az átírás a telefonon fusson, általad választható modellel, vagy ha a szavaknak egy jegyzetben a helyük. A táblázat a dokumentáció alapján hasonlítja össze a megoldásokat; a pontosságról, a sebességről és az akkumulátorról nem állít semmit.</p>
+      <p class="guide-table-hint">Kis képernyőn húzd oldalra a táblázatot.</p>
+      <div class="guide-comparison" role="region" aria-label="Az Android beszédből szöveg lehetőségeinek összehasonlítása; kis képernyőn görgess vízszintesen" tabindex="0">
+        <table class="comparison">
+          <caption>Az Android beszédből szöveg lehetőségei, ellenőrizve 2026. december 11-én</caption>
+          <thead><tr><th scope="col">&nbsp;</th><th scope="col">A Gboard hangalapú gépelése</th><th scope="col">A Vox.md billentyűzete</th><th scope="col">Egy Vox.md Route</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Hova kerül a szöveg</th><td>Abba a szövegmezőbe, amelyben éppen vagy</td><td>Abba a szövegmezőbe, amelyben épp vagy, bármely alkalmazásban, ha a billentyűzet be van kapcsolva</td><td>Egy jegyzetbe vagy Markdown-fájlba, ahogy a Route-od meghatározza</td></tr>
+            <tr><th scope="row">Mi dolgozza fel a hangot</th><td>A Google hangalapú gépelése; az offline nyelvekért lásd a Google oldalát</td><td>Készüléken belüli átírás a mellékelt Whisper Small modellel vagy egy másik, általad letöltött modellel</td><td>Készüléken belüli átírás a mellékelt Whisper Small modellel vagy egy másik, általad letöltött modellel</td></tr>
+            <tr><th scope="row">Ír jegyzetfájlt</th><td>Nem</td><td>Nem; a mezőbe ír</td><td>Igen, az általad választott tárolóba vagy mappába, jegyzetbe és címsor alá</td></tr>
+            <tr><th scope="row">Beállítás</th><td>Koppints a mikrofonra a billentyűzeten</td><td>Telepítsd a Google Play áruházból, és kapcsold be a beviteli módot a rendszerbeállításokban</td><td>Telepítsd a Google Play áruházból, majd hozz létre vagy válassz ki egy Route-ot</td></tr>
+            <tr><th scope="row">Költség</th><td>A támogatott készülékeken az Android része</td><td>Lásd: <a href="#pricing">árak</a></td><td>Lásd: <a href="#pricing">árak</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="vox-keyboard">Helyi modell használata bármely alkalmazásban a Vox.md billentyűzetével</h2>
+      <p>A <a href="/hu/docs/#platform-availability">platformtáblázat</a> Androidhoz billentyűzetet (beviteli módot) sorol fel. Az adatvédelmi szabályzat választható beviteli módként írja le, amelyet a rendszerbeállításokban kapcsolsz be.</p>
+      <ol>
+        <li><strong>Telepítsd a Vox.md-t</strong> innen: <a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a> (Android 9 vagy újabb).</li>
+        <li><strong>Válassz modellt.</strong> A README szerint az Automatikus beállítás Androidon a mellékelt Whisper Small modellel indul, és letölthetsz, majd kiválaszthatsz más Whisper-, Parakeet- vagy támogatott Vosk-modelleket is.</li>
+        <li><strong>Kapcsold be a Vox.md beviteli módot</strong> az Android rendszerbeállításaiban, majd egy szövegmezőben válaszd ki billentyűzetként.</li>
+        <li><strong>Koppints a mikrofonra</strong> és beszélj.</li>
+      </ol>
+      <p>Ez az útmutató nem írja le, mikor jelenik meg a szöveg beszéd közben, vagy hogyan néz ki a billentyűzet egy adott telefonon; előbb próbáld ki egy próbajegyzetben.</p>
+
+      <h2 id="dictate-to-notes">Beszédből szöveg egyenesen az Obsidianba vagy egy Markdown-fájlba</h2>
+      <p>Akkor válaszd ezt, ha a szavaknak egy jegyzetben a helyük, nem egy másik alkalmazásban. Egy <a href="/hu/docs/#presets">Route</a> az átiratot az általad választott tárolóba vagy mappába, jegyzetbe és címsor alá írja. Androidon a dokumentáció ezeket az indítási módokat sorolja fel: a megosztási menü, a widgetek és a Gyorsbeállítások csempéje, a korábbi rögzítésekhez pedig az előzmények. Wear OS 3+ rendszeren az órán is készíthetsz felvételt, választhatsz Route-ot, és szinkronizálhatsz a telefonra. Kezdd ezzel: <a href="/hu/blog/voice-notes-to-obsidian-iphone/">hangjegyzetek az Obsidianba</a> – ha a Route ötlete érdekel (iPhone-ra íródott), majd: <a href="/hu/blog/brain-dump-app-iphone/">gondolatürítő alkalmazások</a> vagy <a href="/hu/compare/obsidian-voice-notes-apps/">az Obsidian-hangjegyzetekhez való alkalmazások összehasonlítása</a>. A tárolód szinkronizálását külön választod meg; lásd: <a href="/hu/blog/obsidian-sync-iphone/">Obsidian-szinkronizálás</a>.</p>
+      <section class="cta" aria-labelledby="guide-cta-mid">
+        <h2 id="guide-cta-mid">Szerezd be a Vox.md-t a Google Play áruházból.</h2>
+        <p><a class="btn-primary" href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">A Vox.md letöltése a Google Play áruházból</a></p>
+      </section>
+
+      <h2 id="privacy">Mi marad a telefonon</h2>
+      <p>Forrás: <a href="/hu/privacy">adatvédelmi irányelvek</a>: Androidon az átírás az alkalmazáshoz mellékelt Whisper Small modellt vagy egy másik, általad letöltött beszédmodellt használja, és a hang soha nem kerül továbbításra hálózaton. A Capture szövegét egy választható, a készülékre letöltött nyelvi modell is feldolgozhatja, ha egy Route-nál bekapcsolod. A végpontok hitelesítő adatait az Android Keystore titkosítja. A Vox.md nem küld rögzített tartalmat a Vox.md szervereire. Ha egy jegyzet olyan mappába kerül, amely más szolgáltatáson keresztül szinkronizálódik, a fájlt az a szolgáltatás a saját feltételei szerint kezeli.</p>
+
+      <h2 id="pricing">Mi ingyenes Androidon</h2>
+      <p>A dokumentáció szerint: „Androidon az első 3 Vox.md-jegyzeted ingyenes, mielőtt csomagra lenne szükséged. Ezután válassz heti (2,99 $) vagy éves (29,99 $) csomagot, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy élethosszig tartót (49,99 $).” Az országodban érvényes árat a Google Play mutatja. Lásd: <a href="/hu/docs/#pricing-limits">csomagok és árak</a>.</p>
+
+      <h2 id="troubleshooting">Nem működik az Android hangalapú gépelése</h2>
+      <h3>A Google és a Samsung ellenőrzései</h3>
+      <ul>
+        <li><strong>Nincs mikrofon a billentyűzeten.</strong> Győződj meg róla, hogy a Gboard telepítve van és ki van választva, majd ellenőrizd a Hangalapú gépelés beállítást a billentyűzet fogaskerék ikonjánál (<a href="https://support.google.com/gboard/answer/2781851">Gboard-súgó</a>).</li>
+        <li><strong>Felvételi engedélyt kér.</strong> A Google oldala szerint a rendszer felvételi lehetőséget kérhet tőled: Az alkalmazás használata közben, Csak most vagy Nem engedélyezem. A Nem engedélyezem választása letiltja a hangalapú gépelést.</li>
+        <li><strong>Nyelv.</strong> A Google szerint a hangalapú gépelés nem minden nyelven működik. Samsungon az Offline hangbevitel alatt telepítsd a nyelvet (<a href="https://www.samsung.com/us/support/answer/ANS10001592/">a Samsung oldala</a>).</li>
+        <li><strong>Hiányzik a Samsung hangbevitel.</strong> A Samsung szerint csak a Samsung Billentyűzettel működik.</li>
+      </ul>
+      <h3>A Vox.md ellenőrzése</h3>
+      <ul>
+        <li><strong>A billentyűzet nem választható.</strong> Kapcsold be a Vox.md beviteli módot az Android rendszerbeállításaiban.</li>
+        <li><strong>Nincs átirat.</strong> A Whisper Small az alkalmazás része. Ha másik modellt választottál, ellenőrizd, hogy le van-e töltve, és ki van-e választva a Vox.md-ben.</li>
+      </ul>
+      <p>További információ: <a href="/hu/docs/#troubleshooting">a Vox.md hibaelhárítási dokumentációja</a>.</p>
+
+      <h2 id="faq">Kérdések</h2>
+      <h3>Hogyan kapcsolható be a beszédből szöveg Androidon?</h3>
+      <p>Koppints egy szövegmezőre, majd a Gboard tetején lévő mikrofonra. Ha hiányzik, kapcsold be a Hangalapú gépelést a Gboard beállításaiban. Lásd: <a href="#turn-on-voice-typing">a fenti lépések</a>.</p>
+      <h3>Van az Androidnak beépített beszédből szöveg funkciója?</h3>
+      <p>Igen. A Gboard tud hangalapú gépelést, a Samsung Galaxy telefonokon pedig a Samsung Billentyűzettel Samsung hangbevitel is van. Az elérhetőség a készüléktől, az Android verziójától és a nyelvtől függ.</p>
+      <h3>Melyik a legjobb ingyenes hangból szöveg alkalmazás Androidra?</h3>
+      <p>Nem rangsorolok alkalmazásokat. A beépített billentyűzetek nem kerülnek külön pénzbe. A Vox.md-t ennek az oldalnak a készítője fejleszti. Androidon az első 3 Vox.md-jegyzeted ingyenes, mielőtt csomagra lenne szükséged.</p>
+      <h3>Tud a Samsung beszédből szöveget készíteni?</h3>
+      <p>Igen. Használd a mikrofonikont a Samsung Billentyűzet eszközsorán; lásd: <a href="#samsung">a Samsung-lépések</a>.</p>
+      <h3>Működik offline?</h3>
+      <p>A Samsung offline nyelvi csomagokat kínál a hangbevitelhez. A Gboardnál nézd meg a Google oldalát és a saját Hangalapú gépelés beállításaidat. A Vox.md a telefonon ír át a mellékelt Whisper Small modellel, így nem kell modellt letölteni. Egy másik modell letöltéséhez hálózati kapcsolat kell.</p>
+      <h3>Diktálhatok az Obsidianba Androidon?</h3>
+      <p>Igen, egy olyan Vox.md Route-tal, amely az általad választott tároló vagy mappa egyik jegyzetébe kézbesít. Lásd: <a href="#dictate-to-notes">fentebb</a>.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Szerezd be a Vox.md-t a Google Play áruházból.</h2>
+        <p>Android 9 vagy újabb. A Google Play áruházból letöltve az első 3 Vox.md-jegyzeted ingyenes; a helyi árat a Google Play mutatja. iPhone-od vagy iPaded is van? A Vox.md ott is elérhető: <a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_2425750ed783">az App Store-ban</a>.</p>
+        <p><a class="btn-primary" href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">A Vox.md letöltése a Google Play áruházból</a></p>
+      </section>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytatás</div><ul>
+        <li><a href="/hu/blog/speech-to-text-iphone/">Beszédből szöveg iPhone-on</a></li>
+        <li><a href="/hu/blog/speech-to-text-ipad/">Beszédből szöveg iPaden</a></li>
+        <li><a href="/hu/blog/dictation-on-mac/">Diktálás Macen</a></li>
+        <li><a href="/hu/blog/voice-notes-to-obsidian-iphone/">Hangjegyzetek az Obsidianba</a></li>
+        <li><a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a></li>
+      </ul></nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_2425750ed783">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/speech-to-text-android/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/speech-to-text-android/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/speech-to-text-android/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/speech-to-text-android/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/speech-to-text-android/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/speech-to-text-android/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/speech-to-text-android/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/speech-to-text-android/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/speech-to-text-android/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/speech-to-text-android/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/speech-to-text-android/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/speech-to-text-android/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/speech-to-text-android/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/speech-to-text-android/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/speech-to-text-android/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/speech-to-text-android/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/speech-to-text-android/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/speech-to-text-android/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/speech-to-text-android/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/speech-to-text-android/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/speech-to-text-android/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/speech-to-text-android/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/speech-to-text-android/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/speech-to-text-android/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/speech-to-text-android/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/speech-to-text-android/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/speech-to-text-android/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/speech-to-text-android/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/speech-to-text-android/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

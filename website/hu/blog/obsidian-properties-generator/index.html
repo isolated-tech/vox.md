@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője | Vox.md</title>
+  <meta name="description" content="Ingyenes, böngészőben futó eszköz az Obsidian-jegyzetek tulajdonságaihoz. Készíts érvényes YAML-frontmattert minden tulajdonságtípushoz, vagy illessz be meglévő frontmattert, és kapj sorszámozott javítási javaslatokat az Obsidian súgójának szabályai alapján.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/obsidian-properties-generator/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője">
+  <meta property="og:description" content="Ingyenes, böngészőben futó eszköz az Obsidian-jegyzetek tulajdonságaihoz. Készíts érvényes YAML-frontmattert minden tulajdonságtípushoz, vagy illessz be meglévő frontmattert, és kapj sorszámozott javítási javaslatokat az Obsidian súgójának szabályai alapján.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/obsidian-properties-generator/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+  <meta property="article:published_time" content="2026-11-22">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője">
+  <meta name="twitter:description" content="Ingyenes, böngészőben futó eszköz az Obsidian-jegyzetek tulajdonságaihoz. Készíts érvényes YAML-frontmattert minden tulajdonságtípushoz, vagy illessz be meglévő frontmattert, és kapj sorszámozott javítási javaslatokat az Obsidian súgójának szabályai alapján.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője",
+  "description": "Ingyenes, böngészőben futó eszköz az Obsidian-jegyzetek tulajdonságaihoz. Készíts érvényes YAML-frontmattert minden tulajdonságtípushoz, vagy illessz be meglévő frontmattert, és kapj sorszámozott javítási javaslatokat az Obsidian súgójának szabályai alapján.",
+  "image": "https://vox.isolated.tech/screenshots/01-route-heading-light.png",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-22",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/obsidian-properties-generator/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője",
+      "item": "https://vox.isolated.tech/hu/blog/obsidian-properties-generator/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője | Vox.md",
+  "description": "Ingyenes, böngészőben futó eszköz az Obsidian-jegyzetek tulajdonságaihoz. Készíts érvényes YAML-frontmattert minden tulajdonságtípushoz, vagy illessz be meglévő frontmattert, és kapj sorszámozott javítási javaslatokat az Obsidian súgójának szabályai alapján."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-properties-generator/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-properties-generator/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_292ad7cca3ec">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-properties-generator/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-properties-generator/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-properties-generator/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-properties-generator/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-properties-generator/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-properties-generator/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-properties-generator/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-properties-generator/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-properties-generator/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-properties-generator/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-properties-generator/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-properties-generator/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-properties-generator/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-properties-generator/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-properties-generator/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-properties-generator/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-properties-generator/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-properties-generator/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-properties-generator/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-properties-generator/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-properties-generator/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-properties-generator/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-properties-generator/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-properties-generator/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-properties-generator/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-properties-generator/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-properties-generator/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-properties-generator/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-properties-generator/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Ingyenes eszköz</div>
+        <h1 class="hero-title">Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője</h1>
+        <p class="hero-subtitle">Készíts tulajdonságokat az Obsidian által várt formátumban, vagy ellenőrizd a már meglévő frontmattert, és nézd meg, miért nem a kívánt típusként jelenik meg egy tulajdonság.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-11-22">2026. november 22.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Obsidian (bármilyen platformon). Nem kötelező: Vox.md iPhone-ra, Apple Watchra vagy Macre, hogy tulajdonságokat adj a rögzített jegyzetekhez.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p>Az Obsidian-jegyzetek tulajdonságai YAML-formátumban, a jegyzet legtetején állnak, két ilyen sor között: <code>---</code>. Minden tulajdonság egy <code>name: value</code> pár, a listákban elemenként egy <code>- value</code> sor áll, a belső hivatkozást pedig idézőjelbe kell tenni. Ez a példa érvényes:</p>
+      </div>
+      <pre class="guide-code" id="default-properties"><code>---
+tags:
+  - journal
+  - idea
+aliases:
+  - Weekly review
+date: 2026-11-21
+project: "[[Vox.md launch]]"
+published: true
+---
+</code></pre>
+      <p>Más tulajdonságok kellenek, vagy tudni szeretnéd, miért nem a kívánt típusként jelenik meg valamelyik? A lenti generátor megírja a YAML-t, az ellenőrző pedig sorszámmal és javítással együtt listázza a hibákat. Mindkettő teljes egészében ezen az oldalon fut: semmi sem kerül elküldésre abból, amit beírsz. A szabályok forrása az Obsidian súgója: <a href="https://obsidian.md/help/properties" target="_blank" rel="noopener">Tulajdonságok</a> és <a href="https://obsidian.md/help/tags" target="_blank" rel="noopener">Címkék</a>.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#generator">Készíts tulajdonságokat</a></li>
+        <li><a href="#checker">Ellenőrizd a már meglévő frontmattert</a></li>
+        <li><a href="#types">A tulajdonságtípusok és az írásmódjuk</a></li>
+        <li><a href="#rules">A szabályok, amelyeken a tulajdonságok leggyakrabban elbuknak</a></li>
+        <li><a href="#templates">Tulajdonságok használata sablonokban</a></li>
+        <li><a href="#vox">Adj tulajdonságokat a rögzített jegyzetekhez</a></li>
+        <li><a href="#faq">Kérdések</a></li>
+      </ol></nav>
+
+      <h2 id="generator">1. Készíts tulajdonságokat</h2>
+      <p class="mt-nojs" id="pg-nojs">A generátorhoz és az ellenőrzőhöz JavaScript kell. Nélküle a fenti példa, valamint a lenti típustáblázat és szabályok referenciaként továbbra is használhatók.</p>
+      <form class="pg-tool" id="pg-tool" aria-label="Tulajdonságok generátora" hidden>
+        <div class="pg-bar">
+          <button type="button" class="btn-secondary" id="pg-add">Tulajdonság hozzáadása</button>
+          <button type="button" class="btn-secondary" data-default="tags">tags hozzáadása</button>
+          <button type="button" class="btn-secondary" data-default="aliases">aliases hozzáadása</button>
+          <button type="button" class="btn-secondary" data-default="cssclasses">cssclasses hozzáadása</button>
+        </div>
+        <ol class="pg-rows" id="pg-rows"></ol>
+        <fieldset class="mt-group">
+          <legend>Sablonbővítmény tokenjei</legend>
+          <label class="mt-option"><input type="radio" name="tokens" value="none" checked> <span>Az általam megadott dátumok kiírása</span></label>
+          <label class="mt-option"><input type="radio" name="tokens" value="core"> <span>Alap Templates: a dátummezőkből ez lesz: <code>{{date:YYYY-MM-DD}}</code></span></label>
+          <label class="mt-option"><input type="radio" name="tokens" value="templater"> <span>Templater: a dátummezőkből ez lesz: <code>&lt;% tp.date.now("YYYY-MM-DD") %&gt;</code></span></label>
+          <p class="mt-hint">Bekapcsolt tokennél a Dátum és a Dátum és idő mezők a sablon használatakor töltődnek ki. A többi érték úgy íródik ki, ahogy begépelted.</p>
+        </fieldset>
+      </form>
+      <div class="mt-output-head" id="pg-output-head" hidden>
+        <h3 id="pg-output-title">A tulajdonságaid</h3>
+        <div class="mt-actions">
+          <button type="button" class="btn-primary" id="pg-copy">Másolás</button>
+          <button type="button" class="btn-secondary" id="pg-download">.md letöltése</button>
+        </div>
+      </div>
+      <p class="mt-status" id="pg-status" role="status"></p>
+      <pre class="guide-code" id="pg-output" aria-labelledby="pg-output-title" aria-live="polite" tabindex="0" hidden><code id="pg-output-code"></code></pre>
+      <p class="mt-hint" id="pg-warnings" role="status" hidden></p>
+      <div class="mt-output-head" id="pg-route-head" hidden>
+        <h3 id="pg-route-title">Vox.md Route-hoz</h3>
+        <div class="mt-actions"><button type="button" class="btn-secondary" id="pg-route-copy">Másolás Vox.md Route-metaadatként</button></div>
+      </div>
+      <pre class="guide-code" id="pg-route" aria-labelledby="pg-route-title" tabindex="0" hidden><code id="pg-route-code"></code></pre>
+
+      <h2 id="checker">2. Ellenőrizd a már meglévő frontmattert</h2>
+      <p>Illeszd be egy jegyzet tetejét, a <code>---</code> sorokkal együtt. Az ellenőrző soronként olvassa a blokkot, és minden hibát a sor számával és egy javítással együtt listáz. Nem teljes YAML-értelmezőt, hanem rögzített sorszabályokat használ, ezért elnézhet olyan hibát, amelyet egy értelmező megtalálna, és csak az itt felsorolt szabályokat vizsgálja.</p>
+      <div class="pg-check" id="pg-check" hidden>
+        <label class="mt-field" for="pg-check-input">Ellenőrizendő frontmatter <textarea id="pg-check-input" rows="10" spellcheck="false" autocomplete="off" placeholder="---
+tags:
+  - journal
+---"></textarea></label>
+        <div class="mt-actions">
+          <button type="button" class="btn-primary" id="pg-check-run">Frontmatter ellenőrzése</button>
+          <button type="button" class="btn-secondary" id="pg-check-example">Hibás példa beillesztése</button>
+        </div>
+        <div id="pg-check-result" role="status" aria-live="polite" tabindex="-1"></div>
+      </div>
+      <p>Az ellenőrző ezeket keresi: behúzásra használt tabulátorok, hiányzó nyitó vagy záró <code>---</code>, idézőjel nélküli belső hivatkozások, szóközt tartalmazó címkék, a <code>#</code> előtag, a címkékben nem megengedett egyéb karakterek vagy csak számokból álló címkék, az elavult nevek: <code>tag</code>, <code>alias</code> és <code>cssclass</code>, egymásba ágyazott objektumok, Markdown-formázás az értékekben, ismétlődő nevek, valamint néhány olyan érték, amelyet maga a YAML másképp olvas, mint ahogy gondoltad. Az olyan sablontokeneket, mint a <code>{{date}}</code> és <code>&lt;% %&gt;</code>, kihagyja.</p>
+
+      <div hidden id="pg-messages">
+        <span data-message="name-label">Tulajdonság neve</span>
+        <span data-message="type-label">Típus</span>
+        <span data-message="value-label">Érték</span>
+        <span data-message="remove">Eltávolítás</span>
+        <span data-message="remove-label">A(z) {name} tulajdonság eltávolítása</span>
+        <span data-message="list-hint">Soronként egy érték</span>
+        <span data-message="tags-hint">Soronként egy címke, # jellel vagy anélkül</span>
+        <span data-message="checked">Bejelölve</span>
+        <span data-message="token-set">A sablonbővítmény tölti ki</span>
+        <span data-message="type-text">Szöveg</span>
+        <span data-message="type-list">Lista</span>
+        <span data-message="type-number">Szám</span>
+        <span data-message="type-checkbox">Jelölőnégyzet</span>
+        <span data-message="type-date">Dátum</span>
+        <span data-message="type-datetime">Dátum és idő</span>
+        <span data-message="type-tags">Címkék</span>
+        <span data-message="copied">A vágólapra másolva.</span>
+        <span data-message="route-copied">Másolva. Illeszd be a Route Metaadatok mezőjébe.</span>
+        <span data-message="copy-failed">A másolás nem sikerült. Jelöld ki a szöveget, és másold ki kézzel.</span>
+        <span data-message="downloaded">Letöltve: properties.md.</span>
+        <span data-message="added">Hozzáadva: {name}.</span>
+        <span data-message="exists">A(z) {name} már szerepel a listában.</span>
+        <span data-message="w-empty-name">A név nélküli tulajdonság kimarad.</span>
+        <span data-message="w-duplicate">A(z) {name} többször is szerepel. Tulajdonságonként egy sort tarts meg.</span>
+        <span data-message="w-number">A(z) {name} nem szám, ezért üresen marad.</span>
+        <span data-message="w-tag">A(z) „{from}” címke így íródott ki: {to}, mert a címkék nem tartalmazhatnak szóközt vagy # előtagot, és kell beléjük egy nem szám karakter.</span>
+        <span data-message="w-tag-empty">Kimaradt egy címke, amelyet nem lehetett érvényessé tenni: {from}</span>
+        <span data-message="w-datetime">A(z) {name} mezőhöz dátum és idő is kell, ezért üresen marad.</span>
+        <span data-message="c-none">Nem találtunk hibát.</span>
+        <span data-message="c-empty">Illessz be valamilyen frontmattert az ellenőrzéshez.</span>
+        <span data-message="c-json">Ez JSON-nak tűnik. Az Obsidian beolvassa, és YAML-ként menti. Az itteni sorszabályok a YAML-ra vonatkoznak, ezért az ellenőrzéshez a YAML-változatot illeszd be.</span>
+        <span data-message="c-count">Talált hibák: {n}</span>
+        <span data-message="c-line">{line}. sor</span>
+        <span data-message="c-fix">Javítás:</span>
+        <span data-message="m-no-open">A blokk nem --- sorral kezdődik. A tulajdonságok a jegyzet tetején, két --- sor között állnak.</span>
+        <span data-message="f-no-open">Írj egy --- jelet külön sorba az első tulajdonság elé.</span>
+        <span data-message="m-no-close">A tulajdonságok után nincs záró --- sor.</span>
+        <span data-message="f-no-close">Írj egy --- jelet külön sorba az utolsó tulajdonság után.</span>
+        <span data-message="m-tabs">Ez a sor tabulátorral van behúzva. A YAML nem engedi a tabulátoros behúzást.</span>
+        <span data-message="f-tabs">Minden sor eleji tabulátort cserélj szóközökre, például kettőre.</span>
+        <span data-message="m-not-pair">Ez a sor nem név: érték pár.</span>
+        <span data-message="f-not-pair">Írd név: érték alakban, a kettőspont után szóközzel.</span>
+        <span data-message="m-duplicate">A(z) {key} tulajdonság már szerepelt a(z) {first}. sorban.</span>
+        <span data-message="f-duplicate">Egyetlen {key} sort tarts meg, és abba vond össze az értékeket.</span>
+        <span data-message="m-deprecated">A(z) {key} elavult tulajdonságnév. Az Obsidian 1.4-ben vált elavulttá, alapértelmezett tulajdonságként való támogatása pedig az 1.9-ben megszűnt.</span>
+        <span data-message="f-deprecated">Nevezd át erre: {fixed}.</span>
+        <span data-message="m-link-unquoted">A tulajdonságban lévő belső hivatkozást idézőjelbe kell tenni.</span>
+        <span data-message="f-link-unquoted">Írd így: {fixed}</span>
+        <span data-message="m-tag-hash">A tulajdonságokban a címkéket # előtag nélkül kell írni.</span>
+        <span data-message="f-tag-hash">Ezt írd: {fixed}</span>
+        <span data-message="m-tag-space">A(z) {tag} címke szóközt tartalmaz. A címkékben nem lehet szóköz.</span>
+        <span data-message="f-tag-space">Használj kötőjelet, például {fixed}, vagy tedd külön sorba az egyes címkéket.</span>
+        <span data-message="m-tag-numeric">A(z) {tag} címkében csak számok vannak. Egy címkének legalább egy nem szám karaktert kell tartalmaznia.</span>
+        <span data-message="f-tag-numeric">Adj hozzá egy betűt, például {fixed}</span>
+        <span data-message="m-tag-chars">A(z) {tag} címkében olyan karakter van, amely címkében nem lehet. A címkék betűket, számokat, aláhúzásjelet, kötőjelet és a beágyazáshoz / jelet használhatnak.</span>
+        <span data-message="f-tag-chars">Távolítsd el vagy cseréld le, például {fixed}</span>
+        <span data-message="m-nested">A(z) {key} beágyazott objektumot tartalmaz. A tulajdonságok nem támogatják a beágyazott objektumokat.</span>
+        <span data-message="f-nested">Bontsd külön, felső szintű tulajdonságokra, vagy szerkeszd forrás módban.</span>
+        <span data-message="m-markdown">Az érték Markdown-formázást tartalmaz ({sample}). A tulajdonságok szándékosan nem jelenítik meg a Markdown-formázást.</span>
+        <span data-message="f-markdown">Távolítsd el a formázó karaktereket, és egyszerű szöveget hagyj meg.</span>
+        <span data-message="m-bad-colon">Ez az idézőjel nélküli érték kettőspontot és utána szóközt tartalmaz, amit a YAML egy újabb név kezdeteként olvas.</span>
+        <span data-message="f-bad-colon">Tedd idézőjelbe az értéket: {fixed}</span>
+        <span data-message="m-bad-start">Ez az idézőjel nélküli érték ezzel kezdődik: {char}, amit a YAML különleges módon kezel.</span>
+        <span data-message="f-bad-start">Tedd idézőjelbe az értéket: {fixed}</span>
+        <span data-message="m-unclosed-quote">Ebben a sorban egy idézőjel megnyílik, de nem záródik be.</span>
+        <span data-message="f-unclosed-quote">Írd be a záró idézőjelet.</span>
+        <span data-message="m-comment">A YAML-ban a szóköz utáni # megjegyzést kezd, ezért a sor többi része nem tartozik az értékhez.</span>
+        <span data-message="f-comment">Ha a # az érték része, tedd idézőjelbe az értéket: {fixed}</span>
+        <span data-message="broken-example">Hibás példa betöltve.</span>
+      </div>
+
+      <h2 id="types">3. A tulajdonságtípusok és az írásmódjuk</h2>
+      <p>Az Obsidian hét tulajdonságtípust támogat. Ezek így írandók a YAML-ban:</p>
+      <div class="docs-table-wrap">
+        <table class="docs-table">
+          <thead><tr><th>Típus</th><th>YAML-példa</th><th>Mire figyelj?</th></tr></thead>
+          <tbody>
+            <tr><td>Szöveg</td><td><code>title: Weekly review</code></td><td>Tedd idézőjelbe azt az értéket, amelyet a YAML félreolvasna, például ha ez van benne: <code>: </code>, vagy ha ezzel kezdődik: <code>#</code>. A belső hivatkozásokat idézőjelbe kell tenni.</td></tr>
+            <tr><td>Lista</td><td><code>topics:</code><br><code>&nbsp;&nbsp;- sleep</code><br><code>&nbsp;&nbsp;- focus</code></td><td>Minden érték külön sorban áll, előtte kötőjellel és szóközzel.</td></tr>
+            <tr><td>Szám</td><td><code>rating: 4</code></td><td>A számot idézőjelek nélkül írd.</td></tr>
+            <tr><td>Jelölőnégyzet</td><td><code>published: true</code></td><td>Az értéke <code>true</code> vagy <code>false</code>.</td></tr>
+            <tr><td>Dátum</td><td><code>date: 2026-11-21</code></td><td>A formátum: <code>YYYY-MM-DD</code>.</td></tr>
+            <tr><td>Dátum és idő</td><td><code>time: 2026-11-21T10:30:00</code></td><td>A formátum: <code>YYYY-MM-DDTHH:MM:SS</code>.</td></tr>
+            <tr><td>Címkék</td><td><code>tags:</code><br><code>&nbsp;&nbsp;- recipe</code><br><code>&nbsp;&nbsp;- cooking</code></td><td>E jel nélkül írandó: <code>#</code>. Nem lehet benne szóköz, és legalább egy nem szám karakter kell bele.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Az Obsidiannak három alapértelmezett tulajdonsága is van: <code>tags</code>, <code>aliases</code> és <code>cssclasses</code>. A generátorban mindegyikhez van gomb.</p>
+
+      <h2 id="rules">4. A szabályok, amelyeken a tulajdonságok leggyakrabban elbuknak</h2>
+      <ul>
+        <li><strong>A belső hivatkozásokat tedd idézőjelbe.</strong> <code>project: "[[Vox.md launch]]"</code>, nem pedig <code>project: [[Vox.md launch]]</code>. Ez a szöveges tulajdonságokra és a listák elemeire is vonatkozik.</li>
+        <li><strong>Soronként egy listaelem.</strong> Minden elem kötőjellel és szóközzel kezdődik, a tulajdonság neve alatt behúzva. A behúzáshoz szóközt használj, ne tabulátort.</li>
+        <li><strong>A címkéknek saját szabályaik vannak.</strong> Nem <code>#</code> : ezt a jelet ne írd a YAML-ba, szóköz se legyen a címkében, és legalább egy nem szám karakter kell bele: <code>1984</code> nem érvényes címke, de az <code>y1984</code> igen. Használd a <code>/</code> jelet a beágyazott címkékhez, például <code>inbox/to-read</code>. Lásd: <a href="https://obsidian.md/help/tags" target="_blank" rel="noopener">Címkék</a> az Obsidian súgójában.</li>
+        <li><strong>A dátumokat a tárolt formátumban írd.</strong> <code>2026-11-21</code> a dátumhoz, és <code>2026-11-21T10:30:00</code> a dátumhoz és időhöz.</li>
+        <li><strong>Használd a jelenlegi neveket.</strong> <code>tag</code>, <code>alias</code> és <code>cssclass</code> az Obsidian 1.4-ben elavulttá vált, helyettük ezek használandók: <code>tags</code>, <code>aliases</code> és <code>cssclasses</code>; alapértelmezett tulajdonságként való támogatásuk az Obsidian 1.9-ben megszűnt.</li>
+        <li><strong>Ne ágyazz egymásba.</strong> A tulajdonságok nem támogatják a beágyazott objektumokat. Az Obsidian a beágyazott tulajdonságok megtekintéséhez a forrás módot javasolja, ezért bontsd őket felső szintű nevekre, például: <code>project_status</code>.</li>
+        <li><strong>Ne használj Markdown-formázást.</strong> A félkövér, a hivatkozások és az egyéb formázások nem jelennek meg a tulajdonságokban. Az Obsidian szerint ez szándékos, mert a tulajdonságok kicsi, elemi információkhoz valók.</li>
+      </ul>
+
+      <h2 id="templates">5. Tulajdonságok használata sablonokban</h2>
+      <p>Kapcsold be ezt: <strong>Sablonbővítmény tokenjei</strong> (a generátorban), hogy a dátummezők rögzített dátum helyett tokenként íródjanak ki. Az alap Templates bővítmény ezt használja: <code>{{date:YYYY-MM-DD}}</code>; a Templater közösségi bővítmény pedig ezt: <code>&lt;% tp.date.now("YYYY-MM-DD") %&gt;</code> (lásd a Templater forrásait: <a href="https://silentvoid13.github.io/Templater/" target="_blank" rel="noopener">dokumentáció</a> és <a href="/hu/blog/obsidian-templater/">Templater puskalap</a>). A Dátum és idő mezők a tokenben ezt használják: <code>YYYY-MM-DD[T]HH:mm:ss</code>, ahol a <code>T</code> szögletes zárójelben áll, hogy betűként íródjon ki.</p>
+      <p>A hivatkozásokkal itt vigyázni kell. A Tulajdonságok felületén begépelt hivatkozáshoz az Obsidian hozzáadja az idézőjeleket, a sablonbővítmény viszont változtatás nélkül írja a szöveget a fájlba, ezért a sablonban magad írd be az idézőjeleket: <code>project: "[[Vox.md launch]]"</code>.</p>
+      <p>Az ezeket a tulajdonságokat használó teljes sablonokhoz lásd: <a href="/hu/blog/obsidian-daily-note-template/">napijegyzetsablon-generátor</a> és <a href="/hu/blog/obsidian-meeting-notes-template/">megbeszélésjegyzetsablon-generátor</a>.</p>
+      <p>Ha a jegyzeteknek már vannak tulajdonságaik, lekérdezheted őket egy base-zel: az <a href="/hu/blog/obsidian-bases-generator/">Obsidian Bases-generátor</a> elkészíti a szűrőket és a nézeteket. A Dataview felhasználói ezzel írhatják meg a megfelelőjét: <a href="/hu/blog/obsidian-dataview-query-builder/">Obsidian Dataview-lekérdezéskészítő</a>.</p>
+      <p>A jegyzet törzséhez a <a href="/hu/blog/markdown-table-maker/">Markdown-táblázatkészítő</a> táblázatcellákból vagy CSV-ből olyan táblázatot készít, amelyet a tulajdonságblokk alá illeszthetsz be.</p>
+
+      <h2 id="vox">6. Adj tulajdonságokat a rögzített jegyzetekhez</h2>
+      <p>Egy Vox.md Route-ban a Metaadatok mezőt soronként egy ilyen <code>key: value</code> párral add meg, például: <code>tags: [journal, idea]</code>. <strong>Jegyzet-frontmatter</strong> dokumentumszinten írja ki a metaadatokat. <strong>Soron belüli bejegyzésmezők</strong> : ez a beállítás ilyen <code>key:: value</code> mezőket ír a gördülő jegyzet minden bejegyzése mellé. Lásd: <a href="/hu/docs/#preset-metadata">Metaadatok a Route-ok referenciájában</a>.</p>
+      <p>A generátor <strong>Másolás Vox.md Route-metaadatként</strong> gombja ebben az alakban írja ki a tulajdonságaidat, a listákat így: <code>[a, b]</code>, és soronként egy tulajdonsággal. A Vox.md dokumentációja a mezőt ilyen sorokként írja le: <code>key: value</code> ; ez az oldal nem vizsgálja, hogyan íródnak ki az egyes tulajdonságtípusok, ezért nyisd meg az első rögzített jegyzetet az Obsidianban, és ellenőrizd. A napi jegyzethez és a gyűjtőjegyzethez való Route-okról itt olvashatsz: <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Hozzáfűzés egy Obsidian napi jegyzethez</a>, <a href="/hu/blog/obsidian-capture-templates/">rögzítési sablonok</a> és <a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek az Obsidianba</a>.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Legyenek ott ezek a tulajdonságok minden rögzített jegyzetben.</h2>
+        <p>Szeretnéd ezeket a tulajdonságokat minden jegyzetben, amelyet iPhone-ról, Apple Watchról vagy Macről rögzítesz? Illeszd be őket egy Vox.md Route Metaadatok mezőjébe, és válaszd a Jegyzet-frontmatter lehetőséget. A jogosult fiókoknak 7 napos ingyenes próbaidőszak jár.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_292ad7cca3ec">Szerezd be a Vox.md-t az App Store-ból</a></p>
+      </section>
+
+      <p>Ha kíváncsi vagy, hogyan kapcsolódnak a tulajdonságok a hivatkozásokhoz, címkékhez és beágyazásokhoz, nyisd meg ezt: <a href="/hu/blog/obsidian-markdown-cheat-sheet/">Obsidian Markdown puskalap</a>.</p>
+
+      <h2 id="faq">7. Kérdések</h2>
+      <h3>Miért nem a kívánt típusként mutatja az Obsidian a tulajdonságomat?</h3>
+      <p>Az Obsidian YAML-ként olvassa a tulajdonságokat, és a típusa szabályait nem követő érték nem az adott típusként jelenik meg. A szokásos okok: idézőjel nélküli hivatkozás, nem soronként egy elemmel írt lista, nem ilyen formátumú dátum: <code>YYYY-MM-DD</code>, valamint szóközt tartalmazó címkék. A hibás sor megkereséséhez illeszd be a blokkot a fenti ellenőrzőbe.</p>
+      <h3>Kell # a címkékhez a tulajdonságokban?</h3>
+      <p>Nem. A YAML-ban a címkék egyszerű szavak, például <code>- recipe</code>. A <code>#</code> jel a jegyzet törzsében lévő címkékhez való.</p>
+      <h3>Egymásba ágyazhatok tulajdonságokat?</h3>
+      <p>Nem. A tulajdonságok nem támogatják a beágyazott objektumokat. Használj egyszintű neveket, vagy beágyazott címkéket <code>/</code> jellel a <code>tags</code> listában.</p>
+      <h3>Írhatom a tulajdonságokat JSON-ként?</h3>
+      <p>Az Obsidian be tud olvasni egy JSON-blokkot, de YAML-ként olvassa és menti. A fenti ellenőrző csak a YAML-ra alkalmazza a sorszabályait.</p>
+
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytasd a beállítást</div><ul>
+        <li><a href="/hu/blog/obsidian-daily-note-template/">Obsidian napijegyzetsablon-generátor</a></li>
+        <li><a href="/hu/blog/obsidian-meeting-notes-template/">Obsidian-megbeszélésjegyzetsablon-generátor</a></li>
+        <li><a href="/hu/blog/obsidian-capture-templates/">Útvonal- és sablonreceptek</a></li>
+        <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Hozzáfűzés egy Obsidian napi jegyzethez</a></li>
+        <li><a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a></li>
+        <li><a href="/hu/docs/#preset-metadata">A Route-metaadatok referenciája</a></li>
+      </ul></nav>
+<style>
+.pg-tool:not([hidden]) { display: flex; flex-direction: column; gap: 16px; }
+.pg-bar { display: flex; flex-wrap: wrap; gap: 8px; }
+.pg-bar button, .pg-check .mt-actions button { font: inherit; font-size: 15px; min-height: 44px; padding: 0 16px; cursor: pointer; }
+.pg-rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.pg-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 12px; padding: 14px 16px; background: var(--card); border: 1.5px solid var(--ink); border-radius: 16px; }
+.pg-row .mt-field { margin-top: 0; }
+.pg-row .pg-value, .pg-row .pg-remove-cell { grid-column: 1 / -1; }
+.pg-row input[type="text"], .pg-row input[type="number"], .pg-row input[type="date"], .pg-row input[type="datetime-local"], .pg-row select, .pg-row textarea, .pg-check textarea { font: inherit; font-family: var(--font-mono); font-size: 15px; color: var(--ink); background: var(--paper); border: 1.5px solid var(--ink); border-radius: 10px; padding: 8px 10px; min-height: 40px; width: 100%; box-sizing: border-box; }
+.pg-row textarea, .pg-check textarea { resize: vertical; }
+.pg-row input:focus-visible, .pg-row select:focus-visible, .pg-row textarea:focus-visible, .pg-check textarea:focus-visible, #pg-check-result:focus-visible, #pg-route:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.pg-remove { font: inherit; font-size: 14px; min-height: 40px; padding: 0 14px; cursor: pointer; color: var(--ink); background: var(--paper); border: 1.5px solid var(--ink); border-radius: 10px; }
+.pg-remove:hover { background: var(--lime); }
+.pg-check:not([hidden]) { display: flex; flex-direction: column; gap: 12px; }
+.pg-check .mt-field { color: var(--ink); }
+.pg-problems { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.pg-problems li { padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow-wrap: anywhere; }
+.pg-problems .pg-line { display: block; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.pg-problems .pg-fix { display: block; margin-top: 4px; }
+.pg-ok { font-weight: 600; color: var(--accent-text); }
+@media (min-width: 720px) { .pg-row { grid-template-columns: minmax(0, 1fr) 180px minmax(0, 2fr) auto; align-items: start; } .pg-row .pg-value, .pg-row .pg-remove-cell { grid-column: auto; } .pg-row .pg-remove-cell { align-self: end; } }
+</style>
+<script>
+/* Properties generator and checker. Runs locally: no network requests. */
+(function () {
+  var NUMERIC = /^[-+]?(\d+(\.\d*)?|\.\d+)([eE][-+]?\d+)?$/;
+  var TOKEN = /^(\{\{[^{}]*\}\}|<%[\s\S]*%>)$/;
+  var TAG_BAD = /[^\p{L}\p{N}_\/-]/gu;
+  var DEFAULTS = { tags: 'tags', aliases: 'list', cssclasses: 'list' };
+  var TOKENS = {
+    core: { date: '{{date:YYYY-MM-DD}}', datetime: '{{date:YYYY-MM-DD[T]HH:mm:ss}}' },
+    templater: { date: '<% tp.date.now("YYYY-MM-DD") %>', datetime: '<% tp.date.now("YYYY-MM-DD[T]HH:mm:ss") %>' }
+  };
+
+  function quote(s) { return '"' + s.replace(/\\/g, '\\\\').replace(/"/g, '\\"') + '"'; }
+  function stripLinkQuotes(s) {
+    var m = /^"(\[\[.*\]\])"$/.exec(s);
+    return m ? m[1] : s;
+  }
+  /* Does YAML need quotes to read this text value as the text you typed? */
+  function needsQuote(s) {
+    if (s === '') return false;
+    if (/^\[\[/.test(s)) return true;
+    if (/^[#\[\]{}*&!%@`'"|>?,]/.test(s)) return true;
+    if (/^[-:]( |$)/.test(s)) return true;
+    if (/:(\s|$)/.test(s) || /\s#/.test(s)) return true;
+    if (/^\s|\s$/.test(s)) return true;
+    if (/^(yes|no|true|false|null|on|off|y|n|~)$/i.test(s)) return true;
+    if (NUMERIC.test(s) || /^0x[0-9a-f]+$/i.test(s)) return true;
+    if (/^\d{4}-\d{2}-\d{2}/.test(s)) return true;
+    return false;
+  }
+  function textScalar(value, mode) {
+    var s = stripLinkQuotes(String(value).replace(/[\r\n]+/g, ' ').trim());
+    if (mode !== 'none' && TOKEN.test(s)) return s;
+    return needsQuote(s) ? quote(s) : s;
+  }
+  function keyScalar(name) {
+    var odd = /^[#\[\]{}*&!%@`'"|>?,]/.test(name) || /^[-:]( |$)/.test(name) || /:(\s|$)/.test(name) || /\s#/.test(name) || /^\s|\s$/.test(name);
+    return odd ? quote(name) : name;
+  }
+  /* Make a tag valid, or return '' if that is not possible. */
+  function cleanTag(value) {
+    var t = String(value).trim().replace(/^#+/, '').replace(/\s+/g, '-').replace(TAG_BAD, '').replace(/^\/+|\/+$/g, '');
+    return /[^\d\/_-]/.test(t) || /\p{L}/u.test(t) ? t : '';
+  }
+  function lines(value, splitCommas) {
+    return String(value || '').split(splitCommas ? /[\r\n,]+/ : /[\r\n]+/).map(function (s) { return s.trim(); }).filter(Boolean);
+  }
+  function dateTimeValue(v) {
+    var m = /^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::(\d{2}))?/.exec(v || '');
+    return m ? m[1] + 'T' + m[2] + ':' + (m[3] || '00') : '';
+  }
+  function dateValue(v) { return /^\d{4}-\d{2}-\d{2}$/.test(v || '') ? v : ''; }
+
+  /* rows: [{name, type, value}]. type: text|list|number|checkbox|date|datetime|tags. mode: none|core|templater. */
+  function build(rows, mode) {
+    mode = mode || 'none';
+    var out = [];
+    rows.forEach(function (row) {
+      var name = String(row.name || '').trim();
+      if (!name) return;
+      var key = keyScalar(name) + ':';
+      var v = row.value;
+      switch (row.type) {
+        case 'list':
+        case 'tags':
+          var items = row.type === 'tags'
+            ? lines(v, true).map(cleanTag).filter(Boolean)
+            : lines(v).map(function (s) { return textScalar(s, mode); });
+          if (!items.length) { out.push(key + ' []'); break; }
+          out.push(key);
+          items.forEach(function (item) { out.push('  - ' + item); });
+          break;
+        case 'number': out.push(NUMERIC.test(String(v || '').trim()) ? key + ' ' + String(v).trim() : key); break;
+        case 'checkbox': out.push(key + ' ' + (v === 'true' || v === true ? 'true' : 'false')); break;
+        case 'date':
+          if (mode !== 'none') { out.push(key + ' ' + TOKENS[mode].date); break; }
+          out.push(dateValue(v) ? key + ' ' + dateValue(v) : key); break;
+        case 'datetime':
+          if (mode !== 'none') { out.push(key + ' ' + TOKENS[mode].datetime); break; }
+          out.push(dateTimeValue(v) ? key + ' ' + dateTimeValue(v) : key); break;
+        default: var t = textScalar(v || '', mode); out.push(t ? key + ' ' + t : key);
+      }
+    });
+    return out.length ? '---\n' + out.join('\n') + '\n---\n' : '';
+  }
+  /* Problems with the rows themselves. Each: {id, ...params}. */
+  function warnings(rows, mode) {
+    var found = [], seen = {};
+    rows.forEach(function (row) {
+      var name = String(row.name || '').trim();
+      if (!name) { if (found.every(function (w) { return w.id !== 'w-empty-name'; })) found.push({ id: 'w-empty-name' }); return; }
+      if (seen[name] && found.every(function (w) { return w.id !== 'w-duplicate' || w.name !== name; })) found.push({ id: 'w-duplicate', name: name });
+      seen[name] = true;
+      if (row.type === 'number' && String(row.value || '').trim() && !NUMERIC.test(String(row.value).trim())) found.push({ id: 'w-number', name: name });
+      if (row.type === 'datetime' && mode === 'none' && row.value && !dateTimeValue(row.value)) found.push({ id: 'w-datetime', name: name });
+      if (row.type === 'tags') lines(row.value, true).forEach(function (raw) {
+        var fixed = cleanTag(raw);
+        if (!fixed) found.push({ id: 'w-tag-empty', from: raw });
+        else if (fixed !== raw) found.push({ id: 'w-tag', from: raw, to: fixed });
+      });
+    });
+    return found;
+  }
+  function routeMetadata(rows) {
+    var out = [];
+    rows.forEach(function (row) {
+      var name = String(row.name || '').trim();
+      if (!name) return;
+      var v = row.value, text;
+      if (row.type === 'list' || row.type === 'tags') {
+        var items = row.type === 'tags' ? lines(v, true).map(cleanTag).filter(Boolean) : lines(v).map(function (s) { return textScalar(s, 'none'); });
+        items = items.map(function (s) { return /[,\[\]]/.test(s) && !/^"/.test(s) ? quote(s) : s; });
+        if (!items.length) return;
+        text = '[' + items.join(', ') + ']';
+      } else if (row.type === 'checkbox') text = v === 'true' || v === true ? 'true' : 'false';
+      else if (row.type === 'number') text = NUMERIC.test(String(v || '').trim()) ? String(v).trim() : '';
+      else if (row.type === 'date') text = dateValue(v);
+      else if (row.type === 'datetime') text = dateTimeValue(v);
+      else text = textScalar(v || '', 'none');
+      if (text) out.push(keyScalar(name) + ': ' + text);
+    });
+    return out.join('\n');
+  }
+
+  /* ---- Checker: fixed line rules, not a YAML parser. ---- */
+  var DEPRECATED = { tag: 'tags', alias: 'aliases', cssclass: 'cssclasses' };
+  var PAIR = /^("[^"]*"|'[^']*'|[^\s:#'"\-\[{][^:]*?|-[^\s:][^:]*?):(?:[ ]+(.*)|)$/;
+  var MAP_ITEM = /^[^\s"'\[{#][^:]*:(\s|$)/;
+  var MARKDOWN = [
+    [/\*\*[^*]+\*\*/, 'bold'], [/__[^_]+__/, 'bold'], [/~~[^~]+~~/, 'strikethrough'], [/==[^=]+==/, 'highlight'],
+    [/`[^`]+`/, 'code'], [/\[[^\[\]]+\]\([^)]*\)/, 'link'], [/(^|[^*\w])\*[^*\s][^*]*\*(?!\*)/, 'italic']
+  ];
+  function unquote(s) {
+    var m = /^"(.*)"$|^'(.*)'$/.exec(s);
+    return m ? (m[1] !== undefined ? m[1] : m[2]) : s;
+  }
+
+  function check(text) {
+    var all = String(text).replace(/\r\n?/g, '\n').split('\n');
+    var problems = [];
+    function add(line, rule, params) { problems.push({ line: line, rule: rule, params: params || {} }); }
+    var start = 0;
+    while (start < all.length && all[start].trim() === '') start++;
+    if (start >= all.length) return { empty: true, json: false, problems: [] };
+    if (all[start].trim().charAt(0) === '{' && !TOKEN.test(all[start].trim())) return { empty: false, json: true, problems: [] };
+    var opened = /^---\s*$/.test(all[start]);
+    var first = opened ? start + 1 : start;
+    var end = all.length;
+    for (var c = first; c < all.length; c++) if (/^(---|\.\.\.)\s*$/.test(all[c])) { end = c; break; }
+    if (!opened) add(start + 1, 'no-open');
+    else if (end === all.length) add(start + 1, 'no-close');
+
+    var seen = {}, current = null, block = false, flow = false, nested = {};
+    function quoted(s) { return quote(unquote(s)); }
+    function tagIssues(raw, n) {
+      var t = unquote(raw.trim());
+      if (!t) return;
+      if (t.charAt(0) === '#') { add(n, 'tag-hash', { tag: t, fixed: t.replace(/^#+/, '') }); return; }
+      if (/\s/.test(t)) { add(n, 'tag-space', { tag: t, fixed: t.replace(/\s+/g, '-') }); return; }
+      if (/^\d+$/.test(t)) { add(n, 'tag-numeric', { tag: t, fixed: 'y' + t }); return; }
+      if (TAG_BAD.test(t)) { TAG_BAD.lastIndex = 0; add(n, 'tag-chars', { tag: t, fixed: t.replace(TAG_BAD, '') }); }
+      TAG_BAD.lastIndex = 0;
+    }
+    function value(val, n, key, isItem) {
+      if (TOKEN.test(val)) return;
+      var q = /^"(.*)"$|^'(.*)'$/.exec(val);
+      if (!q && /^["']/.test(val)) { add(n, 'unclosed-quote'); return; }
+      var body = q ? (q[1] !== undefined ? q[1] : q[2]) : val;
+      var comment = false;
+      if (!q) {
+        var hash = val.search(/(^|\s)#/);
+        if (hash !== -1 && !(isItem === false && hash === 0 && !val)) {
+          if (hash === 0 || key === 'tags' || key === 'tag') {
+            if (key === 'tags' || key === 'tag') { tagIssues(val.slice(hash === 0 ? 0 : hash).trim(), n); return; }
+          } else { comment = true; body = val.slice(0, hash).trim(); }
+        }
+      }
+      if (key === 'tags' || key === 'tag') {
+        var parts;
+        if (!q && /^\[/.test(body)) parts = body.replace(/^\[|\]\s*$/g, '').split(',');
+        else parts = isItem || q ? [body] : body.split(',');
+        parts.forEach(function (p) { tagIssues(p, n); });
+        return;
+      }
+      if (!q) {
+        var noQuoted = body.replace(/"[^"]*"|'[^']*'/g, '');
+        if (/^\[\[/.test(body) || (/^\[/.test(body) && /\[\[/.test(noQuoted))) {
+          var fixed = body.replace(/\[\[[^\[\]]*\]\]/g, function (m) { return '"' + m + '"'; });
+          add(n, 'link-unquoted', { fixed: fixed });
+          return;
+        }
+        if (/^\{/.test(body)) { reportNested(n, key); return; }
+        if (!/^\[/.test(body)) {
+          if (/:(\s|$)/.test(body)) { add(n, 'bad-colon', { fixed: quote(body) }); return; }
+          if (/^[@%`*&!]/.test(body)) { add(n, 'bad-start', { char: body.charAt(0), fixed: quote(body) }); return; }
+        }
+        if (comment) { add(n, 'comment', { fixed: quote(val) }); }
+      }
+      var plain = body.replace(/\[\[.*?\]\]/g, '');
+      for (var i = 0; i < MARKDOWN.length; i++) {
+        var m = MARKDOWN[i][0].exec(plain);
+        if (m) { add(n, 'markdown', { sample: m[0].trim() }); break; }
+      }
+    }
+    function reportNested(n, key) {
+      if (nested[key]) return;
+      nested[key] = true;
+      add(n, 'nested', { key: key });
+    }
+
+    for (var i = first; i < end; i++) {
+      var raw = all[i], n = i + 1;
+      if (/^[ ]*\t/.test(raw)) add(n, 'tabs');
+      var line = raw.replace(/^[ \t]+/, function (m) { return m.replace(/\t/g, '  '); });
+      if (line.trim() === '' || /^\s*#/.test(line)) continue;
+      if (block) { if (/^\s/.test(line)) continue; block = false; }
+      if (flow) { if (line.indexOf(']') !== -1) flow = false; continue; }
+      var indent = line.match(/^ */)[0].length;
+      var body = line.trim();
+      if (/^-(\s|$)/.test(body)) {
+        if (!current) { add(n, 'not-pair'); continue; }
+        var item = body.replace(/^-\s*/, '');
+        if (item === '') continue;
+        if (MAP_ITEM.test(item) && !TOKEN.test(item)) { reportNested(n, current); continue; }
+        value(item, n, current, true);
+        continue;
+      }
+      if (indent > 0) {
+        if (current && MAP_ITEM.test(body)) reportNested(n, current);
+        continue;
+      }
+      var m = PAIR.exec(body);
+      if (!m) { add(n, 'not-pair'); continue; }
+      var key = unquote(m[1]), val = (m[2] || '').trim();
+      if (Object.prototype.hasOwnProperty.call(seen, key)) add(n, 'duplicate', { key: key, first: seen[key] });
+      else seen[key] = n;
+      current = key;
+      if (Object.prototype.hasOwnProperty.call(DEPRECATED, key)) add(n, 'deprecated', { key: key, fixed: DEPRECATED[key] });
+      if (val === '') continue;
+      if (/^[|>]/.test(val)) { block = true; continue; }
+      if (/^\[/.test(val) && !/\]\s*(#.*)?$/.test(val)) { flow = true; }
+      value(val, n, key, false);
+    }
+    problems.sort(function (a, b) { return a.line - b.line; });
+    return { empty: false, json: false, problems: problems };
+  }
+
+  var EXAMPLE_BROKEN = '---\ntags:\n\t- #journal\n  - my idea\n  - 2026\nalias: Weekly\nproject: [[Vox.md launch]]\ntitle: Plan: phase 1\nsummary: Done and **dusted**\nsettings:\n  theme: dark\ndate: 2026-11-21\ndate: 2026-11-22\n---\n';
+
+  if (typeof window !== 'undefined') {
+    window.voxProperties = { build: build, warnings: warnings, routeMetadata: routeMetadata, check: check, needsQuote: needsQuote, cleanTag: cleanTag };
+  }
+
+  var form = document.getElementById('pg-tool');
+  if (!form) return;
+  var rowsEl = document.getElementById('pg-rows');
+  var outHead = document.getElementById('pg-output-head');
+  var outPre = document.getElementById('pg-output');
+  var outCode = document.getElementById('pg-output-code');
+  var warnEl = document.getElementById('pg-warnings');
+  var routeHead = document.getElementById('pg-route-head');
+  var routePre = document.getElementById('pg-route');
+  var routeCode = document.getElementById('pg-route-code');
+  var status = document.getElementById('pg-status');
+  var rows = [{ name: 'tags', type: 'tags', value: 'journal\nidea' }, { name: 'date', type: 'date', value: '' }];
+  var TYPES = ['text', 'list', 'number', 'checkbox', 'date', 'datetime', 'tags'];
+  var uid = 0;
+
+  function message(name, fill) {
+    var el = document.querySelector('#pg-messages [data-message="' + name + '"]');
+    var text = el ? el.textContent : '';
+    if (fill) Object.keys(fill).forEach(function (k) { text = text.split('{' + k + '}').join(fill[k]); });
+    return text;
+  }
+  function say(text) { status.textContent = ''; window.setTimeout(function () { status.textContent = text; }, 30); }
+  function mode() { return form.elements.tokens.value; }
+  function el(tag, attrs, text) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) { e.setAttribute(k, attrs[k]); });
+    if (text) e.textContent = text;
+    return e;
+  }
+  function labelled(text, control, id) {
+    var label = el('label', { 'class': 'mt-field', 'for': id });
+    label.appendChild(document.createTextNode(text + ' '));
+    control.id = id;
+    label.appendChild(control);
+    return label;
+  }
+
+  function renderValue(li, row) {
+    var cell = li.querySelector('.pg-value');
+    cell.textContent = '';
+    var id = 'pg-v' + li.getAttribute('data-uid');
+    var control, tokenOn = mode() !== 'none' && (row.type === 'date' || row.type === 'datetime');
+    var label = message('value-label');
+    if (tokenOn) {
+      var note = el('p', { 'class': 'mt-hint' }, message('token-set'));
+      cell.appendChild(note);
+      return;
+    }
+    switch (row.type) {
+      case 'list': case 'tags':
+        control = el('textarea', { rows: '3', spellcheck: 'false', placeholder: message(row.type === 'tags' ? 'tags-hint' : 'list-hint') });
+        break;
+      case 'number': control = el('input', { type: 'number', step: 'any' }); break;
+      case 'checkbox':
+        control = el('input', { type: 'checkbox' });
+        var wrap = el('label', { 'class': 'mt-option', 'for': id });
+        control.id = id;
+        control.checked = row.value === 'true';
+        control.addEventListener('change', function () { row.value = control.checked ? 'true' : 'false'; update(); });
+        wrap.appendChild(control);
+        wrap.appendChild(el('span', {}, message('checked')));
+        cell.appendChild(wrap);
+        return;
+      case 'date': control = el('input', { type: 'date' }); break;
+      case 'datetime': control = el('input', { type: 'datetime-local', step: '1' }); break;
+      default: control = el('input', { type: 'text', autocomplete: 'off', spellcheck: 'false' });
+    }
+    control.value = row.value || '';
+    control.addEventListener('input', function () { row.value = control.value; update(); });
+    cell.appendChild(labelled(label, control, id));
+  }
+  function renderRow(row) {
+    var li = el('li', { 'class': 'pg-row', 'data-uid': String(++uid) });
+    var nameInput = el('input', { type: 'text', autocomplete: 'off', spellcheck: 'false' });
+    nameInput.value = row.name;
+    nameInput.addEventListener('input', function () { row.name = nameInput.value; update(); });
+    li.appendChild(labelled(message('name-label'), nameInput, 'pg-n' + uid));
+    var select = el('select');
+    TYPES.forEach(function (t) { select.appendChild(el('option', { value: t }, message('type-' + t))); });
+    select.value = row.type;
+    select.addEventListener('change', function () {
+      row.type = select.value;
+      row.value = row.type === 'checkbox' ? 'false' : '';
+      renderValue(li, row);
+      update();
+    });
+    li.appendChild(labelled(message('type-label'), select, 'pg-t' + uid));
+    li.appendChild(el('div', { 'class': 'pg-value' }));
+    var removeCell = el('div', { 'class': 'pg-remove-cell' });
+    var remove = el('button', { type: 'button', 'class': 'pg-remove' }, message('remove'));
+    remove.setAttribute('aria-label', message('remove-label', { name: row.name || '' }));
+    remove.addEventListener('click', function () {
+      rows.splice(rows.indexOf(row), 1);
+      li.remove();
+      update();
+    });
+    nameInput.addEventListener('input', function () { remove.setAttribute('aria-label', message('remove-label', { name: row.name })); });
+    removeCell.appendChild(remove);
+    li.appendChild(removeCell);
+    rowsEl.appendChild(li);
+    renderValue(li, row);
+    li._row = row;
+    return li;
+  }
+  function addRow(row) {
+    rows.push(row);
+    var li = renderRow(row);
+    update();
+    return li;
+  }
+
+  function update() {
+    var text = build(rows, mode());
+    outCode.textContent = text;
+    var route = routeMetadata(rows);
+    routeCode.textContent = route;
+    var hasOutput = text !== '';
+    outHead.hidden = !hasOutput; outPre.hidden = !hasOutput;
+    routeHead.hidden = route === ''; routePre.hidden = route === '';
+    var notes = warnings(rows, mode()).map(function (w) { return message(w.id, w); });
+    warnEl.textContent = notes.join(' ');
+    warnEl.hidden = !notes.length;
+  }
+
+  rows.forEach(renderRow);
+  Array.prototype.forEach.call(form.querySelectorAll('[data-default]'), function (button) {
+    button.addEventListener('click', function () {
+      var name = button.getAttribute('data-default');
+      var existing = rows.filter(function (r) { return r.name === name; })[0];
+      if (existing) {
+        var found = Array.prototype.filter.call(rowsEl.children, function (li) { return li._row === existing; })[0];
+        if (found) found.querySelector('input').focus();
+        say(message('exists', { name: name }));
+        return;
+      }
+      var li = addRow({ name: name, type: DEFAULTS[name], value: '' });
+      li.querySelector('textarea').focus();
+      say(message('added', { name: name }));
+    });
+  });
+  document.getElementById('pg-add').addEventListener('click', function () {
+    var li = addRow({ name: '', type: 'text', value: '' });
+    li.querySelector('input').focus();
+  });
+  form.addEventListener('change', function (event) {
+    if (event.target.name !== 'tokens') return;
+    Array.prototype.forEach.call(rowsEl.children, function (li) { renderValue(li, li._row); });
+    update();
+  });
+  form.addEventListener('submit', function (event) { event.preventDefault(); });
+
+  function copy(node, okMessage) {
+    var text = node.textContent;
+    function fallback() {
+      var range = document.createRange();
+      range.selectNodeContents(node);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      say(message(ok ? okMessage : 'copy-failed'));
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say(message(okMessage)); }, fallback);
+    } else fallback();
+  }
+  document.getElementById('pg-copy').addEventListener('click', function () { copy(outCode, 'copied'); });
+  document.getElementById('pg-route-copy').addEventListener('click', function () { copy(routeCode, 'route-copied'); });
+  document.getElementById('pg-download').addEventListener('click', function () {
+    var blob = new Blob([outCode.textContent], { type: 'text/markdown;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'properties.md';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    say(message('downloaded'));
+  });
+
+  /* Checker */
+  var checkBox = document.getElementById('pg-check');
+  var checkInput = document.getElementById('pg-check-input');
+  var checkResult = document.getElementById('pg-check-result');
+  function runCheck() {
+    var result = check(checkInput.value);
+    checkResult.textContent = '';
+    if (result.empty) { checkResult.appendChild(el('p', {}, message('c-empty'))); return; }
+    if (result.json) { checkResult.appendChild(el('p', {}, message('c-json'))); return; }
+    if (!result.problems.length) { checkResult.appendChild(el('p', { 'class': 'pg-ok' }, message('c-none'))); return; }
+    checkResult.appendChild(el('p', { 'class': 'pg-ok' }, message('c-count', { n: result.problems.length })));
+    var list = el('ol', { 'class': 'pg-problems' });
+    result.problems.forEach(function (p) {
+      var li = el('li');
+      li.appendChild(el('span', { 'class': 'pg-line' }, message('c-line', { line: p.line })));
+      li.appendChild(document.createTextNode(message('m-' + p.rule, p.params)));
+      li.appendChild(el('span', { 'class': 'pg-fix' }, message('c-fix') + ' ' + message('f-' + p.rule, p.params)));
+      list.appendChild(li);
+    });
+    checkResult.appendChild(list);
+  }
+  document.getElementById('pg-check-run').addEventListener('click', runCheck);
+  document.getElementById('pg-check-example').addEventListener('click', function () {
+    checkInput.value = EXAMPLE_BROKEN;
+    runCheck();
+  });
+
+  document.getElementById('pg-nojs').hidden = true;
+  form.hidden = false;
+  checkBox.hidden = false;
+  update();
+})();
+</script>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_292ad7cca3ec">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-properties-generator/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-properties-generator/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-properties-generator/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-properties-generator/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-properties-generator/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-properties-generator/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-properties-generator/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-properties-generator/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-properties-generator/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-properties-generator/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-properties-generator/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-properties-generator/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-properties-generator/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-properties-generator/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-properties-generator/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-properties-generator/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-properties-generator/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-properties-generator/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-properties-generator/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-properties-generator/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-properties-generator/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-properties-generator/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-properties-generator/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-properties-generator/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-properties-generator/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-properties-generator/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-properties-generator/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-properties-generator/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-properties-generator/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

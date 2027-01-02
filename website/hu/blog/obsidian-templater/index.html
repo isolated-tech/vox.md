@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian Templater puskalap: beállítás, szintaxis és másolható példák | Vox.md</title>
+  <meta name="description" content="Hogyan állítsd be az Obsidian Templater bővítményét, mit jelent a &lt;% %&gt; és a &lt;%* %&gt;, puskalap a használt parancsokhoz, nyolc másolható sablon a kimenetével, valamint a Templater és az alap Templates összehasonlítása.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/obsidian-templater/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Obsidian Templater-puska: beállítás, szintaxis és másolható példák">
+  <meta property="og:description" content="Hogyan állítsd be az Obsidian Templater bővítményét, mit jelent a &lt;% %&gt; és a &lt;%* %&gt;, puskalap a használt parancsokhoz, nyolc másolható sablon a kimenetével, valamint a Templater és az alap Templates összehasonlítása.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/obsidian-templater/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+  <meta property="article:published_time" content="2026-11-28">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Obsidian Templater-puska: beállítás, szintaxis és másolható példák">
+  <meta name="twitter:description" content="Hogyan állítsd be az Obsidian Templater bővítményét, mit jelent a &lt;% %&gt; és a &lt;%* %&gt;, puskalap a használt parancsokhoz, nyolc másolható sablon a kimenetével, valamint a Templater és az alap Templates összehasonlítása.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Obsidian Templater-puska: beállítás, szintaxis és másolható példák",
+  "description": "Hogyan állítsd be az Obsidian Templater bővítményét, mit jelent a \u003c% %> és a \u003c%* %>, puskalap a használt parancsokhoz, nyolc másolható sablon a kimenetével, valamint a Templater és az alap Templates összehasonlítása.",
+  "image": "https://vox.isolated.tech/screenshots/01-route-heading-light.png",
+  "datePublished": "2026-11-28",
+  "dateModified": "2026-11-28",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/obsidian-templater/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Obsidian Templater puskalap: beállítás, szintaxis és másolható példák | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Obsidian Templater-puska: beállítás, szintaxis és másolható példák",
+      "item": "https://vox.isolated.tech/hu/blog/obsidian-templater/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Obsidian Templater puskalap: beállítás, szintaxis és másolható példák | Vox.md",
+  "description": "Hogyan állítsd be az Obsidian Templater bővítményét, mit jelent a \u003c% %> és a \u003c%* %>, puskalap a használt parancsokhoz, nyolc másolható sablon a kimenetével, valamint a Templater és az alap Templates összehasonlítása."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-templater/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-templater/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-templater/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-templater/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-templater/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-templater/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-templater/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-templater/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-templater/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-templater/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-templater/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-templater/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-templater/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-templater/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-templater/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-templater/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-templater/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-templater/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-templater/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-templater/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-templater/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-templater/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-templater/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-templater/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-templater/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-templater/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-templater/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-templater/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-templater/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-templater/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_b49036d26c5d">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-templater/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-templater/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-templater/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-templater/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-templater/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-templater/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-templater/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-templater/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-templater/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-templater/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-templater/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-templater/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-templater/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-templater/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-templater/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-templater/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-templater/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-templater/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-templater/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-templater/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-templater/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-templater/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-templater/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-templater/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-templater/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-templater/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-templater/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-templater/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-templater/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Obsidian · Templater · Útmutató</div>
+        <h1 class="hero-title">Obsidian Templater-puska: beállítás, szintaxis és másolható példák</h1>
+        <p class="hero-subtitle">Telepítsd és állítsd be a Templatert, ismerd meg a szintaxisát, és másolj ki nyolc, a dokumentációval összevetett sablont napi, megbeszélés-, heti és egyéb jegyzetekhez.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-11-28">2026. november 28.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Obsidian a Templater közösségi bővítménnyel. Nem kötelező: Vox.md iPhone-ra, iPadre vagy Macre, hogy rögzített tartalmakat adj a sablonjaiddal létrehozott jegyzetekhez.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Obsidian Templater-puska: beállítás, szintaxis és másolható példák">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p><strong>A Templater</strong> az Obsidian közösségi bővítménye, és nem azonos az alap Templates bővítménnyel. Kétféle címkéje van: a <code>&lt;% %&gt;</code> egy kifejezés eredményét szúrja be, a <code>&lt;%* %&gt;</code> pedig JavaScriptet futtat. A legtöbb gondot három beállítás okozza: <strong><code>Template folder location</code></strong>, <strong><code>Trigger Templater on new file creation</code></strong>, valamint a mappasablonok. Ha egy jegyzetben továbbra is nyers <code>&lt;% %&gt;</code> szöveg látszik, a Templater nem dolgozta fel.</p>
+      </div>
+      <p>Ez az oldal a hivatalos dokumentációt követi: <a href="https://silentvoid13.github.io/Templater/introduction.html" target="_blank" rel="noopener">Templater-dokumentáció</a>. Az alábbi függvények, argumentumok és beállítások mindegyike szerepel ebben a dokumentációban. A példák dátumai 2026-11-28-án létrehozott jegyzetet feltételeznek.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#install">A bővítmény telepítése és beállítása</a></li>
+        <li><a href="#syntax">Címkék és szintaxis</a></li>
+        <li><a href="#cheat-sheet">Puskalap</a></li>
+        <li><a href="#examples">Nyolc másolható példa</a></li>
+        <li><a href="#core-vs-templater">Alap Templates vagy Templater</a></li>
+        <li><a href="#troubleshooting">Hibaelhárítás</a></li>
+        <li><a href="#capture">Rögzített tartalmak hozzáadása Templater-jegyzetekhez iPhone-ról vagy Macről</a></li>
+        <li><a href="#faq">Kérdések</a></li>
+      </ol></nav>
+
+      <h2 id="install">1. A bővítmény telepítése és beállítása</h2>
+      <p>Telepítsd a Templatert az Obsidian beállításaiban a Közösségi bővítmények közül, és kapcsold be. A <a href="https://github.com/SilentVoid13/Templater" target="_blank" rel="noopener">Templater tárhelye</a> a teljes dokumentációra hivatkozik. Ezután nyisd meg a bővítmény beállításait; a <a href="https://silentvoid13.github.io/Templater/settings.html" target="_blank" rel="noopener">beállítások oldala</a> minden lehetőséget leír.</p>
+      <ol>
+        <li><strong><code>Template folder location</code>.</strong> A Templater ebből a mappából veszi a sablonjait. Ide tedd a sablonfájljaidat, például egy ilyen nevű mappába: <code>Templates</code>.</li>
+        <li><strong><code>Trigger Templater on new file creation</code>.</strong> Ha ez be van kapcsolva, a Templater feldolgozza az új fájlokban lévő parancsokat. Nélküle az új jegyzetben megmarad a <code>&lt;% %&gt;</code> szöveg, amíg magad be nem szúrsz egy sablont. A dokumentáció arra figyelmeztet, hogy ez nem biztonságos tartalomnál veszélyes lehet, ezért lásd: <a href="#troubleshooting">biztonság</a>.</li>
+        <li><strong><code>Template matching mode</code>.</strong> A lehetőségek: nincs, mappasablonok és fájlnévre illesztett regex-sablonok. Ha ez be van állítva: <strong><code>Folder templates</code></strong>, egy mappához sablonfájlt rendelhetsz, így a mappa minden új jegyzete megkapja a sablont. Ha több szabály is illik, a legmélyebb egyező mappa nyer. Az <strong><code>Only trigger for files matching a template rule</code></strong> a feldolgozást azokra az új fájlokra korlátozza, amelyek illenek valamelyik szabályodra.</li>
+        <li><strong><code>Automatic jump to cursor</code>.</strong> A sablon beszúrása után lefuttatja a kurzorparancsot; ettől lesz hasznos a <code>tp.file.cursor</code> (lásd: <a href="#cursor">6. példa</a>).</li>
+      </ol>
+      <p>Ha az aktuális jegyzetbe szúrnál be sablont, futtasd ezt a parancsot: <code>Templater: Open insert template modal</code> a parancspalettáról.</p>
+
+      <h2 id="syntax">2. Címkék és szintaxis</h2>
+      <p>Egy Templater-parancshoz nyitó címke és ilyen záró címke kell: <code>%&gt;</code>. A <a href="https://silentvoid13.github.io/Templater/commands/overview.html" target="_blank" rel="noopener">parancsok áttekintése</a> két fajtát sorol fel, amelyeket a nyitó címke különböztet meg:</p>
+      <ul>
+        <li><code>&lt;% %&gt;</code> egy <strong>behelyettesítő parancs</strong>. A benne lévő kifejezés eredményét írja ki, például: <code>&lt;% tp.date.now() %&gt;</code>.</li>
+        <li><code>&lt;%* %&gt;</code> egy <strong>JavaScript-végrehajtó parancs</strong>. Lefuttatja a benne lévő JavaScriptet, és alapból semmit sem ír ki.</li>
+      </ul>
+      <pre class="guide-code"><code>&lt;% tp.date.now("YYYY-MM-DD") %&gt;
+
+&lt;%* const name = await tp.system.prompt("Name"); -%&gt;
+Hello &lt;% name %&gt;</code></pre>
+      <p>Egy végrehajtó parancson belül használhatod a <code>tp</code> objektumot, az általad meghatározott változókat és az olyan globális objektumokat, mint az <code>app</code> és <code>moment</code>. Néhány függvény aszinkron, ezért ezzel hívd őket: <code>await</code>; <a href="https://silentvoid13.github.io/Templater/commands/execution-command.html" target="_blank" rel="noopener">végrehajtó parancsok oldala</a> megjegyzi, hogy ezekhez: <code>tp.system.prompt()</code> és <code>tp.system.suggester()</code> kell az <code>await</code>, ha az értéküket változóba mentenéd.</p>
+      <p>A végrehajtó parancs kimenete egy ilyen nevű változóban tárolódik: <code>tR</code>. Ha JavaScriptből írnál ki szöveget, ehhez fűzd hozzá:</p>
+      <pre class="guide-code"><code>&lt;%* tR += "test" -%&gt;</code></pre>
+      <p>Ez a következőt írja: <code>test</code> a jegyzetbe.</p>
+      <p><strong>Térközök kezelése.</strong> A Templater alapból egyetlen sortörést sem távolít el, ezért a végrehajtó parancsok üres sorokat hagyhatnak maguk után. A levágáshoz tegyél egy karaktert a címkébe: a <code>&lt;%-</code> egy sortörést vág le a parancs előtt, a <code>-%&gt;</code> egyet utána, az aláhúzásjel pedig (<code>&lt;%_</code> vagy <code>_%&gt;</code>) minden térközt levág előtte vagy utána. Lásd: <a href="https://silentvoid13.github.io/Templater/commands/whitespace-control.html" target="_blank" rel="noopener">térközök kezelése</a>.</p>
+      <pre class="guide-code"><code>&lt;%* if (tp.file.title.startsWith("Meeting")) { -%&gt;
+This is a meeting.
+&lt;%* } else { -%&gt;
+This is not a meeting.
+&lt;%* } -%&gt;</code></pre>
+      <p>Ha ez áll: <code>-%&gt;</code> minden végrehajtó címkén, akkor az ilyen című jegyzetbe: <code>Meeting notes</code> csak ez a sor kerül: <code>This is a meeting.</code>, körülötte üres sorok nélkül.</p>
+
+      <h2 id="cheat-sheet">3. Puskalap</h2>
+      <p>Ezeket a parancsokat használja a legtöbb sablon. Mindegyik a saját dokumentációs oldalára hivatkozik. A formátum-karakterláncok Moment.js-tokeneket használnak.</p>
+      <table class="docs-table">
+        <thead><tr><th>Parancs</th><th>Mit csinál?</th><th>Dokumentáció</th></tr></thead>
+        <tbody>
+          <tr><td><code>tp.date.now(format, offset, reference, reference_format)</code></td><td>A mai dátum. A <code>format</code> alapértéke: <code>"YYYY-MM-DD"</code>. Számként az <code>offset</code> napokat ad hozzá; karakterláncként ISO 8601 szerinti időtartamjelölést használ, például: <code>"P-1M"</code>. <code>reference</code> a mai nap helyett használandó dátum, például a jegyzet címe, a <code>reference_format</code> pedig ennek a dátumnak a formátuma.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/date-module.html" target="_blank" rel="noopener">dátummodul</a></td></tr>
+          <tr><td><code>tp.date.tomorrow(format)</code><br><code>tp.date.yesterday(format)</code></td><td>A holnapi vagy a tegnapi dátum. A <code>format</code> alapértéke: <code>"YYYY-MM-DD"</code>.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/date-module.html" target="_blank" rel="noopener">dátummodul</a></td></tr>
+          <tr><td><code>tp.date.weekday(format, weekday, reference, reference_format)</code></td><td>A hét egyik napja, a területi beállítás szerinti első naphoz képest. Ha a hétfő az első, a <code>0</code> a hétfőt, a <code>-7</code> az előző hét hétfőjét jelenti.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/date-module.html" target="_blank" rel="noopener">dátummodul</a></td></tr>
+          <tr><td><code>tp.file.title</code></td><td>A fájl címe.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/file-module.html" target="_blank" rel="noopener">fájlmodul</a></td></tr>
+          <tr><td><code>tp.file.creation_date(format)</code></td><td>A fájl létrehozásának dátuma. A <code>format</code> alapértéke: <code>"YYYY-MM-DD HH:mm"</code>.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/file-module.html" target="_blank" rel="noopener">fájlmodul</a></td></tr>
+          <tr><td><code>tp.file.cursor(order)</code></td><td>A sablon beszúrása után ide teszi a kurzort. Az <code>order</code> az ugrási sorrendet adja meg; ha ugyanaz a sorszám kétszer szerepel, több kurzort kapsz.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/file-module.html" target="_blank" rel="noopener">fájlmodul</a></td></tr>
+          <tr><td><code>tp.file.rename(new_title)</code></td><td>Átnevezi a fájlt, és megtartja a kiterjesztését. Így használd: <code>await</code>.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/file-module.html" target="_blank" rel="noopener">fájlmodul</a></td></tr>
+          <tr><td><code>tp.file.move(new_path)</code></td><td>Áthelyezi a fájlt. Az útvonal a tárolóhoz viszonyított, tartalmazza a mappát és a fájlnevet, kiterjesztés nélkül. Így használd: <code>await</code>.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/file-module.html" target="_blank" rel="noopener">fájlmodul</a></td></tr>
+          <tr><td><code>tp.file.include(include_link)</code></td><td>Beilleszti egy másik fájl tartalmát, például: <code>"[[MyFile]]"</code>. A beillesztett tartalomban lévő sablonok is feldolgozódnak. Szakaszokkal (<code>"[[MyFile#Section1]]"</code>) és blokkokkal is működik. Így használd: <code>await</code>.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/file-module.html" target="_blank" rel="noopener">fájlmodul</a></td></tr>
+          <tr><td><code>tp.system.prompt(prompt_text, default_value, throw_on_cancel, multiline, select_default_value)</code></td><td>Szöveget kér be. Alapból ezt adja vissza: <code>null</code>, ha megszakítod; a <code>throw_on_cancel</code> hatására viszont hibát dob. Használd ezt: <code>await</code> a válasz elmentéséhez.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/system-module.html" target="_blank" rel="noopener">rendszermodul</a></td></tr>
+          <tr><td><code>tp.system.suggester(text_items, items, throw_on_cancel, placeholder, limit, default_value)</code></td><td>Listát jelenít meg, amelyből választhatsz. A <code>text_items</code> az, amit látsz, az <code>items</code> pedig az értékeket tartalmazza, ugyanabban a sorrendben. Használd ezt: <code>await</code> a választás elmentéséhez.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/system-module.html" target="_blank" rel="noopener">rendszermodul</a></td></tr>
+          <tr><td><code>tp.frontmatter.&lt;key&gt;</code></td><td>A fájl egyik frontmatter-változójának értéke. Ha a névben szóköz van, használd ezt: <code>tp.frontmatter["note type"]</code>.</td><td><a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/frontmatter-module.html" target="_blank" rel="noopener">frontmatter-modul</a></td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="examples">4. Nyolc másolható példa</h2>
+      <p>Minden példa a sablont mutatja, utána pedig azt, ami lesz belőle. Mentsd a sablont fájlként a sablonmappádba, vagy használd mappasablonként.</p>
+
+      <h3 id="daily">1. Napi jegyzet az előző és a következő napra mutató hivatkozásokkal</h3>
+      <p>A jegyzet neve a dátum legyen, például <code>2026-11-28</code>. A dátumparancsok a címet olvassák viszonyítási alapként, így a hivatkozások akkor is a jegyzet saját napjához igazodnak, ha másik napon hozod létre. Az utolsó argumentumnak egyeznie kell a fájlnév formátumával. A <a href="/hu/blog/obsidian-daily-note-template/">napijegyzetsablon-generátor</a> ennél teljesebb változatot készít.</p>
+      <pre class="guide-code"><code>---
+date: &lt;% tp.file.title %&gt;
+---
+# &lt;% tp.date.now("dddd, MMMM D, YYYY", 0, tp.file.title, "YYYY-MM-DD") %&gt;
+
+[[&lt;% tp.date.now("YYYY-MM-DD", -1, tp.file.title, "YYYY-MM-DD") %&gt;]] | [[&lt;% tp.date.now("YYYY-MM-DD", 1, tp.file.title, "YYYY-MM-DD") %&gt;]]</code></pre>
+      <p>Az ilyen című jegyzet kimenete: <code>2026-11-28</code>:</p>
+      <pre class="guide-code"><code>---
+date: 2026-11-28
+---
+# Saturday, November 28, 2026
+
+[[2026-11-27]] | [[2026-11-29]]</code></pre>
+
+      <h3 id="meeting">2. Megbeszélésjegyzet, amely rákérdez a résztvevőkre</h3>
+      <p>A Templater a sablon futásakor rákérdez a résztvevőkre, és a tulajdonságok közé írja a választ. A <a href="/hu/blog/obsidian-meeting-notes-template/">megbeszélésjegyzetsablon-generátor</a> napirend- és teendőszakaszt is hozzáad.</p>
+      <pre class="guide-code"><code>&lt;%* const attendees = await tp.system.prompt("Attendees, separated by commas"); -%&gt;
+---
+date: &lt;% tp.date.now("YYYY-MM-DD") %&gt;
+attendees: &lt;% attendees %&gt;
+---
+# &lt;% tp.file.title %&gt;
+
+## Notes</code></pre>
+      <p>Az ilyen című jegyzet kimenete: <code>Design review</code>, ha ezt válaszolod: <code>Ana, Ben</code>:</p>
+      <pre class="guide-code"><code>---
+date: 2026-11-28
+attendees: Ana, Ben
+---
+# Design review
+
+## Notes</code></pre>
+
+      <h3 id="rename-move">3. Jegyzet, amely egy kérdés alapján átnevezi magát, és egy mappába kerül</h3>
+      <p>Az útvonalak a tárolóhoz viszonyítottak, kiterjesztés nélkül. Ez a vázlat ide helyez át egy új jegyzetet: <code>Projects</code>.</p>
+      <pre class="guide-code"><code>&lt;%* const name = await tp.system.prompt("Note name");
+await tp.file.rename(name);
+await tp.file.move("/Projects/" + name); -%&gt;
+# &lt;% name %&gt;</code></pre>
+      <p>Ha ezt válaszolod: <code>Project kickoff</code>, a fájl itt jön létre: <code>Projects/Project kickoff.md</code>, ezzel a tartalommal:</p>
+      <pre class="guide-code"><code>Projects/Project kickoff.md
+
+# Project kickoff</code></pre>
+
+      <h3 id="suggester">4. Választólista a jegyzet típusához</h3>
+      <p>Az első lista az, amit látsz, a második pedig az elmentett érték. Az érték egy tulajdonságba kerül, amelyre később szűrhetsz.</p>
+      <pre class="guide-code"><code>&lt;%* const type = await tp.system.suggester(["Meeting", "Idea", "Book"], ["meeting", "idea", "book"]); -%&gt;
+---
+type: &lt;% type %&gt;
+---
+# &lt;% tp.file.title %&gt;</code></pre>
+      <p>Ha ezt választod: <strong><code>Idea</code></strong> egy új jegyzetben:</p>
+      <pre class="guide-code"><code>---
+type: idea
+---
+# Untitled</code></pre>
+
+      <h3 id="properties">5. A Templater által kitöltött tulajdonságok</h3>
+      <p>A Templater a frontmatterbe írja a szöveget, az Obsidian pedig tulajdonságként olvassa. A hivatkozást tartalmazó értéket tedd idézőjelbe, így: <code>"[[Name]]"</code>. Lásd: <a href="/hu/blog/obsidian-properties-generator/">a tulajdonságok generátora</a> az érvényes YAML-hoz.</p>
+      <pre class="guide-code"><code>---
+created: &lt;% tp.date.now("YYYY-MM-DD") %&gt;
+title: &lt;% tp.file.title %&gt;
+status: draft
+---</code></pre>
+      <p>Az ilyen című jegyzet kimenete: <code>Reading list</code>:</p>
+      <pre class="guide-code"><code>---
+created: 2026-11-28
+title: Reading list
+status: draft
+---</code></pre>
+      <p>A fájlban már meglévő tulajdonságok olvasásához használd ezt: <code>tp.frontmatter</code>:</p>
+      <pre class="guide-code"><code>---
+alias: Ana
+note type: person
+---
+&lt;% tp.frontmatter.alias %&gt; is a &lt;% tp.frontmatter["note type"] %&gt;.</code></pre>
+      <p>Ennek eredménye:</p>
+      <pre class="guide-code"><code>---
+alias: Ana
+note type: person
+---
+Ana is a person.</code></pre>
+      <p>Ha a jegyzeteidben már megvannak ezek a tulajdonságok, szűrj rájuk egy base-zel: az <a href="/hu/blog/obsidian-bases-generator/">Obsidian Bases-generátor</a> elkészíti a szűrőket és a nézeteket.</p>
+
+      <h3 id="cursor">6. A kurzor elhelyezése</h3>
+      <p><code>tp.file.cursor</code> nem ír szöveget. Azt jelöli, hová kerül a kurzor a beszúrás után; a jelölések között az Obsidian beállításaiban megadott gyorsbillentyűvel lépkedhetsz. Ha be van kapcsolva az <strong><code>Automatic jump to cursor</code></strong>, a Templater a sablon beszúrása után lefuttatja a kurzorparancsot.</p>
+      <pre class="guide-code"><code># &lt;% tp.file.title %&gt;
+
+## Summary
+&lt;% tp.file.cursor(1) %&gt;
+
+## Next steps
+&lt;% tp.file.cursor(2) %&gt;</code></pre>
+      <p>Az ilyen című jegyzet kimenete: <code>Weekly review</code>, a kurzorral (itt így jelölve: <code>|</code>) az első jelölésnél:</p>
+      <pre class="guide-code"><code># Weekly review
+
+## Summary
+|
+
+## Next steps</code></pre>
+
+      <h3 id="include">7. Újrahasználható részlet ezzel: <code>tp.file.include</code></h3>
+      <p>Tedd a részletet külön jegyzetbe, amelynek itt ez a neve: <code>Footer snippet</code>:</p>
+      <pre class="guide-code"><code>---
+Created on &lt;% tp.date.now("YYYY-MM-DD") %&gt;</code></pre>
+      <p>Ezután illeszd be más sablonokba. A beillesztett tartalomban lévő sablonok is feldolgozódnak.</p>
+      <pre class="guide-code"><code># &lt;% tp.file.title %&gt;
+
+&lt;% await tp.file.include("[[Footer snippet]]") %&gt;</code></pre>
+      <p>Az ilyen című jegyzet kimenete: <code>Project plan</code>:</p>
+      <pre class="guide-code"><code># Project plan
+
+---
+Created on 2026-11-28</code></pre>
+
+      <h3 id="weekly">8. Heti jegyzet</h3>
+      <p>A jegyzet neve a hét bármelyik dátuma lehet, például <code>2026-11-28</code>. Ha a hétfő a hét első napja, a <code>0</code> az adott hét hétfője, a <code>-7</code> és <code>7</code> pedig az előtte és az utána következő hétfő.</p>
+      <pre class="guide-code"><code>---
+week_start: &lt;% tp.date.weekday("YYYY-MM-DD", 0, tp.file.title, "YYYY-MM-DD") %&gt;
+---
+# Week of &lt;% tp.date.weekday("YYYY-MM-DD", 0, tp.file.title, "YYYY-MM-DD") %&gt;
+
+Previous: [[&lt;% tp.date.weekday("YYYY-MM-DD", -7, tp.file.title, "YYYY-MM-DD") %&gt;]]
+Next: [[&lt;% tp.date.weekday("YYYY-MM-DD", 7, tp.file.title, "YYYY-MM-DD") %&gt;]]</code></pre>
+      <p>Az ilyen című jegyzet kimenete: <code>2026-11-28</code>:</p>
+      <pre class="guide-code"><code>---
+week_start: 2026-11-23
+---
+# Week of 2026-11-23
+
+Previous: [[2026-11-16]]
+Next: [[2026-11-30]]</code></pre>
+      <p>A hét napjának száma a területi beállításod szerinti első naptól számít, ezért más területi beállítás más hétfőt adhat.</p>
+
+      <h2 id="core-vs-templater">5. Alap Templates vagy Templater</h2>
+      <p>Az alap Templates az Obsidianhoz járó bővítmény. A <a href="https://obsidian.md/help/plugins/templates" target="_blank" rel="noopener">súgóoldala</a> ezeket a változókat dokumentálja: <code>{{title}}</code>, <code>{{date}}</code> és <code>{{time}}</code>. A Templater közösségi bővítmény, bővebb nyelvvel.</p>
+      <table class="docs-table">
+        <thead><tr><th></th><th>Az alap Templates</th><th>A Templater</th></tr></thead>
+        <tbody>
+          <tr><td>Dátumtokenek</td><td><code>{{date}}</code> és <code>{{time}}</code>, a kettőspont után Moment.js-formátummal, például <code>{{date:YYYY-MM-DD}}</code></td><td><code>tp.date.now</code>, <code>tp.date.tomorrow</code>, <code>tp.date.yesterday</code> és <code>tp.date.weekday</code>, Moment.js-formátumokkal</td></tr>
+          <tr><td>Eltolás</td><td>A súgóoldal nem dokumentál ilyet</td><td>Igen: napok száma vagy ISO 8601 szerinti időtartam, valamint egy nem kötelező viszonyítási dátum</td></tr>
+          <tr><td>Bekérés</td><td>A súgóoldal nem dokumentál ilyet</td><td><code>tp.system.prompt</code> és <code>tp.system.suggester</code></td></tr>
+          <tr><td>Szkriptek</td><td>A súgóoldal nem dokumentál ilyet</td><td>Igen, ezzel: <code>&lt;%* %&gt;</code></td></tr>
+          <tr><td>Mobiltámogatás</td><td>A súgóoldal nem említi</td><td>A dokumentációban van egy <strong><code>Syntax Highlighting on Mobile</code></strong> beállítás, de nincs lista arról, mi működik mobilon</td></tr>
+          <tr><td>Biztonság</td><td>A felsorolt változókat helyettesíti be</td><td>JavaScriptet futtat, ezért csak megbízható sablonokat használj</td></tr>
+        </tbody>
+      </table>
+      <p>Napi jegyzethez ez a bővítmény: <a href="https://obsidian.md/help/plugins/daily-notes" target="_blank" rel="noopener">Napi jegyzetek</a> alap Templates-sablont is használhat, ezzel a beállítással: <strong>Sablonfájl helye</strong>. Ha a címből kiolvasott előző és következő napi hivatkozásokra van szükséged, Templater kell; a <a href="/hu/blog/obsidian-daily-note-template/">napijegyzetsablon-generátor</a> bármelyik változatot megírja.</p>
+      <p><strong>Biztonság.</strong> A Templater tetszőleges JavaScriptet futtathat, és a tárhelye arra figyelmeztet, hogy rendszerparancsokat is. Csak olyan sablonokat és kódrészleteket használj, amelyeket értesz és amelyekben megbízol, és bánj óvatosan ezzel: <strong><code>Trigger Templater on new file creation</code></strong>: ez az új fájlokban lévő parancsokat dolgozza fel, ezért lefuthat egy ismeretlen forrásból származó jegyzet <code>&lt;%* %&gt;</code> kódja. Az <strong><code>Only trigger for files matching a template rule</code></strong> lehetőség szűkíti ezt.</p>
+
+      <h2 id="troubleshooting">6. Hibaelhárítás</h2>
+      <h3>A parancsok nyers szövegként maradnak meg</h3>
+      <p>A Templater nem dolgozta fel a jegyzetet. Ellenőrizd, hogy a bővítmény be van-e kapcsolva, hogy a <strong><code>Trigger Templater on new file creation</code></strong> be van-e kapcsolva, és hogy a jegyzet olyan mappában van-e, amelyhez tartozik mappasablon (vagy szúrd be a sablont ezzel: <code>Templater: Open insert template modal</code>). Ha a jegyzetet valami más hozta létre, szúrd be kézzel a sablont. Azt is ellenőrizd, hogy a sablon itt van-e: <strong><code>Template folder location</code></strong>.</p>
+      <h3>Rossz dátum a napi jegyzetekben</h3>
+      <p><code>tp.date.now()</code> önmagában a mai napot adja. A jegyzet dátumához add meg a viszonyítási dátumot a címből: <code>tp.date.now("YYYY-MM-DD", 0, tp.file.title, "YYYY-MM-DD")</code>. Az utolsó argumentumnak egyeznie kell a fájlneveid formátumával.</p>
+      <h3>Fölösleges üres sorok</h3>
+      <p>A végrehajtó parancsok sortörést hagynak maguk után. Zárd a címkét ezzel: <code>-%&gt;</code>, hogy levágd. Lásd: <a href="#syntax">térközök kezelése</a> és <a href="https://silentvoid13.github.io/Templater/commands/whitespace-control.html" target="_blank" rel="noopener">hivatalos oldal</a>.</p>
+      <h3>Sablonok mobilon</h3>
+      <p>Az általam megnézett dokumentáció nem írja, mely Templater-funkciók működnek mobilon; csak egy mobilos szintaxiskiemelési beállítást említ, amelyről arra figyelmeztet, hogy elronthatja az élő előnézetet. Mielőtt építenél rá, próbálj ki egy kis sablont a saját készülékeden.</p>
+      <h3>Egy bekérés ezt adja vissza: <code>null</code></h3>
+      <p>Ha megszakítod a <code>tp.system.prompt</code> kérdését, ezt adja vissza: <code>null</code>, hacsak nem állítod be ezt: <code>throw_on_cancel</code>. Ha a sablon többi részének értékre van szüksége, kezeld ezt egy végrehajtó parancsban.</p>
+
+      <p>Sablon törzsét írod? Az <a href="/hu/blog/obsidian-markdown-cheat-sheet/">Obsidian Markdown puskalap</a> felsorolja, milyen Markdown-elemeket tehetsz bele.</p>
+
+      <h2 id="capture">7. Rögzített tartalmak hozzáadása Templater-jegyzetekhez iPhone-ról vagy Macről</h2>
+      <p>A sablon adja a jegyzet formáját. A Vox.md ezután szöveget vagy hangot adhat hozzá iPhone-ról, iPadről vagy Macről. A hang átírása a készüléken történik, és a szöveg egy meglévő Markdown-jegyzetbe kerül: egy gördülő napi jegyzetbe vagy egy kiválasztott címsor alá. Egy Route a tárolódban lévő sablonfájlt, bejegyzéssablont, illetve Vox.md-tokeneket tartalmazó elő- és utótagot is használhat, például: <code>{location}</code>. A <a href="/hu/docs/#presets">Route-referencia</a> felsorolja a lehetőségeket.</p>
+      <p><strong>A Vox.md egyszerű Markdownt ír. Templater-parancsokat nem futtat.</strong> Ha a Vox.md olyan fájlt hoz létre, amelyben <code>&lt;% %&gt;</code> parancsok vannak, a Vox.md nem futtatja őket, és ez az oldal nem állítja, hogy a Templater feldolgozza a Vox.md által írt fájlokat. Biztonságos megoldás, ha a napi jegyzet létrehozását az Obsidianra és a Templaterre bízod, majd a Vox.md Route-ot erre a meglévő jegyzetre és címsorra irányítod, például: <code>## Inbox</code>.</p>
+      <p>A <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">napi jegyzet útmutatója</a> a Route beállítását tárgyalja, a <a href="/hu/blog/obsidian-capture-templates/">rögzítési sablonok</a> pedig a Vox.md-tokeneket. A felvételi és átírási funkciókhoz Vox.md Korlátlan kell, amelyhez a jogosult fiókoknak 7 napos ingyenes próbaidőszak jár.</p>
+      <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_b49036d26c5d">Adj hang- és szövegrögzítéseket a Templaterrel készült napi jegyzetedhez iPhone-ról vagy Macről.</a></p>
+
+      <h2 id="faq">8. Kérdések</h2>
+      <h3>Biztonságos a Templater?</h3>
+      <p>Annyira biztonságos, mint a sablonok, amelyeket futtatsz. A Templater JavaScriptet futtathat, és a tárhelye arra figyelmeztet, hogy rendszerparancsokat is. Olyan sablonokat használj, amelyeket te írtál vagy értesz, és az új fájlra induló működést korlátozd az általad felügyelt mappaszabályokra.</p>
+      <h3>Működik a Templater mobilon?</h3>
+      <p>Az általam megnézett dokumentációban van egy ilyen nevű beállítás: <strong><code>Syntax Highlighting on Mobile</code></strong>, de nem sorolja fel, mely funkciók működnek ott. Próbáld ki a sablonodat azon a készüléken, amelyet használni fogsz.</p>
+      <h3>Templater vagy alap Templates a napi jegyzetekhez?</h3>
+      <p>Az alap Templates elég a címhez, a dátumhoz és az időhöz. Válaszd a Templatert, ha az előző és a következő napra mutató hivatkozásokat, bekéréseket vagy mappasablonokat szeretnél. Az <a href="#core-vs-templater">összehasonlító táblázat</a> mutatja a különbségeket, a <a href="/hu/blog/obsidian-daily-note-template/">napijegyzetsablon-generátor</a> pedig bármelyiket elkészíti.</p>
+      <h3>Mi a különbség ezek között: <code>&lt;% %&gt;</code> és <code>&lt;%* %&gt;</code>?</h3>
+      <p><code>&lt;% %&gt;</code> egy kifejezés eredményét írja ki. A <code>&lt;%* %&gt;</code> JavaScriptet futtat, és semmit sem ír ki, hacsak nem fűzöl hozzá szöveget ehhez: <code>tR</code>.</p>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytasd a beállítást</div><ul>
+        <li><a href="/hu/blog/obsidian-daily-note-template/">Napijegyzetsablon-generátor</a></li>
+        <li><a href="/hu/blog/obsidian-meeting-notes-template/">Megbeszélésjegyzetsablon-generátor</a></li>
+        <li><a href="/hu/blog/obsidian-properties-generator/">Tulajdonságok generátora és ellenőrzője</a></li>
+        <li><a href="/hu/blog/obsidian-bases-generator/">Obsidian Bases-generátor</a></li>
+        <li><a href="/hu/blog/obsidian-capture-templates/">Rögzítési sablonok a Vox.md-hez</a></li>
+        <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Hozzáfűzés egy Obsidian napi jegyzethez</a></li>
+        <li><a href="/hu/docs/#presets">Route-referencia</a></li>
+      </ul></nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_b49036d26c5d">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-templater/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-templater/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-templater/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-templater/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-templater/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-templater/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-templater/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-templater/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-templater/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-templater/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-templater/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-templater/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-templater/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-templater/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-templater/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-templater/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-templater/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-templater/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-templater/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-templater/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-templater/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-templater/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-templater/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-templater/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-templater/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-templater/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-templater/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-templater/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-templater/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-search-section="מקטע" data-search-guide="מדריך" data-search-empty="אין תוצאות עבור ״{query}״">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>התיעוד של Vox.md: מדריך התכונות המלא</title>
+  <meta name="description" content="התיעוד המלא של Vox.md: שמירה מהירה, Routes, יעדי Markdown, המקלדת ל-iOS, מודלי תמלול מקומיים, ווידג׳טים, קיצורי דרך, Apple Watch ו-Mac.">
+  <link rel="canonical" href="https://vox.isolated.tech/he/docs/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="התיעוד של Vox.md למודלי שפה">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="התיעוד של Vox.md: מדריך התכונות המלא">
+  <meta property="og:description" content="הכירו כל תכונה קיימת של Vox.md, משמירה אמינה ב-Markdown ו-Routes ועד מודלי דיבור מקומיים, המקלדת, Apple Watch ו-Mac.">
+  <meta property="og:url" content="https://vox.isolated.tech/he/docs/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="התיעוד של Vox.md">
+  <meta name="twitter:description" content="המדריך המלא לשמירה, לניתוב, לתמלול ולשילובי המערכת של Vox.md.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "מדריך התכונות המלא של Vox.md",
+  "description": "תיעוד של כל תכונה קיימת ב־Vox.md: שמירה, ניתוב, תמלול, מקלדת, שילובי מערכת, Apple Watch ו-Mac.",
+  "dateModified": "2026-10-26",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "mainEntityOfPage": "https://vox.isolated.tech/he/docs/",
+  "inLanguage": "he",
+  "name": "התיעוד של Vox.md: מדריך התכונות המלא"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/he/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "תיעוד",
+      "item": "https://vox.isolated.tech/he/docs/"
+    }
+  ],
+  "inLanguage": "he",
+  "name": "התיעוד של Vox.md: מדריך התכונות המלא",
+  "description": "התיעוד המלא של Vox.md: שמירה מהירה, Routes, יעדי Markdown, המקלדת ל-iOS, מודלי תמלול מקומיים, ווידג׳טים, קיצורי דרך, Apple Watch ו-Mac."
+}
+</script>
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/geist.css">
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" title="ממשק ה-API של Vox.md למידע ציבורי">
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/docs/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/docs/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/docs/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/docs/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/docs/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/docs/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/docs/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/docs/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/docs/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/docs/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/docs/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/docs/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/docs/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/docs/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/docs/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/docs/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/docs/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/docs/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/docs/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/docs/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/docs/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/docs/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/docs/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/docs/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/docs/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/docs/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/docs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/docs/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/docs/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/docs/">
+</head>
+<body>
+
+<header class="docs-header">
+<nav aria-label="ניווט ראשי">
+  <div class="nav-inner docs-header-inner">
+    <a href="/he/" class="logo" aria-label="דף הבית של Vox.md">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md <span class="logo-sub">/ תיעוד</span></span>
+    </a>
+    <form class="docs-search" role="search" action="./" onsubmit="return false">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+      <input id="docs-search-input" type="search" placeholder="חיפוש בתיעוד" aria-label="חיפוש בתיעוד" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="docs-search-results" aria-keyshortcuts="/">
+      <kbd aria-hidden="true">/</kbd>
+      <ul class="docs-search-results" id="docs-search-results" role="listbox" aria-label="תוצאות חיפוש" hidden></ul>
+    </form>
+    <ul class="docs-header-links">
+      <li><a href="/he/blog/">בלוג</a></li>
+      <li><a href="/he/privacy">פרטיות</a></li>
+      <li><a class="mono" href="/llms.txt">llms.txt</a></li>
+    </ul>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/docs/" lang="en" hreflang="en">English</a></li><li><a href="/ar/docs/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/docs/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/docs/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/docs/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/docs/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/docs/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/docs/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/docs/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/docs/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/docs/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/docs/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/docs/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/docs/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/docs/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/docs/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/docs/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/docs/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/docs/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/docs/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/docs/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/docs/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/docs/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/docs/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/docs/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/docs/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/docs/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/docs/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/docs/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+</header>
+
+<main>
+
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" aria-label="בדף הזה">
+      <div class="docs-sidebar-title">בדף הזה</div>
+      <ol>
+        <li><a href="#getting-started">צעדים ראשונים</a></li>
+        <li><a href="#quick-capture">שמירה מהירה</a></li>
+        <li><a href="#presets">Routes</a></li>
+        <li><a href="/he/docs/location/">מיקום נוכחי ו-{location}</a></li>
+        <li><a href="#models">מודלים ותמלול</a></li>
+        <li><a href="#keyboard">מקלדת iOS</a></li>
+        <li><a href="#system-integrations">שילובי מערכת</a></li>
+        <li><a href="#apple-watch">Apple Watch</a></li>
+        <li><a href="#mac">אפליקציית העזר ל-Mac</a></li>
+        <li><a href="#history-settings">ספרייה, הגדרות ופרטיות</a></li>
+        <li><a href="#troubleshooting">פתרון בעיות</a></li>
+      </ol>
+    </aside>
+
+    <div class="docs-main">
+      <header class="docs-intro" aria-labelledby="docs-title">
+      <div class="page-eyebrow">תיעוד · מדריך המוצר הנוכחי</div>
+      <h1 class="page-title" id="docs-title">כל מה שאפשר לעשות עם Vox.md</h1>
+      <p class="docs-hero-copy">מדריך מלא לשמירה, ל-Routes, לניתוב Markdown, למקלדת הקולית, למודלים מקומיים, לשילובים במערכות Apple, ל-Apple Watch, ל-Mac, להיסטוריה, להגדרות ולפרטיות.</p>
+      <div class="docs-meta-row" aria-label="עובדות על התיעוד">
+        <span>עודכן ב-26 באוקטובר 2026</span>
+        <span>iOS 17.6+</span>
+        <span>macOS 14+</span>
+        <span>watchOS 10+</span>
+      </div>
+      </header>
+
+      <section class="docs-directory" aria-labelledby="browse-docs">
+      <h2 class="visually-hidden" id="browse-docs">עיון לפי קטגוריה</h2>
+      <div class="docs-category-grid">
+        <a class="docs-category-card" href="#getting-started"><span>01</span><strong>צעדים ראשונים</strong><small>פלטפורמות, הגדרה, הרשאות ושמירה ראשונה</small></a>
+        <a class="docs-category-card" href="#quick-capture"><span>02</span><strong>שמירה מהירה</strong><small>עורך, מדיה, קול, סרגל Capture וטיוטות</small></a>
+        <a class="docs-category-card" href="#presets"><span>03</span><strong>Routes</strong><small>עיבוד, מטא-נתונים, יעדים ותבניות</small></a>
+        <a class="docs-category-card is-guide" href="/he/docs/location/"><span>מדריך</span><strong>מיקום נוכחי וגם <code>{location}</code></strong><small>קישורים עם טוקן בלבד, מטא-נתונים אופציונליים, דיוק, פרטיות ומעבר גרסה</small></a>
+        <a class="docs-category-card" href="#models"><span>04</span><strong>מודלים</strong><small>אוטומטי, Apple Speech, Whisper ו-Parakeet</small></a>
+        <a class="docs-category-card" href="#keyboard"><span>05</span><strong>מקלדת</strong><small>הגדרה, הכתבה, הוספת טקסט, משוב רטט ועצירה אוטומטית</small></a>
+        <a class="docs-category-card" href="#system-integrations"><span>06</span><strong>שילובי מערכת</strong><small>ווידג׳טים, תפריט השיתוף, קיצורי דרך וקישורי עומק</small></a>
+        <a class="docs-category-card" href="#apple-watch"><span>07</span><strong>Apple Watch</strong><small>הקלטה, סנכרון Routes, תור וקומפליקציות</small></a>
+        <a class="docs-category-card" href="#mac"><span>08</span><strong>Mac</strong><small>הקלטת פגישות, סביבת עבודה, שורת התפריטים וקיצורי מקלדת גלובליים</small></a>
+        <a class="docs-category-card" href="#history-settings"><span>09</span><strong>ספרייה והגדרות</strong><small>שחזור, נתונים סטטיסטיים, פרטיות, מגבלות, רכישה ותמיכה</small></a>
+      </div>
+      </section>
+
+
+    <article class="docs-content">
+      <section class="docs-section" id="getting-started">
+        <div class="docs-section-label">01 / צעדים ראשונים</div>
+        <h2>שמרו ל-Markdown בלי לבנות עוד מאגר פתקים סגור</h2>
+        <p>Vox.md היא אפליקציית שמירה מהירה שפועלת קודם כול מקומית. היא כותבת Markdown תקני וקבצים מצורפים לכספת Obsidian או לתיקייה אחרת שניתנת לכתיבה שבחרתם דרך ״קבצים״. לא נדרשים חשבון Vox.md, תוסף או מסד פתקים מתארח.</p>
+
+        <p>לתהליך קולי מלא, <a href="/he/blog/voice-notes-to-obsidian-iphone/">עקבו אחר המדריך לפתקים קוליים מ-iPhone ל-Obsidian</a>, מבחירת תיקייה ועד בדיקת ה-Markdown שנוצר.</p>
+
+        <p>מתלבטים בין שיטות שמירה? קראו את <a href="/he/blog/obsidian-quick-capture-iphone/">המדריך לבחירת שיטת שמירה ב-iPhone</a> או <a href="/he/compare/vox-md-vs-obsidian-quick-capture/">השוו את Vox.md לשמירה המובנית של Obsidian</a>.</p>
+
+        <div class="docs-table-wrap" id="platform-availability">
+          <table class="docs-table">
+            <thead><tr><th>פלטפורמה</th><th>דרישה</th><th>מה זמין</th></tr></thead>
+            <tbody>
+              <tr><td>iPhone ו-iPad</td><td class="req">iOS/iPadOS 17.6+</td><td>שמירה מהירה, מקלדת, תפריט השיתוף, ווידג׳טים, קיצורי דרך, פעילויות בזמן אמת, היסטוריה והגדרות</td></tr>
+              <tr><td>Mac</td><td class="req">macOS 14+</td><td>סביבת Capture, הקלטה וייבוא, Routes, מודלים, היסטוריה, שורת התפריטים וקיצורי מקלדת גלובליים</td></tr>
+              <tr><td>Apple Watch</td><td class="req">watchOS 10+</td><td>הקלטה מקומית, בחירת Route, תור סנכרון, מסירת הקלטה בלבד וקומפליקציה</td></tr>
+              <tr><td>טלפונים וטאבלטים עם Android</td><td class="req">Android 9+, דרך <a href="https://play.google.com/store/apps/details?id=md.vox.android">Google Play</a></td><td>שמירה, Routes, תמלול במכשיר, מקלדת (שיטת קלט), תפריט שיתוף, ווידג׳טים, אריח בהגדרות המהירות והיסטוריה</td></tr>
+              <tr><td>Wear OS</td><td class="req">Wear OS 3+, בקישור לאפליקציה ב-Android</td><td>הקלטה מקומית, בחירת Route, אריח, קומפליקציה וסנכרון לטלפון</td></tr>
+              <tr><td>פקדים במרכז הבקרה</td><td class="req">iOS 18+</td><td>פקדי שמירה מהירה והקלטה לפי Route</td></tr>
+              <tr><td>המנוע האוטומטי של Apple Speech</td><td class="req">מכשיר ושפה נתמכים ב-iOS 26</td><td>תמלול במכשיר בזמן אמת ותמלול לאחר ההקלטה, בניהול המערכת</td></tr>
+              <tr><td>עיבוד באמצעות Apple Intelligence</td><td class="req">מכשיר תואם עם iOS/macOS 26</td><td>ניקוי, פלט מובנה והנחיות מותאמות אישית במכשיר, עם חלופות גיבוי</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="docs-callout">
+          <p><strong>תהליך העבודה הבסיסי.</strong> בחרו Route, חברו את היעד שלו, הקלידו או הוסיפו תוכן בשמירה המהירה והקישו על ״שליחה״. ה-Route קובע איך התוכן יעובד, יעוצב וימוקם בפתקים שלכם.</p>
+        </div>
+
+
+        <h3 id="first-capture">השמירה הראשונה שלכם</h3>
+        <ol class="docs-steps">
+          <li><strong>פתחו את Vox.md.</strong><span>האפליקציה נפתחת ישירות בעורך ה-Markdown, ששומר את הטיוטה שלכם.</span></li>
+          <li><strong>בחרו Route.</strong><span>אי אפשר למחוק את ה-Route המובנה שמשמש כברירת מחדל, אבל אפשר להשבית אותו. השאירו לפחות Route אחד מופעל והגדירו לו יעד.</span></li>
+          <li><strong>הגדירו את היעד שלו.</strong><span>הקישו על <em>הגדרת יעד</em>, בחרו כספת Obsidian או תיקייה ב״קבצים״, ואז בחרו פתק חדש, מתגלגל או קיים.</span></li>
+          <li><strong>הוסיפו תוכן.</strong><span>הקלידו Markdown או הוסיפו קישור, תמונה, קובץ, סריקה, שרטוט, מיקום או הקלטה קולית.</span></li>
+          <li><strong>הקישו על ״שליחה״.</strong><span>Vox.md שומרת לפי ה-Route שנבחר ומדווחת <em>הפריט נשלח</em>. פריטים שנכשלו או ממתינים בתור נשארים זמינים לשחזור.</span></li>
+        </ol>
+
+        <h3 id="permissions">הרשאות וגישה למערכת</h3>
+        <ul>
+          <li><strong>מיקרופון:</strong> הקלטה קולית, תמלול מקומי, האזנה מהמקלדת ולכידת אודיו. השמירה המהירה עשויה להציג את הבקשה הזאת כשסביבת העבודה נפתחת בפעם הראשונה, לפני שהתחלתם להקליט.</li>
+          <li><strong>זיהוי דיבור:</strong> Apple Speech במערכות נתמכות.</li>
+          <li><strong>גישה לתיקיות ב״קבצים״:</strong> יעדים, תבניות, ייבוא ופלט של הקלטות בלבד מהשעון.</li>
+          <li><strong>מצלמה ותמונות נבחרות:</strong> רק כשאתם מוסיפים מדיה, צילומי מסך, תמונות יומן או סריקות.</li>
+          <li><strong>מיקום בזמן השימוש:</strong> רק לפקודה העצמאית ״מיקום נוכחי״ בסרגל Capture, או כש-Route שהפעלתם בו מיקום זקוק למיקום היחיד שלו מרגע השמירה. Vox.md אף פעם לא עוקבת אחר המיקום ברציפות או ברקע.</li>
+          <li><strong>עדכונים:</strong> מצב מסירה אופציונלי, כולל כשלים ב-Apple Watch שקרו ללא השגחה.</li>
+          <li><strong>מתן גישה מלאה למקלדת:</strong> נדרש כדי שמקלדת Vox.md תוכל להשתמש בתהליך המשותף עם האפליקציה במכשיר. ראו <a href="#keyboard-setup">הגדרת המקלדת</a>.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section" id="quick-capture">
+        <div class="docs-section-label">02 / שמירה מהירה</div>
+        <h2>עורך אחד אמין לטקסט, למדיה, לקבצים ולקול</h2>
+        <p>השמירה המהירה היא סביבת העבודה הראשית ב-iOS וב-iPadOS. תפריט ה-Route משנה את תהליך העבודה הנוכחי; תפריט היעד מציג מראש לאן תימסר הטיוטה, או משנה זאת באופן זמני. הסרגל התחתון פותח גם את הספרייה וההגדרות, ויכול להציג או להסתיר את מקלדת המסך.</p>
+
+        <h3 id="durable-drafts">טיוטות עמידות ומסירה בטוחה</h3>
+        <ul>
+          <li>הטקסט, הקבצים המצורפים, ה-Route שנבחר, שינויי היעד ומקור השמירה שורדים השהיה והפעלה מחדש.</li>
+          <li>עריכות נשמרות אחרי השהיה קצרה, והעברת האפליקציה לרקע מפעילה שמירה מיידית.</li>
+          <li>אם תמשיכו לערוך בזמן שליחה, העריכות החדשות יותר יישמרו בטיוטה חדשה ולא יימחקו.</li>
+          <li>צריך להגדיר יעד לפני המסירה. העורך מציג <em>לא הוגדר יעד</em> עם פעולת הגדרה כשצריך.</li>
+          <li>בקשות שמירה שבטוח לנסות שוב נרשמות ביומן מקומי, כך שאפשר לנסות מחדש אחרי כשל בהרשאה, בספק הקבצים או בסנכרון.</li>
+          <li>עורך ריק מציג ציטוט השראה מהמטמון עד שתוסיפו טקסט, גם אחרי שבחרתם Route או צירפתם קובץ; הבקשות לציטוטים אף פעם לא כוללות את הטיוטה שלכם.</li>
+        </ul>
+
+        <p>להדרכה ממוקדת משימה, ראו <a href="/he/blog/save-links-photos-obsidian-iphone/">שמירת קישורים, תמונות וסריקות ב-Obsidian</a>.</p>
+
+        <h3 id="capture-types">סוגי שמירה</h3>
+        <div class="docs-feature-grid">
+          <div><strong>טקסט ו-Markdown</strong><p>כתבו ישירות בעורך Markdown שמתחשב בטקסט המסומן, הדביקו טקסט קיים ושלבו טקסט עם תוכן אחר.</p></div>
+          <div><strong>קישורי אינטרנט</strong><p>הוסיפו כתובת HTTP או HTTPS בעיצוב קישור של Markdown.</p></div>
+          <div><strong>תמונות ומצלמה</strong><p>בחרו תמונות או צילומי מסך, או צלמו תמונה חדשה. התמונות מוכנות מראש ומוטמעות בפתק שנמסר.</p></div>
+          <div><strong>קבצים</strong><p>בחרו כמה פריטים מ״קבצים״. תמונות הופכות להטמעות, אודיו נשאר אודיו, וקבצים אחרים משתמשים בקישורים בסגנון Obsidian.</p></div>
+          <div><strong>סריקות מסמכים</strong><p>סרקו עמודים עם VisionKit. Vox.md שומרת את תמונות העמודים, יוצרת PDF וכוללת זיהוי טקסט (OCR) במכשיר ככל האפשר.</p></div>
+          <div><strong>זיהוי טקסט מיומן</strong><p>צלמו עד 10 דפי יומן בלחיצה ידנית, או בחרו תמונות יומן. זיהוי הטקסט המדויק של Vision משתמש בזיהוי שפה אוטומטי. ראו <a href="/he/blog/handwritten-notes-to-obsidian-iphone/">פתקים בכתב יד אל Obsidian</a>.</p></div>
+          <div><strong>שרטוטים</strong><p>שרטטו בעט שחור על משטח PencilKit לבן. Vox.md שומרת נתוני שרטוט שניתנים לעריכה ותצוגה מקדימה ב-PNG.</p></div>
+          <div><strong>פעולת מיקום נוכחי</strong><p>מבקשת מיקום אחד ומוסיפה לטיוטה קישור Markdown מאומת ל-Google Maps. הפעולה העצמאית הזאת בסרגל Capture לא משנה אף אחד מפקדי המיקום של ה-Routes.</p></div>
+          <div><strong>קול ואודיו מיובא</strong><p>הקליטו מהעורך או ייבאו אודיו או וידאו, תמללו מקומית והוסיפו את התוצאה לטיוטה או שלחו אותה מיד.</p></div>
+        </div>
+        <p class="docs-note">נגישות: זיהוי הטקסט מציג סרגל התקדמות ״מתבצע חילוץ טקסט במכשיר הזה״, ו-VoiceOver מכריז על התקדמות הזיהוי וסיומו, על ״הפריט נשלח״ ועל ״התמליל נוסף ל-Capture״ בכל תהליכי השמירה.</p>
+
+        <h3 id="capture-bar">סרגל Capture</h3>
+        <p>דרך הגדרות ← סרגל Capture אפשר לסדר מחדש או להסתיר פעולות. כל הפעולות גלויות כברירת מחדל.</p>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>פעולה</th><th>התנהגות</th></tr></thead>
+            <tbody>
+              <tr><td>הוספת מדיה</td><td>פותחת את האפשרויות שרטוט, מצלמה, תמונה, צילום מסך וקישור אינטרנט.</td></tr>
+              <tr><td>הוספת קבצים</td><td>בוחרת כמה קבצים מ״קבצים״ ומכינה אותם עם הטיוטה.</td></tr>
+              <tr><td>סריקת מסמך</td><td>שומרת סריקה מרובת עמודים, PDF, תמונות עמודים וזיהוי טקסט ככל האפשר.</td></tr>
+              <tr><td>חילוץ טקסט</td><td>מציעה ״צילום דפי יומן״ ו״בחירת תמונות יומן״ לשמירה שממוקדת בזיהוי טקסט.</td></tr>
+              <tr><td>ביטול פעולה</td><td>מבטלת את הפעולה האחרונה בעורך.</td></tr>
+              <tr><td>עיצוב Markdown</td><td>מחילה הדגשה, הטיה, האשטג או כותרת 1 עד כותרת 6.</td></tr>
+              <tr><td>קישור Markdown</td><td>מוסיפה <code>[link text](url)</code> ומסמנת את החלק שניתן לעריכה.</td></tr>
+              <tr><td>קישור פנימי</td><td>מוסיפה בסגנון Obsidian <code>[[Target]]</code> קישור ויקי.</td></tr>
+              <tr><td>קביעת תאריך יעד</td><td>משתמשת ב״היום״, ״מחר״ או ״סוף השבוע״; שעה אופציונלית; והתאמות של ±15m, ±30m או ±1h. מוסיפה <code>(@yyyy-MM-dd)</code> או צורה עם שעה.</td></tr>
+              <tr><td>רשימת משימות</td><td>מחילה את קידומת המשימה של Markdown <code>- [ ]</code>.</td></tr>
+              <tr><td>רשימת תבליטים</td><td>מחילה קידומת תבליט של Markdown.</td></tr>
+              <tr><td>הדבקה</td><td>מדביקה טקסט מהלוח במקום הטקסט המסומן הנוכחי.</td></tr>
+              <tr><td>שרטוט</td><td>פותחת את השרטוט הניתן לעריכה של PencilKit.</td></tr>
+              <tr><td>מיקום נוכחי</td><td>מבקשת מיקום אחד ומוסיפה קישור ל-Google Maps.</td></tr>
+              <tr><td>הוספת חותמת זמן</td><td>מוסיפה את השעה והתאריך המקומיים בתבנית <code>h:mm a yyyy-MM-dd</code>.</td></tr>
+              <tr><td>הוספת תאריך</td><td>מוסיפה <code>yyyy-MM-dd</code>.</td></tr>
+              <tr><td>שינוי רישיות</td><td>מציעה אותיות קטנות, אותיות גדולות, אות גדולה בתחילת משפט, אות גדולה בתחילת מילה ופורמט slug.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="docs-note">העיצוב מתחשב בטקסט המסומן, מאחד את סיומות השורה, מצמצם טווחי סימון לא חוקיים ונמנע מפיצול תווים מורכבים כמו אמוג׳י.</p>
+
+        <h3 id="inline-voice">פקדי קול בתוך העורך</h3>
+        <ul>
+          <li>הקישו על כפתור הקול כדי להתחיל או לעצור. לחצו לחיצה ארוכה של כ-0.45 שניות כדי להציג פקדים מפורטים.</li>
+          <li>במהלך ההקלטה, כפתור <strong>השהיה</strong> מופיע ליד כפתור הקול — הקשה אחת משהה, הקשה אחת ממשיכה. הפתק הסופי נשאר הקלטה אחת, בלי האודיו והזמן שבהשהיה. ההשהיה גם עוצרת את התצוגה המקדימה של התמליל החי ואת העצירה הקולית האוטומטית עד שתמשיכו.</li>
+          <li><strong>הוספה לטיוטה</strong> מוסיפה את התמליל המוכן בסוף. <strong>שליחה מיידית</strong> מפעילה את ה-Route שנבחר ואת היעד שלו.</li>
+          <li><strong>״שליחה מיידית״ נבחרת כברירת מחדל</strong> בסביבות ה-Capture של iOS ושל Mac. פתיחת הפעולה הקולית ב-iOS דרך <code>voxboard://capture?action=voice</code> מעבירה את אותה הקלטה ל״הוספה לטיוטה״.</li>
+          <li>‏ <strong>אודיו</strong> היא אפשרות ששומרת את הקלטת המקור כחלק מהטיוטה כשמבקשים זאת.</li>
+          <li><strong>ייבוא אודיו</strong> מקבל קובצי אודיו או וידאו ומשתמש באותו תהליך תמלול מקומי.</li>
+          <li><strong>זיהוי דוברים</strong> הוא שלב אופציונלי בעיבוד הקול של Route, להקלטות ולאודיו מיובא. בשימוש הראשון הוא מכין מודל דוברים נפרד, מוסיף מקומית תוויות אנונימיות ככל האפשר, ושומר את התמליל הרגיל עם סיבה גלויה בספרייה כשהוא לא יכול לפעול.</li>
+          <li>במצב ״אוטומטי״, טקסט סופי וטקסט זמני של Apple Speech יכולים להופיע ישירות בעורך בזמן ההקלטה. מודלים של Whisper ושל Parakeet שנבחרו במפורש מתמללים אחרי שההקלטה נעצרת.</li>
+          <li>תמלול שנכשל לא מוחק את הקלטת המקור; אפשר עדיין לשחזר אותה.</li>
+          <li>האזנה מתמשכת מהמקלדת נשמרת בין הפעלות רק אם הפעלתם אותה במפורש. הקלטה חד-פעמית באפליקציה מחזירה את הפעלת האודיו למצב המתנה.</li>
+        </ul>
+
+        <h3 id="capture-limits">מגבלות הקלט בשמירה</h3>
+        <div class="docs-callout docs-callout-neutral">
+          <p>בקשה יכולה לכלול עד <strong>100,000 תווים</strong> של טקסט משותף, <strong>10 פריטים משותפים</strong>, וגם <strong>250 MB</strong> של קבצים מוכנים לשליחה בסך הכול. בוררי התמונות וצילומי המסך מקבלים עד 10 פריטים; צילום יומן מקבל עד 10 עמודים. Vox.md דוחה חריגה מהמגבלה ולא משמיטה פריטים בשקט.</p>
+        </div>
+      </section>
+
+      <section class="docs-section" id="presets">
+        <div class="docs-section-label">03 / Routes</div>
+        <h2>שמרו את כל תהליך העבודה, לא רק תיקייה</h2>
+        <p>Route שומר מה המשמעות של כל שמירה, אם הטקסט מעובד, איך מטפלים במטא-נתונים ובאודיו ולאן בדיוק נכתב ה-Markdown. ה-Routes חלים על טקסט מוקלד, קישורים, מדיה, סריקות, קבצים, שרטוטים, קול, קיצורי דרך, ווידג׳טים, תפריט השיתוף, השעון ו-Mac.</p>
+
+        <h3 id="preset-management">יצירה וניהול של Routes</h3>
+        <ul>
+          <li>פתחו הגדרות ← Routes כדי ליצור Route מותאם אישית, לשנות את שמו, להפעיל או להשבית אותו, לבחור לו סמל או למחוק אותו.</li>
+          <li>בורר הסמלים ניתן לחיפוש ומקבץ סמלים תחת כתיבה, קול, משימות, אישי ועבודה.</li>
+          <li>Routes מושבתים מוסתרים מהבוררים הרגילים. אי אפשר למחוק את ה-Route המובנה שמשמש כברירת מחדל.</li>
+          <li>ה-Route המובנה שמשמש כברירת מחדל משתמש בסמל צורת הגל, בהנחיה <em>שמרו רעיון, משימה, קישור, קובץ, סריקה או הקלטה.</em>, <code>type: capture</code> במטא-נתונים, בעיבוד ״טקסט נקי״ כשהמתג <strong>שימוש ב-Apple Intelligence</strong> כבוי, ובשמירת אודיו כבויה.</li>
+          <li>Route מותאם אישית חדש מתחיל בשם <em>Route מותאם אישית</em>, עם סמל המחוונים ועם ההנחיה <em>מה תרצו לשמור?</em>, ועם ״הנחיה מותאמת אישית״ נבחרת אבל כשהמתג <strong>שימוש ב-Apple Intelligence</strong> כבוי.</li>
+        </ul>
+
+        <h3 id="processing-modes">מצבי עיבוד</h3>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>מצב</th><th>תוצאה</th><th>חלופת גיבוי</th></tr></thead>
+            <tbody>
+              <tr><td>השארת המקור</td><td>משאיר את הטקסט שנשמר בלי שכתוב של AI.</td><td>הטקסט המקורי נמסר.</td></tr>
+              <tr><td>טקסט נקי</td><td>מתקן רישיות ופיסוק תוך שמירה על המשמעות ועל ה-Markdown.</td><td>הטקסט המקורי, כשהעשרה במכשיר לא זמינה.</td></tr>
+              <tr><td>רשימת מטלות</td><td>מפיק ב-Markdown <code>- [ ]</code> פריטי משימה.</td><td>מעצב רשימות משימות דטרמיניסטי.</td></tr>
+              <tr><td>פתקי פגישה</td><td>מפיק מקטע <code>## Notes</code> וכשיש כאלה, גם <code>## Action Items</code>.</td><td>מבנה דטרמיניסטי של פתקי פגישה לתמלילים קוליים; טקסט שנשמר נמסר ללא שינוי.</td></tr>
+              <tr><td>הנחיה מותאמת אישית</td><td>פועל לפי ההנחיה שלכם עם Apple Intelligence במכשיר, כשהיא זמינה.</td><td>הטקסט המקורי, כשאי אפשר להפעיל את ההנחיה מקומית.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>כדי להוסיף כותרות של סדר יום, משתתפים והחלטות סביב הפלט של ״פתקי פגישה״, <a href="/he/blog/obsidian-meeting-notes-template/">צרו תבנית פתקי פגישה ל-Obsidian</a>. כדי להפוך רשימה קיימת למשימות <code>- [ ]</code>, היעזרו בכלי <a href="/he/blog/markdown-checklist-maker/">יוצר רשימות המשימות ב-Markdown</a>.</p>
+        <p><strong>שימוש ב-Apple Intelligence</strong>, שכבוי כברירת מחדל, מפעיל את מצב העיבוד של ה-Route. <strong>החלה על</strong> קובע לאחר מכן מה יעובד: <strong>קול וטקסט</strong> (ברירת המחדל), <strong>קול בלבד</strong> או <strong>טקסט בלבד</strong>. טקסט פירושו Markdown מוקלד, טקסט שחולץ מתמונות או מסריקות ופריטים אחרים שמכילים טקסט; בחרו <strong>קול בלבד</strong> כדי שה-Markdown שכתבתם לא ישוכתב. כשהמתג כבוי, תמלילים קוליים עדיין מקבלים את המבנה הדטרמיניסטי של ״רשימת מטלות״ ו״פתקי פגישה״, וטקסט שנשמר נמסר ללא שינוי. הבקשה המעובדת המדויקת נשמרת לפני המסירה, כך שניסיונות חוזרים לא מריצים את העיבוד מחדש עם הגדרות שהשתנו.</p>
+
+        <h3 id="preset-metadata">מטא-נתונים</h3>
+        <ul>
+          <li>הזינו מטא-נתונים קבועים כזוג אחד של <code>key: value</code> בכל שורה, למשל <code>tags: [journal, idea]</code>. כדי לבנות frontmatter תקין עבור ״frontmatter של הפתק״, היעזרו בכלי <a href="/he/blog/obsidian-properties-generator/">מחולל המאפיינים</a>.</li>
+          <li><strong>frontmatter של הפתק</strong> כותב מטא-נתונים ברמת המסמך.</li>
+          <li><strong>שדות בתוך הרשומה</strong> כותב <code>key:: value</code> שדות לצד כל רשומה בפתק מתגלגל.</li>
+          <li>כשהיא זמינה, העשרה במכשיר יכולה להוסיף כותרת, תגיות, קטגוריה וטקסט נקי לצד המטא-נתונים הקבועים של ה-Route.</li>
+        </ul>
+
+        <h3 id="preset-location">מיקום לפי בחירה</h3>
+        <p>״מיקום נוכחי״ כבוי כברירת מחדל ומוגדר לכל Route בנפרד. כשהוא מופעל, Vox.md מבקשת מיקום אחד במקור השמירה: בעת השליחה ב-iOS/iPadOS, בתפריט השיתוף, בקישורי עומק ובעורך, ב-Mac ובפעולות מערכת שפותחות את העורך; בזמן ההפעלה של פעולות טקסט, קישור וקובץ שנכנסות ישירות לתור; או כשנעצרת הקלטה קולית מיידית, הקלטת Route מהמקלדת, הקלטה מווידג׳ט או מפקד, או הקלטת Apple Watch שעוברת במסירת Capture רגילה. ״הקלטה בלבד״ בשעון היא ייצוא של אודיו גולמי ל״קבצים״ בלי מקום למיקום ב-Markdown, והיא לא מבקשת מיקום. Vox.md אף פעם לא עוקבת אחר המיקום ברציפות ולא מפעילה מעקב מיקום ברקע.</p>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>הגדרה</th><th>התנהגות</th></tr></thead>
+            <tbody>
+              <tr><td>שימוש במיקום הנוכחי</td><td>מבקש מיקום אחד מרגע השמירה עבור ה-Route הזה ומאפשר את <code>{location}</code>. הוא לא כותב מטא-נתונים אוטומטית.</td></tr>
+              <tr><td>מדויק (ברירת המחדל)</td><td>שומר את המיקום המקורי לאחר התאמת הפרטיות, ויכול לכלול תווית של נקודת עניין כשהמטא-נתונים שנבחרו זקוקים לה.</td></tr>
+              <tr><td>עיר</td><td>מעגל את קו הרוחב וקו האורך לשתי ספרות אחרי הנקודה ומשמיט תוויות של נקודות עניין. כל השדות והקישורים הנגזרים משתמשים בקואורדינטות המעוגלות האלה.</td></tr>
+              <tr><td>כתיבת מטא-נתוני מיקום</td><td>הפעלה נפרדת של מטא-נתונים מובנים או מתקדמים, בנוסף לכל קישור <code>{location}</code> בתבנית הרשומה.</td></tr>
+              <tr><td>שדות מובנים</td><td>בחרו ושנו את השמות של קואורדינטות, קו רוחב, קו אורך, מקום, עיר, אזור, מדינה, Apple Maps, Google Maps, OpenStreetMap, <code>geo:</code> URI, דיוק, חותמת זמן, מקור ומזהה Capture.</td></tr>
+              <tr><td>תבנית YAML מתקדמת</td><td>משתמשת ב-YAML מאומת ומוגבל עבור ה-frontmatter של הפתק. היא לא יכולה להחליף frontmatter שאינו קשור, ואינה זמינה לשדות בתוך הרשומה.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>כש״כתיבת מטא-נתוני מיקום״ מופעלת, ברמת המסמך כל תוצאה נוספת לאוסף ה-frontmatter שהוגדר, לפי מזהה Capture. פתק אחד יכול להחזיק כמה מיקומים, וניסיון חוזר אידמפוטנטי לא יכול להוסיף את אותו מיקום פעמיים. ברמת הרשומה, השדות המובנים שנבחרו מוצגים במקום זאת בתור <code>key:: value</code> לצד הרשומה שנשמרה.</p>
+        <p>מקום, עיר, אזור ומדינה משתמשים בשירות המערכת של Apple להמרת קואורדינטות לכתובת רק כששדות מטא-נתונים מופעלים זקוקים להם. מיקום עם טוקן בלבד מדלג על ההמרה. השירות חינמי ולא דורש מפתח API, אבל עשוי להשתמש בחיבור לרשת; אם החיפוש נכשל, השמירה ממשיכה עם מטא-נתונים של קואורדינטות בלבד. בקידומות ובסיומות של רשומות ובתבניות Markdown מהכספת אפשר להשתמש ב-<code>{location}</code> כדי להוסיף קישור לחיץ ל-Google Maps מתמונת המצב הזמינה של ה-Route לאחר התאמת הפרטיות, בלי להפעיל פלט של מטא-נתונים; הטוקן ריק כש״מיקום נוכחי״ כבוי או לא זמין. יצירת קישור לספק לא יוצרת קשר עם Apple, Google או OpenStreetMap. פתיחת קישור חושפת לאותו ספק את אותן קואורדינטות מדויקות או מעוגלות ששמורות בקישור.</p>
+        <p>ב-Routes חדשים וב-Routes שהמיקום היה כבוי בהם, שני הפקדים נשארים כבויים. ב-Routes שכבר כתבו מטא-נתוני מיקום, שני הפקדים נשארים מופעלים אחרי השדרוג, והפלט הקיים נשמר.</p>
+        <div class="docs-callout">
+          <strong>המדריך המלא למיקום נוכחי</strong>
+          <p>ראו <a href="/he/docs/location/">מיקום נוכחי, <code>{location}</code>, ומטא-נתונים</a> לדפוסי הגדרה, דוגמאות, תזמון לפי מקור השמירה, התנהגות במעבר גרסה, פרטיות ופתרון בעיות.</p>
+        </div>
+        <div class="docs-callout docs-callout-neutral">
+          <strong>מיקום לא זמין</strong>
+          <p>במסכים אינטראקטיביים אפשר לנסות שוב, לבטל, לשלוח פעם אחת ללא מיקום או לבחור <em>שליחה תמיד ללא מיקום</em> עבור אותו Route. אפשר לאפס את הבחירה השמורה בהגדרות המיקום של ה-Route. פריט ללא השגחה במצב <em>שאלה</em> שומר את התוצאה של מיקום לא זמין מרגע השמירה עד שתחליטו; ניסיון חוזר ושחזור אף פעם לא מאתרים מיקום מאוחר יותר.</p>
+        </div>
+
+        <h3 id="destinations">יעדי Markdown</h3>
+        <p>לכל Route יש יעד אחד, שהשורש שלו הוא כספת Obsidian או תיקייה ב״קבצים״ שניתנת לכתיבה.</p>
+        <div class="docs-feature-grid docs-feature-grid-three">
+          <div><strong>פתק חדש</strong><p>יוצר קובץ Markdown נפרד לכל פריט שנשמר, עם טוקנים כמו <code>{timestamp}</code>, <code>{date}</code>, <code>{time}</code>, <code>{year}</code>, <code>{YR}</code>, <code>{month}</code>, <code>{day}</code>, <code>{id8}</code>, וגם <code>{id}</code>.</p></div>
+          <div><strong>פתק מתגלגל</strong><p>מוסיף לפתקים יומיים, שבועיים, חודשיים, רבעוניים או שנתיים. הנתיבים תומכים גם ב-<code>{period}</code> וגם <code>{week}</code>. ברירת המחדל ליעד חדש היא <code>Journal/{period}.md</code> עם תקופה יומית.</p></div>
+          <div><strong>פתק קיים</strong><p>בחרו קובץ Markdown שכבר נמצא בכספת או בתיקייה שנבחרה. Vox.md מוודאת שהיעד נשאר בבטחה בתוך אותו שורש.</p></div>
+        </div>
+
+        <p>למתכון מלא של Route, ראו <a href="/he/blog/append-to-obsidian-daily-note-iphone/">הוספת טקסט וקול לפתק יומי ב-Obsidian</a>.</p>
+
+        <p><a href="/he/blog/obsidian-capture-templates/">השתמשו במתכון לתבנית תיבת נכנסים, יומן או משימות</a> כדי לשמור על עיצוב רשומות צפוי.</p>
+
+        <h3 id="placement-templates">מיקום, כותרות ותבניות</h3>
+        <ul>
+          <li><strong>סוף</strong> מוסיף בסוף; <strong>התחלה</strong> מוסיף בהתחלה; <strong>כותרת</strong> מוסיף מתחת לכותרת שנבחרה, ברמה 1 עד 6.</li>
+          <li>אם כותרת חסרה, בחרו <strong>הצגת שגיאה</strong> או <strong>יצירת כותרת</strong>.</li>
+          <li>השתמשו בקובץ תבנית Markdown חי מהכספת, בתבנית רשומה לשימוש חוזר או בטקסט קידומת וסיומת מותאם אישית.</li>
+          <li>עיצוב הרשומות תומך ב-<code>{date}</code>, <code>{time}</code>, <code>{hour}</code>, <code>{minute}</code>, <code>{second}</code>, <code>{timestamp}</code>, <code>{year}</code>, <code>{YR}</code>, <code>{month}</code>, <code>{day}</code>, <code>{week}</code>, <code>{source}</code>, <code>{id8}</code>, <code>{id}</code>, וגם <code>{location}</code>.</li>
+          <li>תת-התיקייה לקבצים מצורפים כברירת מחדל היא <code>attachments</code>.</li>
+          <li><strong>הגנה בניסיון חוזר</strong>, שכבויה כברירת מחדל, כותבת באופן גלוי <code>vox-capture</code> הערת HTML כדי שאפשר יהיה לזהות ניסיונות חוזרים כפולים.</li>
+          <li>Vox.md דוחה נתיבים מוחלטים, לוכסנים הפוכים, מעבר לתיקיות אב, שמות לא בטוחים ויציאה דרך קישורים סמליים.</li>
+        </ul>
+
+        <h3 id="capture-overrides">שינויים לשמירה אחת</h3>
+        <p>בפקד היעד אפשר להשתמש בברירת המחדל של ה-Route, למקם את הפריט הזה בהתחלה או בסוף, להחיל תבנית רשומה חד-פעמית או לבחור פתק אחר באותה כספת. <strong>שימוש בברירות המחדל של היעד ב-Route</strong> מסיר את השינוי. הבחירות האלה משפיעות רק על הטיוטה הנוכחית ואף פעם לא משנות את ה-Route.</p>
+
+        <h3 id="audio-export">שמירת אודיו וייצוא לתאימות</h3>
+        <ul>
+          <li>מצבי שמירת האודיו הם <strong>כבוי</strong>, <strong>לצד הפתק</strong>, או <strong>תיקיית קבצים מצורפים</strong>.</li>
+          <li>ה-Markdown יכול להטמיע את האודיו שנשמר בהתחלה או בסוף בתחביר של Obsidian, כמו <code>![[recording.m4a]]</code>.</li>
+          <li>בתצורות קוליות ישירות מדור קודם, בלי יעד Markdown מאוחד, <strong>שמירת פתקים ב״קבצים״</strong> תומכת ב-TXT, MD, JSON ו-YAML; קובץ חדש או הוספה בסוף; טוקנים לשמות קבצים, כולל מודל ושפה; תבניות Markdown; אפשרויות Obsidian Bases (כדי לתשאל את הפתקים שלכם עם base, ראו <a href="/he/blog/obsidian-bases-generator/">מחולל Obsidian Bases</a>); מאפייני YAML לבחירה; ואפשרות לסיומת <code>.md</code> עבור YAML.</li>
+          <li>הגדרות הייצוא לתאימות חלות רק על הקלטות קוליות ישירות, כשאין ל-Route יעד Capture מאוחד.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section" id="models">
+        <div class="docs-section-label">04 / מודלים ותמלול</div>
+        <h2>בחרו מנוע של המערכת או מודל מקומי אופציונלי</h2>
+        <p>כל התמלול פועל במכשיר שלכם. ״אוטומטי״ הוא ברירת המחדל ב-iOS. האפליקציה ל-Android מתחילה עם מודל Whisper Small המובנה. קובצי מודל אופציונליים של Whisper ושל Parakeet מורדים רק כשאתם מבקשים, ואפשר לבחור בהם, לבטל אותם במהלך ההורדה או למחוק אותם בהמשך.</p>
+
+        <p><a href="/he/blog/offline-transcription-iphone-markdown/">הכינו תהליך תמלול ללא חיבור</a> עם מנוע מקומי ויעד שניתן לכתיבה.</p>
+
+        <h3 id="model-options">אפשרויות התמלול הזמינות</h3>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>אפשרות</th><th>גודל משוער</th><th>השימוש המתאים</th></tr></thead>
+            <tbody>
+              <tr><td>אוטומטי</td><td>בניהול המערכת</td><td>מעדיף את Apple Speech במכשיר ובשפה נתמכים ב-iOS 26; עובר רק למודל מקומי שהורדתם במפורש.</td></tr>
+              <tr><td>Whisper Tiny</td><td>75 MB</td><td>ההורדה הקטנה ביותר והאפשרות המהירה ביותר של Whisper.</td></tr>
+              <tr><td>Whisper Base</td><td>142 MB</td><td>מודל מקומי קטן ומאוזן; ברירת המחדל הקודמת ב-Mac.</td></tr>
+              <tr><td>Whisper Small</td><td>466 MB</td><td>דיוק רב יותר, במחיר של יותר אחסון ועיבוד.</td></tr>
+              <tr><td>Whisper Medium</td><td>1.5 GB</td><td>מודל Whisper רב-לשוני גדול יותר.</td></tr>
+              <tr><td>Whisper Large v3 Turbo</td><td>1.6 GB</td><td>האפשרות הגדולה ביותר הזמינה של Whisper.</td></tr>
+              <tr><td>Parakeet v2</td><td>~800 MB</td><td>מודל Core ML/FluidAudio שמותאם לאנגלית.</td></tr>
+              <tr><td>Parakeet v3</td><td>~800 MB</td><td>מודל Core ML/FluidAudio שתומך ב-25 שפות.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>לא בטוחים איזה מודל להוריד? <a href="/he/compare/whisper-vs-parakeet/">השוו בין Whisper ל-Parakeet</a> ובדקו את שניהם על האודיו שלכם.</p>
+
+        <h3 id="automatic-model">איך ״אוטומטי״ עובד</h3>
+        <ul>
+          <li>במכשיר iOS 26 נתמך, ״אוטומטי״ בודק את מזהה הדיבור של Apple שבניהול המערכת עבור השפה שנבחרה, ומכין את קובצי השפה שלו לפי הצורך.</li>
+          <li><strong>שפת המערכת</strong> הולכת לפי שפת המכשיר. בחרו שפה מסוימת כשההקלטה בשפה אחרת.</li>
+          <li>״אוטומטי״ אף פעם לא מוריד בשקט מודל גיבוי של Whisper או של Parakeet. הוא יכול להשתמש רק במודל שכבר בחרתם להוריד.</li>
+          <li>Apple Speech בזמן אמת מבחין בין טקסט סופי שבטוח להוסיף לבין טקסט זמני שעוד יכול להשתנות.</li>
+          <li>כשבוחרים במפורש ב-Whisper או ב-Parakeet, התמלול מתבצע בבת אחת אחרי סיום המקטע.</li>
+        </ul>
+
+        <h3 id="model-languages">שפות</h3>
+        <ul>
+          <li><strong>Whisper:</strong> זיהוי אוטומטי, אנגלית, ספרדית, צרפתית, גרמנית, איטלקית, פורטוגזית, הולנדית, פולנית, רוסית, סינית, יפנית, קוריאנית, ערבית, הינדי, טורקית, וייטנאמית, תאית, אוקראינית, שוודית, דנית, נורווגית ופינית.</li>
+          <li><strong>אוטומטי:</strong> שפת המערכת וגם השפות המפורטות עבור Whisper, כש-Apple תומכת באותה שפה ובאותו אזור.</li>
+          <li><strong>Parakeet v2:</strong> אנגלית.</li>
+          <li><strong>Parakeet v3:</strong> בולגרית, קרואטית, צ׳כית, דנית, הולנדית, אנגלית, אסטונית, פינית, צרפתית, גרמנית, יוונית, הונגרית, איטלקית, לטבית, ליטאית, מלטית, פולנית, פורטוגזית, רומנית, סלובקית, סלובנית, ספרדית, שוודית, רוסית ואוקראינית. השפה מזוהה אוטומטית בתהליך של Parakeet.</li>
+        </ul>
+
+        <h3 id="parakeet-autostop">עצירה אוטומטית של Parakeet במקלדת</h3>
+        <p>מודל אופציונלי של כ-1 MB בשם <strong>זיהוי הפסקות בדיבור</strong> יכול לעצור הקלטת מקלדת שבה נבחר במפורש Parakeet v2 או v3 אחרי שקט. הפעילו <strong>עצירת Parakeet אחרי הפסקה</strong> ובחרו בערך 0.5, 0.75, 1, 1.5 או 2 שניות. ברירת המחדל היא מופעל עם הפסקה של 0.75 שנייה, אחרי שמודל העזר זמין. ב״אוטומטי״ וב-Whisper העצירה נשארת ידנית.</p>
+
+        <h3 id="audio-pipeline">התנהגות האודיו המקומי</h3>
+        <ul>
+          <li>הקלט ל-Whisper מומר לאודיו מונו של 16 kHz ב-16 סיביות.</li>
+          <li>האזנה מתמשכת ב-iOS משתמשת במאגר מעגלי של 10 דקות וכוללת שתי שניות שקדמו לתחילת המקטע.</li>
+          <li>Whisper משתמש ב-<code>whisper.cpp</code>; Parakeet משתמש ב-FluidAudio וב-Core ML. ב-Mac, Whisper משתמש בהאצת Metal.</li>
+          <li>הורדת מודלים דורשת חיבור לרשת, אבל התמלול פועל מקומית אחרי שהמנוע שנבחר מוכן.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section" id="keyboard">
+        <div class="docs-section-label">05 / מקלדת iOS</div>
+        <h2>הכתיבו לתוך שדה הטקסט שאתם כבר עורכים</h2>
+        <p>מקלדת Vox.md פועלת באפליקציות כמו ״הודעות״, ״פתקים״, ״דואר״, Safari, Slack וכל אפליקציה אחרת שמקבלת מקלדת iOS רגילה. סרגל כלים קולי נמצא מעל פריסת KeyboardKit ומתקשר עם אפליקציית Vox.md הראשית דרך ה-App Group המשותפת והפרטית.</p>
+
+        <h3 id="keyboard-setup">הגדרת המקלדת</h3>
+        <ol class="docs-steps">
+          <li><strong>הכינו את התמלול ב־Vox.md.</strong><span>השאירו את ״אוטומטי״ נבחר במכשיר נתמך, או הורידו ובחרו את Whisper או Parakeet דרך הגדרות ← מודלים.</span></li>
+          <li><strong>הוסיפו את המקלדת.</strong><span>פתחו ב-iOS את הגדרות ← כללי ← מקלדת ← מקלדות ← הוספת מקלדת חדשה ובחרו ב־Vox.md.</span></li>
+          <li><strong>הפעילו ״מתן גישה מלאה״.</strong><span>תהליך המקלדת הנוכחי דורש זאת כדי להשתמש במצב המשותף של ה-App Group ולתאם את ההקלטה עם האפליקציה הראשית.</span></li>
+          <li><strong>החליפו מקלדת.</strong><span>פתחו שדה טקסט, השתמשו במקש הגלובוס כדי לבחור את Vox.md, ואז הקישו על המיקרופון.</span></li>
+        </ol>
+        <div class="docs-callout">
+          <strong>מה הגישה המלאה עושה כאן</strong>
+          <p>iOS מתארת את ההרשאה באופן כללי. Vox.md משתמשת בה לתהליך בין האפליקציה למקלדת במכשיר, למצב משותף ולמשוב רטט אופציונלי. Vox.md לא מעלה הקשות מקלדת, טקסט מוכתב, תמלילים או אודיו מהמיקרופון לשרתים של Vox.md. ראו את <a href="/he/privacy">מדיניות הפרטיות</a>.</p>
+        </div>
+
+        <h3 id="keyboard-workflow">סרגל הכלים הקולי והוספת הטקסט</h3>
+        <ul>
+          <li>סרגל הכלים מציג את המנוע הנוכחי, המצב, משך ההקלטה, צורת גל חיה ופעולת מיקרופון/עצירה.</li>
+          <li>הפקדים ״הקודם״ ו״הבא״ עוברים בין המנועים הזמינים שהורדו.</li>
+          <li>אם ההאזנה אינה פעילה, המקלדת פותחת את Vox.md פעם אחת, מתחילה להאזין ויכולה להחזיר אתכם לשדה הטקסט המקורי.</li>
+          <li>במצב ״אוטומטי״, קטעי תמליל סופיים נוספים בזמן שאתם מדברים; מילים זמניות מוצגות בלבד עד ש-Apple מאשרת אותן כסופיות.</li>
+          <li>עם Whisper או Parakeet, התמליל המלא נוסף אחרי שאתם עוצרים את המקטע או שהוא נעצר אוטומטית.</li>
+          <li>אם ההוספה נקטעת או מושהית, הטקסט הממתין נשמר והמקלדת מנסה שוב בפעם הבאה שהיא מופיעה.</li>
+          <li>סרגל הכלים מדווח על מצבים כמו <em>פתיחת Vox.md</em>, <em>מתמלל…</em>, וגם <em>הפעלת גישה מלאה</em>.</li>
+        </ul>
+
+        <h3 id="keyboard-customization">התאמה אישית של המקלדת</h3>
+        <ul>
+          <li><strong>משוב רטט</strong> מופעל כברירת מחדל, ואפשר לשנות אותו בהגדרות של Vox.md.</li>
+          <li>בועות של תווים חלופיים בלחיצה ארוכה זמינות באנגלית, גרמנית, ספרדית, צרפתית, איטלקית, פורטוגזית, הולנדית, שוודית, דנית ונורווגית.</li>
+          <li>מי שבחר במפורש ב-Parakeet יכול להוסיף עצירה אוטומטית לפי הפסקות דרך הגדרות ← מודלים.</li>
+          <li>הכתבה מהמקלדת דורשת את Vox.md ללא הגבלה, כמו הקלטות וייבוא באפליקציה.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section" id="system-integrations">
+        <div class="docs-section-label">06 / שילובי מערכת</div>
+        <h2>התחילו שמירה מתפריט השיתוף, ממסך הבית, ממסך הנעילה או מקיצורי דרך</h2>
+
+        <h3 id="share-extension">הרחבת שיתוף</h3>
+        <p>שם הפעולה בתפריט השיתוף של iOS הוא <strong>שמירה ב־Vox.md</strong>. היא מקבלת טקסט, כתובות HTTP/HTTPS, תמונות, קבצים וסרטונים, עד למגבלות הפריטים והקבצים המשותפים. בחרו Route ויעד, הוסיפו פתק אופציונלי ואז ״שליחה״. אם אותו Route משתמש במיקום הנוכחי, השיתוף מבקש את המיקום היחיד מרגע השמירה בפעולת השליחה הזאת, בין שפלט המטא-נתונים מופעל ובין שלא. התוכן מוכן ב-App Group הפרטית, נכנס לתור עמיד ונפתח ב־Vox.md למסירה. אם המסירה זקוקה לאפליקציה הראשית, השתמשו בפעולה <strong>פתיחת Vox.md</strong>.</p>
+
+        <h3 id="widgets">ווידג׳טים למסך הבית ולמסך הנעילה</h3>
+        <div class="docs-feature-grid docs-feature-grid-three">
+          <div><strong>שמירה מהירה</strong><p>פותחת טיוטת Markdown שנשמרת. ווידג׳טים בגודל בינוני וגדול מציגים את הפעולות פתק, תמונה, צילום מסך, מצלמה, קובץ, קישור, סריקה, שרטוט וקול.</p></div>
+          <div><strong>הקלטה מהירה</strong><p>מתחילה את תהליך ההקלטה שהוגדר ומציגה מצב מוכן, מאזין או מושבת בסוגי הווידג׳טים הנתמכים של מסך הבית ומסך הנעילה.</p></div>
+          <div><strong>הגדרת בטיחות לווידג׳טים</strong><p>כבו את ״כפתור הקלטה במסך הנעילה״ בהגדרות כדי להציג מצב כבוי במקום להתחיל להקליט מיד.</p></div>
+        </div>
+
+        <h3 id="control-center-live-activities">מרכז הבקרה, פעילויות בזמן אמת ו-Dynamic Island</h3>
+        <ul>
+          <li>ב-iOS 18+, הוסיפו ממרכז הבקרה את פקדי השמירה וההקלטה הזמינים של Vox.md. הגדירו את ה-Route ואת האפשרויות שמציעה הגרסה המותקנת אצלכם.</li>
+          <li>השלימו ב־Vox.md את הגדרת המיקרופון, המודל והיעד לפני שימוש בפקד הקלטה. בהתאם ל-iOS ולגרסת האפליקציה המותקנת, ההקלטה עשויה לפתוח את האפליקציה. בדקו הקלטה קצרה במכשיר שלכם לפני שתסתמכו על שמירה ברקע.</li>
+          <li>‏ <strong>מעקב בפעילות בזמן אמת</strong> היא ההגדרה ששולטת במצב ההקלטה ובפעולות ״הקלטה״ ו״עצירה״ במסך הנעילה וב-Dynamic Island.</li>
+          <li>המצבים של ״פעילות בזמן אמת״ כוללים מקליט, טיימר, מעבד, מוכן, הקלטה ועצירה.</li>
+          <li>פעילויות בזמן אמת זמינות החל מ-iOS 17; פקדים במרכז הבקרה דורשים iOS 18.</li>
+        </ul>
+
+        <h3 id="shortcuts">קיצורי דרך ו-App Intents</h3>
+        <p>ה-Routes מופיעים כפריטים לבחירה בקיצורי דרך ובפקדים נתמכים. כש״שימוש במיקום הנוכחי״ מופעל, פעולות טקסט, קישור וקובץ שנכנסות ישירות לתור מבקשות מיקום בזמן ההפעלה; פעולות שפותחות את השמירה המהירה מבקשות אותו בעת השליחה; ופעולות הקלטה מבקשות אותו כשההקלטה נעצרת. פלט המטא-נתונים לא משנה את התזמון הזה. אם ללא השגחה במצב <em>שאלה</em> בקשה לא מצליחה לקבל מיקום, התוצאה הלא זמינה מרגע השמירה נשמרת להחלטה מאוחרת יותר ולא מאותרת מחדש. השתמשו בפעולות הזמינות בגרסת Vox.md המותקנת אצלכם. פעולות השמירה כוללות:</p>
+        <ul class="docs-columns">
+          <li>פתיחת שמירה מהירה</li>
+          <li>הקלטת פריט לשמירה</li>
+          <li>שמירת צילום מסך</li>
+          <li>שמירת טקסט ל-Markdown</li>
+          <li>שמירת קישור ל-Markdown</li>
+          <li>שמירת קובץ ל-Markdown</li>
+        </ul>
+
+        <h3 id="action-button-recording">הגדרת הקלטה בכפתור הפעולה</h3>
+        <p>פתחו את Vox.md פעם אחת כדי לתת הרשאה למיקרופון, להכין את מנוע התמלול ולחבר Route ליעד. בקיצורי דרך, הוסיפו פעולת שמירה זמינה של Vox.md ובחרו את ה-Route שלכם. הפעילו את הקיצור כשהטלפון לא נעול כדי לוודא שהוא שומר לפתק הנכון, ורק אז הקצו אותו דרך הגדרות ← כפתור הפעולה ← קיצור דרך.</p>
+        <p class="docs-note">הפעולות הזמינות והתנהגות ההקלטה ברקע תלויות בגרסה המותקנת וב-iOS. השתמשו בפעולות שמוצגות בקיצורי דרך במכשיר שלכם. אם ההקלטה מחייבת שהאפליקציה תהיה פתוחה, פתחו את Vox.md כדי להקליט. העובדה שקיצור מופיע בבורר לא מבטיחה הקלטה מטלפון נעול.</p>
+
+        <h3 id="deep-links">קישורי עומק</h3>
+        <p>Vox.md רושמת את <code>voxboard://</code> כסכמת URL. השתמשו בקידוד URL עבור ערכי השאילתה.</p>
+        <div class="docs-table-wrap">
+          <table class="docs-table docs-code-table">
+            <thead><tr><th>URL</th><th>התנהגות</th></tr></thead>
+            <tbody>
+              <tr><td><code>voxboard://capture</code></td><td>פתיחת עורך השמירה המהירה, ששומר את הטיוטה.</td></tr>
+              <tr><td><code>voxboard://capture?action=photos</code></td><td>פתיחת בורר התמונות. פעולות נוספות: <code>screenshots</code>, <code>camera</code>, <code>files</code>, <code>scan</code>, <code>sketch</code>, <code>link</code>, וגם <code>voice</code>.</td></tr>
+              <tr><td><code>voxboard://capture?text=...</code></td><td>פתיחת טיוטה עם טקסט מוגבל באורכו.</td></tr>
+              <tr><td><code>voxboard://capture?url=https%3A%2F%2F...</code></td><td>פתיחת טיוטה עם קישור HTTP/HTTPS.</td></tr>
+              <tr><td><code>voxboard://capture?route=...</code></td><td>בחירת Route מופעל. אפשר לשלב עם פעולה, טקסט או URL נתמכים.</td></tr>
+              <tr><td><code>voxboard://capture-request?id=...</code></td><td>קבלת בקשה עמידה שנוצרה על ידי הרחבת מערכת או intent.</td></tr>
+              <tr><td><code>voxboard://listen</code></td><td>התחלת תהליך ההפעלה של האזנת המקלדת.</td></tr>
+              <tr><td><code>voxboard://record</code></td><td>נקודת כניסה ישנה להקלטה שמופנית להאזנה.</td></tr>
+              <tr><td><code>voxboard://widget-record</code></td><td>נקודת כניסה ישנה להקלטה מווידג׳ט.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="docs-note">פרמטרים לא מוכרים או כפולים, מזהי UUID פגומים, מזהי Route לא בטוחים, כתובות שאינן HTTP וטקסט שחורג מהמגבלה המשותפת נדחים.</p>
+      </section>
+
+      <section class="docs-section" id="apple-watch">
+        <div class="docs-section-label">07 / Apple Watch</div>
+        <h2>הקליטו מקומית בשעון, ואז מסרו דרך iPhone</h2>
+
+        <p><a href="/he/blog/apple-watch-obsidian-voice-notes/">עקבו אחר מדריך ההגדרה של Apple Watch ל-Obsidian</a> לבחירת Route, להעברה ולבדיקות מסירה.</p>
+
+        <h3 id="watch-recording">תהליך ההקלטה</h3>
+        <ul>
+          <li>אפליקציית השעון מציגה את המצבים מוכן, מקליט, מושהה, מסנכרן, בתור, מתמלל, שומר, נשלח ודורש טיפול.</li>
+          <li>השתמשו ב״הקלטה״, ״השהיה״/״המשך״, ״עצירה״, ״ביטול״, ״סנכרון״ ו״רענון״. ההשהיה מאפשרת לכם לאסוף את המחשבות בלי לפצל את הפתק — זמן ההשהיה מקפיא את הטיימר ולא נכלל בהקלטה. ״ביטול״ מוחק במפורש את ההקלטה המקומית במקום לסנכרן אותה.</li>
+          <li>ההקלטות נרשמות ביומן מקומי ומשוחזרות אחרי הפרעות או קריסות.</li>
+          <li>ההקלטה נשארת בשעון עד שה-iPhone מאשר שנמסרה או נמחקה.</li>
+          <li>עבור Route שבו ״שימוש במיקום הנוכחי״ מופעל ושעובר במסירת Capture רגילה, השעון מבקש מיקום אחד מהשעון עצמו כשההקלטה נעצרת, ומעביר את התוצאה לאחר התאמת הפרטיות יחד עם תמונת המצב של ה-Route. ה-iPhone אף פעם לא מחליף אותו במיקום שלו. ״הקלטה בלבד״ מדלגת על המיקום כי היא מייצאת אודיו גולמי ללא Markdown.</li>
+        </ul>
+
+        <h3 id="watch-presets">Routes בשעון</h3>
+        <p>בחרו Route מופעל מה-iPhone בשעון, בכרטיס <strong>Route</strong>. Vox.md מעבירה תמונת מצב בטוחה עם ההקלטה. אם ה-iPhone לא זמין, הבחירה המבוקשת נשארת בהמתנה וה-Route האחרון שאושר נשאר פעיל.</p>
+
+        <h3 id="watch-queue">תור הקלטות השעון ב-iPhone</h3>
+        <p>התור ב-iPhone מציג את שעת ההקלטה, המשך, ה-Route, מצב העיבוד ופעולות המסירה. פריטים שנכשלו אפשר לנסות שוב, לשייך ל-Route אחר, למחוק או לשמור ללא תמליל. המחיקה מסירה את האודיו שנשמר ואת המסירה הממתינה בתור.</p>
+
+        <h3 id="watch-recording-only">פלט של הקלטה בלבד</h3>
+        <ul>
+          <li>הגדירו את הפלט של ה-Route בתור <strong>הקלטה בלבד</strong> כדי להעתיק אודיו M4A לתיקייה ב״קבצים״ ללא תמלול, ללא עיבוד AI וללא שימוש במכסת התמלול.</li>
+          <li>תבנית שם הקובץ כברירת מחדל היא <code>recording-{timestamp}-{id8}</code>.</li>
+          <li>בחרו את תיקיית ההקלטות פעם אחת ב-iPhone לפני השימוש ב-Route.</li>
+          <li>iOS עשויה לעכב מסירה ברקע. סגירה מאולצת של Vox.md מונעת מסירה עד שהאפליקציה נפתחת שוב.</li>
+        </ul>
+
+        <h3 id="watch-complication">קומפליקציה וווידג׳ט</h3>
+        <p>‏ <strong>הקלטת פתק קולי</strong> היא קומפליקציה שתומכת במשפחות העיגול, המלבן, השורה והפינה. היא פותחת הקלטה מקומית בשעון או מחליפה את מצבה, ומציגה טיימר או תוויות לפי המצב.</p>
+      </section>
+
+      <section class="docs-section" id="mac">
+        <div class="docs-section-label">08 / אפליקציית העזר ל-Mac</div>
+        <h2>השתמשו באותה מערכת שמירה מ-macOS</h2>
+        <p>באפליקציה ל-Mac יש את האזורים Capture, ספרייה והגדרות, והיא חולקת עם iOS את אותה ארכיטקטורה של מודלים מקומיים, Routes, ייצוא וניסיון חוזר.</p>
+
+        <h3 id="mac-workspace">סביבת Capture</h3>
+        <ul>
+          <li>הקלידו וערכו Markdown, הדביקו או גררו ושחררו קבצים, תמונות ואודיו.</li>
+          <li>השתמשו בקלט מצלמה ממצלמה מובנית, חיצונית או מ״מצלמת המשכיות״.</li>
+          <li>ייבאו סריקה או PDF, צרו שרטוט בעזרת עכבר, משטח מגע או טאבלט מחובר, והוסיפו קישורים, קישורי ויקי, תאריכי יעד ושינויי טקסט.</li>
+          <li>הקליטו עם <strong>הוספה לטיוטה</strong> או <strong>שליחה מיידית</strong>; אפשר גם לשמור את האודיו במצב טיוטה.</li>
+          <li><strong>השהיה</strong> וגם <strong>המשך</strong> פועלים על הקלטת מיקרופון משורת המצב. אודיו בהשהיה לא נכלל, כך שאפשר להקליט פתק מוגמר אחד בחלקים. הקלטת פגישה לא ניתנת להשהיה.</li>
+          <li>ייבאו אודיו או וידאו לתמלול מקומי.</li>
+          <li>הקישו Command-Return לשליחת הפריט. Route שבו ״שימוש במיקום הנוכחי״ מופעל מבקש מיקום אחד מה-Mac בעת השליחה או עצירת ההקלטה, בין שפלט המטא-נתונים מופעל ובין שלא.</li>
+          <li>באנר להגדרת יעד ובודק Route מציגים את הפתק ואת המיקום בפועל של ה-Route שנבחר.</li>
+        </ul>
+        <p>להגדרה צעד אחר צעד, ראו <a href="/he/blog/transcribe-audio-file-mac/">תמלול קובץ אודיו ב-Mac, מקומית, ל-Markdown</a>, או <a href="/he/blog/record-audio-on-mac/">איך מקליטים אודיו ב-Mac</a>.</p>
+
+        <h3 id="mac-meeting">הקלטת פגישות עם ערוצי אודיו נפרדים</h3>
+        <p>להגדרה צעד אחר צעד, <a href="/he/blog/transcribe-meetings-mac-obsidian/">תמללו פגישות Mac מקומית ל-Obsidian</a>.</p>
+        <p>החליפו את בורר מצב הקלט מהמצב <strong>מיקרופון</strong> למצב <strong>פגישה</strong> כדי להקליט את מה שאפליקציה משמיעה ב-Mac ואת המיקרופון שלכם כשני ערוצי אודיו נפרדים לחלוטין. Vox.md משתמשת ב-ScreenCaptureKit במצב אפליקציה יחידה, כך שאתם בוחרים אפליקציה אחת בדיוק ו־Vox.md עצמה אף פעם לא מוקלטת.</p>
+        <ul>
+          <li>במהלך ההקלטה, שורת המצב מציגה מדי עוצמה חיים למערכת ולמיקרופון, מצב לכל מקור ואזהרות הקלטה, אם יש.</li>
+          <li>שני הערוצים נכתבים במקטעים עמידים עם קובץ מניפסט לשחזור, כך שהפרעה — זרם שנעצר, מיקרופון שנותק או סגירה מאולצת — מסתיימת בבטחה ועדיין אפשר לתמלל את הפגישה. הקלטות שנקטעו משוחזרות אוטומטית בפעם הבאה שתור ההקלטות ממשיך לפעול.</li>
+          <li>אחרי שאתם עוצרים, כל ערוץ מתומלל בנפרד במכשיר והתוצאות משולבות על ציר זמן משותף: המיקרופון שלכם מופיע בתור <strong>אתם</strong>, וערוץ האפליקציה מסומן כדובר מרוחק. זיהוי דוברים אופציונלי יכול להפריד עוד בין כמה קולות מרוחקים.</li>
+          <li>מיקס השמעה של שני הערוצים נשמר כאודיו של ההקלטה, והתמליל המוכן פועל לפי ה-Route, ״הוספה לטיוטה״ או ״שליחה מיידית״ והגדרות הלוח, כמו כל הקלטה אחרת.</li>
+        </ul>
+
+        <h3 id="mac-keybinds">קיצורי מקלדת גלובליים</h3>
+        <p>להגדרה צעד אחר צעד, ראו <a href="/he/blog/dictation-on-mac/">הכתבה ב-Mac, בפרטיות ועם אפשרות מקומית</a>.</p>
+        <p>דרך הגדרות ← קיצורי מקלדת גלובליים אפשר להקצות קיצורים עבור <strong>תמלול ללוח</strong>, <strong>ה-Route שנבחר</strong>, או לכל Route מופעל. הקיצורים כבויים כברירת מחדל, דורשים מקש שאינו מקש צירוף יחד עם Control, Option או Command, יכולים לכלול גם Shift, ודוחים התנגשויות. הקישו שוב על הקיצור הפעיל כדי לעצור את ההקלטה.</p>
+        <div class="docs-callout docs-callout-neutral">
+          <p><strong>תמלול ללוח</strong> לא יוצר פתק, פריט בספרייה או אודיו שמור. הוא מיועד להכתבה מהירה לכל אפליקציה ב-Mac.</p>
+        </div>
+
+        <h3 id="mac-menu-bar">שורת התפריטים ונראות האפליקציה</h3>
+        <ul>
+          <li>אפשרויות הנראות הן <strong>Dock + שורת התפריטים</strong> (ברירת המחדל), <strong>שורת התפריטים בלבד</strong>, <strong>Dock בלבד</strong>, וגם <strong>מוסתר</strong>.</li>
+          <li>שורת התפריטים מציגה מצבי הקלטה, תמלול וייצוא.</li>
+          <li>פעולות התפריט כוללות התחלת הקלטה, עצירה + תמלול, ייבוא אודיו…, העתקת התמליל האחרון, הצגת הייצוא האחרון, בחירת Route, הצגת Capture, הצגת הספרייה, הצגת תיקיית הנתונים ויציאה מ־Vox.md.</li>
+          <li>הקישו Control-B באפליקציה ל-Mac כדי להציג רמזי מקלדת מעל פקדים לחיצים.</li>
+        </ul>
+
+        <h3 id="mac-history">היסטוריה ומודלים ב-Mac</h3>
+        <p>חפשו, טענו מחדש, נקו, העתיקו או מחקו היסטוריה מקומית; פתחו פרטים של תמליל נקי וגולמי; והציגו ב-Finder פתק שנמסר. מסך המודלים מוריד, בוחר ומוחק מודלים של Whisper או Parakeet ומשנה את שפת התמלול. Whisper משתמש בהאצת Metal במחשבי Mac נתמכים.</p>
+      </section>
+
+      <section class="docs-section" id="history-settings">
+        <div class="docs-section-label">09 / ספרייה, הגדרות ופרטיות</div>
+        <h2>שחזרו עבודה, שלטו בנתונים המקומיים ופתחו שימוש ללא הגבלה</h2>
+
+        <h3 id="history">ספרייה מאוחדת ב-iOS</h3>
+        <ul>
+          <li>הספרייה משלבת תמלילים קוליים מקומיים ורשומות מסירה של Capture ברשימה אחת שאפשר לחפש בה.</li>
+          <li>חפשו בטקסט גולמי, בטקסט נקי, בכותרות, בתגיות ובקטגוריות; משכו למטה כדי לרענן.</li>
+          <li>העתיקו את הטקסט הנקי או הגולמי של התמליל, ערכו את המטא-נתונים ואת הטקסט שלו, או ייצאו עותק Markdown דרך תפריט השיתוף.</li>
+          <li>מחקו תמליל אחד או נקו את כל ההיסטוריה המקומית. ניקוי ההיסטוריה לא מוחק פתקי Markdown או קבצים מצורפים שכבר נכתבו ליעד שלכם.</li>
+          <li>נסו שוב פריטים שממתינים בתור ובדקו מידע כללי: מקור, Route, יעד, נתיב הפתק, מספר הקבצים המצורפים, שעה, תוצאה וקטגוריית כשל.</li>
+          <li>עריכת תמליל כוללת כותרת, תגיות, קטגוריה, טקסט נקי ותמליל גולמי.</li>
+        </ul>
+
+        <h3 id="stats">נתוני פעילות פרטיים</h3>
+        <p>פתחו הגדרות ← פעילות ← נתונים סטטיסטיים לסקירה של כל השימוש שלכם: סך ההקלטות והפריטים שנשמרו, משך ההקלטות ומספר הקבצים המצורפים, וגם תרשים של שבעת הימים האחרונים ופירוט של מקורות השמירה (אפליקציה, מקלדת, תפריט השיתוף, ווידג׳טים, קיצורי דרך, Apple Watch, Mac, קישורי עומק, ייבוא קבצים וקול).</p>
+        <ul>
+          <li>הנתונים סופרים רק פריטים שנמסרו; משכו למטה כדי לרענן אחרי פעילות חדשה.</li>
+          <li>הרישום נשאר במכשיר שלכם ולא שומר תוכן, שמות קבצים או יעדים.</li>
+        </ul>
+
+        <h3 id="settings-map">מפת ההגדרות</h3>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>מקטע</th><th>פקדים</th></tr></thead>
+            <tbody>
+              <tr><td>Vox.md ללא הגבלה</td><td>מצב התוכנית, אפשרויות רכישה ושחזור רכישות.</td></tr>
+              <tr><td>התאמה אישית</td><td>מודלים; Routes; נראות הפעולות בסרגל Capture וסדרן.</td></tr>
+              <tr><td>מקלדת</td><td>משוב רטט.</td></tr>
+              <tr><td>מסך הנעילה</td><td>מעקב בפעילות בזמן אמת וכפתור הקלטה במסך הנעילה.</td></tr>
+              <tr><td>אודות</td><td>תמלול ברירת המחדל, Whisper, Parakeet, עיבוד במכשיר, פרטיות, גרסת האפליקציה וזמינות Apple Intelligence.</td></tr>
+              <tr><td>משוב</td><td>הצטרפו ל-Discord של Isolated Tech או כתבו הודעת משוב עם פרטי אבחון באימייל.</td></tr>
+              <tr><td>ניפוי באגים</td><td>הצגת יומן ניפוי הבאגים המקומי.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>הערות הגרסה יכולות להופיע אחרי עדכון ולתאר תכונות נוכחיות כמו סנכרון עם השעון, קיצורי מקלדת גלובליים ב-Mac, סמלי Routes, פקדים במסך הנעילה, ניתוב Routes, כללי אודיו ועיבוד לאחר התמלול.</p>
+
+        <h3 id="pricing-limits">תוכניות ומחירים</h3>
+        <ul>
+          <li>ב-iPhone וב-iPad, התקנה חדשה יכולה לשמור 3 פתקים בחינם (קוליים, מוקלדים או משותפים, שנוצרו באפליקציה) לפני בחירת תוכנית. המקלדת, Apple Watch והאפליקציה ל-Mac דורשות את Vox.md ללא הגבלה מההתחלה, ותקופת ניסיון או מינוי שהסתיימו לא מזכים בפתקים בחינם. גם בלי תוכנית אפשר להציג את ההיסטוריה הקיימת, לחפש בה, להעתיק ולייצא אותה.</li>
+          <li>בחרו מינוי שבועי או שנתי, כל אחד עם תקופת ניסיון בחינם של 7 ימים לחשבונות זכאים, או רכישה חד-פעמית לכל החיים. המינויים מתחדשים אוטומטית עד לביטולם בהגדרות חשבון Apple שלכם. לאפשרות לכל החיים אין תקופת ניסיון או חידוש.</li>
+          <li>תוכניות אישיות מכסות את חשבון Apple שלכם. תוכניות משפחתיות משתמשות ב״שיתוף משפחתי״ של Apple, ובעלי רכישה אישית לכל החיים יכולים לשדרג למשפחתית.</li>
+          <li>המחיר המקומי ב-App Store הוא הקובע. המחירים בארה״ב הם $2.99 לשבוע, $29.99 לשנה או $49.99 לכל החיים לתוכנית אישית, ו-$4.99 לשבוע, $49.99 לשנה או $99.99 לכל החיים לתוכנית משפחתית. השדרוג למשפחתית עולה $49.99. בחנויות של מדינות אחרות התמחור מבוסס על כוח הקנייה.</li>
+          <li>ב-Android, 3 הפתקים הראשונים ב־Vox.md בחינם לפני שצריך תוכנית. לאחר מכן, בחרו תוכנית שבועית ($2.99) או שנתית ($29.99) עם תקופת ניסיון בחינם של 7 ימים לחשבונות זכאים, או רכישה לכל החיים ($49.99). כל פתק קולי, מוקלד או משותף מנצל אחד; תמונות וקבצים שנוספו לפתק, שמירות שנכשלו וניסיונות חוזרים לא נספרים. התקנות מלפני הנהגת הפתקים החינמיים שומרות על 15 דקות התמלול המקומי ו-10 מסירות Capture מוצלחות שלהן.</li>
+          <li>שחזור רכישות משחזר רכישה זכאית. משתמשים מגרסאות ישנות בתשלום שעומדות בתנאים ממשיכים ליהנות משימוש ללא הגבלה.</li>
+        </ul>
+
+        <h3 id="privacy-data">מה נשאר מקומי</h3>
+        <div class="docs-feature-grid docs-feature-grid-three">
+          <div><strong>תוכן שנשמר</strong><p>טיוטות, טקסט, קישורים, תבניות, Routes, קבצים מצורפים, אודיו, זיהוי טקסט ותמלילים לא נשלחים לשרתים של Vox.md.</p></div>
+          <div><strong>עיבוד</strong><p>Apple Speech, Whisper, Parakeet, זיהוי הטקסט של Vision ועיבוד נתמך של Apple Intelligence פועלים במכשיר.</p></div>
+          <div><strong>היעד שלכם</strong><p>קבצים מוכנים נשלחים רק לתיקייה שבחרתם. ספק קבצים של צד שלישי עשוי לסנכרן אותם לפי התנאים שלו.</p></div>
+        </div>
+        <ul>
+          <li>אחרי מסירה מוצלחת, בקשות Capture שניתנות לשחזור הופכות לקבלות ללא תוכן, ופריטים שהושלמו בתור השעון שומרים רק שדות מסירה סופיים וכלליים. אלה ואלה לא שומרים קואורדינטות, תוויות, כתובות של ספקים, תבניות מיקום או תוכן של Route.</li>
+          <li>היסטוריית ה-Capture שהושלמה שומרת מטא-נתוני מסירה, ולא טקסט של פתקים, כתובות URL, קואורדינטות, תוויות או תבניות מיקום, סימניות, נתיבים מוחלטים או שמות של קבצים מצורפים.</li>
+          <li>פריטים ממתינים ופריטים שנכשלו שומרים רק מה שנחוץ לשחזור מקומי, וזה עשוי לכלול תמונת מצב של ה-Route ואת המיקום שלו שכבר עבר התאמת פרטיות, או תוצאה של מיקום לא זמין.</li>
+          <li>האפליקציות שולחות רק ספירות הגדרה אנונימיות, ללא מזהים, ואפשר לכבות אותן בהגדרות. האפליקציה לא מכילה SDK ניתוח נתונים של צד שלישי, רשת פרסום או כלי מעקב בין אפליקציות.</li>
+          <li>העורך מביא ציטוטי השראה מ-ZenQuotes ושומר אותם במטמון, בלי לשלוח תוכן של טיוטות או מזהים.</li>
+        </ul>
+        <p>לפרטים המלאים על טיפול בנתונים, שמירתם ושירותי צד שלישי, קראו את <a href="/he/privacy">מדיניות הפרטיות</a>.</p>
+      </section>
+
+      <section class="docs-section" id="troubleshooting">
+        <div class="docs-section-label">10 / פתרון בעיות</div>
+        <h2>בעיות נפוצות בהגדרה ובמסירה</h2>
+        <div class="docs-troubleshooting">
+          <details open>
+            <summary>אי אפשר לשלוח פריט</summary>
+            <p>פתחו את פקד היעד והגדירו את ה-Route שנבחר. אם התיקייה הועברה או שתוקף הגישה פג, בחרו שוב את הכספת או התיקייה. פריטים שממתינים בתור נשארים זמינים בספרייה.</p>
+          </details>
+          <details>
+            <summary>המקלדת מציגה ״הפעלת גישה מלאה״</summary>
+            <p>פתחו ב-iOS את הגדרות ← כללי ← מקלדת ← מקלדות ← Vox.md והפעילו ״מתן גישה מלאה״. חזרו לאפליקציה פעם אחת כדי ש־Vox.md תוכל להמשיך את תהליך ההאזנה המשותף.</p>
+          </details>
+          <details>
+            <summary>״אוטומטי״ לא זמין</summary>
+            <p>המצב האוטומטי של Apple Speech דורש מכשיר ושפה נתמכים ב-iOS 26. בחרו והורידו מודל Whisper או Parakeet, ואז בחרו בו במפורש או חזרו ל״אוטומטי״ כדי שישמש כחלופת הגיבוי שאישרתם.</p>
+          </details>
+          <details>
+            <summary>התמלול נכשל</summary>
+            <p>ודאו שהמודל שנבחר הורד במלואו ושהשפה מתאימה. Vox.md שומרת אודיו מקור שניתן לשחזור כשאפשר, כדי שתוכלו לבחור מודל אחר ולנסות שוב.</p>
+          </details>
+          <details>
+            <summary>Route לכותרת נכשל</summary>
+            <p>ערכו את היעד של ה-Route וודאו שטקסט הכותרת והרמה שלה נכונים. בחרו ״יצירת כותרת״ אם המסירה צריכה ליצור כותרת חסרה במקום לעצור.</p>
+          </details>
+          <details>
+            <summary>הקלטה מהשעון ממתינה בתור</summary>
+            <p>פתחו את Vox.md ב-iPhone, ואז את ״הקלטות השעון״. רעננו או נסו שוב, בחרו Route תקין כשמתבקשים, והשאירו את האפליקציה מותקנת וזמינה להעברה ברקע. סגירה מאולצת חוסמת מסירה ברקע עד לפתיחה מחדש.</p>
+          </details>
+          <details>
+            <summary><code>{location}</code> מוצג ריק</summary>
+            <p>הפעילו ״שימוש במיקום הנוכחי״ עבור ה-Route שמבצע את המסירה; אם הטוקן זוהה בקידומות, בסיומות או בתבניות רשומה לשימוש חוזר, התיקון בהקשה אחת בעורך עושה זאת בלי להפעיל מטא-נתונים. קובצי תבנית חיים מהכספת דורשים הגדרה ידנית של ה-Route. אם ההרשאה לא זמינה או שהשמירה ממשיכה ללא מיקום, הטוקן מוצג ריק בכוונה. ראו את <a href="/he/docs/location/">מדריך המיקום המלא</a>.</p>
+          </details>
+          <details>
+            <summary>המיקום של ה-Route לא זמין</summary>
+            <p>השתמשו ב״ניסיון חוזר״ רק כל עוד אתם מטפלים בשליחה האינטראקטיבית המקורית. אפשר גם לבטל, לשלוח פעם אחת ללא מיקום או לשלוח תמיד ללא מיקום עבור אותו Route. אפסו בחירה שמורה בהגדרות המיקום של ה-Route. בקשה בתור ללא השגחה שומרת על התוצאה המקורית הלא זמינה ולא תביא מיקום חדש יותר.</p>
+          </details>
+        </div>
+        <div class="docs-callout docs-support-callout">
+          <strong>עדיין נתקעתם?</strong>
+          <p>פתחו הגדרות ← הצגת יומן ניפוי באגים, ואז השתמשו ב״שליחת משוב״ כדי שאפשר יהיה לכלול את פרטי גרסת האפליקציה, הפלטפורמה, מערכת ההפעלה והמכשיר. אפשר גם להצטרף אל <a href="https://discord.gg/RaQYS4t6gn">ה-Discord של Isolated Tech</a>.</p>
+        </div>
+      </section>
+    </article>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/he/developers">מפתחים</a></li>
+        <li><a href="/he/about">אודות</a></li>
+        <li><a href="/he/contact">יצירת קשר</a></li>
+        <li><a href="/he/">דף הבית</a></li>
+        <li><a href="/he/docs/" aria-current="page">תיעוד</a></li>
+        <li><a href="/he/blog/">בלוג</a></li>
+        <li><a href="/he/privacy">פרטיות</a></li>
+        <li><a href="/he/terms">תנאים</a></li>
+        <li><a href="/llms.txt">llms.txt</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">תמיכה</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_he_60877eba17c1">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · תיעוד תכונות מלא · שמירה מקומית קודם כול.</div>
+    </div>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/docs/" lang="en" hreflang="en">English</a></li><li><a href="/ar/docs/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/docs/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/docs/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/docs/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/docs/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/docs/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/docs/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/docs/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/docs/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/docs/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/docs/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/docs/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/docs/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/docs/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/docs/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/docs/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/docs/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/docs/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/docs/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/docs/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/docs/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/docs/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/docs/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/docs/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/docs/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/docs/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/docs/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/docs/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+
+<script src="/site.js" defer></script>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  function checkAnalyticsGate() {
+    fetch('https://img-host.costream.workers.dev/analytics-gate', {
+      cache: 'no-store',
+      priority: 'low',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then(function (response) {
+        return response.ok ? response.json() : { track: false };
+      })
+      .then(function (gate) {
+        if (gate && gate.track) {
+          loadCloudflareBeacon();
+        }
+      })
+      .catch(function () {
+        // Fail closed so excluded IPs are not accidentally tracked.
+      });
+  }
+
+  // Analytics must not compete with the content visitors came to read.
+  function scheduleAnalytics() {
+    requestAnimationFrame(function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(checkAnalyticsGate, { timeout: 2000 });
+      } else {
+        setTimeout(checkAnalyticsGate, 0);
+      }
+    });
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

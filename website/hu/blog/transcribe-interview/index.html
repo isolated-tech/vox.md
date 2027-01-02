@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interjú átírása privát módon, beszélőcímkékkel | Vox.md</title>
+  <meta name="description" content="Gyakorlati módszer, amellyel egy felvett interjúból átnézhető átirat lesz: beleegyezés, felvétel, szó szerinti vagy tisztított szöveg, átnézés és választható, névtelen beszélőcímkék. A Vox.md a készülékeden ír át, és saját Markdown-jegyzetet ment.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/transcribe-interview/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Hogyan írj át egy interjút privát módon, beszélőcímkékkel">
+  <meta property="og:description" content="Gyakorlati módszer, amellyel egy felvett interjúból átnézhető átirat lesz: beleegyezés, felvétel, szó szerinti vagy tisztított szöveg, átnézés és választható, névtelen beszélőcímkék. A Vox.md a készülékeden ír át, és saját Markdown-jegyzetet ment.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/transcribe-interview/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-11-24">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hogyan írj át egy interjút privát módon, beszélőcímkékkel">
+  <meta name="twitter:description" content="Gyakorlati módszer, amellyel egy felvett interjúból átnézhető átirat lesz: beleegyezés, felvétel, szó szerinti vagy tisztított szöveg, átnézés és választható, névtelen beszélőcímkék. A Vox.md a készülékeden ír át, és saját Markdown-jegyzetet ment.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hogyan írj át egy interjút privát módon, beszélőcímkékkel",
+  "description": "Gyakorlati módszer, amellyel egy felvett interjúból átnézhető átirat lesz: beleegyezés, felvétel, szó szerinti vagy tisztított szöveg, átnézés és választható, névtelen beszélőcímkék. A Vox.md a készülékeden ír át, és saját Markdown-jegyzetet ment.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-11-24",
+  "dateModified": "2026-11-24",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/transcribe-interview/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Interjú átírása privát módon, beszélőcímkékkel | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hogyan írj át egy interjút privát módon, beszélőcímkékkel",
+      "item": "https://vox.isolated.tech/hu/blog/transcribe-interview/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Interjú átírása privát módon, beszélőcímkékkel | Vox.md",
+  "description": "Gyakorlati módszer, amellyel egy felvett interjúból átnézhető átirat lesz: beleegyezés, felvétel, szó szerinti vagy tisztított szöveg, átnézés és választható, névtelen beszélőcímkék. A Vox.md a készülékeden ír át, és saját Markdown-jegyzetet ment."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/transcribe-interview/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/transcribe-interview/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/transcribe-interview/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/transcribe-interview/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/transcribe-interview/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/transcribe-interview/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/transcribe-interview/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/transcribe-interview/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/transcribe-interview/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/transcribe-interview/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/transcribe-interview/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/transcribe-interview/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/transcribe-interview/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/transcribe-interview/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/transcribe-interview/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/transcribe-interview/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/transcribe-interview/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/transcribe-interview/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/transcribe-interview/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/transcribe-interview/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/transcribe-interview/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/transcribe-interview/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/transcribe-interview/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/transcribe-interview/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/transcribe-interview/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/transcribe-interview/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/transcribe-interview/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/transcribe-interview/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/transcribe-interview/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/transcribe-interview/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_4113af33d28a">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/transcribe-interview/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/transcribe-interview/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/transcribe-interview/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/transcribe-interview/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/transcribe-interview/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/transcribe-interview/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/transcribe-interview/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/transcribe-interview/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/transcribe-interview/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/transcribe-interview/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/transcribe-interview/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/transcribe-interview/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/transcribe-interview/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/transcribe-interview/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/transcribe-interview/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/transcribe-interview/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/transcribe-interview/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/transcribe-interview/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/transcribe-interview/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/transcribe-interview/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/transcribe-interview/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/transcribe-interview/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/transcribe-interview/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/transcribe-interview/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/transcribe-interview/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/transcribe-interview/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/transcribe-interview/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/transcribe-interview/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/transcribe-interview/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Interjúk · A készüléken · Beszélőcímkék</div>
+        <h1 class="hero-title">Hogyan írj át egy interjút privát módon, beszélőcímkékkel</h1>
+        <p class="hero-subtitle">Beleegyezés, felvétel, átírás és átnézés, valamint egy készüléken belüli megoldás, hogy a résztvevők hanganyaga ne töltődjön fel egy átíró szolgáltatásba.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-11-24">2026. november 24.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Vox.md: iOS vagy iPadOS 17.6+, illetve macOS 14+ · letöltött beszédmodell a Whisper vagy a Parakeet használatához · írható célmappa</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Hogyan írj át egy interjút privát módon, beszélőcímkékkel">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p>Öt lépés: <strong>1) kérj beleegyezést</strong> és mondd el, hogyan dolgozod fel és tárolod a hanganyagot; <strong>2) készíts tiszta felvételt</strong> egy előzetes próba után; <strong>3) írasd át</strong>; <strong>4) vesd össze a szöveget a hanganyaggal</strong>; <strong>5) címkézd meg a beszélőket, és mentsd</strong>. Az egészet elvégezheted a saját készülékeden, a Vox.md-vel iPhone-on, iPaden vagy Macen, így a felvétel nem töltődik fel egy átíró szolgáltatásba. A beszélőcímkék választhatók, névtelenek, és a lehetőségekhez mérten pontosak („Speaker 1”, „Speaker 2”); kézzel nevezed át őket. Egy felhőalapú jegyzetelőről, például az Otterről váltanál? Lásd: <a href="/hu/compare/otter-ai-alternative/">Otter.ai alternatívája</a> – összehasonlítás.</p>
+      </div>
+      <p>A módszer bármilyen eszközzel működik. A Vox.md lépéseinek alapja: <a href="/hu/docs/#models">modellek</a> és <a href="/hu/docs/#mac">Mac</a> dokumentáció, valamint az alkalmazás kiadott verziójának működése. A külső forrásokra ott hivatkozunk, ahol felhasználjuk őket, a példajegyzet pedig szemléltető, nem valódi interjú.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#before-you-record">A felvétel előtt</a></li>
+        <li><a href="#verbatim-or-clean">Szó szerinti vagy tisztított?</a></li>
+        <li><a href="#options">Az átírás módjai</a></li>
+        <li><a href="#iphone">Személyesen, iPhone-on vagy iPaden</a></li>
+        <li><a href="#mac">Macen</a></li>
+        <li><a href="#review">Az átnézés</a></li>
+        <li><a href="#troubleshooting">Hibaelhárítás</a></li>
+        <li><a href="#faq">GYIK</a></li>
+      </ol></nav>
+
+      <h2 id="before-you-record">A felvétel előtt</h2>
+      <p><strong>Beleegyezés és adatkezelés.</strong> Mondd el a résztvevőnek, hogyan dolgozod fel és tárolod a hanganyagot, és a felvétel előtt kérd a beleegyezését. A Centre College <a href="https://library.centre.edu/oralhistories/standards">oral history útmutatója</a> szerint a kérdezőnek meg kell győződnie arról, hogy az elbeszélő önként egyezik bele, el kell magyaráznia az interjú célját, és világossá kell tennie a lehetőségeket, köztük a hozzáférés korlátozását vagy a névtelenséget. Az etikai bizottságod vagy az adatkezelési szabályzatod előírásait is nézd meg: sok helyen megkérdezik, hol dolgozzák fel és tárolják a résztvevők hanganyagát, ezért még az első interjú előtt döntsd el a választ.</p>
+      <p><strong>Felvételi elrendezés.</strong> A Harvard Könyvtár <a href="https://guides.library.harvard.edu/c.php?g=796889&amp;p=10476360">Felvétel és átírás</a> című útmutatója azt tanácsolja, hogy előbb a jó hangfelvételre szánj időt, mert az megkönnyíti az átírást. A gyakorlatban:</p>
+      <ul>
+        <li>Ha lehet, beszélőnként egy mikrofont használj, és ülj közel mindegyikhez.</li>
+        <li>Válassz csendes helyiséget, és kapcsolj ki mindent, ami csörög vagy zúg.</li>
+        <li>Az igazi interjú előtt készíts rövid próbafelvételt, és hallgasd vissza.</li>
+      </ul>
+
+      <h2 id="verbatim-or-clean">Szó szerinti vagy tisztított?</h2>
+      <p>Az átírás előtt döntsd el a stílust, és egy projekten belül tartsd ugyanazt. A Centre College útmutatójának <a href="https://library.centre.edu/oralhistories/transcribing">Az átírás</a> című oldala a szó szerinti átiratot szóról szóra készült szövegként írja le, a töltelékhangokkal, szünetekkel, közbevágásokkal és nevetéssel együtt, és azt írja, hogy a történészek ezt részesítik előnyben, mert ez őrzi meg a legtöbb árnyalatot. A „tisztított szó szerinti” és a „szerkesztett” a könnyedebb stílusok gyakori neve; a táblázat azt mutatja, általában miben térnek el. Hogy neked melyik kell, azt a projekted, a kiadód vagy az etikai bizottságod határozza meg.</p>
+      <p class="guide-table-hint">Kis képernyőn húzd oldalra a táblázatot.</p>
+      <div class="guide-comparison" role="region" aria-label="Átiratstílusok összehasonlítása; kis képernyőn görgess vízszintesen" tabindex="0">
+        <table class="comparison">
+          <caption>Gyakori átiratstílusok</caption>
+          <thead><tr><th scope="col">Stílus</th><th scope="col">Mit őriz meg</th><th scope="col">Jellemző felhasználás</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Szó szerinti</th><td>Minden elhangzottat: töltelékszavakat, félbehagyott mondatkezdéseket, szüneteket, nem beszédjellegű hangokat</td><td>Oral history és olyan kutatás, ahol a megfogalmazás és a beszédmód is adat</td></tr>
+            <tr><th scope="row">Tisztított szó szerinti</th><td>Az elhangzott szavakat, töltelékszavak és félbehagyott mondatkezdések nélkül</td><td>A legtöbb interjúelemzés és idézés, ahol a jelentés fontosabb az előadásmódnál</td></tr>
+            <tr><th scope="row">Szerkesztett</th><td>Olvasásra átfogalmazott szöveget: javított nyelvtannal, kihagyott részekkel</td><td>Kiadásra szánt piszkozatok, csak a beszélő jóváhagyásával, ha a projekted megköveteli</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Az automatikus átírás nem dönt helyetted a stílusról. Azt továbbra is te alkalmazod az átnézéskor.</p>
+
+      <h2 id="options">Az átírás módjai</h2>
+      <p>A táblázat kategóriákat hasonlít össze, nem konkrét termékeket, és csak azt közli, ami dokumentálva van. Az Apple Hangjegyzetek adatai az Apple támogatási oldaláról származnak: <a href="https://support.apple.com/guide/voice-memos/vm4a03609f0d/mac">Átirat megtekintése a Mac Hangjegyzetek alkalmazásában</a> és a hozzá tartozó <a href="https://support.apple.com/guide/iphone/view-a-transcription-iph00953a982/ios">iPhone-os oldal</a>; nézz utána, mi érvényes a te készülékedre, nyelvedre és régiódra.</p>
+      <p class="guide-table-hint">Kis képernyőn húzd oldalra a táblázatot.</p>
+      <div class="guide-comparison" role="region" aria-label="Interjúátírási lehetőségek összehasonlítása; kis képernyőn görgess vízszintesen" tabindex="0">
+        <table class="comparison">
+          <caption>Interjúátírási lehetőségek</caption>
+          <thead><tr><th scope="col">&nbsp;</th><th scope="col">Hol történik a hang feldolgozása?</th><th scope="col">Beszélőcímkék</th><th scope="col">Kimenet</th><th scope="col">Költségmodell</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Kézzel</th><td>A saját számítógéped</td><td>Te gépeled be</td><td>Bármilyen szövegfájl</td><td>A saját időd: az <a href="https://www.nps.gov/articles/000/oral-history-resources-interview-transcribing.htm">amerikai nemzetipark-szolgálat (National Park Service)</a> szerint körülbelül 6–8 óra egy órányi felvételhez</td></tr>
+            <tr><th scope="row">Felhőalapú átíró szolgáltatások</th><td>A szolgáltató szerverei; nézd meg az egyes szolgáltatók feltételeit</td><td>Szolgáltatásonként eltérő</td><td>Szolgáltatásonként eltérő</td><td>Szolgáltatásonként eltérő</td></tr>
+            <tr><th scope="row">Az Apple Hangjegyzetek átiratai</th><td>A hivatkozott oldalak nem írják le</td><td>A hivatkozott oldalak nem írják le</td><td>Szöveg a Hangjegyzeteken belül; te másolod ki</td><td>Az operációs rendszer része</td></tr>
+            <tr><th scope="row">Vox.md</th><td>Az iPhone-odon, iPadeden vagy Maceden</td><td>Külön bekapcsolható, névtelen, a lehetőségekhez mérten pontos</td><td>Markdown-jegyzet az általad választott mappában</td><td>Heti vagy éves előfizetés 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ha csak gyorsan kell a szöveg a Hangjegyzeteken belül, használd azt; lásd: <a href="/hu/blog/transcribe-voice-memos-iphone/">Hangjegyzetek átírása Markdownba</a> – ha jegyzetbe vinnél át egy felvételt. A Vox.md akkor való neked, ha az átiratot saját, egyszerű fájlként szeretnéd, általad választott helyi modellel és választható beszélőcímkékkel.</p>
+
+      <h2 id="iphone">Személyesen, iPhone-on vagy iPaden</h2>
+      <ol>
+        <li><strong>Válassz átírási modellt.</strong> Az Automatikus beállítás a támogatott iOS 26-os készüléken és nyelven az Apple Speech motort részesíti előnyben. Helyette letöltheted a Whisper (a Tinytől a Large v3 Turbóig), a Parakeet v2 (angol) vagy a Parakeet v3 (25 nyelv) modellt is. A modell letöltése a te döntésed, és ez az egyetlen hálózati lépés. <a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a> segít a választásban, az előkészítést pedig itt találod: <a href="/hu/blog/offline-transcription-iphone-markdown/">offline átírás iPhone-on</a> (részletes útmutató).</li>
+        <li><strong>Hozz létre egy „Interviews” Route-ot.</strong> A Beállítások → Routes alatt hozz létre egy Interviews nevű Route-ot. Válassz célmappát (egy Obsidian-tárolót vagy egy mappát a Fájlokban) és ezt: <strong>Új jegyzet</strong>, így minden rögzítés külön fájlba kerül. Ha szeretnél, adj hozzá állandó frontmattert, soronként egy <code>key: value</code> bejegyzéssel, például <code>project: housing-study</code>. A <a href="/hu/blog/obsidian-properties-generator/">tulajdonsággenerátor</a> érvényes frontmattert készít. A résztvevők kódjait ne tedd az állandó metaadatok közé, mert azok a Route minden jegyzetére érvényesek.</li>
+        <li><strong>Kapcsold be a Beszélők azonosítását.</strong> Ez minden Route-nál külön bekapcsolható beállítás. Az első használatkor egy külön beszélőmodellt készít elő, ezért ezt az interjú előtt intézd el, ne a résztvevő előtt. Utána helyben fut. A beszélők helyi feldolgozásához ez a nyílt forráskódú könyvtár szolgál: <a href="https://github.com/FluidInference/FluidAudio">FluidAudio</a> (programkönyvtár).</li>
+        <li><strong>Végezz egy 30 másodperces próbát két hanggal.</strong> Vegyél fel valakivel egy rövid párbeszédet, és ellenőrizd, hogy a jegyzet megérkezik-e a célmappába, és két címke látszik-e benne.</li>
+        <li><strong>Készíts felvételt, vagy importálj.</strong> Készíts felvételt a Vox.md szerkesztőjéből, vagy használd az importálást egy meglévő hang- vagy videofájlhoz (<a href="/hu/blog/transcribe-video-to-text/">videó importálása</a>). Válaszd ezt: <strong>Hozzáadás a piszkozathoz</strong> – ha a kézbesítés előtt elolvasnád a szöveget, vagy ezt: <strong>Azonnali küldés</strong> – ha az átírás végeztével azonnal kézbesítenéd.</li>
+        <li><strong>Nézd át a Könyvtárban.</strong> A Könyvtár minden rögzítést megmutat, és ha a beszélőazonosítás nem tudott futni, az okát is.</li>
+      </ol>
+      <p>Ha a Beszélők azonosítása be van kapcsolva, a mentett szövegben minden megszólalás saját címkesort kap, a következő sorban pedig a megszólalás szövege áll; a megszólalásokat üres sor választja el:</p>
+<pre class="guide-code"><code>Speaker 1:
+Thanks for agreeing to talk with me today.
+
+Speaker 2:
+Happy to. Where would you like me to start?</code></pre>
+      <p>A címkék névtelenek, és a lehetőségekhez mérten pontosak. A Vox.md név szerint nem ismeri fel az embereket. A funkció az Apple Watch átiratainak kézbesítésénél és a Mac-alkalmazásban is elérhető.</p>
+      <section class="cta" aria-labelledby="guide-cta-mid">
+        <h2 id="guide-cta-mid">Próbáld ki egy rövid felvételen.</h2>
+        <p>A 7 napos ingyenes próbaidőszak elég egy felvétel kipróbálásához.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_4113af33d28a">A Vox.md beszerzése</a></p>
+      </section>
+
+      <h2 id="mac">Macen</h2>
+      <ul>
+        <li><strong>Felvétel készítése Macen.</strong> A beépített felvevőkhöz és egyetlen alkalmazás hangjának felvételéhez lásd: <a href="/hu/blog/record-audio-on-mac/">hang felvétele Macen</a>.</li>
+        <li><strong>Meglévő fájl.</strong> Használd ezt: <strong>Hang importálása…</strong> a Maces Vox.md-ben, amely hang- és videofájlokat fogad. A lépéseket itt találod: <a href="/hu/blog/transcribe-audio-file-mac/">hangfájl átírása Macen</a>. Ha névtelen címkéket szeretnél, kapcsold be a Route-nál a Beszélők azonosítását.</li>
+        <li><strong>Távinterjú.</strong> A megbeszélésrögzítés egy alkalmazás hangját és a mikrofonodat külön sávra veszi. Te „You” néven szerepelsz, a másik oldal pedig távoli beszélőként kap címkét; a beszélőazonosítás több távoli hangot is tovább bonthat. A beállítás leírása: <a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések átírása az Obsidianba</a>. A távoli résztvevőknek is szólj, hogy felvételt készítesz, ahogy a fenti, beleegyezésről szóló lépésben olvashatod.</li>
+        <li><strong>Feliratfájl.</strong> Ha a Zoom vagy a Teams már adott egy .srt vagy .vtt fájlt, erre való ez az eszköz: <a href="/hu/blog/srt-vtt-to-text-markdown/">SRT- és VTT-átalakító</a> – a böngésződben alakítja szöveggé vagy Markdownná.</li>
+      </ul>
+      <p>Van Megbeszélésjegyzet feldolgozási mód is, de az jegyzetekké szervezi át a szöveget. Szó szerinti kutatási átirathoz hagyd a Route-ot az Eredeti megtartása beállításon.</p>
+
+      <h2 id="review">Az átnézés</h2>
+      <p>Az automatikus átiratokat ellenőrizni kell. A Harvard útmutatója szerint, mint minden automatikusan készült átiratot, ezt is kézzel kell javítani, a Centre College útmutatója szerint pedig az automatikus átirat nem helyettesíti az emberi munkát.</p>
+      <ol>
+        <li><strong>Hallgasd meg újra</strong> normál vagy lassabb sebességgel, olvasás közben, és javítsd a neveket, szakkifejezéseket, számokat és dátumokat.</li>
+        <li><strong>Alkalmazd a stílusodat</strong> – amelyet fentebb a szó szerinti és a tisztított közül választottál.</li>
+        <li><strong>Nevezd át a beszélőket.</strong> Kereséssel és cserével alakítsd a <code>Speaker 1</code> címkét a kérdező kódjává, a <code>Speaker 2</code> címkét pedig a résztvevő kódjává, például P03.</li>
+        <li><strong>Anonimizáld</strong> a neveket, helyeket és más azonosító részleteket, ahogy a beleegyezés és az adatkezelési terved megköveteli.</li>
+        <li><strong>Őrizd meg az eredeti hanganyagot</strong> az adatkezelési terved szerint.</li>
+      </ol>
+      <p>Egy kész jegyzet így nézhet ki (kitalált mintaszöveg):</p>
+<pre class="guide-code"><code>---
+participant: P03
+date: 2026-11-24
+consent: recorded
+---
+
+Interviewer:
+Thanks for agreeing to talk with me today.
+
+P03:
+Happy to. Where would you like me to start?</code></pre>
+
+      <h2 id="troubleshooting">Hibaelhárítás</h2>
+      <ul>
+        <li><strong>Nincsenek beszélőcímkék.</strong> Az egyszerű átirat mindig megmarad, és a Könyvtár megmutatja, miért maradt ki az azonosítás. Lehetséges okok: az átirat nem tartalmaz időzítési adatokat; az időzítés nem fedi le a teljes átiratot; nem észlelhetők elkülönülő beszélők; a modell tárhelye nem érhető el; a modellt nem sikerült előkészíteni; vagy a feldolgozás sikertelen volt. Ellenőrizd, hogy a Beszélők azonosítása be van-e kapcsolva a Route-nál, és elő van-e készítve a beszélőmodell.</li>
+        <li><strong>Hibásan összevont vagy szétválasztott beszélők.</strong> Készítsd a felvételt közelebb az egyes hangokhoz, ha lehet, használj külön mikrofonokat, és kézzel javítsd a címkéket.</li>
+        <li><strong>Hosszú felvétel.</strong> A nagyobb modelleknek több idő kell. Előbb próbálj ki egy kisebb modellt, és tartsd feltöltve a készüléket.</li>
+        <li><strong>A Parakeet v2 által nem támogatott nyelv.</strong> A Parakeet v2 csak angolul tud. Használd a Parakeet v3 (25 nyelv) vagy a Whisper modellt; lásd: <a href="/hu/docs/#models">Modellek</a>.</li>
+        <li><strong>Nincs aktív csomag.</strong> iPhone-on és iPaden az első 3 jegyzeted ingyenes. Ezután a felvételhez, az átíráshoz és a Capture funkcióhoz Vox.md Korlátlan szükséges. Az App Store-ban látható ár az irányadó.</li>
+      </ul>
+
+      <h2 id="faq">GYIK</h2>
+      <h3>Átírhatok egy interjút offline?</h3>
+      <p>Igen, ha egy modell már elő van készítve. A modellek letöltéséhez és a beszélőmodell előkészítéséhez egyszer kell kapcsolat; utána az átírás a készüléken fut. Lásd: <a href="/hu/blog/offline-transcription-iphone-markdown/">offline átírás iPhone-on</a>.</p>
+      <h3>Feltölti a Vox.md a felvételemet?</h3>
+      <p>Nem. Az átírás és a beszélők címkézése a készülékeden fut, a fájl pedig csak az általad választott mappába kerül. Ha az a mappa szinkronizálódik (például az iCloud Drive-val), a szinkronizálási szolgáltató a saját feltételei szerint tárolja a fájlt. Lásd: <a href="/hu/privacy">adatvédelmi irányelvek</a>.</p>
+      <h3>Meg tudja mondani név szerint, ki beszél?</h3>
+      <p>Nem. A címkék névtelenek („Speaker 1”, „Speaker 2”), és a lehetőségekhez mérten pontosak. Te nevezed át őket.</p>
+      <h3>Mennyi ideig tart kézzel átírni egy interjút?</h3>
+      <p>A National Park Service <a href="https://www.nps.gov/articles/000/oral-history-resources-interview-transcribing.htm">Interjúk átírása</a> című oldala szerint átlagosan 6–8 órát vesz igénybe egy órányi felvett interjú.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Írasd át a következő interjúdat a saját készülékeden.</h2>
+        <p>Próbáld ki egy rövid interjún az ingyenes próbaidőszakban, majd nyisd meg a Markdown-fájlt.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_4113af33d28a">A Vox.md beszerzése</a></p>
+      </section>
+      <p>Telefonon interjúzol? Lásd: <a href="/hu/blog/record-phone-call-iphone/">telefonhívás felvétele iPhone-on</a> az Apple beépített hívásrögzítésével, majd írasd át a készülékeden.</p>
+      <p>Interjú helyett egy órát vennél fel? Lásd: <a href="/hu/blog/record-and-transcribe-lectures/">előadások felvétele és átírása</a> – engedély, felvételi elrendezés és tanulójegyzetek.</p>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytatás</div><ul>
+        <li><a href="/hu/blog/transcribe-audio-file-mac/">Hangfájl átírása Macen</a></li>
+        <li><a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések átírása az Obsidianba</a></li>
+        <li><a href="/hu/blog/transcribe-voice-memos-iphone/">iPhone-os hangjegyzetek átírása Markdown-fájlba</a></li>
+        <li><a href="/hu/blog/offline-transcription-iphone-markdown/">Offline átírás iPhone-on</a></li>
+        <li><a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a></li>
+        <li><a href="/hu/blog/obsidian-properties-generator/">Obsidian-tulajdonságok generátora</a></li>
+        <li><a href="/hu/blog/srt-vtt-to-text-markdown/">SRT és VTT átalakítása szöveggé vagy Markdownná</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+      </ul></nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_4113af33d28a">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/transcribe-interview/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/transcribe-interview/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/transcribe-interview/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/transcribe-interview/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/transcribe-interview/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/transcribe-interview/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/transcribe-interview/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/transcribe-interview/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/transcribe-interview/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/transcribe-interview/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/transcribe-interview/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/transcribe-interview/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/transcribe-interview/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/transcribe-interview/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/transcribe-interview/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/transcribe-interview/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/transcribe-interview/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/transcribe-interview/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/transcribe-interview/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/transcribe-interview/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/transcribe-interview/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/transcribe-interview/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/transcribe-interview/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/transcribe-interview/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/transcribe-interview/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/transcribe-interview/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/transcribe-interview/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/transcribe-interview/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/transcribe-interview/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

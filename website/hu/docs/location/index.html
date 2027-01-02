@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aktuális hely, {location} és metaadatok — Vox.md-dokumentáció</title>
+  <meta name="description" content="Állítsd be a Vox.md Route-okban az egyszeri Aktuális helyet, a {location} Markdown-tokent, a választható frontmatter- vagy soron belüli helymetaadatokat, a pontosságot, az adatvédelmet és a helyreállítást.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/docs/location/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Aktuális hely, {location} és metaadatok — Vox.md-dokumentáció">
+  <meta property="og:description" content="Használj egyszeri helyadatot Markdown-sablonokban anélkül, hogy automatikusan helymetaadatok kerülnének a jegyzeteidbe.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/docs/location/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A Vox.md Aktuális hely útmutatója">
+  <meta name="twitter:description" content="Teljes útmutató az egyszeri helyadathoz, a {location} tokenhez, a metaadat-kimenethez, a pontossághoz, az adatvédelemhez és az átálláshoz.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Aktuális hely, {location} és helymetaadatok a Vox.md-ben",
+  "description": "Teljes útmutató az Aktuális hely előbeállításonkénti lekéréséhez, a {location} Markdown-tokenhez, a választható metaadat-kimenethez, az adatvédelemhez, az átálláshoz és a hibaelhárításhoz.",
+  "dateModified": "2026-08-21",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/docs/location/",
+  "inLanguage": "hu",
+  "name": "Aktuális hely, {location} és metaadatok — Vox.md-dokumentáció"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dokumentáció",
+      "item": "https://vox.isolated.tech/hu/docs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Aktuális hely",
+      "item": "https://vox.isolated.tech/hu/docs/location/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Aktuális hely, {location} és metaadatok — Vox.md-dokumentáció",
+  "description": "Állítsd be a Vox.md Route-okban az egyszeri Aktuális helyet, a {location} Markdown-tokent, a választható frontmatter- vagy soron belüli helymetaadatokat, a pontosságot, az adatvédelmet és a helyreállítást."
+}
+</script>
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/geist.css">
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" title="A Vox.md nyilvános információs API-ja">
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/docs/location/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/docs/location/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/docs/location/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/docs/location/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/docs/location/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/docs/location/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/docs/location/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/docs/location/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/docs/location/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/docs/location/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/docs/location/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/docs/location/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/docs/location/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/docs/location/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/docs/location/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/docs/location/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/docs/location/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/docs/location/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/docs/location/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/docs/location/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/docs/location/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/docs/location/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/docs/location/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/docs/location/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/docs/location/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/docs/location/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/docs/location/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/docs/location/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/docs/location/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/docs/location/">
+</head>
+<body>
+
+<header class="docs-header">
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner docs-header-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md <span class="logo-sub">/ dokumentáció</span></span>
+    </a>
+    <form class="docs-search" role="search" action="../" onsubmit="return false">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+      <input id="docs-search-input" type="search" placeholder="Keresés a dokumentációban" aria-label="Keresés a dokumentációban" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="docs-search-results" aria-keyshortcuts="/">
+      <kbd aria-hidden="true">/</kbd>
+      <ul class="docs-search-results" id="docs-search-results" role="listbox" aria-label="Keresési eredmények" hidden></ul>
+    </form>
+    <ul class="docs-header-links">
+      <li><a href="/hu/blog/">Blog</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a class="mono" href="/llms.txt">llms.txt</a></li>
+    </ul>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/docs/location/" lang="en" hreflang="en">English</a></li><li><a href="/ar/docs/location/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/docs/location/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/docs/location/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/docs/location/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/docs/location/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/docs/location/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/docs/location/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/docs/location/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/docs/location/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/docs/location/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/docs/location/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/docs/location/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/docs/location/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/docs/location/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/docs/location/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/docs/location/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/docs/location/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/docs/location/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/docs/location/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/docs/location/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/docs/location/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/docs/location/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/docs/location/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/docs/location/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/docs/location/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/docs/location/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/docs/location/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/docs/location/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+</header>
+
+<main>
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" aria-label="Ezen az oldalon">
+      <div class="docs-sidebar-title">Ezen az oldalon</div>
+      <ol>
+        <li><a href="#overview">Két független választás</a></li>
+        <li><a href="#setup">Egy Route beállítása</a></li>
+        <li><a href="#configurations">Gyakori beállítások</a></li>
+        <li><a href="#location-token"><code>{location}</code> Token</a></li>
+        <li><a href="#metadata-output">Metaadat-kimenet</a></li>
+        <li><a href="#precision">Pontosság és címkék</a></li>
+        <li><a href="#capture-sources">Rögzítési források</a></li>
+        <li><a href="#unavailable">Nem elérhető hely és helyreállítás</a></li>
+        <li><a href="#migration">Meglévő Route-ok</a></li>
+        <li><a href="#privacy">Adatvédelem és megőrzés</a></li>
+        <li><a href="#troubleshooting">Hibaelhárítás</a></li>
+      </ol>
+    </aside>
+
+    <div class="docs-main">
+      <header class="docs-intro" aria-labelledby="location-guide-title">
+      <div class="page-eyebrow">Dokumentáció · Route-ok</div>
+      <h1 class="page-title" id="location-guide-title">Aktuális hely, <code>{location}</code>és metaadatok</h1>
+      <p class="docs-hero-copy">Használj egyetlen, a rögzítés pillanatához tartozó helyet a bejegyzésformázásban anélkül, hogy automatikusan YAML- vagy soron belüli mezők kerülnének bele. A hely lekérése és a metaadat-kimenet minden Route-nál külön, kifejezett választás.</p>
+      <div class="docs-meta-row" aria-label="Az útmutató adatai">
+        <span>Frissítve: 2026. augusztus 21.</span>
+        <span>Egyszeri lekérés</span>
+        <span>Nincs követés a háttérben</span>
+        <a href="/hu/docs/">Teljes funkcióismertető</a>
+      </div>
+      </header>
+
+
+    <article class="docs-content">
+      <section class="docs-section" id="overview">
+        <div class="docs-section-label">01 / Áttekintés</div>
+        <h2>A hely lekérése nem jelent metaadat-kimenetet</h2>
+        <p>Minden Route-nak két külön helybeállítása van. <strong>Aktuális hely használata</strong> dönti el, hogy a Route lekér-e egyetlen, a rögzítés pillanatához tartozó helyet. <strong>Helymetaadatok írása</strong> dönti el, hogy ez a lekért pillanatkép frontmatterként vagy soron belüli mezőként is kiíródik-e.</p>
+
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>Beállítás</th><th>Mit jelent</th><th>Mit nem jelent</th></tr></thead>
+            <tbody>
+              <tr><td>Rendszerszintű helyengedély</td><td>Lehetővé teszi, hogy a Vox.md helyet kérjen le, amíg az alkalmazás vagy egy támogatott rögzítési felület használatban van.</td><td>Egyetlen Route-nál sem kapcsolja be a helyadatot.</td></tr>
+              <tr><td>Aktuális hely használata</td><td>Egyetlen helyet kér le ehhez a Route-hoz, és elérhetővé teszi ennek: <code>{location}</code>.</td><td>Nem ír automatikusan YAML- vagy soron belüli metaadatokat.</td></tr>
+              <tr><td>Helymetaadatok írása</td><td>A lekért pillanatképből kiírja a kiválasztott strukturált mezőket vagy az ellenőrzött speciális YAML-t.</td><td>Nem befolyásolja, hogy ez a token: <code>{location}</code> megjeleníthető-e.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="docs-callout">
+          <strong>A szándékot a Route jelzi, nem az engedély</strong>
+          <p>Az „alkalmazás használatakor” engedély megadása csak az operációs rendszer kapuját nyitja ki. A Vox.md továbbra is csak a rögzítősáv önálló Aktuális hely műveletéhez kér le helyet, vagy olyan Route-hoz, amelynél bekapcsoltad az Aktuális hely használatát.</p>
+        </div>
+      </section>
+
+      <section class="docs-section" id="setup">
+        <div class="docs-section-label">02 / Beállítás</div>
+        <h2>Az Aktuális hely beállítása egy Route-hoz</h2>
+        <ol class="docs-steps">
+          <li><strong>Nyisd meg a Route-okat.</strong><span>iPhone-on vagy iPaden nyisd meg a Beállítások → Route-ok menüpontot. Macen nyisd meg a Beállításokat, és válaszd a Route-okat.</span></li>
+          <li><strong>Szerkeszd a Route-ot.</strong><span>Válaszd ki azt a Route-ot, amelynek a kiindulási helyét kell használnia. A beállítás ehhez a Route-hoz tartozik, a többire nincs hatással.</span></li>
+          <li><strong>Nyisd meg a Hely beállítást.</strong><span>Kapcsold be ezt: <em>Aktuális hely használata</em>. A csak tokenes működéshez ez maradjon kikapcsolva: <em>Helymetaadatok írása</em> – így csak a token használja a helyet.</span></li>
+          <li><strong>Válassz pontosságot.</strong><span>Használd a Pontos lehetőséget a kiindulási pozícióhoz, vagy a Város lehetőséget két tizedesjegyre kerekített koordinátákhoz, érdekespont-címke nélkül.</span></li>
+          <li><strong>Válaszd ki, mi történjen, ha a hely nem érhető el.</strong><span>A Rákérdezés, a Küldés hely nélkül vagy a Rögzítés megszakítása határozza meg, mi történik, ha a kiindulási pozíció nem szerezhető meg.</span></li>
+          <li><strong>Add hozzá ezt: <code>{location}</code>, ha szeretnéd.</strong><span>Helyezd a tokent egy Bejegyzéssablonba, egyéni bejegyzés-előtagba vagy -utótagba, vagy a tárolóban lévő Markdown-sablonba.</span></li>
+        </ol>
+        <p>Az első használatkor megjelenhet az operációs rendszer helyengedély-kérése. Ha korábban elutasítottad az engedélyt, engedélyezd a Vox.md helyhozzáférését az iOS, az iPadOS vagy a macOS rendszerbeállításaiban.</p>
+      </section>
+
+      <section class="docs-section" id="configurations">
+        <div class="docs-section-label">03 / Gyakori beállítások</div>
+        <h2>Válaszd a legkisebb helyfelületet, amelyre szükséged van</h2>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>Kívánt eredmény</th><th>Aktuális hely használata</th><th>Helymetaadatok írása</th><th>Sablon</th></tr></thead>
+            <tbody>
+              <tr><td>Nincs hely a Route-nál</td><td>Ki</td><td>Ki</td><td>Ne használd ezt: <code>{location}</code>, mert üresen jelenik meg.</td></tr>
+              <tr><td>Csak kattintható hivatkozás</td><td>Be</td><td>Ki</td><td>Add hozzá ezt: <code>{location}</code>. Helymezők nem íródnak ki.</td></tr>
+              <tr><td>Csak metaadatok</td><td>Be</td><td>Be</td><td>Hagyd ki ezt: <code>{location}</code>. Csak a beállított mezők íródnak ki.</td></tr>
+              <tr><td>Hivatkozás és metaadatok</td><td>Be</td><td>Be</td><td>Add hozzá ezt: <code>{location}</code>, és állítsd be a metaadatmezőket.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Az Aktuális hely használata beállítás kikapcsolása az adott Route-nál a token megjelenítését és a metaadat-kimenetet is megakadályozza, még akkor is, ha a korábbi metaadat-formázási beállítások megmaradnak későbbi használatra.</p>
+      </section>
+
+      <section class="docs-section" id="location-token">
+        <div class="docs-section-label">04 / Sablontoken</div>
+        <h2>Használd ezt: <code>{location}</code> – a jegyzet metaadatainak módosítása nélkül</h2>
+        <p>Ha az Aktuális hely használata be van kapcsolva, és a kiinduláskori pillanatkép elérhető, a <code>{location}</code> token ellenőrzött Google Maps Markdown-hivatkozást jelenít meg:</p>
+        <pre class="docs-code-block"><code>[Location](https://www.google.com/maps/search/?api=1&amp;query=45.501235%2C-73.567890)</code></pre>
+        <p>A token újrahasznosítható Bejegyzéssablonokban, egyéni bejegyzés-előtagokban és -utótagokban, valamint a tárolóban lévő Markdown-sablonokban működik. Ugyanazokat a Pontos vagy Város szerinti koordinátákat használja, amelyeket a Route-hoz kiválasztottál.</p>
+
+        <h3 id="token-example">Csak tokenes példa</h3>
+        <p>Egy ilyen utótagból:</p>
+        <pre class="docs-code-block"><code>Captured from {location}</code></pre>
+        <p>a Vox.md ezt készítheti:</p>
+        <pre class="docs-code-block"><code>Captured from [Location](https://www.google.com/maps/search/?api=1&amp;query=45.501235%2C-73.567890)</code></pre>
+        <p>Kikapcsolt Helymetaadatok írása mellett ez a hivatkozás az egyetlen helytartalom, amelyet a Route hozzáad. Nem jön létre <code>locations:</code> gyűjtemény, és nem íródnak ki <code>location.*::</code> mezők.</p>
+
+        <h3 id="composer-fix">Egykoppintásos javítás a szerkesztőben</h3>
+        <p>Ha egy érvényes bejegyzés-előtag, -utótag vagy újrahasznosítható Bejegyzéssablon ezt használja: <code>{location}</code>, miközben a kiválasztott Route-nál az Aktuális hely ki van kapcsolva, a szerkesztő elmagyarázza, hogy a token üresen fog megjelenni, és ezt ajánlja fel: <strong>Aktuális hely használata ehhez: [Route]</strong>. Ez a művelet bekapcsolja az Aktuális helyet a Route-nál, a Helymetaadatok írását viszont szándékosan kikapcsolva hagyja, így a következő Küldés a jegyzet metaadatainak módosítása nélkül tudja kitölteni a tokent. A tárolóban lévő élő sablonfájlokat az alkalmazás csak kézbesítéskor olvassa be, ezért a tartalmuk nem válthatja ki ezt a tippet; ha egy tárolóbeli sablon használja a tokent, kézzel kapcsold be az Aktuális helyet.</p>
+
+        <div class="docs-callout docs-callout-neutral">
+          <strong>Mikor üres a token</strong>
+          <p><code>{location}</code> üres karakterlánc lesz, ha az Aktuális hely ki van kapcsolva, a hely nem érhető el, vagy a rögzítés hely nélkül folytatódik. Választható sablonsorok tervezésekor gondolj a körülötte lévő írásjelekre és feliratokra is.</p>
+        </div>
+
+        <h3 id="capture-bar-location">A rögzítősáv önálló művelete</h3>
+        <p>A Gyorsrögzítésben az <strong>Aktuális hely</strong> művelet közvetlenül egyszeri Google Maps-hivatkozást szúr be az aktuális piszkozatba. Független a Route-októl, és sem az Aktuális hely használata, sem a Helymetaadatok írása beállítást nem módosítja.</p>
+      </section>
+
+      <section class="docs-section" id="metadata-output">
+        <div class="docs-section-label">05 / Metaadat-kimenet</div>
+        <h2>Strukturált mezők csak akkor, ha te úgy döntesz</h2>
+        <p>Kapcsold be a Helymetaadatok írását, ha a jegyzetnek géppel olvasható helymezőket kell kapnia a következő mellett vagy helyett: <code>{location}</code> hivatkozás.</p>
+
+        <div class="docs-feature-grid">
+          <div><strong>Jegyzet-frontmatter</strong><p>Minden helyet egy gyűjtemény végére fűz, amelynek alapértelmezett neve <code>locations</code>, és a rögzítésazonosító a kulcsa. A meglévő, nem kapcsolódó frontmatter megmarad.</p></div>
+          <div><strong>Soron belüli bejegyzésmezők</strong><p>Dataview-stílusú <code>location.key:: value</code> sorokat ír a rögzített bejegyzés mellé. Frontmatter-gyűjtemény nem jön létre.</p></div>
+          <div><strong>Strukturált mezők</strong><p>Kiválaszthatod és átnevezheted a koordinátákat, a szélességet, a hosszúságot, a helyet, a várost, a régiót, az országot, a szolgáltatói hivatkozásokat, a geo URI-t, a pontosságot, az időbélyeget, a forrást és az azonosítót.</p></div>
+          <div><strong>Speciális YAML</strong><p>Ellenőrzött, korlátozott YAML-sablont használ a Jegyzet-frontmatterhez. A Speciális YAML soron belüli bejegyzésmezőkhöz nem érhető el.</p></div>
+        </div>
+
+        <h3 id="frontmatter-example">Példa strukturált frontmatterre</h3>
+        <pre class="docs-code-block"><code>---
+title: Field Notes
+locations:
+  - id: "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee"
+    coordinates: [45.501235, -73.567890]
+    place: "Café &amp; Main"
+    appleMapsURL: "https://maps.apple.com/?ll=45.501235%2C-73.567890&amp;q=Caf%C3%A9%20%26%20Main"
+    timestamp: "2023-11-14T22:13:20.000Z"
+    source: "app"
+---</code></pre>
+        <p>A gördülő jegyzetek több rögzítést is megőrizhetnek a gyűjteményben. Az ismétlésvédelem a helyek egyesítésébe van beépítve: az azonos rögzítésazonosítójú újrapróbálkozás nem tudja kétszer hozzáfűzni ugyanazt a helyet. Ha a kiválasztott gyűjteménykulcs már nem kompatibilis, a felhasználó által írt értéket tartalmaz, a Vox.md felülírás helyett leáll.</p>
+
+        <h3 id="inline-example">Példa soron belüli bejegyzésre</h3>
+        <pre class="docs-code-block"><code>location.id:: aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee
+location.coordinates:: [45.501235, -73.567890]
+location.place:: "Café &amp; Main"
+
+Captured text</code></pre>
+
+        <h3 id="advanced-yaml">Speciális YAML-helyőrzők</h3>
+        <p>A speciális sablonok például ezeket a helyőrzőket használhatják: <code>{{coordinates}}</code>, <code>{{latitude}}</code>, <code>{{longitude}}</code>, <code>{{place}}</code>, <code>{{city}}</code>, <code>{{region}}</code>, <code>{{country}}</code>, <code>{{appleMapsURL}}</code>, <code>{{googleMapsURL}}</code>, <code>{{openStreetMapURL}}</code>, <code>{{geoURI}}</code>, <code>{{accuracy}}</code>, <code>{{timestamp}}</code>, <code>{{source}}</code>és <code>{{id}}</code>. Mentés előtt nézd meg a beállítás előnézetét a Route beállításaiban.</p>
+      </section>
+
+      <section class="docs-section" id="precision">
+        <div class="docs-section-label">06 / Pontosság és címkék</div>
+        <h2>A Pontos és a Város egyetlen, egységes pillanatképet használ</h2>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>Pontosság</th><th>Koordináták</th><th>Címkék</th><th>Hivatkozások és mezők</th></tr></thead>
+            <tbody>
+              <tr><td>Pontos</td><td>Hat megjelenített tizedesjeggyel őrzi meg a kiindulási pozíciót.</td><td>Érdekespont-címkét is tartalmazhat, ha egy kiválasztott metaadatmezőnek szüksége van rá.</td><td>Minden származtatott érték a Pontos koordinátákat használja.</td></tr>
+              <tr><td>Város</td><td>A pillanatkép megőrzése előtt két tizedesjegyre kerekíti a szélességet és a hosszúságot.</td><td>Eltávolítja az érdekespont-címkéket; a város, a régió és az ország megmaradhat.</td><td>Minden szolgáltatói URL, geo URI, token és mező a kerekített koordinátákat használja.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Az Apple rendszerszintű fordított geokódolója csak akkor lép működésbe, ha a Helymetaadatok írása be van kapcsolva, és egy kiválasztott strukturált mezőhöz vagy speciális helyőrzőhöz hely, város, régió vagy ország kell. A csak tokenes Route kihagyja a fordított geokódolást. Ha a címke lekérdezése sikertelen, a koordinátaalapú kimenet továbbra is elérhető.</p>
+      </section>
+
+      <section class="docs-section" id="capture-sources">
+        <div class="docs-section-label">07 / Rögzítési források</div>
+        <h2>A pillanatkép a rögzítés kiindulópontjához tartozik</h2>
+        <p>Az Aktuális hely azon a határponton értékelődik ki, ahol a rögzítés keletkezik. Az újrapróbálkozás és a helyreállítás ezt a tartós eredményt használja újra, és nem kér le csendben újabb helyet.</p>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>Rögzítési forrás</th><th>A lekérés pillanata</th></tr></thead>
+            <tbody>
+              <tr><td>Gyorsrögzítés iPhone-on és iPaden</td><td>Küldés</td></tr>
+              <tr><td>Megosztási menü</td><td>Küldés a megosztási bővítményben</td></tr>
+              <tr><td>Közvetlenül várólistára kerülő szöveg-, hivatkozás- és fájlműveletek</td><td>A művelet meghívása</td></tr>
+              <tr><td>A Gyorsrögzítést megnyitó Parancsok, widgetek, vezérlők és mélyhivatkozások</td><td>Küldés a szerkesztőben</td></tr>
+              <tr><td>Felvétel Parancsokból, widgetből, vezérlőből, azonnali hangfelvétel és billentyűzetről indított Route-felvétel</td><td>A felvétel leállása</td></tr>
+              <tr><td>Az Apple Watch szokásos Capture-kézbesítése</td><td>A felvétel leállása a Watchon; az iPhone nem helyettesíti a saját helyével</td></tr>
+              <tr><td>Rögzítés Macen</td><td>Küldés, vagy azonnali hangkézbesítésnél a felvétel leállása</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>A Watch Csak felvétel módja</strong> nyers M4A-hangot exportál a Fájlokba Markdown-felület nélkül, ezért akkor sem kér le helyet, ha a Route egyébként használja az Aktuális helyet.</p>
+      </section>
+
+      <section class="docs-section" id="unavailable">
+        <div class="docs-section-label">08 / Nem elérhető hely és helyreállítás</div>
+        <h2>Döntsd el, hogyan kezelje az egyes Route-ok a nem elérhető pozíciót</h2>
+        <ul>
+          <li><strong>Rákérdezés:</strong> az interaktív rögzítéseknél újrapróbálhatod, megszakíthatod, egyszer elküldheted hely nélkül, vagy az adott Route-hoz választhatod a Küldés mindig hely nélkül lehetőséget.</li>
+          <li><strong>Küldés hely nélkül:</strong> tokenérték és metaadat-kimenet nélkül folytatja a kézbesítést.</li>
+          <li><strong>Rögzítés megszakítása:</strong> leállítja a kézbesítést, és nem hoz létre jegyzetet a kért kiindulási hely nélkül.</li>
+          <li><strong>Mentett választás visszaállítása:</strong> használd a Nem elérhető hely választásának visszaállítása lehetőséget a Route helybeállításaiban.</li>
+        </ul>
+        <p>A felügyelet nélküli, Rákérdezés módú kérés későbbi áttekintéshez eltárolja, hogy a kiinduláskor nem volt elérhető hely. Egy várólistán lévő vagy sikertelen rögzítés újrapróbálása soha nem helyettesíti későbbi hellyel. A függő munka csak a helyi helyreállításhoz szükséges, adatvédelmi szempontból beállított pillanatképet vagy a nem elérhető eredményt őrzi meg.</p>
+      </section>
+
+      <section class="docs-section" id="migration">
+        <div class="docs-section-label">09 / Meglévő Route-ok</div>
+        <h2>A frissítések megőrzik a metaadatok korábbi működését</h2>
+        <p>A lekérés és a kimenet szétválasztása biztonságosan áll át:</p>
+        <ul>
+          <li><strong>Új Route-ok:</strong> az Aktuális hely használata és a Helymetaadatok írása is kikapcsolva indul.</li>
+          <li><strong>Route-ok, amelyeknél korábban be volt kapcsolva a hely:</strong> a frissítés után mindkét beállítás bekapcsolva marad, így megőrződnek azok a metaadatok, amelyeket ezek a Route-ok már írtak.</li>
+          <li><strong>Route-ok, amelyeknél korábban ki volt kapcsolva a hely:</strong> mindkét beállítás kikapcsolva marad; a frissítés nem vezet be új metaadat-kimenetet.</li>
+        </ul>
+        <p>Ha egy meglévő, metaadatokat író Route-ot csak tokenes működésre állítanál át, hagyd bekapcsolva az Aktuális hely használatát, és kapcsold ki a Helymetaadatok írását. A meglévő Markdown nem íródik át, és nem törlődik.</p>
+      </section>
+
+      <section class="docs-section" id="privacy">
+        <div class="docs-section-label">10 / Adatvédelem és megőrzés</div>
+        <h2>Egyetlen kifejezett pillanatkép, soha nem háttérbeli követés</h2>
+        <ul>
+          <li>A Vox.md nem figyeli folyamatosan a helyedet, és nem futtat helykövetést a háttérben.</li>
+          <li>A hely nem kerül a Vox.md szervereire, elemzőrendszerekbe, hirdetési rendszerekbe vagy külső MI-szolgáltatásokhoz.</li>
+          <li>A token és a szolgáltatói URL-ek helyben formázódnak. Az Apple Maps, a Google Maps vagy az OpenStreetMap csak akkor kapja meg a koordinátákat, ha megnyitod a hivatkozását.</li>
+          <li>Az Apple rendszerszintű fordított geokódolója csak akkor indíthat hálózati kérést, ha a kiválasztott metaadatokhoz helycímke kell. A csak tokenes helyadat kihagyja ezt a lekérdezést.</li>
+          <li>Sikeres kézbesítés után a helyreállítható kérések tartalom nélküli nyugtákká egyszerűsödnek, és a befejezett Capture-előzmények nem őriznek meg koordinátákat, címkéket, szolgáltatói URL-eket vagy helysablonokat.</li>
+          <li>Ha a helymetaadatok vagy a tokenhivatkozás Markdownba íródnak, az általad választott fájl részévé válnak. A fájlszinkronizálási szolgáltatód a saját feltételei szerint dolgozhatja fel ezt a fájlt.</li>
+        </ul>
+        <div class="docs-callout">
+          <strong>Az engedély bekapcsolva maradhat, miközben a Route-ok privátok maradnak</strong>
+          <p>Meghagyhatod a rendszerengedélyt az önálló Aktuális hely művelethez, és közben minden Route-nál kikapcsolva tarthatod az Aktuális hely használatát.</p>
+        </div>
+        <p>Lásd: <a href="/hu/privacy">Adatvédelmi irányelvek</a> – itt találod az adatkezelés és a megőrzés teljes részleteit.</p>
+      </section>
+
+      <section class="docs-section" id="troubleshooting">
+        <div class="docs-section-label">11 / Hibaelhárítás</div>
+        <h2>Gyakori hely- és sablonproblémák megoldása</h2>
+        <div class="docs-troubleshooting">
+          <details>
+            <summary><code>{location}</code> üresen jelenik meg</summary>
+            <p>Ellenőrizd, hogy az érvényes Bejegyzéssablon, előtag, utótag vagy tárolóbeli sablon pontosan ezt a kisbetűs tokent használja-e: <code>{location}</code>. Ezután kapcsold be az Aktuális hely használatát a kézbesítő Route-nál. A szerkesztő egykoppintásos javítása ezt a felismert soron belüli bejegyzésformázásnál a metaadatok bekapcsolása nélkül elvégzi; a tárolóban lévő élő sablonfájlokhoz kézzel kell beállítani a Route-ot. Ha az engedélyt elutasították, vagy a pozíció nem érhető el, nézd át a Route nem elérhető helyre vonatkozó működését és a rendszer helybeállításait.</p>
+          </details>
+          <details>
+            <summary>A hivatkozás működik, de nem jelennek meg metaadatok</summary>
+            <p>A csak tokenes beállításnál ez a várt működés. Nyisd meg a Route helybeállításait, kapcsold be a Helymetaadatok írását, majd válaszd a Jegyzet-frontmatter vagy a Soron belüli bejegyzésmezők lehetőséget, és jelöld ki a kívánt mezőket.</p>
+          </details>
+          <details>
+            <summary>A metaadatok megjelennek, de a bejegyzésben nincs hivatkozás</summary>
+            <p>A metaadat-kimenet nem szúr be automatikusan hivatkozást. Add hozzá ezt: <code>{location}</code> az érvényes bejegyzésformázáshoz vagy a tárolóban lévő Markdown-sablonhoz.</p>
+          </details>
+          <details>
+            <summary>Hiányzik a hely vagy a város</summary>
+            <p>Ellenőrizd, hogy a címkemező ki van-e választva. Az Apple fordított geokódolója akkor is hibázhat, ha a koordináták elérhetők. A Város pontosság szándékosan eltávolítja az érdekespont-címkéket.</p>
+          </details>
+          <details>
+            <summary>A frontmatter kézbesítése ütközést jelez</summary>
+            <p>A beállított gyűjteménykulcsnak, amely alapértelmezés szerint <code>locations</code>, kompatibilis helylistának kell lennie. Nevezd át a gyűjteményt a Route beállításaiban, vagy módosítsd a meglévő, felhasználó által írt frontmattert. A Vox.md nem ír felül nem kompatibilis értéket.</p>
+          </details>
+          <details>
+            <summary>Az újrapróbálkozásnál régebbi vagy nem elérhető hely szerepel</summary>
+            <p>Ez szándékos. A kérés megőrzi a kiinduláskori eredményt, így egy későbbi újrapróbálkozás nem állíthat csendben más rögzítési helyet. Ha új pillanatképre van szükséged, indíts új rögzítést.</p>
+          </details>
+          <details>
+            <summary>A helyengedély meg van adva, de a Route nem kéri le a helyet</summary>
+            <p>A rendszerengedély csak egy kapu. Szerkeszd az adott Route-ot, és kapcsold be az Aktuális hely használatát. Az engedély önmagában soha nem kapcsolja be a helyet egy Route-nál.</p>
+          </details>
+        </div>
+      </section>
+    </article>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/developers">Fejlesztőknek</a></li>
+        <li><a href="/hu/about">Névjegy</a></li>
+        <li><a href="/hu/contact">Kapcsolat</a></li>
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Blog</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Helyi rögzítés · Általad felügyelt fájlok.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/docs/location/" lang="en" hreflang="en">English</a></li><li><a href="/ar/docs/location/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/docs/location/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/docs/location/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/docs/location/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/docs/location/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/docs/location/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/docs/location/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/docs/location/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/docs/location/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/docs/location/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/docs/location/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/docs/location/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/docs/location/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/docs/location/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/docs/location/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/docs/location/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/docs/location/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/docs/location/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/docs/location/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/docs/location/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/docs/location/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/docs/location/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/docs/location/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/docs/location/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/docs/location/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/docs/location/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/docs/location/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/docs/location/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<script src="/site.js" defer></script>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  function checkAnalyticsGate() {
+    fetch('https://img-host.costream.workers.dev/analytics-gate', {
+      cache: 'no-store',
+      priority: 'low',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then(function (response) {
+        return response.ok ? response.json() : { track: false };
+      })
+      .then(function (gate) {
+        if (gate && gate.track) {
+          loadCloudflareBeacon();
+        }
+      })
+      .catch(function () {
+        // Fail closed so excluded IPs are not accidentally tracked.
+      });
+  }
+
+  // Analytics must not compete with the content visitors came to read.
+  function scheduleAnalytics() {
+    requestAnimationFrame(function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(checkAnalyticsGate, { timeout: 2000 });
+      } else {
+        setTimeout(checkAnalyticsGate, 0);
+      }
+    });
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beszédből szöveg iPhone-on, privát helyi lehetőséggel | Vox.md</title>
+  <meta name="description" content="Kapcsold be a Diktálást az iPhone beállításaiban, ismerd meg a kimondható parancsokat és a 30 másodperc utáni automatikus leállást, nézd meg, mit ír az Apple a készüléken belüli feldolgozásról, majd vesd össze a Vox.md billentyűzetével és a Route-okkal, amelyek Whisper vagy Parakeet modellt használnak, és Markdown-jegyzetekbe mentenek.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/speech-to-text-iphone/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Hogyan alakíts beszédet szöveggé iPhone-on, egy privát helyi lehetőséggel">
+  <meta property="og:description" content="Kapcsold be a Diktálást az iPhone beállításaiban, ismerd meg a kimondható parancsokat és a 30 másodperc utáni automatikus leállást, nézd meg, mit ír az Apple a készüléken belüli feldolgozásról, majd vesd össze a Vox.md billentyűzetével és a Route-okkal, amelyek Whisper vagy Parakeet modellt használnak, és Markdown-jegyzetekbe mentenek.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/speech-to-text-iphone/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-11-23">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hogyan alakíts beszédet szöveggé iPhone-on, egy privát helyi lehetőséggel">
+  <meta name="twitter:description" content="Kapcsold be a Diktálást az iPhone beállításaiban, ismerd meg a kimondható parancsokat és a 30 másodperc utáni automatikus leállást, nézd meg, mit ír az Apple a készüléken belüli feldolgozásról, majd vesd össze a Vox.md billentyűzetével és a Route-okkal, amelyek Whisper vagy Parakeet modellt használnak, és Markdown-jegyzetekbe mentenek.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hogyan alakíts beszédet szöveggé iPhone-on, egy privát helyi lehetőséggel",
+  "description": "Kapcsold be a Diktálást az iPhone beállításaiban, ismerd meg a kimondható parancsokat és a 30 másodperc utáni automatikus leállást, nézd meg, mit ír az Apple a készüléken belüli feldolgozásról, majd vesd össze a Vox.md billentyűzetével és a Route-okkal, amelyek Whisper vagy Parakeet modellt használnak, és Markdown-jegyzetekbe mentenek.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-11-23",
+  "dateModified": "2026-11-23",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/speech-to-text-iphone/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Beszédből szöveg iPhone-on, privát helyi lehetőséggel | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hogyan alakíts beszédet szöveggé iPhone-on, egy privát helyi lehetőséggel",
+      "item": "https://vox.isolated.tech/hu/blog/speech-to-text-iphone/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Beszédből szöveg iPhone-on, privát helyi lehetőséggel | Vox.md",
+  "description": "Kapcsold be a Diktálást az iPhone beállításaiban, ismerd meg a kimondható parancsokat és a 30 másodperc utáni automatikus leállást, nézd meg, mit ír az Apple a készüléken belüli feldolgozásról, majd vesd össze a Vox.md billentyűzetével és a Route-okkal, amelyek Whisper vagy Parakeet modellt használnak, és Markdown-jegyzetekbe mentenek."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/speech-to-text-iphone/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/speech-to-text-iphone/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_9b6a0975c35f">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/speech-to-text-iphone/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/speech-to-text-iphone/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/speech-to-text-iphone/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/speech-to-text-iphone/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/speech-to-text-iphone/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/speech-to-text-iphone/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/speech-to-text-iphone/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/speech-to-text-iphone/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/speech-to-text-iphone/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/speech-to-text-iphone/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/speech-to-text-iphone/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/speech-to-text-iphone/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/speech-to-text-iphone/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/speech-to-text-iphone/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/speech-to-text-iphone/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/speech-to-text-iphone/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/speech-to-text-iphone/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/speech-to-text-iphone/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/speech-to-text-iphone/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/speech-to-text-iphone/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/speech-to-text-iphone/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/speech-to-text-iphone/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/speech-to-text-iphone/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/speech-to-text-iphone/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/speech-to-text-iphone/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/speech-to-text-iphone/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/speech-to-text-iphone/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/speech-to-text-iphone/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/speech-to-text-iphone/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">iPhone · Beszédből szöveg · Helyi átírás</div>
+        <h1 class="hero-title">Hogyan alakíts beszédet szöveggé iPhone-on, egy privát helyi lehetőséggel</h1>
+        <p class="hero-subtitle">Kapcsold be a beszédalapú szövegbevitelt, javítsd meg, ha nem működik, és döntsd el, hogy helyette inkább helyi modellt vagy Markdown-jegyzetet szeretnél-e.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-11-23">2026. november 23.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Vox.md: iOS/iPadOS 17.6 vagy újabb. Az automatikus Apple Speech motorhoz támogatott iOS 26-os készülék és nyelv kell. Az Apple Diktálás elérhetősége a készüléktől, az iOS verziójától és a nyelvtől függ.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Hogyan alakíts beszédet szöveggé iPhone-on, egy privát helyi lehetőséggel">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+      <p>Alkalmazást választanál? Lásd: <a href="/hu/compare/offline-transcription-apps-iphone/">offline átíró alkalmazások iPhone-ra, összehasonlítva</a>.</p>
+        <p>Nyisd meg a Beállítások &gt; Általános &gt; Billentyűzet menüt, kapcsold be a Diktálás engedélyezése lehetőséget, majd koppints a mikrofon (Diktálás) billentyűre bármelyik szövegmezőben. Ha helyi Whisper vagy Parakeet modellt választanál, vagy azt szeretnéd, hogy a beszéd Markdown-jegyzetbe kerüljön, használd a Vox.md billentyűzetét vagy egy Vox.md Route-ot.</p>
+      </div>
+      <p>Az Apple alábbi lépései az Apple támogatási oldaláról származnak: <a href="https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios">Szöveg diktálása iPhone-on</a>, 2026. november 23-án olvasva (az oldal iOS 27-es verziója). A menünevek az iOS verziói között eltérhetnek, ezért a sajátodhoz tartozó oldalt nézd meg. A Vox.md lépéseinek alapja: <a href="/hu/docs/#keyboard">billentyűzet</a> és <a href="/hu/docs/#models">modellek</a> dokumentációja. iPadet használsz? Lásd: <a href="/hu/blog/speech-to-text-ipad/">beszédből szöveg iPaden</a>. Androidot használsz? Lásd: <a href="/hu/blog/speech-to-text-android/">beszéd szöveggé alakítása Androidon</a>. Inkább Macen diktálnál? Lásd: <a href="/hu/blog/dictation-on-mac/">diktálás Macen</a>.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#turn-on-dictation">A beszédből szöveg bekapcsolása iPhone-on</a></li>
+        <li><a href="#commands">Írásjelek, emojik és új sorok</a></li>
+        <li><a href="#on-device">Működik offline az iPhone-diktálás?</a></li>
+        <li><a href="#which-to-use">Apple Diktálás, a Vox.md billentyűzete vagy egy Vox.md Route</a></li>
+        <li><a href="#vox-keyboard">Helyi modell használata bármely alkalmazásban a Vox.md billentyűzetével</a></li>
+        <li><a href="#dictate-to-notes">Beszédből szöveg egyenesen az Obsidianba vagy egy Markdown-fájlba</a></li>
+        <li><a href="#privacy">Mi marad az iPhone-on</a></li>
+        <li><a href="#troubleshooting">Nem működik az iPhone diktálása</a></li>
+        <li><a href="#faq">Kérdések</a></li>
+      </ol></nav>
+
+      <h2 id="turn-on-dictation">A beszédből szöveg bekapcsolása iPhone-on</h2>
+      <ol>
+        <li>Nyisd meg a <strong>Beállítások</strong> alkalmazást, koppints erre: <strong>Általános</strong>, majd ide: <strong>Billentyűzet</strong>.</li>
+        <li>Kapcsold be ezt: <strong>Diktálás engedélyezése</strong>. Ha megjelenik egy kérdés, koppints a <strong>Diktálás engedélyezése</strong> lehetőségre újra.</li>
+        <li>Koppints egy szövegmezőbe, hogy a beszúrási pont oda kerüljön, ahová a szöveget szeretnéd.</li>
+        <li>Koppints a mikrofon (<strong>Diktálás</strong>) billentyűre a képernyőn megjelenő billentyűzeten, vagy bármely szövegmezőben, ahol megjelenik. Amikor a mikrofonjelző megjelenik a beszúrási pont közelében, kezdj el beszélni.</li>
+        <li><strong>Leállítás:</strong> koppints ismét a mikrofon billentyűre, mondd azt, hogy „Diktálás leállítása”, vagy maradj csendben 30 másodpercig; ezután a Diktálás automatikusan leáll.</li>
+      </ol>
+      <p>A Diktálás kikapcsolásához térj vissza a Beállítások &gt; Általános &gt; Billentyűzet menübe, és kapcsold ki ezt: <strong>Diktálás engedélyezése</strong>. Az Apple megjegyzi, hogy a billentyűzet a Diktálás közben nyitva marad, így válthatsz az érintés és a hang között. Ha más nyelvű billentyűzetet is használsz, az Apple szerint azon a nyelven is diktálhatsz. Az Apple azt is írja, hogy a Diktálás használatakor mobiladat-díjak merülhetnek fel.</p>
+
+      <h2 id="commands">Írásjelek, emojik és új sorok</h2>
+      <ul>
+        <li><strong>Írásjelek:</strong> mondd ki az írásjel nevét, például „felkiáltójel”.</li>
+        <li><strong>Emojik:</strong> mondd ki egy emoji nevét, például „szív emoji” vagy „mosolygó arc emoji”.</li>
+        <li><strong>Sortörés:</strong> mondd azt, hogy „új sor” vagy „új bekezdés”.</li>
+        <li><strong>Betűzés:</strong> mondj valami ilyesmit: „Hívjuk meg Stevent, S-T-E-P-H-E-N.”</li>
+        <li><strong>Szerkesztés:</strong> mondd azt, hogy „kijelölés” vagy „törlés”, utána pedig a módosítani kívánt kifejezést; a „visszavonás” vagy az „újra” visszavon vagy megismétel egy parancsot.</li>
+      </ul>
+      <p>Az Apple szerint a támogatott nyelveken a Diktálás automatikusan beszúrja a vesszőket, pontokat és kérdőjeleket, miközben diktálsz. Ennek kikapcsolásához nyisd meg a Beállítások &gt; Általános &gt; Billentyűzet menüt, és kapcsold ki ezt: <strong>Automatikus írásjelezés</strong>. Az Apple itt közli a teljes listát: <a href="https://support.apple.com/guide/iphone/commands-for-dictating-text-iph3bf19d7b9/27/ios/27">Szövegdiktálási parancsok iPhone-on</a>.</p>
+
+      <h2 id="on-device">Működik offline az iPhone-diktálás?</h2>
+      <p>Az Apple szerint: „A Diktálás feldolgozása számos nyelven az iPhone-odon történik, és nem kell hozzá internetkapcsolat. Ha egy keresőmezőbe diktálsz, a diktált szöveg a keresőmotorhoz kerülhet a keresés feldolgozásához.” Az Apple azt is írja, hogy a Diktálás nem feltétlenül érhető el minden nyelven, illetve minden országban vagy régióban, és a funkciók eltérhetnek. Nézd meg az Apple oldalát: <a href="https://www.apple.com/ios/feature-availability/#dictation">Az iOS és az iPadOS funkcióinak elérhetősége</a> (a saját nyelvedhez).</p>
+      <p>Az Apple oldala hozzáteszi, hogy az iOS 27-ben az Apple Intelligence funkcióval a diktálás készüléken belüli modellt használ a helyesírás, az írásjelek és a nagybetűk javítására. Közli, hogy ez angol nyelven érhető el iPhone 17 Pro, iPhone 17 Pro Max, iPhone Air vagy újabb modellen, és hogy az iOS 27-ben vagy újabb verzióban az Apple Intelligence olyan iPhone 15 Pro, iPhone 15 Pro Max, illetve iPhone 16 vagy újabb modellen érhető el, amelyen az Apple Intelligence engedélyezve van. Az Apple Intelligence nem érhető el minden nyelven és régióban, és használati korlátok vonatkozhatnak rá.</p>
+
+      <h2 id="which-to-use">Apple Diktálás, a Vox.md billentyűzete vagy egy Vox.md Route</h2>
+      <p>Az Apple Diktálás beépített, és sokaknak elég. Akkor nézd meg az alternatívákat, ha magad választanád meg a beszédmodellt, vagy Markdownként mentenéd a beszédet. A táblázat három megoldást hasonlít össze a dokumentáció alapján; a pontosságról és a sebességről nem állít semmit.</p>
+      <p class="guide-table-hint">Kis képernyőn húzd oldalra a táblázatot.</p>
+      <div class="guide-comparison" role="region" aria-label="Az iPhone beszédből szöveg lehetőségeinek összehasonlítása; kis képernyőn görgess vízszintesen" tabindex="0">
+        <table class="comparison">
+          <caption>Az iPhone beszédből szöveg lehetőségei, ellenőrizve 2026. november 23-án</caption>
+          <thead><tr><th scope="col">&nbsp;</th><th scope="col">Apple Diktálás</th><th scope="col">A Vox.md billentyűzete</th><th scope="col">Egy Vox.md Route</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Hova kerül a szöveg</th><td>Abba a szövegmezőbe, amelyben éppen vagy</td><td>Abba a szövegmezőbe, amelyben épp vagy, a szabványos iOS-billentyűzetet elfogadó alkalmazásokban</td><td>Egy jegyzetbe vagy Markdown-fájlba, ahogy a Route-od meghatározza</td></tr>
+            <tr><th scope="row">Hol történik a beszéd feldolgozása</th><td>Az Apple szerint számos nyelven az iPhone-on; a keresőmezők szöveget küldhetnek a keresőmotornak</td><td>Az iPhone-on</td><td>Az iPhone-on</td></tr>
+            <tr><th scope="row">Modellválasztás</th><td>Az Apple oldala nem említ ilyet</td><td>Automatikus, vagy egy általad letöltött Whisper- vagy Parakeet-modell</td><td>Automatikus, vagy egy általad letöltött Whisper- vagy Parakeet-modell</td></tr>
+            <tr><th scope="row">Élőben vagy a leállítás után</th><td>Az Apple oldala nem tér ki rá; próbáld ki az iPhone-odon</td><td>Automatikus: a véglegesített szöveg beszéd közben kerül be. Whisper vagy Parakeet: az átirat a leállítás után kerül be</td><td>A felvétel átírása és kézbesítése után</td></tr>
+            <tr><th scope="row">Teljes hozzáférés kell hozzá</th><td>Nem</td><td>Igen, a Teljes hozzáférés engedélyezése</td><td>Nem kell billentyűzet</td></tr>
+            <tr><th scope="row">Költség</th><td>Az iOS része</td><td>Vox.md Korlátlan kell hozzá: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. Az első 3 ingyenes jegyzet a billentyűzetre nem vonatkozik</td><td>Az első 3 jegyzet ingyenes, utána heti vagy éves előfizetés 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Az Automatikus beállítás a támogatott iOS 26-os készülékeken és nyelveken az Apple készüléken belüli beszédfelismerőjét használja.</p>
+
+      <h2 id="vox-keyboard">Helyi modell használata bármely alkalmazásban a Vox.md billentyűzetével</h2>
+      <ol>
+        <li><strong>Készítsd elő az átírást.</strong> A Vox.md-ben támogatott készüléken hagyd az Automatikus beállítást, vagy töltsd le és válaszd ki a Whisper vagy a Parakeet modellt itt: <strong>Beállítások &gt; Modellek</strong>.</li>
+        <li><strong>Add hozzá a billentyűzetet.</strong> Az iOS beállításaiban nyisd meg az Általános &gt; Billentyűzet &gt; Billentyűzetek &gt; Új billentyűzet hozzáadása menüt, és válaszd ezt: <strong>Vox.md</strong>.</li>
+        <li><strong>Kapcsold be a Teljes hozzáférés engedélyezését.</strong> A Vox.md a készüléken belüli alkalmazás- és billentyűzet-munkafolyamathoz, a megosztott állapothoz és a választható tapintható visszajelzéshez használja, és nem tölt fel billentyűleütéseket, diktált szöveget, átiratokat vagy mikrofonhangot a Vox.md szervereire. Lásd: <a href="/hu/docs/#keyboard-setup">a billentyűzet beállításának dokumentációja</a>.</li>
+        <li><strong>Válts át, és diktálj.</strong> Egy szövegmezőben a földgömb billentyűvel válaszd ki a Vox.md-t, majd koppints a mikrofonra.</li>
+      </ol>
+      <p>A teljes, lépésenkénti leíráshoz lásd: <a href="/hu/blog/best-voice-to-text-keyboard-iphone/">beszédfelismerő alkalmazások iPhone-ra, összehasonlítva</a>. A modellválasztáshoz olvasd el ezt: <a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a>. Helyi alternatívát keresel egy felhőalapú diktálóalkalmazás helyett? Lásd: <a href="/hu/compare/wispr-flow-alternative/">Wispr Flow-alternatívák összehasonlítva</a>, vagy <a href="/hu/compare/superwhisper-alternative/">a Superwhisper-összehasonlítás</a> – ha Markdown-jegyzetekbe mentenéd a diktálást.</p>
+
+      <h2 id="dictate-to-notes">Beszédből szöveg egyenesen az Obsidianba vagy egy Markdown-fájlba</h2>
+      <p>Akkor válaszd ezt, ha a szavaknak egy jegyzetben a helyük, nem egy másik alkalmazásban. Készíts felvételt a Vox.md-ben, és egy Route egy napi jegyzetbe, egy címsor alá vagy új jegyzetként kézbesíti az átiratot. Kezdd ezzel: <a href="/hu/blog/voice-notes-to-obsidian-iphone/">hangjegyzetek az Obsidianba</a>, majd lásd: <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">hozzáfűzés egy napi jegyzethez</a> vagy <a href="/hu/blog/private-voice-journal-iphone/">privát hangnapló</a>. Hosszú felvételekhez vagy meglévő hanganyaghoz lásd: <a href="/hu/blog/transcribe-voice-memos-iphone/">hangjegyzetek átírása</a> és <a href="/hu/blog/offline-transcription-iphone-markdown/">offline átírás Markdownba</a>. A jogosult fiókok 7 napos ingyenes próbaidőszakot kapnak.</p>
+
+      <h2 id="privacy">Mi marad az iPhone-on</h2>
+      <p>A Vox.md nem küld rögzített tartalmat a Vox.md szervereire. Az átírás az iPhone-odon fut. Az egyetlen hálózathasználat az általad indított modell-letöltés, amely a Hugging Face vagy a FluidAudio infrastruktúráját használja. Ha egy jegyzet olyan mappába kerül, amely az iCloudon vagy más szolgáltatáson keresztül szinkronizálódik, a fájlt az a szolgáltatás a saját feltételei szerint kezeli. Lásd: <a href="/hu/privacy">adatvédelmi irányelvek</a>. A Vox.md által használt motorok: <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> a Whisperhez és <a href="https://github.com/FluidInference/FluidAudio">FluidAudio</a> a Parakeethez.</p>
+
+      <h2 id="troubleshooting">Nem működik az iPhone diktálása</h2>
+      <h3>Az Apple Diktálás ellenőrzése</h3>
+      <p>Ezek forrása: <a href="https://support.apple.com/guide/iphone/dictate-text-iph2c0651d2/ios">Szöveg diktálása iPhone-on</a>:</p>
+      <ul>
+        <li>Ha nem látod a mikrofon billentyűt, nyisd meg a Beállítások &gt; Általános &gt; Billentyűzet menüt, és kapcsold be ezt: <strong>Diktálás engedélyezése</strong>. Ha megjelenik egy kérdés, koppints a Diktálás engedélyezése lehetőségre.</li>
+        <li>A Diktálás nem feltétlenül érhető el minden nyelven vagy régióban. Lásd az Apple oldalát: <a href="https://www.apple.com/ios/feature-availability/#dictation">a funkciók elérhetőségéről szóló oldal</a>.</li>
+        <li>A Diktálás 30 másodperc csend után automatikusan leáll. Az újraindításhoz koppints a mikrofon billentyűre.</li>
+        <li>Keresőmezőben a diktált szöveg a keresőmotorhoz kerülhet.</li>
+      </ul>
+      <h3>A Vox.md ellenőrzése</h3>
+      <ul>
+        <li><strong>A billentyűzet a teljes hozzáférés engedélyezését kéri.</strong> Nyisd meg az iOS Beállítások &gt; Általános &gt; Billentyűzet &gt; Billentyűzetek &gt; Vox.md menüjét, kapcsold be a Teljes hozzáférés engedélyezését, majd térj vissza egyszer az alkalmazásba.</li>
+        <li><strong>A billentyűzet a Vox.md megnyitását kéri.</strong> Ha a figyelés nem aktív, a billentyűzet egyszer megnyitja a Vox.md-t, hogy elindítsa.</li>
+        <li><strong>Nincs átirat.</strong> Győződj meg róla, hogy egy modell teljesen le van töltve, és ki van választva a Beállítások &gt; Modellek alatt.</li>
+        <li><strong>Az Automatikus beállítás nem érhető el.</strong> Támogatott iOS 26-os készülék és nyelv kell hozzá; válassz helyette Whisper- vagy Parakeet-modellt.</li>
+      </ul>
+      <p>További információ: <a href="/hu/docs/#troubleshooting">a Vox.md hibaelhárítási dokumentációja</a>. Ha iPadet használsz csatlakoztatott billentyűzettel, lásd: <a href="/hu/blog/speech-to-text-ipad/#external-keyboard">diktálás Magic Keyboard mellett</a>.</p>
+
+      <h2 id="faq">Kérdések</h2>
+      <h3>Ingyenes az iPhone diktálása?</h3>
+      <p>Az Apple oldala nem említ díjat, bár azt írja, hogy mobiladat-díjak merülhetnek fel. iPhone-on és iPaden a Vox.md első 3 jegyzete ingyenes; utána Vox.md Korlátlan szükséges: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás.</p>
+      <h3>Működik offline?</h3>
+      <p>Az Apple szerint a Diktálás feldolgozása számos nyelven az iPhone-on történik, internetkapcsolat nélkül, kivéve hogy a keresőmezőbe diktált szöveg a keresőmotorhoz kerülhet. Ha egy modell már le van töltve, a Vox.md az iPhone-on ír át.</p>
+      <h3>Van időkorlát?</h3>
+      <p>Az Apple szerint a Diktálás 30 másodperc csend után automatikusan leáll. Az oldala nem ad meg maximális hosszt.</p>
+      <h3>Miért kell a Vox.md billentyűzetének teljes hozzáférés?</h3>
+      <p>A jelenlegi billentyűzetes munkafolyamatnak szüksége van rá a megosztott App Group-állapot használatához és a felvétel összehangolásához a fő alkalmazással. A Vox.md nem tölt fel billentyűleütéseket, diktált szöveget, átiratokat vagy mikrofonhangot a Vox.md szervereire.</p>
+      <h3>Diktálhatok az Obsidianba?</h3>
+      <p>Igen. Egy Vox.md Route-tal a tárolód egyik jegyzetébe kézbesítheted az átiratot. Lásd: <a href="/hu/blog/voice-notes-to-obsidian-iphone/">a hangjegyzetekről szóló útmutató</a>.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Válassz helyi modellt, vagy diktálj a jegyzeteidbe.</h2>
+        <p>iPhone-on és iPaden az első 3 jegyzeted ingyenes. Ezután a felvételhez, az átíráshoz és a Capture használatához Vox.md Korlátlan szükséges: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. Az App Store a helyi árat mutatja. <a href="/hu/docs/#keyboard-setup">A billentyűzet beállításának dokumentációja</a>.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_9b6a0975c35f">A Vox.md ingyenes letöltése</a></p>
+      </section>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytatás</div><ul>
+        <li><a href="/hu/blog/best-voice-to-text-keyboard-iphone/">Beszédfelismerő alkalmazások iPhone-ra, összehasonlítva</a></li>
+        <li><a href="/hu/blog/voice-notes-to-obsidian-iphone/">Hangjegyzetek az Obsidianba iPhone-on</a></li>
+        <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Hozzáfűzés egy Obsidian napi jegyzethez</a></li>
+        <li><a href="/hu/blog/private-voice-journal-iphone/">Vezess privát hangnaplót</a></li>
+        <li><a href="/hu/blog/transcribe-voice-memos-iphone/">Hangjegyzetek átírása iPhone-on</a></li>
+        <li><a href="/hu/blog/record-phone-call-iphone/">Telefonhívás felvétele iPhone-on és átírása</a></li>
+        <li><a href="/hu/blog/offline-transcription-iphone-markdown/">Hang átírása Markdownba offline</a></li>
+        <li><a href="/hu/blog/dictation-on-mac/">Diktálás Macen</a></li>
+        <li><a href="/hu/compare/wispr-flow-alternative/">Wispr Flow-alternatívák összehasonlítva</a></li>
+      </ul></nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_9b6a0975c35f">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/speech-to-text-iphone/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/speech-to-text-iphone/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/speech-to-text-iphone/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/speech-to-text-iphone/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/speech-to-text-iphone/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/speech-to-text-iphone/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/speech-to-text-iphone/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/speech-to-text-iphone/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/speech-to-text-iphone/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/speech-to-text-iphone/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/speech-to-text-iphone/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/speech-to-text-iphone/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/speech-to-text-iphone/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/speech-to-text-iphone/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/speech-to-text-iphone/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/speech-to-text-iphone/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/speech-to-text-iphone/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/speech-to-text-iphone/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/speech-to-text-iphone/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/speech-to-text-iphone/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/speech-to-text-iphone/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/speech-to-text-iphone/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/speech-to-text-iphone/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/speech-to-text-iphone/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/speech-to-text-iphone/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/speech-to-text-iphone/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/speech-to-text-iphone/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/speech-to-text-iphone/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/speech-to-text-iphone/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gyorsrögzítés Obsidianhoz iPhone-on és Apple Watchon | Vox.md</title>
+  <meta name="description" content="Rögzíts szöveget, hivatkozásokat, fotókat, fájlokat, beolvasásokat, vázlatokat és privát hangjegyzeteket Obsidian-tárolókba vagy helyi Markdown-fájlokba iPhone-on.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Gyorsrögzítés Obsidianhoz iPhone-on és Apple Watchon | Vox.md">
+  <meta property="og:description" content="Küldd minden ötletedet a megfelelő tárolóba, jegyzetbe vagy címsor alá az Obsidian megnyitása nélkül. A hangátírás a készülékeden marad.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gyorsrögzítés Obsidianhoz iPhone-on és Apple Watchon | Vox.md">
+  <meta name="twitter:description" content="Először rögzíts, aztán a pontos Markdown Route-ok mindent a megfelelő jegyzetbe tesznek.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Vox.md",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "iOS 17.6+, iPadOS 17.6+, macOS 14+, watchOS 10+, Android 9+",
+  "description": "Gyorsrögzítés Obsidian-tárolókba és helyi Markdown-jegyzetekbe: szöveg, hivatkozások, média, dokumentumbeolvasások, vázlatok és privát, készüléken belüli hangátírás.",
+  "url": "https://vox.isolated.tech/hu/",
+  "downloadUrl": [
+    "https://apps.apple.com/us/app/voxboard/id6758967337",
+    "https://play.google.com/store/apps/details?id=md.vox.android"
+  ],
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/",
+    "sameAs": [
+      "https://github.com/CodyBontecou"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "featureList": [
+    "Szöveg, hivatkozások, fotók, fájlok, dokumentumbeolvasások, vázlatok és hang rögzítése",
+    "Szabványos Markdown írása Obsidian-tárolókba vagy Fájlok-mappákba",
+    "Új jegyzetek létrehozása, gördülő jegyzetek frissítése vagy meglévő jegyzetek megcélzása",
+    "Beszúrás az elejére, a végére vagy egy kiválasztott címsor alá",
+    "Egyszeri Aktuális hely használata sablonokban, választható metaadat-kimenettel",
+    "Widgetek, Parancsok, a megosztási bővítmény vagy a billentyűzet használata",
+    "Hang átírása a készüléken, hangfeltöltés nélkül"
+  ],
+  "inLanguage": "hu"
+}
+</script>
+
+  <link rel="stylesheet" href="/geist.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://isolated.tech/#organization",
+  "name": "Isolated Tech",
+  "url": "https://isolated.tech/",
+  "sameAs": [
+    "https://github.com/CodyBontecou"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "ügyféltámogatás",
+    "email": "codybontecou@gmail.com",
+    "url": "https://vox.isolated.tech/hu/contact",
+    "availableLanguage": "angol"
+  },
+  "inLanguage": "hu",
+  "description": "Rögzíts szöveget, hivatkozásokat, fotókat, fájlokat, beolvasásokat, vázlatokat és privát hangjegyzeteket Obsidian-tárolókba vagy helyi Markdown-fájlokba iPhone-on."
+}
+</script>
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" title="A Vox.md nyilvános információs API-ja">
+<meta name="naver-site-verification" content="cae11a861102ae94853f1f7e773318e17525df3a">
+  <meta name="color-scheme" content="light">
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/InstrumentSerif-Italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/">
+</head>
+<body class="raw">
+<a class="skip-link" href="#main">Ugrás a tartalomhoz</a>
+
+<nav aria-label="Elsődleges navigáció">
+  <div class="r-wrap r-nav">
+    <a href="/hu/" class="r-logo" aria-label="Vox.md kezdőlap">
+      <span class="r-logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <span class="r-tab-current" aria-hidden="true">index.md</span>
+    <ul class="r-nav-links">
+      <li><a href="#how">how.md</a></li>
+      <li><a href="#capture">files.md</a></li>
+      <li><a href="#presets">routes.md</a></li>
+      <li><a href="#privacy">privacy.md</a></li>
+      <li><a href="/hu/docs/">docs/</a></li>
+      <li><a href="/hu/blog/">guides/</a></li>
+      <li><a href="/hu/compare/">compare/</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="r-nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_8a5edab28263">Letöltés ingyen</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+<main id="main">
+<section aria-labelledby="hero-title">
+  <div class="r-wrap r-hero">
+    <p class="r-gutter" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20</p>
+    <div class="r-hero-body">
+      <div class="r-hero-copy">
+        <pre class="r-front" aria-label="A Vox.md röviden">---
+app: Vox.md
+for: Obsidian &amp; any Markdown folder
+runs_on: [iPhone, iPad, Mac, Apple Watch, Android]
+transcribes_on: <b>this device</b>
+writes_to: <b>a folder you pick</b>
+copies_on_our_servers: <b class="r-hl">0</b>
+---</pre>
+        <h1 class="r-h1" id="hero-title" aria-label="A gondolataid egy helyi fájlban."><span class="r-mark" aria-hidden="true">#</span>A gondolataid egy <span aria-hidden="true"><del>felhőben</del> </span><span class="visually-hidden">helyi </span><span class="r-voice r-hl">fájlban.</span><span class="r-caret" aria-hidden="true"></span></h1>
+        <p class="r-hero-lead">Rögzíts ötleteket az Obsidianba iPhone-ról, Macről, Apple Watchról és Androidról: gépeld be, fotózd le, olvasd be, rajzold le vagy mondd ki hangosan. A Vox.md a készülékeden ír át, és sima Markdownt ír közvetlenül az általad választott tárolóba vagy Fájlok-mappába, a kiválasztott jegyzetbe és címsor alá.</p>
+        <div class="r-actions">
+          <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="r-btn r-btn-ink" target="_blank" rel="noopener" data-download-campaign="seo_hu_8a5edab28263">A Vox.md ingyenes letöltése</a>
+          <a href="https://play.google.com/store/apps/details?id=md.vox.android" class="r-btn r-btn-line" target="_blank" rel="noopener">Szerezd be a Google Playen</a>
+          <a href="/hu/blog/obsidian-quick-capture-iphone/" class="r-btn r-btn-line">Válassz rögzítési módszert</a>
+        </div>
+        <p class="r-note">7 napos ingyenes próbaidőszak · iOS 17.6+ · Android 9+ · fiók nélkül</p>
+        <details class="desktop-download-qr">
+          <summary>Olvasd be, és töltsd le az iPhone-odra</summary>
+          <div class="download-qr-panel">
+            <a href="https://apps.apple.com/us/app/voxboard/id6758967337" data-download-kind="qr" aria-label="A Vox.md megnyitása az App Store-ban" data-download-campaign="seo_home_qr">
+              <img src="/assets/download-qr.svg" alt="QR-kód a Vox.md megnyitásához az App Store-ban" width="176" height="176" decoding="async">
+            </a>
+            <p>Olvasd be az iPhone-od kamerájával, hogy megnyisd a Vox.md-t az App Store-ban.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="r-demo" aria-labelledby="demo-title">
+        <h2 class="visually-hidden" id="demo-title">Mi lesz egy rögzítésből</h2>
+        <div class="r-demo-tabs" role="tablist" aria-label="Válassz egy rögzítést" hidden>
+          <button type="button" role="tab" id="demo-tab-voice" aria-controls="demo-voice" aria-selected="true">hangjegyzet</button>
+          <button type="button" role="tab" id="demo-tab-link" aria-controls="demo-link" aria-selected="false" tabindex="-1">megosztott hivatkozás</button>
+          <button type="button" role="tab" id="demo-tab-scan" aria-controls="demo-scan" aria-selected="false" tabindex="-1">beolvasott oldal</button>
+        </div>
+
+        <div class="r-demo-panel" id="demo-voice" role="tabpanel" aria-labelledby="demo-tab-voice">
+          <div class="r-said">
+            <p class="r-said-meta"><span>Amit megadtál</span><span>Hang · 0:03</span></p>
+            <div class="r-wave" aria-hidden="true"><span style="height:8px"></span><span style="height:14px"></span><span style="height:22px"></span><span style="height:30px"></span><span style="height:18px"></span><span style="height:10px"></span><span style="height:26px"></span><span style="height:34px"></span><span style="height:20px"></span><span style="height:12px"></span><span style="height:6px"></span><span style="height:16px"></span><span style="height:28px"></span><span style="height:24px"></span><span style="height:14px"></span><span style="height:8px"></span><span style="height:20px"></span><span style="height:32px"></span><span style="height:26px"></span><span style="height:12px"></span><span style="height:18px"></span><span style="height:30px"></span><span style="height:22px"></span><span style="height:10px"></span><span style="height:6px"></span><span style="height:14px"></span><span style="height:24px"></span><span style="height:34px"></span><span style="height:28px"></span><span style="height:16px"></span><span style="height:10px"></span><span style="height:20px"></span><span style="height:26px"></span><span style="height:14px"></span><span style="height:8px"></span><span style="height:18px"></span></div>
+            <p class="r-voice">„Ne felejts el időpontot kérni a fogorvoshoz.”</p>
+          </div>
+          <div class="r-pipe"><ul><li>átírva ezen a készüléken</li><li>Route: <strong>Napi jegyzet · Feladatok</strong></li><li>hálózathasználat: <span class="r-hl">nincs</span></li></ul></div>
+          <div class="r-out">
+            <p class="r-out-head"><span>Journal/2026-11-06.md</span><span>+ 1 sor</span></p>
+            <pre>## Tasks
+- Remember to book the dentist</pre>
+          </div>
+        </div>
+
+        <div class="r-demo-panel" id="demo-link" role="tabpanel" aria-labelledby="demo-tab-link" hidden>
+          <div class="r-said">
+            <p class="r-said-meta"><span>Amit megadtál</span><span>Megosztási menü · Safari</span></p>
+            <p class="r-voice">Egy hivatkozás, amelyet három hete el akartál olvasni, közvetlenül a Safariból megosztva.</p>
+          </div>
+          <div class="r-pipe"><ul><li>változtatás nélkül mentve</li><li>Route: <strong>Olvasólista</strong></li><li>hálózathasználat: <span class="r-hl">nincs</span></li></ul></div>
+          <div class="r-out">
+            <p class="r-out-head"><span>Inbox/Reading.md</span><span>+ 2 sor</span></p>
+            <pre>### 14:07
+- https://www.inkandswitch.com/local-first/</pre>
+          </div>
+        </div>
+
+        <div class="r-demo-panel" id="demo-scan" role="tabpanel" aria-labelledby="demo-tab-scan" hidden>
+          <div class="r-said">
+            <p class="r-said-meta"><span>Amit megadtál</span><span>Beolvasás · 1 oldal</span></p>
+            <p class="r-voice">A ma reggeli füzetoldal, kamerával beolvasva.</p>
+          </div>
+          <div class="r-pipe"><ul><li>a szöveg kinyerése ezen a készüléken történt</li><li>Route: <strong>Naplóoldalak</strong></li><li>hálózathasználat: <span class="r-hl">nincs</span></li></ul></div>
+          <div class="r-out">
+            <p class="r-out-head"><span>Journal/Pages/2026-11-06 0912.md</span><span>+ 4 sor</span></p>
+            <pre>![[scan-2026-11-06-0912.jpg]]
+
+&gt; ship routing first.
+&gt; ask about the watch build</pre>
+          </div>
+        </div>
+        <p class="r-demo-foot">Szemléltető példák. Az eredmény a Route-odtól és az átírástól függ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="r-zero" id="privacy" aria-labelledby="privacy-title">
+  <div class="r-wrap r-zero-inner">
+    <div class="r-zero-copy">
+      <p class="r-file">## privacy.md</p>
+      <h2 id="privacy-title">0<small>bájt</small></h2>
+      <p>jut el a piszkozataidból, mellékleteidből, jegyzetútvonalaidból, sablonjaidból, begépelt szövegeidből, átirataidból vagy az általad engedélyezett helyadatokból a Vox.md szervereire vagy elemzőrendszereibe. A fájlok csak az általad választott mappába kerülnek. A helyedet soha nem követjük folyamatosan vagy a háttérben.</p>
+    </div>
+    <dl class="r-ledger" aria-label="Amit a Vox.md megkap">
+      <div><dt>feltöltött hang</dt><span aria-hidden="true"></span><dd>0 B</dd></div>
+      <div><dt>feltöltött átiratok</dt><span aria-hidden="true"></span><dd>0 B</dd></div>
+      <div><dt>piszkozatok és mellékletek</dt><span aria-hidden="true"></span><dd>0 B</dd></div>
+      <div><dt>jegyzetútvonalak és sablonok</dt><span aria-hidden="true"></span><dd>0 B</dd></div>
+      <div><dt>szükséges fiók</dt><span aria-hidden="true"></span><dd>nem</dd></div>
+      <div><dt>helymeghatározás a háttérben</dt><span aria-hidden="true"></span><dd>soha</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="r-section" id="how" aria-labelledby="how-title">
+  <div class="r-wrap r-stack">
+    <div class="r-head">
+      <p class="r-file">L041 · how.md</p>
+      <h2 class="r-h2" id="how-title"><span class="r-mark" aria-hidden="true">##</span>Három megálló. <span class="r-voice">Egyik sem a miénk.</span></h2>
+      <p class="r-lead">Megnyitni egy tárolót, megkeresni egy jegyzetet és kiválasztani a jó helyet túl sok munka egy futó gondolathoz. Állítsd be egyszer a Route-ot, aztán csak rögzíts.</p>
+    </div>
+    <ol class="r-stops">
+      <li class="r-stop"><p class="r-stop-meta"><span>01</span><span>a te mappád</span></p><h3>Csatlakoztass egy tárolót</h3><p>Válassz egy Obsidian-tárolót vagy bármely írható mappát a Fájlokban. A Vox.md azokkal a Markdown-fájlokkal dolgozik, amelyek már a tieid.</p></li>
+      <li class="r-stop"><p class="r-stop-meta"><span>02</span><span>a te zsebed</span></p><h3>Rögzíts bármit</h3><p>Írj, illessz be egy hivatkozást, adj hozzá médiát vagy fájlt, olvass be egy dokumentumot, rajzolj vázlatot, vagy vegyél fel privát hangjegyzetet. A hang átírása ott helyben történik.</p></li>
+      <li class="r-stop"><p class="r-stop-meta"><span>03</span><span>a te fájlod</span></p><h3>A Route a helyére teszi</h3><p>Hozz létre új jegyzetet, frissíts egy gördülő jegyzetet, vagy célozz meg egy meglévőt. Kerülhet az elejére, a végére vagy egy címsor alá.</p></li>
+    </ol>
+    <p class="r-skip"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#9A9A93" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.1 9.5 4.25 4.25 0 0 0 7 18z"/><path d="M3 3l18 18"/></svg><span><del>2,5. megálló: valaki más felhője</del>. Kihagyva. A szinkronizálás az, amit a mappád már eddig is csinált, az adott szolgáltató feltételei szerint.</span></p>
+  </div>
+</section>
+
+<section class="r-section" id="capture" aria-labelledby="capture-title">
+  <span class="anchor" id="features" aria-hidden="true"></span>
+  <div class="r-wrap r-split">
+    <div class="r-stack" style="gap: 20px">
+      <p class="r-file">L077 · files.md</p>
+      <h2 class="r-h2" id="capture-title"><span class="r-mark" aria-hidden="true">##</span>Ezek <span class="r-voice r-hl">csak</span> fájlok.</h2>
+      <p class="r-lead">Nincs bővítmény, nincs Vox.md felhőfiók, nincs zárt formátum. A Vox.md olvasható Markdownt és Obsidian-stílusú hivatkozásokat ír az általad felügyelt mappákba, így a jegyzeteid soha nincsenek az alkalmazáshoz kötve.</p>
+      <ul class="r-inputs">
+        <li><code>.md</code><span>Gépelt jegyzetek és hangátiratok szabványos Markdown formátumban</span></li>
+        <li><code>[[ ]]</code><span>Wikilinkek és beágyazott mellékletek, amelyeket az Obsidian megért</span></li>
+        <li><code>img</code><span>Fotók, fájlok és dokumentumbeolvasások kinyert szöveggel. <a href="/hu/blog/save-links-photos-obsidian-iphone/">Médiarögzítési útmutató</a></span></li>
+        <li><code>url</code><span>Hivatkozások bárhonnan, ahonnan megosztani tudsz</span></li>
+        <li><code>draw</code><span>Szerkeszthető vázlatok</span></li>
+        <li><code>voice</code><span>Privát hang a szerkesztőből vagy a billentyűzetről; a hanganyag soha nem kerül feltöltésre. <a href="/hu/blog/voice-notes-to-obsidian-iphone/">Hangjegyzet-útmutató iPhone-hoz</a></span></li>
+        <li><code>---</code><span>Újrahasznosítható Markdown vagy YAML dátum-, idő-, forrás- és azonosítótokenekkel</span></li>
+      </ul>
+    </div>
+    <div class="r-tree" role="img" aria-label="Egy tároló mappafája három kiemelt új rögzítéssel">
+      <p class="r-tree-head"><span>~/Obsidian/Second Brain</span><span>ls -R</span></p>
+      <ul aria-hidden="true">
+        <li>├── Inbox/</li>
+        <li>│   └── Reading.md <mark>just now</mark></li>
+        <li>├── Journal/</li>
+        <li class="old">│   ├── 2026-11-05.md</li>
+        <li>│   ├── 2026-11-06.md <mark>+ ## Tasks</mark></li>
+        <li>│   └── Pages/</li>
+        <li>│       └── 2026-11-06 0912.md <mark>scan</mark></li>
+        <li>├── Meetings/</li>
+        <li class="old">│   └── 2026-11-01.md</li>
+        <li>├── Projects/</li>
+        <li class="old">│   └── Ideas.md</li>
+        <li class="old">└── attachments/</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="r-section" id="presets" aria-labelledby="presets-title">
+  <span class="anchor" id="destinations" aria-hidden="true"></span>
+  <div class="r-wrap r-stack">
+    <div class="r-head">
+      <p class="r-file">L112 · routes.md</p>
+      <h2 class="r-h2" id="presets-title"><span class="r-mark" aria-hidden="true">##</span>Állítsd be egyszer a Route-ot. <span class="r-voice">Utána csak beszélj.</span></h2>
+      <p class="r-lead">A Route megjegyzi, hogyan kell feldolgozni és formázni egy rögzítést, valamint a tárolót, a céljegyzetet, az elhelyezést, a mellékleteket, az újrapróbálkozás módját és a választható, egyszeri Aktuális helyet.</p>
+    </div>
+    <div class="r-table-box">
+      <table class="r-table">
+        <caption class="visually-hidden">Példa Route-ok</caption>
+        <thead><tr><th scope="col">Route</th><th scope="col">Fájl</th><th scope="col">Hova kerül benne</th><th scope="col">Milyen formában</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Napi jegyzet · Feladatok</th><td>Journal/{date}.md</td><td>a ## Tasks végén</td><td>- {text}</td></tr>
+          <tr><th scope="row">Megbeszélésjegyzet</th><td>Meetings/{date}.md</td><td>a ## Notes alatt</td><td>### {time} · {title}</td></tr>
+          <tr><th scope="row">Olvasólista</th><td>Inbox/Reading.md</td><td>a fájl elején</td><td>### {time}</td></tr>
+          <tr><th scope="row">Ötletek</th><td>Projects/Ideas.md</td><td>a fájl végén</td><td>&gt; {text}</td></tr>
+          <tr><th scope="row">Friss jegyzet</th><td>Inbox/{timestamp}.md</td><td>új fájl</td><td>YAML-frontmatter + törzs</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <dl class="r-targets">
+      <div><dt>Meglévő jegyzet <code>Projects/Ideas.md</code></dt><dd>Bővíts tovább egy dokumentumot, amely már a tárolódban van.</dd></div>
+      <div><dt>Gördülő jegyzet <code>Journal/&#123;period&#125;.md</code></dt><dd>Napi, heti, havi, negyedéves vagy éves jegyzetek. <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Állítsd be a napi jegyzeteket és a címsor szerinti elhelyezést.</a></dd></div>
+      <div><dt>Új jegyzet <code>Inbox/&#123;timestamp&#125;.md</code></dt><dd>Hozz létre tiszta fájlt minden új rögzítéshez.</dd></div>
+      <div><dt>Pontos elhelyezés <code>Top · Bottom · Heading</code></dt><dd>Bármilyen szintű címsor alá; ha hiányzik, létrejön.</dd></div>
+      <div><dt>Bejegyzéssablon <code>Markdown · YAML · Tokens</code></dt><dd>Tartsd egységesen az ismétlődő rögzítéseket újraformázás nélkül.</dd></div>
+      <div><dt>Aktuális hely <code>&#123;location&#125;</code></dt><dd>Egyetlen, a rögzítés pillanatához tartozó térképhivatkozás metaadatok nélkül, vagy kérésre frontmatter és soron belüli mezők. <a href="/hu/docs/location/">Olvasd el az útmutatót.</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="r-section" id="everywhere" aria-labelledby="everywhere-title">
+  <div class="r-wrap r-stack" style="gap: 28px">
+    <p class="r-file">L140 · anywhere.md</p>
+    <h2 class="r-h2" id="everywhere-title"><span class="r-mark" aria-hidden="true">##</span>Bárhol is <span class="r-voice">bukkan fel a gondolat</span></h2>
+    <ul class="r-pills" aria-label="Rögzítési belépési pontok">
+      <li>Billentyűzet <small>bármely alkalmazás</small></li>
+      <li>Apple Watch <small>csukló</small></li>
+      <li>Mac <small>gyorsrögzítés</small></li>
+      <li>Megosztási menü <small>bármi</small></li>
+      <li>Widgetek <small>főképernyő és zárolási képernyő</small></li>
+      <li>Vezérlőközpont <small>egy koppintás</small></li>
+      <li>Parancsok <small>automatizálás</small></li>
+    </ul>
+    <p class="r-lead"><a href="/hu/blog/apple-watch-obsidian-voice-notes/">Állítsd be az Apple Watch-hangjegyzetek küldését az Obsidianba</a>. Vedd fel az órán, majd írasd át és kézbesítsd a párosított iPhone-odon keresztül.</p>
+  </div>
+</section>
+
+<section class="r-section" id="specs" aria-labelledby="specs-title">
+  <div class="r-wrap r-stack" style="gap: 28px">
+    <p class="r-file">L158 · specs.yml</p>
+    <h2 class="r-h2" id="specs-title"><span class="r-mark" aria-hidden="true">##</span>Olyan fájlokra épül, <span class="r-voice">amelyek nálad maradnak</span></h2>
+    <dl class="r-yaml">
+      <div><dt>capture_types</dt><dd>Szöveg, hivatkozások, fotók, fájlok, beolvasások, vázlatok és hang</dd></div>
+      <div><dt>note_format</dt><dd>Szabványos Markdown</dd></div>
+      <div><dt>destinations</dt><dd>Obsidian-tárolók és írható Fájlok-mappák</dd></div>
+      <div><dt>note_targets</dt><dd>Új, gördülő vagy meglévő jegyzetek</dd></div>
+      <div><dt>placement</dt><dd>Az elejére, a végére vagy egy címsor alá</dd></div>
+      <div><dt>rolling_periods</dt><dd>Napi, heti, havi, negyedéves és éves</dd></div>
+      <div><dt>obsidian_syntax</dt><dd>Wikilinkek és beágyazott mellékletek</dd></div>
+      <div><dt>entry_formats</dt><dd>Újrahasznosítható Markdown- és YAML-sablonok</dd></div>
+      <div><dt>entry_points</dt><dd>Alkalmazás, widgetek, Parancsok, megosztási bővítmény, billentyűzet, Apple Watch, Mac és Vezérlőközpont</dd></div>
+      <div><dt>voice_processing</dt><dd>Apple Speech, Whisper vagy Parakeet a készüléken</dd></div>
+      <div><dt>audio_uploads</dt><dd>Az átíráshoz semmi</dd></div>
+      <div><dt>account</dt><dd>Nem szükséges</dd></div>
+      <div><dt>platforms</dt><dd>iOS/iPadOS 17.6+, macOS 14+, watchOS 10+, Android 9+</dd></div>
+      <div><dt>location</dt><dd>Választható, egyszeri pillanatkép; a {location} metaadatok nélkül is működik; nincs követés a háttérben</dd></div>
+      <div><dt>location_metadata</dt><dd>Külön engedélyezhető frontmatter vagy soron belüli mezők; alapértelmezetten Pontos, vagy Város szintű kerekítés</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="r-dark" id="reviews" aria-labelledby="reviews-title">
+  <div class="r-wrap r-dark-inner">
+    <p class="r-file">L190 · reviews.md · from the App Store</p>
+    <h2 class="r-h2" id="reviews-title"><span class="r-mark" aria-hidden="true">##</span>Ezt <span class="r-voice">mondják</span> róla</h2>
+    <div class="r-quotes">
+      <figure class="r-quote" data-review-id="00000192-dda8-2903-5b29-4b3500000000">
+        <div>
+          <h3>Pontosan erre volt szükségem · <span role="img" aria-label="5 csillag az 5-ből">★★★★★</span></h3>
+          <blockquote><p>„Egy ideje már kerestem a módját, hogyan tudnék gyorsan, szóban jegyzetelni, mellékleteket hozzáadni, helyben átírni és egy Obsidian-mappába szinkronizálni. Ez az alkalmazás tökéletesen megcsinálja.”</p></blockquote>
+          <figcaption><span class="review-author">SteamingCoax</span> · App Store-értékelés · <time datetime="2026-08-11">2026. aug. 11.</time></figcaption>
+        </div>
+      </figure>
+      <figure class="r-quote" data-review-id="00000192-dda8-2903-5bf7-fadc00000000">
+        <div>
+          <h3>A csendes rögzítési erőmű · <span role="img" aria-label="5 csillag az 5-ből">★★★★★</span></h3>
+          <blockquote>
+            <p>„A Vox.md az egyik legtöbbet használt eszközömmé vált. Azért kezdtem el, hogy hangjegyzeteket küldjek az Obsidianba, és csendben átalakította a napi rögzítési folyamatomat.</p>
+            <p>A Capture-előbeállítás-rendszer zseniális: minden előbeállításnak saját célhelye, sablonja és elhelyezése van. A hangjegyzeteim közvetlenül a megfelelő napi jegyzetbe kerülnek, pontosan úgy formázva, ahogy szeretném, zökkenőmentesen.”</p>
+          </blockquote>
+          <figcaption><span class="review-author">Eric Know</span> · App Store-értékelés · <time datetime="2026-08-14">2026. aug. 14.</time></figcaption>
+        </div>
+      </figure>
+      <figure class="r-quote" data-review-id="00000192-dda8-2903-5a77-5cb500000000">
+        <div>
+          <h3>Alulértékelt, észrevétlen, de nem elfeledett · <span role="img" aria-label="5 csillag az 5-ből">★★★★★</span></h3>
+          <blockquote><p>„Gyorsan az egyik kedvenc és legtöbbet használt alkalmazásommá válik 2026-ban!”</p></blockquote>
+          <figcaption><span class="review-author">PromisedOne</span> · App Store-értékelés · <time datetime="2026-08-08">2026. aug. 8.</time></figcaption>
+        </div>
+      </figure>
+    </div>
+    <p class="r-fine">Válogatott App Store-értékelések. Eric idézete részlet; a szövegén nem változtattunk. <a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_8a5edab28263">App Store-értékelések olvasása <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section class="r-section" id="faq" aria-labelledby="faq-title">
+  <div class="r-wrap r-faq">
+    <div class="r-head">
+      <p class="r-file">L214 · faq.md</p>
+      <h2 class="r-h2" id="faq-title" style="font-size: clamp(36px, 4.4vw, 60px)"><span class="r-mark" aria-hidden="true">##</span>Nyisd meg: <span class="r-voice">kérdések</span></h2>
+      <p class="r-lead">A Vox.md közvetlenül az általad választott Markdown-mappákkal dolgozik. Az Obsidian természetes társa, de nem kötelező. Jelölj be egy kérdést a válaszhoz.</p>
+    </div>
+    <div class="r-faq-list">
+      <details>
+        <summary>Működik a Vox.md az Obsidiannal?</summary>
+        <p>Igen. Hozz létre egy Route-ot, és válaszd célhelynek az Obsidian-tárolódat. A Vox.md szabványos Markdownt, wikilinkeket és mellékletbeágyazásokat ír közvetlenül a tárolóba. Nincs hozzá szükség Obsidian-bővítményre. <a href="/hu/compare/vox-md-vs-obsidian-quick-capture/">Hasonlítsd össze a Vox.md-t az Obsidian beépített rögzítésével.</a> <a href="/hu/blog/obsidian-daily-note-iphone/">Állíts be napi jegyzetes rögzítési munkafolyamatot.</a></p>
+      </details>
+      <details>
+        <summary>Mit tudok rögzíteni?</summary>
+        <p>A szerkesztő szöveget, webes hivatkozásokat, fotókat, fájlokat, dokumentumbeolvasásokat, vázlatokat és hangot fogad. A beolvasások kinyert szöveget is tartalmazhatnak, a hang pedig helyben átírható.</p>
+      </details>
+      <details>
+        <summary>Hova kerülhet egy rögzítés?</summary>
+        <p>Minden Route-nak saját célhelye van, amely létrehozhat új jegyzetet, frissíthet egy gördülő napi vagy időszakos jegyzetet, vagy írhat egy meglévő Markdown-fájlba. Egy-egy rögzítéshez ideiglenesen másik jegyzetet is választhatsz a Route módosítása nélkül.</p>
+      </details>
+      <details>
+        <summary>Be tud szúrni a Vox.md egy címsor alá?</summary>
+        <p>Igen. A Route beszúrhat az elejére, hozzáfűzhet a végére, vagy beilleszthet egy első–hatodik szintű címsor alá. Eldöntheted, hogy egy hiányzó címsor leállítsa-e a kézbesítést, vagy automatikusan létrejöjjön, és azt is, hogy az új bejegyzések közvetlenül a címsor alá vagy a címsorhoz tartozó szakasz végére kerüljenek.</p>
+      </details>
+      <details>
+        <summary>Használhatom Obsidian nélkül?</summary>
+        <p>Igen. A Route bármely, a Fájlokon keresztül elérhető írható mappát használhat. A kimenet sima Markdown hagyományos mellékletekkel, így a jegyzetek nincsenek a Vox.md-hez kötve.</p>
+      </details>
+      <details>
+        <summary>Feltölti a Vox.md a jegyzeteimet vagy a hangfelvételeimet?</summary>
+        <p>Semmilyen rögzített tartalom nem kerül a Vox.md szervereire. A piszkozatok és a hangfeldolgozás a készüléken maradnak, a kész fájlok pedig az általad kiválasztott mappába íródnak. Ha ez a mappa egy szinkronizálási szolgáltatóé, akkor a szolgáltató a saját feltételei szerint kezeli. <a href="/hu/blog/offline-transcription-iphone-markdown/">Nézd meg, mi kell az offline beállításhoz.</a></p>
+      </details>
+      <details>
+        <summary>Használhatok helyadatot egy sablonban metaadatok hozzáadása nélkül?</summary>
+        <p>Igen. Kapcsold be az adott Route-nál az Aktuális hely használata beállítást, hagyd kikapcsolva a Helymetaadatok írása beállítást, és add hozzá ezt: <code>{location}</code> a bejegyzésformázáshoz. A Vox.md egyszeri térképhivatkozást szúr be, frontmatter vagy soron belüli helymezők hozzáadása nélkül. <a href="/hu/docs/location/">Olvasd el a teljes helyadat-útmutatót.</a></p>
+      </details>
+      <details>
+        <summary>Rögzíthetek az alkalmazáson kívül is?</summary>
+        <p>Igen. A Vox.md widgeteket, Parancsok-műveleteket, megosztási bővítményt és hangbillentyűzetet is tartalmaz. Ezek a belépési pontok mind ugyanazt a helyi rögzítési rendszert táplálják.</p>
+      </details>
+      <details>
+        <summary>Mennyibe kerül a Vox.md?</summary>
+        <p>iPhone-on és iPaden az első 3 jegyzeted ingyenes, csak utána kell csomag. Ezután a felvételhez, az átíráshoz és a Capture használatához Vox.md Korlátlan szükséges: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. Androidon az első 3 Vox.md-jegyzeted ingyenes, csak utána kell csomag. Az App Store és a Google Play a helyi árat mutatja. Nincsenek hirdetések.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="r-cta" id="download" aria-labelledby="download-title">
+  <div class="r-wrap">
+    <div class="r-cta-card">
+      <h2 id="download-title">Tedd a következő gondolatot <span class="r-voice">egy fájlba.</span></h2>
+      <p>Csatlakoztass egyszer egy tárolót vagy helyi mappát. A következő ötlet már egyenesen az általad választott jegyzetbe, címsor alá és formátumban kerülhet.</p>
+      <div class="r-actions">
+        <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="r-btn r-btn-ink" target="_blank" rel="noopener" data-download-campaign="seo_hu_8a5edab28263">A Vox.md ingyenes letöltése</a>
+        <a href="https://play.google.com/store/apps/details?id=md.vox.android" class="r-btn r-btn-line" target="_blank" rel="noopener">Szerezd be a Google Playen</a>
+        <span class="r-note">7 napos ingyenes próbaidőszak · nem kell fiók</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="r-wrap r-foot">
+    <span class="r-eof" aria-hidden="true">EOF</span>
+    <ul>
+      <li><a href="/hu/developers">Fejlesztőknek</a></li>
+      <li><a href="/hu/about">Névjegy</a></li>
+      <li><a href="/hu/contact">Kapcsolat</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+      <li><a href="/llms.txt">llms.txt</a></li>
+      <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+      <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_8a5edab28263">App Store</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+    </ul>
+    <p class="r-foot-copy">© 2026 Vox.md · Készítette: <a href="https://codybontecou.com/">Cody Bontecou</a> – <a href="https://isolated.tech/">Isolated Tech</a> · Nincs tartalomfeltöltés.</p>
+
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+
+<script>
+/* Hero demo tabs. Without JavaScript the first example shows on its own. */
+(function () {
+  var list = document.querySelector('.r-demo-tabs');
+  if (!list) return;
+  var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { select(tab, false); });
+    tab.addEventListener('keydown', function (ev) {
+      var next = ev.key === 'ArrowRight' ? i + 1 : ev.key === 'ArrowLeft' ? i - 1 : ev.key === 'Home' ? 0 : ev.key === 'End' ? tabs.length - 1 : null;
+      if (next === null) return;
+      ev.preventDefault();
+      select(tabs[(next + tabs.length) % tabs.length], true);
+    });
+  });
+  list.hidden = false;
+})();
+</script>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  function checkAnalyticsGate() {
+    fetch('https://img-host.costream.workers.dev/analytics-gate', {
+      cache: 'no-store',
+      priority: 'low',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then(function (response) {
+        return response.ok ? response.json() : { track: false };
+      })
+      .then(function (gate) {
+        if (gate && gate.track) {
+          loadCloudflareBeacon();
+        }
+      })
+      .catch(function () {
+        // Fail closed so excluded IPs are not accidentally tracked.
+      });
+  }
+
+  // Analytics must not compete with the content visitors came to read.
+  function scheduleAnalytics() {
+    requestAnimationFrame(function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(checkAnalyticsGate, { timeout: 2000 });
+      } else {
+        setTimeout(checkAnalyticsGate, 0);
+      }
+    });
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol van a tárolód) | Vox.md</title>
+  <meta name="description" content="Válassz az Obsidian Sync, az iCloud Drive és a Working Copyval használt Git között iPhone-on, találd meg a tárolódat a Fájlok alkalmazásban, hozd helyre a nem látszó tárolót, és adj hozzá jegyzeteket más alkalmazásokból.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/obsidian-sync-iphone/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol található a tárolód)">
+  <meta property="og:description" content="Válassz az Obsidian Sync, az iCloud Drive és a Working Copyval használt Git között iPhone-on, találd meg a tárolódat a Fájlok alkalmazásban, hozd helyre a nem látszó tárolót, és adj hozzá jegyzeteket más alkalmazásokból.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/obsidian-sync-iphone/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-12-04">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol található a tárolód)">
+  <meta name="twitter:description" content="Válassz az Obsidian Sync, az iCloud Drive és a Working Copyval használt Git között iPhone-on, találd meg a tárolódat a Fájlok alkalmazásban, hozd helyre a nem látszó tárolót, és adj hozzá jegyzeteket más alkalmazásokból.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol található a tárolód)",
+  "description": "Válassz az Obsidian Sync, az iCloud Drive és a Working Copyval használt Git között iPhone-on, találd meg a tárolódat a Fájlok alkalmazásban, hozd helyre a nem látszó tárolót, és adj hozzá jegyzeteket más alkalmazásokból.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/obsidian-sync-iphone/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol van a tárolód) | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol található a tárolód)",
+      "item": "https://vox.isolated.tech/hu/blog/obsidian-sync-iphone/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol van a tárolód) | Vox.md",
+  "description": "Válassz az Obsidian Sync, az iCloud Drive és a Working Copyval használt Git között iPhone-on, találd meg a tárolódat a Fájlok alkalmazásban, hozd helyre a nem látszó tárolót, és adj hozzá jegyzeteket más alkalmazásokból."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-sync-iphone/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-sync-iphone/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_7e498a0bbbcd">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-sync-iphone/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-sync-iphone/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-sync-iphone/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-sync-iphone/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-sync-iphone/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-sync-iphone/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-sync-iphone/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-sync-iphone/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-sync-iphone/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-sync-iphone/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-sync-iphone/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-sync-iphone/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-sync-iphone/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-sync-iphone/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-sync-iphone/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-sync-iphone/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-sync-iphone/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-sync-iphone/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-sync-iphone/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-sync-iphone/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-sync-iphone/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-sync-iphone/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-sync-iphone/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-sync-iphone/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-sync-iphone/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-sync-iphone/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-sync-iphone/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-sync-iphone/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-sync-iphone/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Obsidian · iPhone-szinkronizálás · Fájlok alkalmazás</div>
+        <h1 class="hero-title">Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol található a tárolód)</h1>
+        <p class="hero-subtitle">Döntési táblázat az Obsidian súgója alapján: hol van a tároló mappája az iPhone-odon az egyes módszereknél, és mit ellenőrizz, ha eltűnik.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-12-04">2026. december 4.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Obsidian iPhone-on. Vox.md: iPhone · iOS 17.6+</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol található a tárolód)">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer">
+        <div class="label">A rövid válasz</div>
+        <p>Az Obsidian az iPhone-hoz az Obsidian Syncet és az iCloud Drive-ot sorolja fel első két lehetőségként. A Working Copyval használt Git ingyenes, de kézi: a commit és a push a te dolgod. Tárolónként csak <strong>egy</strong> szinkronizálási módot használj. Az iCloud-tároló helye: <code>iCloud Drive/Obsidian/[Your Vault Name]</code>; az Obsidian Synckel szinkronizált helyi tároló helye: <code>On My iPhone → Obsidian</code>.</p>
+      </div>
+      <p>A szinkronizálási módokról szóló alábbi tények mindegyike az Obsidian súgójára vagy az Apple támogatási oldalaira hivatkozik, az ellenőrzés napja 2026-12-04. Ezek az oldalak változnak, ezért nézd meg őket, mielőtt egy részletre építenél.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban">
+        <div class="toc-title">Ebben az útmutatóban</div>
+        <ol>
+          <li><a href="#options">Az Obsidian szinkronizálásának négy módja iPhone-on</a></li>
+          <li><a href="#compare">Döntési táblázat</a></li>
+          <li><a href="#icloud">iCloud-tároló beállítása</a></li>
+          <li><a href="#obsidian-sync">Az Obsidian Sync beállítása</a></li>
+          <li><a href="#git">Git a Working Copyval</a></li>
+          <li><a href="#one-method">Ne keverd a szinkronizáló szolgáltatásokat</a></li>
+          <li><a href="#find-vault">Keresd meg a tárolódat a Fájlok alkalmazásban</a></li>
+          <li><a href="#troubleshooting">Nem látszik a tároló, vagy fájlok hiányoznak</a></li>
+          <li><a href="#other-apps">Jegyzetek hozzáadása szinkronizált tárolóhoz más alkalmazásokból</a></li>
+          <li><a href="#faq">GYIK</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="options">Az Obsidian szinkronizálásának négy módja iPhone-on</h2>
+      <p>Az Obsidian súgójának <a href="https://obsidian.md/help/sync-notes">Jegyzetek szinkronizálása a készülékeid között</a> című oldala így csoportosítja a lehetőségeket.</p>
+      <ul>
+        <li><strong>Obsidian Sync.</strong> Az Obsidian saját szolgáltatása. Az oldal Windowshoz, macOS-hez, Linuxhoz, iOS-hez és Androidhoz sorolja fel, és az iPhone és iPad szinkronizálásánál ez az első lehetőség.</li>
+        <li><strong>iCloud Drive.</strong> Az oldal szerint az iCloud iOS és macOS között tud tárolókat szinkronizálni. Arra figyelmeztet, hogy Windowson az iCloud Drive fájlok megkettőződéséhez vagy sérüléséhez vezethet.</li>
+        <li><strong>Git a Working Copyval.</strong> A Working Copy iOS-re készült Git-kliens, amely klónoz, commitol és pushol. Az oldal szerint jól működik a tárolók Gittel való szinkronizálására, bár néhány funkcióhoz fizetős alkalmazáson belüli vásárlás kell, és hivatalosan nem támogatott.</li>
+        <li><strong>Más szolgáltatások.</strong> Az oldal szerint a Dropbox, a Google Drive, a OneDrive és a Syncthing iOS-en hivatalosan nem támogatott. Egyes felhasználók olyan bővítményeket használnak, mint a Remotely Save vagy a LiveSync; az Obsidian szerint az eredmény változó lehet.</li>
+      </ul>
+
+      <h2 id="compare">Döntési táblázat</h2>
+      <p>Az Obsidian Sync áraihoz lásd: <a href="https://obsidian.md/pricing">az Obsidian árakat ismertető oldala</a>; ez az útmutató nem közöl árat. A táblázat semmit sem állít a megbízhatóságról vagy a sebességről.</p>
+      <p class="guide-table-hint">Kis képernyőn húzd oldalra a táblázatot.</p>
+      <div class="guide-comparison" role="region" aria-label="Az Obsidian szinkronizálásának módjai iPhone-on; kis képernyőn görgess vízszintesen" tabindex="0">
+        <table class="comparison">
+          <caption>Egy Obsidian-tároló szinkronizálásának módjai iPhone-on, ellenőrizve: 2026-12-04</caption>
+          <thead><tr><th scope="col">&nbsp;</th><th scope="col">Obsidian Sync</th><th scope="col">iCloud Drive</th><th scope="col">Git a Working Copyval</th><th scope="col">Dropbox, Google Drive, OneDrive, Syncthing</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Költségmodell</th><td>Az Obsidian fizetős szolgáltatása; lásd: <a href="https://obsidian.md/pricing">árak</a></td><td>Az Apple iCloud része; lásd: <a href="https://support.apple.com/guide/iphone/set-up-icloud-drive-iphbbcf8827d/ios">Apple-támogatás</a></td><td>Tetszőleges Git-tárhely; a Working Copyban néhány funkcióhoz fizetős alkalmazáson belüli vásárlás kell</td><td>A szolgáltatástól függ; iOS-en hivatalosan nem támogatott</td></tr>
+            <tr><th scope="row">Automatikus vagy kézi</th><td>Az Obsidian szinkronizáló szolgáltatása; az Obsidianban állítható be</td><td>Az iCloud szinkronizálja a tároló mappáját; a mappa maradjon letöltve</td><td>Kézi: a commitot és a pusht te végzed a Working Copyban</td><td>Változó; külső eszközöktől vagy bővítményektől függ</td></tr>
+            <tr><th scope="row">A súgóoldalon megnevezett platformok</th><td>Windows, macOS, Linux, iOS, Android</td><td>macOS, iOS, iPadOS; figyelmeztetés Windowsra</td><td>iOS (Working Copy); Git szükséges</td><td>iOS-en hivatalosan nem támogatott</td></tr>
+            <tr><th scope="row">Verzióelőzmények</th><td>A <a href="https://obsidian.md/help/sync">Sync súgóoldala</a> leírja egy jegyzet korábbi verzióinak megtekintését és visszaállítását</td><td>Az Obsidian oldala nem írja</td><td>Git-commitelőzmények (magának a Gitnek a funkciója)</td><td>Az Obsidian oldala nem írja</td></tr>
+            <tr><th scope="row">Hol van a tároló az iPhone-on?</th><td>Helyi tároló, <code>On My iPhone → Obsidian</code></td><td><code>iCloud Drive/Obsidian/[Your Vault Name]</code></td><td>Egy Working Copy-tárhely, amely egy üres Obsidian-tárolóhoz van kapcsolva</td><td>A beállítástól függ</td></tr>
+            <tr><th scope="row">Forrás</th><td><a href="https://obsidian.md/help/sync/setup">A Sync beállítása</a>, <a href="https://obsidian.md/help/sync/switch">Váltás a Syncre</a></td><td><a href="https://obsidian.md/help/sync-notes">Jegyzetek szinkronizálása</a></td><td><a href="https://obsidian.md/help/sync-notes">Jegyzetek szinkronizálása</a></td><td><a href="https://obsidian.md/help/sync-notes">Jegyzetek szinkronizálása</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="icloud">iCloud-tároló beállítása iPhone-on</h2>
+      <p>Forrás: <a href="https://obsidian.md/help/sync-notes">Az Obsidian súgóoldala</a>. Kapcsold be az iCloud Drive-ot itt: <code>Settings → [Your Name] → iCloud → iCloud Drive</code>. Ezután:</p>
+      <ol>
+        <li>Hozz létre egy tárolót az Obsidianban, és adj meg egy nevet.</li>
+        <li>Kapcsold be ezt: <strong>Tárolás az iCloudban</strong>.</li>
+        <li>Koppints erre: <strong>Létrehozás</strong>.</li>
+      </ol>
+      <p>Az Obsidian szerint gondoskodj róla, hogy a tároló itt legyen: <code>iCloud Drive/Obsidian/[Your Vault Name]</code>, és ne az alkalmazásikon nélküli, egyszerű mappát használd; a máshol lévő tárolónál szinkronizálási gondok lehetnek. A tároló mappája maradjon letöltve: az Obsidian szerint ez nem kötelező, de a gyors betöltéshez erősen ajánlott. Egy másik macOS- vagy iOS-készüléken nyisd meg az Obsidiant, lépj a tárolóváltóba, és válaszd ezt: <strong>Mappa megnyitása tárolóként</strong>. Ha Windowst is használsz, olvasd el a Windowsra vonatkozó figyelmeztetést itt: <a href="#options">az első szakasz</a>.</p>
+
+      <h2 id="obsidian-sync">Az Obsidian Sync beállítása iPhone-on</h2>
+      <p>Az Obsidian Sync helyi tárolóval működik a telefonon. Új készüléken ezt az oldalt kövesd: <a href="https://obsidian.md/help/sync/setup">Az Obsidian Sync beállítása</a> : nyisd meg a tárolóváltót, válaszd ezt: <strong>Obsidian Sync beállítása</strong>, jelentkezz be az Obsidian-fiókoddal, add meg a 2FA-kódodat, ha használsz ilyet, válaszd ki a távoli tárolót, majd ezt: <strong>Csatlakozás</strong>, nevezd el a helyi tárolót, és koppints erre: <strong>Létrehozás</strong>.</p>
+      <p>Ha a jelenlegi tárolód az iCloudban, a OneDrive-ban, a Dropboxban vagy más szinkronizált mappában van, az Obsidian szerint előbb át kell állnod. A <a href="https://obsidian.md/help/sync/switch">Váltás az Obsidian Syncre</a> című oldala szerint nem ajánlott az Obsidian Syncet felhőtárhely-szolgáltatásokkal együtt használni. iCloud-tároló esetén iOS-en és iPadOS-en ezek a lépések:</p>
+      <ol>
+        <li>Készíts biztonsági mentést a tárolódról. A szinkronizáló szolgáltatás nem biztonsági mentés.</li>
+        <li>Hozz létre új tárolót a készülékeden úgy, hogy a <strong>Mentés az iCloud Drive-ra</strong> ki van kapcsolva.</li>
+        <li>Kényszerítsd kilépésre az Obsidiant minden készüléken, hogy a Sync szüneteljen.</li>
+        <li>A Fájlok alkalmazásban tartsd lenyomva a tároló mappáját itt: <code>iCloud Drive → Obsidian</code>, és válaszd ezt: <strong>Áthelyezés</strong>.</li>
+        <li>Helyezd át ide: <code>On My iPhone → Obsidian</code>, győződj meg róla, hogy látszik, majd koppints erre: <strong>Másolás</strong>.</li>
+        <li>Térj vissza ide: <code>iCloud Drive → Obsidian</code>, és töröld a tároló régi mappáját.</li>
+      </ol>
+      <p>Az Obsidian szerint ezután az alkalmazást újra megnyitva a felhőikon helyett tárolóikonnak kell megjelennie.</p>
+
+      <h2 id="git">Git a Working Copyval</h2>
+      <p>Az Obsidian oldala iOS-re készült Git-kliensként írja le a Working Copyt. A megadott beállítási lépés az, hogy a klónozott tárhely mappáját egy üres Obsidian-tárolóhoz kell kapcsolni. A szinkronizálás nem automatikus: a klónozást, a commitot és a pusht magad végzed, a többi készülékről érkező módosításokat pedig pull művelettel kapod meg. Az Obsidian szerint ez hivatalosan nem támogatott, bár sok felhasználó használta már. Lásd: <a href="https://obsidian.md/help/sync-notes">Jegyzetek szinkronizálása a készülékeid között</a> az Obsidian oldaláról, a beállításaihoz pedig a Working Copy saját dokumentációját.</p>
+
+      <h2 id="one-method">Ne keverd a szinkronizáló szolgáltatásokat</h2>
+      <p>Az Obsidian oldalán van egy „Kerüld a szinkronizáló szolgáltatások keverését” című szakasz: eszerint az adatütközések és a sérülés megelőzése érdekében kerülni kell, hogy ugyanazt a tárolót több szolgáltatás szinkronizálja, például egyszerre az Obsidian Sync és az iCloud. Ez az útmutató ezen az állításon túl semmit sem mond arról, hogyan vagy milyen gyakran fordul ez elő. Ha módszert váltanál, előbb készíts biztonsági mentést, majd kövesd ezt: <a href="https://obsidian.md/help/sync/switch">Váltás az Obsidian Syncre</a>.</p>
+
+      <h2 id="find-vault">Keresd meg a tárolódat a Fájlok alkalmazásban</h2>
+      <ul>
+        <li><strong>iCloud-tároló:</strong> Fájlok → Tallózás → iCloud Drive → Obsidian → a tárolód neve. Az Obsidian szerint ez a megfelelő hely egy iCloud-tárolónak.</li>
+        <li><strong>Helyi tároló (például Obsidian Synckel):</strong> Fájlok → Tallózás → Az iPhone-omon → Obsidian → a tárolód neve.</li>
+        <li><strong>Git-tároló:</strong> a tároló egy Working Copy-tárhely mappájához van kapcsolva; nézd meg a Working Copyban, hol tartja a tárhelyet.</li>
+      </ul>
+      <p>Az Apple útmutatója: <a href="https://support.apple.com/guide/iphone/set-up-icloud-drive-iphbbcf8827d/ios">az iCloud Drive beállítása</a> ; ez a Fájlok alkalmazás iCloudos részét tárgyalja.</p>
+
+      <h2 id="troubleshooting">Nem látszik a tároló, vagy fájlok hiányoznak</h2>
+      <p>Ezek az ellenőrzések az Obsidian súgójából származnak. Sok más tünetről is vannak fórumbejegyzések; ezeket felhasználói beszámolóként kezeld, ne igazolt okként.</p>
+      <ul>
+        <li><strong>Az iCloud-tároló nem itt van: <code>iCloud Drive/Obsidian</code>.</strong> Az Obsidian szerint a máshol lévő tárolónál szinkronizálási gondok lehetnek, és nem az alkalmazásikon nélküli, egyszerű mappát kell használni. Ellenőrizd az útvonalat a Fájlok alkalmazásban.</li>
+        <li><strong>A jegyzetek lassan töltődnek be, vagy fájlok hiányoznak a telefonról.</strong> Az Obsidian azt javasolja, hogy a tároló mappája maradjon letöltve. Ellenőrizd a Fájlok alkalmazásban, hogy a tároló mappája nem csak az iCloudban van-e meg.</li>
+        <li><strong>A tároló már az iCloudban volt, amikor bekapcsoltad az Obsidian Syncet.</strong> Kövesd fent az <a href="#obsidian-sync">átállás lépéseit</a>, és helyezd át ide: <code>On My iPhone → Obsidian</code>.</li>
+        <li><strong>Az Obsidian Sync a tároló helyére figyelmeztet.</strong> Az Obsidian szerint az áthelyezés után a figyelmeztetésnek meg kell szűnnie.</li>
+      </ul>
+
+      <h2 id="other-apps">Jegyzetek hozzáadása szinkronizált tárolóhoz más alkalmazásokból</h2>
+      <p>Nem csak az Obsidian írhat a tárolódba. Bármely alkalmazás, amely az iOS Fájlok választóján keresztül ment fájlokat, hozzáadhat Markdown-fájlokat, ha a tároló mappája kiválasztható ebben a választóban, és az alkalmazásnak van engedélye oda írni. Ne feltételezd, hanem nézd meg a választóban: ha a tárolód ott nem választható ki, az a célhely még nem használható.</p>
+      <p>A Vox.md így működik. Egyszerű Markdown-fájlokat és mellékleteket ír a tároló általad választott mappájába. Ezután a tárolód saját szinkronizálása (iCloud, Obsidian Sync vagy Git) viszi át a jegyzetet a többi készülékedre. A Vox.md nem kapcsolódik az Obsidian Sync szolgáltatáshoz, nincs benne fiók, és nem igényel Obsidian-bővítményt.</p>
+      <ol>
+        <li>Válassz egy Capture-előbeállítást a Vox.md-ben, és koppints erre: <strong>Célhely beállítása</strong>.</li>
+        <li>A Fájlok választójában válaszd ki a tárolód mappáját.</li>
+        <li>Válassz az alábbiak közül: <strong>Új jegyzet</strong>, valamint a <strong>Gördülő jegyzet</strong> (például egy napi jegyzet) vagy <strong>Meglévő jegyzet</strong>.</li>
+      </ol>
+      <p>A teljes, lépésenkénti leíráshoz lásd: <a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a>, <a href="/hu/blog/obsidian-quick-capture-iphone/">iPhone-os rögzítési módok az Obsidianhoz</a> és <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">hozzáfűzés napi jegyzethez</a>. A beállításhoz és a hibák javításához lásd: <a href="/hu/docs/#getting-started">első lépések</a> és <a href="/hu/docs/#troubleshooting">hibaelhárítás</a> a dokumentációban. A felvétel és az átírás a készüléken történik; lásd: <a href="/hu/blog/offline-transcription-iphone-markdown/">offline átírás iPhone-on</a>.</p>
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Rögzíts a szinkronizált tárolódba iPhone-ról a Vox.md-vel</h2>
+        <p>Válaszd ki a tárolód mappáját a Fájlok választójában, küldj egy rövid próbarögzítést, és nézd meg, hogy a jegyzet megjelenik-e az Obsidianban.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_7e498a0bbbcd">A Vox.md ingyenes letöltése</a></p>
+        <p>7 napos ingyenes próbaidőszak a jogosult fiókoknak · nem kell fiók</p>
+      </section>
+
+      <h2 id="faq">GYIK</h2>
+      <h3>Ingyenes az iCloud-szinkronizálás?</h3>
+      <p>Az Obsidian súgóoldala nem tüntet fel árat az iCloudos módszerhez. Maga az iCloud az Apple szolgáltatása; a csomagodat itt nézheted meg: <a href="https://support.apple.com/guide/iphone/set-up-icloud-drive-iphbbcf8827d/ios">Apple-támogatás</a>.</p>
+      <h3>Használhatom együtt az Obsidian Syncet és az iCloudot?</h3>
+      <p>Nem. Az Obsidian szerint kerülni kell, hogy ugyanazt a tárolót több szolgáltatás szinkronizálja, például egyszerre az Obsidian Sync és az iCloud.</p>
+      <h3>Miért nem jelenik meg az iCloud-tárolóm?</h3>
+      <p>Az Obsidian súgója alapján ellenőrizd, hogy itt van-e: <code>iCloud Drive/Obsidian/[Your Vault Name]</code>, és nem az alkalmazásikon nélküli, egyszerű mappában.</p>
+      <h3>Kell bővítmény ahhoz, hogy a tárolóba rögzítsek?</h3>
+      <p>A Vox.md-hez nem. A Fájlok alkalmazáson keresztül kiválasztott mappába ír Markdown-fájlokat.</p>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók">
+        <div class="toc-title">Folytatás</div>
+        <ul>
+          <li><a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a></li>
+          <li><a href="/hu/blog/obsidian-quick-capture-iphone/">iPhone-os rögzítési módok az Obsidianhoz</a></li>
+          <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Hozzáfűzés egy Obsidian napi jegyzethez</a></li>
+          <li><a href="/hu/blog/obsidian-daily-note-template/">Obsidian napijegyzetsablon</a></li>
+        </ul>
+      </nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_7e498a0bbbcd">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-sync-iphone/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-sync-iphone/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-sync-iphone/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-sync-iphone/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-sync-iphone/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-sync-iphone/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-sync-iphone/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-sync-iphone/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-sync-iphone/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-sync-iphone/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-sync-iphone/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-sync-iphone/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-sync-iphone/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-sync-iphone/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-sync-iphone/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-sync-iphone/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-sync-iphone/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-sync-iphone/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-sync-iphone/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-sync-iphone/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-sync-iphone/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-sync-iphone/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-sync-iphone/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-sync-iphone/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-sync-iphone/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-sync-iphone/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-sync-iphone/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-sync-iphone/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-sync-iphone/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

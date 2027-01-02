@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian Markdown puskalap: minden szintaxis másológombbal | Vox.md</title>
+  <meta name="description" content="Az Obsidian formázása és szintaxisa egyetlen táblázatban, másológombokkal: félkövér, kiemelés, wikilinkek, címsor- és blokkhivatkozások, beágyazások, lábjegyzetek, megjegyzések, képletek, Mermaid, címkék. Jelöli, mi működik csak az Obsidianban.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/obsidian-markdown-cheat-sheet/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Obsidian Markdown-puska: minden szintaxis másológombokkal">
+  <meta property="og:description" content="Az Obsidian formázása és szintaxisa egyetlen táblázatban, másológombokkal: félkövér, kiemelés, wikilinkek, címsor- és blokkhivatkozások, beágyazások, lábjegyzetek, megjegyzések, képletek, Mermaid, címkék. Jelöli, mi működik csak az Obsidianban.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/obsidian-markdown-cheat-sheet/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-12-04">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Obsidian Markdown-puska: minden szintaxis másológombokkal">
+  <meta name="twitter:description" content="Az Obsidian formázása és szintaxisa egyetlen táblázatban, másológombokkal: félkövér, kiemelés, wikilinkek, címsor- és blokkhivatkozások, beágyazások, lábjegyzetek, megjegyzések, képletek, Mermaid, címkék. Jelöli, mi működik csak az Obsidianban.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Obsidian Markdown-puska: minden szintaxis másológombokkal",
+  "description": "Az Obsidian formázása és szintaxisa egyetlen táblázatban, másológombokkal: félkövér, kiemelés, wikilinkek, címsor- és blokkhivatkozások, beágyazások, lábjegyzetek, megjegyzések, képletek, Mermaid, címkék. Jelöli, mi működik csak az Obsidianban.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/obsidian-markdown-cheat-sheet/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Obsidian Markdown puskalap: minden szintaxis másológombbal | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Obsidian Markdown-puska: minden szintaxis másológombokkal",
+      "item": "https://vox.isolated.tech/hu/blog/obsidian-markdown-cheat-sheet/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Obsidian Markdown puskalap: minden szintaxis másológombbal | Vox.md",
+  "description": "Az Obsidian formázása és szintaxisa egyetlen táblázatban, másológombokkal: félkövér, kiemelés, wikilinkek, címsor- és blokkhivatkozások, beágyazások, lábjegyzetek, megjegyzések, képletek, Mermaid, címkék. Jelöli, mi működik csak az Obsidianban."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-markdown-cheat-sheet/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-markdown-cheat-sheet/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_10b597d829ae">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-markdown-cheat-sheet/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-markdown-cheat-sheet/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-markdown-cheat-sheet/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-markdown-cheat-sheet/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-markdown-cheat-sheet/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-markdown-cheat-sheet/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-markdown-cheat-sheet/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-markdown-cheat-sheet/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-markdown-cheat-sheet/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-markdown-cheat-sheet/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-markdown-cheat-sheet/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-markdown-cheat-sheet/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-markdown-cheat-sheet/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-markdown-cheat-sheet/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-markdown-cheat-sheet/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-markdown-cheat-sheet/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-markdown-cheat-sheet/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-markdown-cheat-sheet/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-markdown-cheat-sheet/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-markdown-cheat-sheet/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-markdown-cheat-sheet/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-markdown-cheat-sheet/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-markdown-cheat-sheet/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-markdown-cheat-sheet/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-markdown-cheat-sheet/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-markdown-cheat-sheet/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-markdown-cheat-sheet/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-markdown-cheat-sheet/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-markdown-cheat-sheet/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Obsidian · Markdown · Útmutató</div>
+        <h1 class="hero-title">Obsidian Markdown-puska: minden szintaxis másológombokkal</h1>
+        <p class="hero-subtitle">Egyetlen másolható táblázat az Obsidian összes formázási eleméhez, jelölve, hogy csak az Obsidianban működik-e, vagy szabványos Markdown, és megoldásokkal arra az esetre, ha egy szintaxis nem jelenik meg.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-12-04">2026. december 4.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Obsidian számítógépen vagy mobilon. Nem kötelező: Vox.md iPhone-ra vagy Macre a jegyzetek hanggal vagy szöveggel való rögzítéséhez.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Obsidian Markdown-puska: minden szintaxis másológombokkal">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer">
+        <div class="label">A rövid válasz</div>
+        <p>Az Obsidian szabványos Markdownt használ (CommonMark és GitHub Flavored Markdown, a képletekhez pedig LaTeX), és erre építi a saját szintaxisát: <code>[[wikilinks]]</code>, <code>![[embeds]]</code>, <code>==highlights==</code>, <code>%%comments%%</code>, blokkazonosítók és calloutok. Lent látod az öt leggyakrabban keresett kódrészletet. Az oldalon minden kódrészlethez van másológomb, a <a href="#full-table">teljes táblázat</a> pedig jelöli, melyik szintaxist érti csak az Obsidian.</p>
+        <div class="snip-block"><pre class="guide-code"><code>**bold** and *italic* and ==highlight==</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+        <div class="snip-block"><pre class="guide-code"><code>[[Note name#Heading]]</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+        <div class="snip-block"><pre class="guide-code"><code>![[image.png|300]]</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+        <div class="snip-block"><pre class="guide-code"><code>This is an %%inline%% comment.</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+        <div class="snip-block"><pre class="guide-code"><code>$e^{2i\pi} = 1$</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      </div>
+      <p>Az oldalon szereplő szintaxis forrásai: <a href="https://obsidian.md/help/syntax" target="_blank" rel="noopener">Alapvető formázási szintaxis</a>, <a href="https://obsidian.md/help/advanced-syntax" target="_blank" rel="noopener">Haladó formázási szintaxis</a>, <a href="https://obsidian.md/help/links" target="_blank" rel="noopener">Belső hivatkozások</a>, <a href="https://obsidian.md/help/embeds" target="_blank" rel="noopener">Fájlok beágyazása</a> és <a href="https://obsidian.md/help/tags" target="_blank" rel="noopener">Címkék</a> az Obsidian súgójában, az ellenőrzés napja 2026-12-04. Ezek az oldalak változnak, ezért az újdonságokért nézd meg őket. A másológombokhoz JavaScript kell, és nem indítanak hálózati kérést; nélküle is kijelölheted a kódot.</p>
+      <nav class="toc" id="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#basic">Alapvető formázás</a></li>
+        <li><a href="#lists">Listák és feladatok</a></li>
+        <li><a href="#links">Hivatkozások és blokkazonosítók</a></li>
+        <li><a href="#embeds">Beágyazások</a></li>
+        <li><a href="#advanced">Lábjegyzetek, megjegyzések, képletek, Mermaid, táblázatok és calloutok</a></li>
+        <li><a href="#tags-properties">Címkék és tulajdonságok</a></li>
+        <li><a href="#full-table">A teljes referenciatáblázat</a></li>
+        <li><a href="#not-rendering">Miért nem jelenik meg a szintaxisom?</a></li>
+        <li><a href="#capture">Rögzítés ezekben a formátumokban iPhone-ról vagy Macről</a></li>
+        <li><a href="#faq">Kérdések</a></li>
+      </ol></nav>
+
+      <h2 id="basic">1. Alapvető formázás</h2>
+      <p>A kiemelés kivételével itt minden szabványos Markdown. Az Obsidian súgója együtt sorolja fel a félkövér, a dőlt és a kiemelt formát:</p>
+      <div class="snip-block"><pre class="guide-code"><code>**Bold text**
+*Italic text*
+***Bold and italic text***
+~~Striked out text~~
+==Highlighted text==</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p><code>__Bold text__</code> és <code>_Italic text_</code> szintén működik. Ha a formázás helyett magukat a karaktereket jelenítenéd meg, tegyél eléjük fordított perjelet, például: <code>\*not italic\*</code>.</p>
+      <p>A címsorok egytől hatig terjedő számú <code>#</code> karaktert használnak. A soron belüli kódot fordított aposztrófok fogják közre. A kódblokkhoz három fordított aposztróf vagy három hullámvonal kell, a nyitó sor utáni nyelvnév pedig bekapcsolja a szintaxiskiemelést:</p>
+      <div class="snip-block"><pre class="guide-code"><code>```js
+function fancyAlert(arg) { ... }
+```</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>Az idézetblokk minden sora így kezdődik: <code>&gt; </code>, a vízszintes vonal pedig: <code>---</code>.</p>
+      <h3 id="line-breaks">Sortörések</h3>
+      <p>A bekezdéseket üres sor választja el. Az Obsidian súgója szerint két sorvégi szóköz vagy a <code>Shift+Enter</code> sortörést tesz a bekezdésen belülre, és a <code>&lt;br&gt;</code> is működik. Ha a Szigorú sortörések beállítás be van kapcsolva (Beállítások → Szerkesztő), egyetlen Enter összefűzi a sorokat, két sorvégi szóköz sortörést ad, a dupla Enter pedig új bekezdést kezd.</p>
+
+      <h2 id="lists">2. Listák és feladatok</h2>
+      <div class="snip-block"><pre class="guide-code"><code>- Bullet
+  - Nested bullet
+
+1. First
+2. Second
+
+- [ ] To do
+- [x] Done</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>Nyomd meg ezt: <code>Tab</code> vagy <code>Shift+Tab</code> egy listaelem behúzásához vagy kihúzásához. A feladatlista a GitHub Flavored Markdown része. Hosszabb listát ezzel készíthetsz: <a href="/hu/blog/markdown-checklist-maker/">Markdown-ellenőrzőlista-készítő</a>, a tárolódban lévő feladatokat pedig ezzel keresheted meg: <a href="/hu/blog/obsidian-tasks-query-builder/">Tasks-lekérdezéskészítő</a>.</p>
+
+      <h2 id="links">3. Hivatkozások és blokkazonosítók</h2>
+      <p>A belső hivatkozások kettős szögletes zárójelet használnak. Az Obsidian súgója ezeket a formákat mutatja:</p>
+      <div class="snip-block"><pre class="guide-code"><code>[[Three laws of motion]]
+[[Artificial Intelligence|AI]]
+[[About Obsidian#Links are first-class citizens]]
+[[#Preview a linked file]]
+[[Help and support#Questions and advice#Report bugs and request features]]
+[[2023-01-01#^37066d]]</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <ul>
+        <li><code>|</code> a hivatkozás megjelenő szövegét állítja be.</li>
+        <li><code>#</code> egy címsorra hivatkozik. Ismételd meg a <code>#</code> jelet az egymásba ágyazott címsorok követéséhez. Kezdd egyedül ezzel: <code>#</code>, ha ugyanannak a jegyzetnek egy címsorára hivatkoznál.</li>
+        <li><code>#^</code> az azonosítója alapján hivatkozik egy blokkra.</li>
+        <li>Gépelés közben a <code>[[## header]]</code> a címsorok között keres, a <code>[[^^block]]</code> pedig a tároló összes blokkja között.</li>
+      </ul>
+      <h3 id="block-ids">Blokkazonosítók</h3>
+      <p>Ha egy blokkra hivatkoznál, adj neki azonosítót. Bekezdésnél a sor végére írj egy szóközt és ezt: <code>^id</code>. Listánál, idézetnél, calloutnál vagy táblázatnál a <code>^id</code> kerüljön külön sorba, előtte és utána üres sorral. Az azonosító latin betűket, számokat és kötőjeleket tartalmazhat.</p>
+      <div class="snip-block"><pre class="guide-code"><code>The quick purple gem dashes through the paragraph. ^37066d
+
+&gt; A block quote.
+
+^quote-of-the-day</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <h3 id="markdown-links">Markdown-hivatkozások és szóközök</h3>
+      <p>A szabványos forma is működik. A címben lévő szóközt így kell írni: <code>%20</code>:</p>
+      <div class="snip-block"><pre class="guide-code"><code>[Obsidian Help](https://help.obsidian.md)
+[Three laws of motion](Three%20laws%20of%20motion.md)</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>Az Obsidian súgója szerint az URL-t kódolás helyett csúcsos zárójelbe is teheted, a példája pedig egy <code>obsidian://</code> cím: <code>[My Note](&lt;obsidian://open?vault=MainVault&amp;file=My Note.md&gt;)</code>. Ilyen címek készítéséhez használd ezt: <a href="/hu/blog/obsidian-uri-builder/">Obsidian URI-készítő</a>; az Obsidianon kívülről induló hivatkozásokat is tárgyalja.</p>
+
+      <h2 id="embeds">4. Beágyazások</h2>
+      <p>Írd ezt: <code>!</code> egy belső hivatkozás elé, hogy a tartalma helyben jelenjen meg. Ha a forrás változik, a beágyazás is frissül.</p>
+      <div class="snip-block"><pre class="guide-code"><code>![[Internal links]]
+![[Internal links#Heading]]
+![[Internal links#^blockid]]
+![[image.jpg]]
+![[image.jpg|300]]
+![[image.jpg|640x480]]
+![[Document.pdf#page=3]]
+![[Document.pdf#page=3&amp;height=400]]
+![[file.ogg]]</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <ul>
+        <li>A képszélesség így megadva: <code>|100</code> megtartja az arányokat; a <code>|640x480</code> a szélességet és a magasságot is beállítja.</li>
+        <li>PDF esetén a <code>#page=3</code> a 3. oldalt nyitja meg, a <code>#height=400</code> pedig a megjelenítő magasságát állítja be. Így kapcsold össze őket: <code>&amp;</code>.</li>
+        <li>Lista esetén adj hozzá blokkazonosítót, és azt a blokkot ágyazd be.</li>
+        <li>A webes képhez Markdown-szintaxis kell: <code>![Alt text|100](https://example.com/photo.jpg)</code>.</li>
+      </ul>
+      <p>A hangbeágyazás jól illik a hangjegyzetekhez. Az Obsidian súgójának példája: <code>![[file.ogg]]</code>. A Vox.md mellékletként meg tudja tartani az eredeti hangot az átirat mellett (lásd: <a href="/hu/blog/voice-notes-to-obsidian-iphone/">hangjegyzetek az Obsidianba iPhone-on</a>); az Obsidian által lejátszott hangformátumokat a Fájlok beágyazása oldalon nézheted meg.</p>
+
+      <h2 id="advanced">5. Lábjegyzetek, megjegyzések, képletek, Mermaid, táblázatok és calloutok</h2>
+      <h3 id="footnotes">Lábjegyzetek</h3>
+      <div class="snip-block"><pre class="guide-code"><code>This is a simple footnote[^1].
+
+[^1]: This is the referenced text.
+
+This one is inline.^[This is an inline footnote.]</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>Az Obsidian súgója szerint az olyan névvel ellátott lábjegyzetek, mint a <code>[^note]</code>, ugyanúgy számként jelennek meg, a soron belüli lábjegyzetek pedig csak olvasó nézetben működnek.</p>
+      <h3 id="comments">Megjegyzések</h3>
+      <div class="snip-block"><pre class="guide-code"><code>This is an %%inline%% comment.
+
+%%
+This is a block comment.
+Block comments can span multiple lines.
+%%</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>A megjegyzések csak szerkesztő nézetben láthatók. Ha más alkalmazásokban is elrejtenéd a szöveget, használd ezt: <code>&lt;!-- --&gt;</code>.</p>
+      <h3 id="math">Képletek (LaTeX)</h3>
+      <p>Az Obsidian MathJaxszal és LaTeX-jelöléssel jeleníti meg a képleteket. Ha a kifejezést soron belülre szánod, tedd egyszeres dollárjelek közé, ha külön blokkba, akkor kettős dollárjelek közé.</p>
+      <div class="snip-block"><pre class="guide-code"><code>This is an inline math expression $e^{2i\pi} = 1$.
+
+$$
+\begin{vmatrix}a &amp; b\\ c &amp; d \end{vmatrix}=ad-bc
+$$</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>Lásd: <a href="https://www.mathjax.org/" target="_blank" rel="noopener">MathJax-dokumentáció</a> a jelölésekhez.</p>
+      <h3 id="mermaid">Mermaid-diagramok</h3>
+      <p>Az a kódblokk, amelynek a nyelve <code>mermaid</code>, diagramként jelenik meg. A szintaxis leírása: <a href="https://mermaid.js.org/" target="_blank" rel="noopener">Mermaid-dokumentáció</a>.</p>
+      <div class="snip-block"><pre class="guide-code"><code>```mermaid
+graph TD
+  Idea --&gt; Note
+  Note --&gt; Link
+```</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <h3 id="tables">Táblázatok</h3>
+      <div class="snip-block"><pre class="guide-code"><code>| First name | Last name |
+| ---------- | --------- |
+| Max | Planck |
+| Marie | Curie |</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>Az elválasztó sorban lévő kettőspontok az igazítást állítják be (<code>:--</code>, <code>:--:</code>, <code>--:</code>). Táblázaton belül a függőleges vonalat fordított perjellel védd le, például: <code>[[Note\|alias]]</code>. Nagyobb táblázatokhoz használd ezt: <a href="/hu/blog/markdown-table-maker/">Markdown-táblázatkészítő</a>.</p>
+      <h3 id="callouts">Calloutdobozok</h3>
+      <div class="snip-block"><pre class="guide-code"><code>&gt; [!info] Title
+&gt; Callout text.</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>Az az idézet, amelynek az első sora <code>[!type]</code>, callout lesz. Minden típus, az összecsukás és a beágyazás itt található: <a href="/hu/blog/obsidian-callout-generator/">calloutgenerátor</a>.</p>
+
+      <h2 id="tags-properties">6. Címkék és tulajdonságok</h2>
+      <div class="snip-block"><pre class="guide-code"><code>#inbox
+#inbox/to-read</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>Az Obsidian súgója szerint egy címke betűket, számokat, aláhúzásjeleket, kötőjeleket és perjeleket tartalmazhat, és legalább egy nem szám karakter kell bele, ezért a <code>#1984</code> érvénytelen, az <code>#y1984</code> pedig érvényes. A címkéknél nem számítanak a kis- és nagybetűk. A perjel hierarchiát épít, és a szülőcímkére keresve az alcímkéi is megjelennek.</p>
+      <p>A tulajdonságok a jegyzet legtetején álló YAML-blokkot alkotják. A címkék listaként kerülnek a <code>tags</code> tulajdonságba:</p>
+      <div class="snip-block"><pre class="guide-code"><code>---
+tags:
+  - inbox
+aliases:
+  - Doggo
+---</code></pre><button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div>
+      <p>A <a href="/hu/blog/obsidian-properties-generator/">tulajdonsággenerátor</a> elkészíti és ellenőrzi ezt a blokkot. A jegyzetek címke vagy tulajdonság szerinti listázásához lásd: <a href="/hu/blog/obsidian-dataview-query-builder/">Dataview-lekérdezéskészítő</a>, ezeknek a blokkoknak az automatikus kitöltéséhez pedig: <a href="/hu/blog/obsidian-templater/">Templater-útmutató</a>.</p>
+
+      <h2 id="full-table">7. A teljes referenciatáblázat</h2>
+      <p>A <strong>Típus</strong> oszlop mutatja, hol működik a szintaxis. A „Csak Obsidian” azt jelenti, hogy nem része a CommonMarknak vagy a GFM-nek, és más Markdown-alkalmazások egyszerű szövegként mutathatják (forrás: <a href="https://obsidian.md/help/obsidian-flavored-markdown" target="_blank" rel="noopener">az Obsidian Flavored Markdown oldala</a>). A „Szabványos Markdown” forrása: <a href="https://spec.commonmark.org/" target="_blank" rel="noopener">CommonMark-specifikáció</a>; a „GFM” leírása: <a href="https://github.github.com/gfm/" target="_blank" rel="noopener">GFM-specifikáció</a>. A „Kiterjesztés” jelölésű szintaxis elterjedt, de nem része a CommonMarknak. Keskeny képernyőn görgesd oldalra a táblázatot.</p>
+      <div class="docs-table-wrap"><table class="docs-table snip-table">
+<thead><tr><th>Formázási elem</th><th>Szintaxis (másolás)</th><th>Típus</th><th>Így jelenik meg</th></tr></thead><tbody>
+<tr class="snip-group"><th colspan="4" scope="colgroup">Alapvető formázás</th></tr>
+<tr><td>Címsor</td><td><div class="snip"><code class="snip-code">## Heading 2</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>2. szintű címsor. Egy–hat # karakter adja meg a szintet.</td></tr>
+<tr><td>Félkövér</td><td><div class="snip"><code class="snip-code">**Bold text**</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Félkövér szöveg</td></tr>
+<tr><td>Dőlt</td><td><div class="snip"><code class="snip-code">*Italic text*</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Dőlt szöveg</td></tr>
+<tr><td>Félkövér és dőlt</td><td><div class="snip"><code class="snip-code">***Bold and italic text***</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Félkövér és dőlt szöveg</td></tr>
+<tr><td>Áthúzás</td><td><div class="snip"><code class="snip-code">~~Striked out text~~</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>GFM-kiterjesztés</td><td>Vonallal áthúzott szöveg</td></tr>
+<tr><td>Kiemelés</td><td><div class="snip"><code class="snip-code">==Highlighted text==</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Kiemelt szöveg. Más alkalmazások az egyenlőségjeleket mutatják.</td></tr>
+<tr><td>Soron belüli kód</td><td><div class="snip"><code class="snip-code">`code`</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Rögzített szélességű szöveg</td></tr>
+<tr><td>Kódblokk</td><td><div class="snip"><code class="snip-code">```js
+function fancyAlert(arg) { ... }
+```</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Kódblokk, a nyitó sorban megadott nyelv szerinti kiemeléssel.</td></tr>
+<tr><td>Idézetblokk</td><td><div class="snip"><code class="snip-code">&gt; A quote</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Behúzott idézet</td></tr>
+<tr><td>Vízszintes vonal</td><td><div class="snip"><code class="snip-code">---</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Egy vízszintes vonal</td></tr>
+<tr><td>Sortörés</td><td><div class="snip"><code class="snip-code">line one&lt;br&gt;line two</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Két sor egy bekezdésben. Két sorvégi szóköz is működik.</td></tr>
+<tr><td>Karakter levédése</td><td><div class="snip"><code class="snip-code">\*Not italic\*</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>*Nem dőlt*, látható csillagokkal</td></tr>
+<tr class="snip-group"><th colspan="4" scope="colgroup">Listák és feladatok</th></tr>
+<tr><td>Felsorolás</td><td><div class="snip"><code class="snip-code">- First item
+- Second item</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Felsorolásjeles lista</td></tr>
+<tr><td>Számozott lista</td><td><div class="snip"><code class="snip-code">1. First item
+2. Second item</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Egy számozott lista</td></tr>
+<tr><td>Beágyazott lista</td><td><div class="snip"><code class="snip-code">- Parent
+  - Child</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Lista behúzott alelemmel</td></tr>
+<tr><td>Feladatlista</td><td><div class="snip"><code class="snip-code">- [ ] To do
+- [x] Done</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>GFM-kiterjesztés</td><td>Jelölőnégyzetek: egy üres, egy kipipált</td></tr>
+<tr class="snip-group"><th colspan="4" scope="colgroup">Hivatkozások és blokkazonosítók</th></tr>
+<tr><td>Hivatkozás egy jegyzetre</td><td><div class="snip"><code class="snip-code">[[Three laws of motion]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Hivatkozás az ilyen nevű jegyzetre</td></tr>
+<tr><td>Hivatkozás egyéni szöveggel</td><td><div class="snip"><code class="snip-code">[[Artificial Intelligence|AI]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Hivatkozás, amely ezt mutatja: „AI”</td></tr>
+<tr><td>Hivatkozás egy címsorra</td><td><div class="snip"><code class="snip-code">[[About Obsidian#Links are first-class citizens]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Hivatkozás a jegyzet adott címsorára</td></tr>
+<tr><td>Hivatkozás e jegyzet egyik címsorára</td><td><div class="snip"><code class="snip-code">[[#Preview a linked file]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Hivatkozás ugyanannak a jegyzetnek egy címsorára</td></tr>
+<tr><td>Hivatkozás egy blokkra</td><td><div class="snip"><code class="snip-code">[[2023-01-01#^37066d]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Hivatkozás az ilyen azonosítójú blokkra</td></tr>
+<tr><td>Blokkazonosító</td><td><div class="snip"><code class="snip-code">The quick purple gem dashes through the paragraph. ^37066d</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>A bekezdés. Az azonosító olvasó nézetben nem látszik.</td></tr>
+<tr><td>Markdown-hivatkozás a webre</td><td><div class="snip"><code class="snip-code">[Obsidian Help](https://help.obsidian.md)</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Hivatkozás, amely ezt mutatja: „Obsidian Help”</td></tr>
+<tr><td>Markdown-hivatkozás egy jegyzetre</td><td><div class="snip"><code class="snip-code">[Three laws of motion](Three%20laws%20of%20motion.md)</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Hivatkozás egy olyan jegyzetre, amelynek a nevében szóközök vannak</td></tr>
+<tr class="snip-group"><th colspan="4" scope="colgroup">Beágyazások</th></tr>
+<tr><td>Jegyzet beágyazása</td><td><div class="snip"><code class="snip-code">![[Internal links]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>A teljes jegyzet, helyben megjelenítve</td></tr>
+<tr><td>Címsor beágyazása</td><td><div class="snip"><code class="snip-code">![[Internal links#Heading]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Csak az adott címsor alatti tartalom</td></tr>
+<tr><td>Blokk beágyazása</td><td><div class="snip"><code class="snip-code">![[Internal links#^blockid]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Csak az a blokk</td></tr>
+<tr><td>Kép beágyazása</td><td><div class="snip"><code class="snip-code">![[image.jpg]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>A kép</td></tr>
+<tr><td>Kép beágyazása, megadott szélességgel</td><td><div class="snip"><code class="snip-code">![[image.jpg|300]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>A kép 300 szélességgel, az eredeti arányok megtartásával</td></tr>
+<tr><td>Kép beágyazása, szélességgel és magassággal</td><td><div class="snip"><code class="snip-code">![[image.jpg|640x480]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>A kép 640 × 480 méretben</td></tr>
+<tr><td>Webes kép beágyazása, megadott szélességgel</td><td><div class="snip"><code class="snip-code">![Alt text|100](https://example.com/photo.jpg)</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Webes kép 100 szélességgel</td></tr>
+<tr><td>PDF-oldal beágyazása</td><td><div class="snip"><code class="snip-code">![[Document.pdf#page=3]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>A PDF, a 3. oldalon megnyitva</td></tr>
+<tr><td>PDF-oldal beágyazása magassággal</td><td><div class="snip"><code class="snip-code">![[Document.pdf#page=3&amp;height=400]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>A PDF a 3. oldalon, 400 magas megjelenítőben</td></tr>
+<tr><td>Hang beágyazása</td><td><div class="snip"><code class="snip-code">![[file.ogg]]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Hanglejátszó</td></tr>
+<tr class="snip-group"><th colspan="4" scope="colgroup">Lábjegyzetek, megjegyzések, képletek, diagramok, táblázatok, calloutok</th></tr>
+<tr><td>Lábjegyzet</td><td><div class="snip"><code class="snip-code">A claim[^1].
+
+[^1]: The source.</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Kiterjesztés, nem része a CommonMarknak</td><td>Számozott jel és lábjegyzet az oldal alján</td></tr>
+<tr><td>Soron belüli lábjegyzet</td><td><div class="snip"><code class="snip-code">A claim.^[The source.]</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Kiterjesztés, nem része a CommonMarknak</td><td>Lábjegyzet. Csak olvasó nézetben működik.</td></tr>
+<tr><td>Soron belüli megjegyzés</td><td><div class="snip"><code class="snip-code">This is an %%inline%% comment.</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Olvasó nézetben a szöveg a megjegyzés nélkül</td></tr>
+<tr><td>Megjegyzésblokk</td><td><div class="snip"><code class="snip-code">%%
+This is a block comment.
+It can span lines.
+%%</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Olvasó nézetben semmi</td></tr>
+<tr><td>Más alkalmazásokban is rejtett megjegyzés</td><td><div class="snip"><code class="snip-code">&lt;!-- hidden text --&gt;</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Szabványos Markdown</td><td>Semmi, sem az Obsidianban, sem a HTML-megjegyzéseket támogató alkalmazásokban</td></tr>
+<tr><td>Soron belüli képlet</td><td><div class="snip"><code class="snip-code">$e^{2i\pi} = 1$</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Kiterjesztés, nem része a CommonMarknak</td><td>Képlet a soron belül</td></tr>
+<tr><td>Képletblokk</td><td><div class="snip"><code class="snip-code">$$
+\begin{vmatrix}a &amp; b\\ c &amp; d \end{vmatrix}=ad-bc
+$$</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Kiterjesztés, nem része a CommonMarknak</td><td>Külön álló képlet</td></tr>
+<tr><td>Mermaid-diagram</td><td><div class="snip"><code class="snip-code">```mermaid
+graph TD
+  Idea --&gt; Note
+  Note --&gt; Link
+```</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Kiterjesztés, nem része a CommonMarknak</td><td>Folyamatábra</td></tr>
+<tr><td>Táblázat</td><td><div class="snip"><code class="snip-code">| First name | Last name |
+| ---------- | --------- |
+| Max | Planck |
+| Marie | Curie |</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>GFM-kiterjesztés</td><td>Táblázat fejlécsorral</td></tr>
+<tr><td>Táblázatoszlopok igazítása</td><td><div class="snip"><code class="snip-code">Left | Center | Right
+:-- | :--: | --:
+A | B | C</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>GFM-kiterjesztés</td><td>Táblázat igazított oszlopokkal</td></tr>
+<tr><td>Függőleges vonal táblázatcellában</td><td><div class="snip"><code class="snip-code">| Link | Image |
+| -- | -- |
+| [[Note\|alias]] | ![[image.jpg\|200]] |</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Táblázat, amelynek celláiban álneves hivatkozás és méretezett kép van</td></tr>
+<tr><td>Calloutdoboz</td><td><div class="snip"><code class="snip-code">&gt; [!info] Title
+&gt; Callout text.</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Formázott doboz címmel</td></tr>
+<tr class="snip-group"><th colspan="4" scope="colgroup">Címkék és tulajdonságok</th></tr>
+<tr><td>Címke</td><td><div class="snip"><code class="snip-code">#inbox</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Kattintható címke</td></tr>
+<tr><td>Beágyazott címke</td><td><div class="snip"><code class="snip-code">#inbox/to-read</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Csak Obsidian</td><td>Hierarchián belüli címke</td></tr>
+<tr><td>Tulajdonságok</td><td><div class="snip"><code class="snip-code">---
+tags:
+  - inbox
+aliases:
+  - Doggo
+---</code> <button type="button" class="btn-secondary snip-copy" hidden>Másolás</button></div></td><td>Kiterjesztés, nem része a CommonMarknak</td><td>Tulajdonságpanel a jegyzet tetején</td></tr>
+</tbody></table></div>
+
+      <h2 id="not-rendering">8. Miért nem jelenik meg a szintaxisom?</h2>
+      <ul>
+        <li><strong>Egy lista vagy táblázat egyszerű szövegként jelenik meg.</strong> Hagyj előtte üres sort. A CommonMark szerint egy számozott lista csak akkor szakíthat meg egy bekezdést, ha 1-gyel kezdődik, a GFM-specifikáció szerint pedig a táblázat az első üres sornál vagy egy másik blokk kezdeténél véget ér, ezért biztonságos szokás üres sort hagyni előtte. A listához, idézethez, callouthoz vagy táblázathoz tartozó blokkazonosító köré is üres sorok kellenek.</li>
+        <li><strong>Egy táblázatcella kettétörik egy függőleges vonalnál.</strong> Védd le így: <code>\|</code>, például: <code>[[Note\|alias]]</code> vagy <code>![[image.jpg\|200]]</code>.</li>
+        <li><strong>A kiemelések, wikilinkek vagy megjegyzések máshol rosszul jelennek meg.</strong> Ezek az Obsidian saját elemei. Más alkalmazások a <code>==text==</code>, <code>[[Note]]</code> és <code>%%comment%%</code> jelölést egyszerű szövegként mutathatják. Használd ezt: <code>&lt;!-- --&gt;</code>, ha mindenhol elrejtenéd a szöveget.</li>
+        <li><strong>Egy címsorhivatkozás nem vezet sehová.</strong> Kezdd el így begépelni a hivatkozást: <code>[[Note#</code>, és válaszd ki a címsort a javaslatok közül, vagy keress ezzel: <code>[[## header]]</code>, hogy a szöveg megegyezzen a címsorral. Ha átnevezed a címsort, szerkeszd a hivatkozást is.</li>
+        <li><strong>Az egyik nézetben megjelenik, a másikban nem.</strong> A soron belüli lábjegyzetek csak olvasó nézetben működnek. A megjegyzések csak szerkesztő nézetben láthatók, és egy lezáratlan <code>%%</code> megjegyzésblokk olvasó nézetben elrejti a jegyzet többi részét. Az Obsidian súgója szerint a Forrás mód és az Élő előnézet a kódkiemelést is eltérően jelenítheti meg.</li>
+        <li><strong>A HTML-en belüli Markdown egyszerű szöveg marad.</strong> Az Obsidian nem jeleníti meg a Markdown-formázást ezen belül: <code>&lt;div&gt;</code>, <code>&lt;span&gt;</code>, <code>&lt;table&gt;</code> és más HTML-címkéken belül sem.</li>
+        <li><strong>Összefolynak a sorok.</strong> Az olvasó nézet összevonja az egyszeres sortöréseket, hacsak nem teszel a sor végére két szóközt vagy ezt: <code>&lt;br&gt;</code>, vagy ki nem kapcsolod a Szigorú sortörések beállítást.</li>
+        <li><strong>Az „1.” listává alakul.</strong> Védd le a pontot: <code>1\. text</code>.</li>
+        <li><strong>A címkét elutasítja a rendszer.</strong> A csak számjegyekből álló címke érvénytelen; adj hozzá egy betűt.</li>
+      </ul>
+
+      <h2 id="capture">9. Rögzítés ezekben a formátumokban iPhone-ról vagy Macről</h2>
+      <p>A Vox.md a szöveget és a készüléken készült hangátiratokat egyszerű Markdown-jegyzetként menti a tároló általad választott mappájába, így az ezen az oldalon leírtak mind érvényesek rájuk. Ez az oldal nem állítja, hogy a Vox.md bármelyik formázást hozzáadja helyetted: a szintaxist utólag írd be az Obsidianban, vagy illeszd be innen. A beállításhoz lásd: <a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a> és <a href="/hu/blog/obsidian-quick-capture-iphone/">iPhone-os rögzítési módok az Obsidianhoz</a>.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Rögzíts egyenesen Markdown-formátumba a Vox.md-vel</h2>
+        <p>A Vox.md a készülékeden végzi az átírást, és Markdown-fájlokat ment az Obsidian-tárolódba. iPhone-on és iPaden az első 3 jegyzeted ingyenes. Utána a felvételhez, az átíráshoz és a Capture funkcióhoz Vox.md Korlátlan kell: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. A helyi áradat az App Store mutatja.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_10b597d829ae">A Vox.md ingyenes letöltése</a></p>
+        <p>A fenti puskalap az alkalmazás nélkül is teljes értékűen működik.</p>
+      </section>
+
+      <h2 id="faq">10. Kérdések</h2>
+      <h3>Szabványos Markdownt használ az Obsidian?</h3>
+      <p>Igen. Az Obsidian súgója szerint a CommonMarkot, a GitHub Flavored Markdownt és a LaTeX-et támogatja, és saját szintaxist ad hozzájuk, például belső hivatkozásokat, megjegyzéseket és kiemeléseket.</p>
+      <h3>Hogyan emelhetek ki szöveget?</h3>
+      <p>Tedd kettős egyenlőségjelek közé: <code>==Highlighted text==</code>. Ez az Obsidian saját szintaxisa, ezért más alkalmazások az egyenlőségjeleket mutathatják.</p>
+      <h3>Hogyan adhatok hozzá olyan megjegyzést, amely nem látszik?</h3>
+      <p>Használd ezt: <code>%%comment%%</code> soron belül, vagy írd a <code>%%</code> jelet külön sorba egy blokk elé és mögé. Csak szerkesztő nézetben látható. Használd ezt: <code>&lt;!-- --&gt;</code>, ha más alkalmazásokban is elrejtenéd a szöveget.</p>
+      <h3>Hogyan hivatkozhatok egy címsorra?</h3>
+      <p>Írd ezt: <code>[[Note name#Heading text]]</code>. Használd ezt: <code>[[#Heading text]]</code> ugyanannak a jegyzetnek egy címsorához, és ezt: <code>[[Note#^block-id]]</code> egy blokkhoz.</p>
+      <h3>Támogatja az Obsidian a LaTeX-et?</h3>
+      <p>Igen, a MathJaxon keresztül: <code>$...$</code> soron belül, és <code>$$...$$</code> egy blokkhoz.</p>
+      <h3>Mi a félkövér és a dőlt billentyűparancsa?</h3>
+      <p>Az Obsidian súgójának szerkesztési billentyűparancsokról szóló oldala ezeket adja meg: <code>Cmd+B</code> a félkövérhez és <code>Cmd+I</code> a dőlthöz macOS-en. A windowsos vagy linuxos megfelelőiket nem sorolja fel; ott nézd meg a gyorsbillentyűk listáját a Beállításokban.</p>
+
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytatás</div><ul>
+        <li><a href="/hu/blog/obsidian-callout-generator/">Obsidian calloutgenerátor</a></li>
+        <li><a href="/hu/blog/markdown-table-maker/">Markdown-táblázatkészítő</a></li>
+        <li><a href="/hu/blog/markdown-checklist-maker/">Markdown-ellenőrzőlista-készítő</a></li>
+        <li><a href="/hu/blog/obsidian-properties-generator/">Obsidian-tulajdonságok generátora</a></li>
+        <li><a href="/hu/blog/obsidian-dataview-query-builder/">Dataview-lekérdezéskészítő</a></li>
+        <li><a href="/hu/blog/obsidian-tasks-query-builder/">Tasks-lekérdezéskészítő</a></li>
+        <li><a href="/hu/blog/obsidian-templater/">Templater-sablonok</a></li>
+        <li><a href="/hu/blog/obsidian-uri-builder/">Obsidian URI-készítő</a></li>
+        <li><a href="/hu/blog/obsidian-quick-capture-iphone/">iPhone-os rögzítési módok az Obsidianhoz</a></li>
+      </ul></nav>
+<style>
+.snip { display: flex; align-items: flex-start; gap: 8px; margin: 4px 0; }
+.snip-code { display: block; flex: 1 1 auto; min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.snip-table .snip-code { min-width: 14rem; }
+.snip-block { display: flex; align-items: flex-start; gap: 8px; margin: 8px 0; }
+.snip-block .guide-code { flex: 1 1 auto; min-width: 0; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.snip-copy { font: inherit; font-size: 14px; min-height: 44px; min-width: 44px; padding: 0 12px; cursor: pointer; }
+.snip-copy[hidden] { display: none; }
+.snip-table { min-width: 44rem; }
+.snip-table .snip-group th { text-align: start; background: var(--card); }
+.snip-table td, .snip-table th { vertical-align: top; }
+.snip-status { position: fixed; inset-inline-start: 12px; bottom: 12px; padding: 8px 14px; background: var(--ink); color: var(--paper); border-radius: 10px; z-index: 20; }
+.snip-status[hidden] { display: none; }
+</style>
+<p class="snip-status" id="snip-status" role="status" hidden></p>
+<div hidden id="snip-messages">
+  <span data-message="copied">A vágólapra másolva.</span>
+  <span data-message="copy-failed">A másolás nem sikerült. Jelöld ki a szöveget, és másold ki kézzel.</span>
+</div>
+<script>
+/* Copy buttons for every snippet. Runs locally: no network requests. */
+(function () {
+  var status = document.getElementById('snip-status');
+  var timer = null;
+  function message(name) {
+    var el = document.querySelector('#snip-messages [data-message="' + name + '"]');
+    return el ? el.textContent : '';
+  }
+  function say(text) {
+    status.hidden = false;
+    status.textContent = '';
+    window.setTimeout(function () { status.textContent = text; }, 30);
+    window.clearTimeout(timer);
+    timer = window.setTimeout(function () { status.hidden = true; }, 2500);
+  }
+  function fallback(code) {
+    var range = document.createRange();
+    range.selectNodeContents(code);
+    var selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    say(message(ok ? 'copied' : 'copy-failed'));
+  }
+  function copy(button) {
+    var holder = button.parentNode;
+    var code = holder.querySelector('code');
+    if (!code) return;
+    var text = code.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say(message('copied')); }, function () { fallback(code); });
+    } else {
+      fallback(code);
+    }
+  }
+  var buttons = document.querySelectorAll('.snip-copy');
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].hidden = false;
+    buttons[i].addEventListener('click', function (event) { copy(event.currentTarget); });
+  }
+})();
+</script>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_10b597d829ae">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-markdown-cheat-sheet/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-markdown-cheat-sheet/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-markdown-cheat-sheet/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-markdown-cheat-sheet/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-markdown-cheat-sheet/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-markdown-cheat-sheet/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-markdown-cheat-sheet/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-markdown-cheat-sheet/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-markdown-cheat-sheet/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-markdown-cheat-sheet/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-markdown-cheat-sheet/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-markdown-cheat-sheet/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-markdown-cheat-sheet/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-markdown-cheat-sheet/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-markdown-cheat-sheet/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-markdown-cheat-sheet/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-markdown-cheat-sheet/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-markdown-cheat-sheet/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-markdown-cheat-sheet/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-markdown-cheat-sheet/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-markdown-cheat-sheet/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-markdown-cheat-sheet/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-markdown-cheat-sheet/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-markdown-cheat-sheet/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-markdown-cheat-sheet/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-markdown-cheat-sheet/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-markdown-cheat-sheet/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-markdown-cheat-sheet/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-markdown-cheat-sheet/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>
