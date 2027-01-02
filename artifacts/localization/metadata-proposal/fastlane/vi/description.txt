@@ -4,7 +4,7 @@ Cấu hình ghi nhanh ghi nhớ đích, mẫu, siêu dữ liệu, tệp đính k
 
 Chuyển giọng nói thành văn bản chạy trên thiết bị bằng Apple Speech, Whisper hoặc Parakeet. Âm thanh, bản chép lời, nội dung đã nhập, đường dẫn tệp và dấu trang không được gửi đến máy chủ Vox.md. Các ứng dụng chỉ gửi số liệu thiết lập ẩn danh, không có mã định danh, và bạn có thể tắt trong Cài đặt. Không có phân bổ quảng cáo. Vox.md ghi Markdown chuẩn vào các thư mục và kho Obsidian bạn chọn; không cần tài khoản hoặc cơ sở dữ liệu ghi chú độc quyền.
 
-Nội dung ghi nhanh và bản chép lời mới yêu cầu quyền truy cập trả phí. Quý vị có thể chọn gói cá nhân hoặc gia đình: hằng tuần, hằng năm hoặc trọn đời. Đăng ký đủ điều kiện bao gồm bảy ngày dùng thử miễn phí, sau đó tự động gia hạn theo giá hiển thị cho đến khi bị hủy trong cài đặt Tài khoản Apple. Các giao dịch mua trước đây vẫn có hiệu lực. Xem và xuất lịch sử hiện có không yêu cầu mua thêm.
+Trên iPhone và iPad, 3 ghi chú đầu tiên của quý vị được miễn phí. Sau đó, nội dung ghi nhanh và bản chép lời mới yêu cầu quyền truy cập trả phí. Bàn phím, Apple Watch và ứng dụng Mac yêu cầu quyền truy cập trả phí ngay từ đầu. Quý vị có thể chọn gói cá nhân hoặc gia đình: hằng tuần, hằng năm hoặc trọn đời. Đăng ký đủ điều kiện bao gồm bảy ngày dùng thử miễn phí, sau đó tự động gia hạn theo giá hiển thị cho đến khi bị hủy trong cài đặt Tài khoản Apple. Các giao dịch mua trước đây vẫn có hiệu lực. Xem và xuất lịch sử hiện có không yêu cầu mua thêm.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

@@ -8,7 +8,7 @@ Hlas sa prepisuje v zariadení pomocou Apple Speech, Whisper alebo Parakeet pod�
 
 Vox.md zapisuje štandardné súbory Markdown do priečinkov, ktoré si vyberiete. Nepotrebujete účet ani vlastnú databázu poznámok aplikácie.
 
-Nové záznamy a prepisy vyžadujú platený prístup. Vyberte si individuálny alebo rodinný prístup: týždenný, ročný alebo doživotný. Oprávnené predplatné zahŕňa sedemdňové bezplatné skúšobné obdobie a potom sa automaticky obnovuje za zobrazenú cenu až do zrušenia v nastaveniach účtu Apple. Existujúce nákupy zostávajú platné. Zobrazenie a export doterajšej histórie nevyžadujú nový nákup.
+Na iPhone a iPade sú prvé 3 poznámky zadarmo. Potom nové záznamy a prepisy vyžadujú platený prístup. Klávesnica, Apple Watch a aplikácia pre Mac vyžadujú platený prístup od začiatku. Vyberte si individuálny alebo rodinný prístup: týždenný, ročný alebo doživotný. Oprávnené predplatné zahŕňa sedemdňové bezplatné skúšobné obdobie a potom sa automaticky obnovuje za zobrazenú cenu až do zrušenia v nastaveniach účtu Apple. Existujúce nákupy zostávajú platné. Zobrazenie a export doterajšej histórie nevyžadujú nový nákup.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

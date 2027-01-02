@@ -8,7 +8,7 @@ Govor se pretvara u tekst na uređaju uz Apple Speech, Whisper ili Parakeet, ovi
 
 Vox.md zapisuje standardne Markdown datoteke u mape koje odaberete. Nisu potrebni račun ni vlasnička baza bilježaka.
 
-Nove snimke i prijepisi zahtijevaju plaćeni pristup. Odaberite pojedinačni ili obiteljski pristup: tjedni, godišnji ili doživotni. Pretplate koje ispunjavaju uvjete uključuju sedam dana besplatnog probnog razdoblja, a zatim se automatski obnavljaju po prikazanoj cijeni do otkazivanja u postavkama Apple računa. Postojeće kupnje ostaju valjane. Pregled i izvoz postojeće povijesti ne zahtijevaju novu kupnju.
+Na iPhoneu i iPadu prve su 3 bilješke besplatne. Nakon toga nove snimke i prijepisi zahtijevaju plaćeni pristup. Tipkovnica, Apple Watch i aplikacija za Mac zahtijevaju plaćeni pristup od samog početka. Odaberite pojedinačni ili obiteljski pristup: tjedni, godišnji ili doživotni. Pretplate koje ispunjavaju uvjete uključuju sedam dana besplatnog probnog razdoblja, a zatim se automatski obnavljaju po prikazanoj cijeni do otkazivanja u postavkama Apple računa. Postojeće kupnje ostaju valjane. Pregled i izvoz postojeće povijesti ne zahtijevaju novu kupnju.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html

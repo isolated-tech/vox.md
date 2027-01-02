@@ -22,7 +22,7 @@ PLAIN FILES, NO LOCK-IN
 
 Vox.md writes standard Markdown to the folders and Obsidian vaults you choose. You do not need an account or a proprietary notes database. Your files remain readable in any Markdown app.
 
-New Capture and transcription require paid access. Choose Individual or Family: weekly, yearly, or lifetime. Eligible subscriptions include a seven-day free trial, then renew automatically at the displayed price until canceled in Apple Account settings. Existing purchases remain valid. Viewing and exporting existing history require no new purchase.
+On iPhone and iPad, your first 3 notes are free. After that, new Capture and transcription require paid access. The keyboard, Apple Watch and Mac app require paid access from the start. Choose Individual or Family: weekly, yearly, or lifetime. Eligible subscriptions include a seven-day free trial, then renew automatically at the displayed price until canceled in Apple Account settings. Existing purchases remain valid. Viewing and exporting existing history require no new purchase.
 
 PRIVACY
 

@@ -8,7 +8,7 @@ A beszéd átírása a készüléken történik az Apple Speech, a Whisper vagy 
 
 A Vox.md szabványos Markdown-fájlokat ír a kiválasztott mappákba. Nincs szükség fiókra vagy az alkalmazás saját jegyzet-adatbázisára.
 
-Új tartalmak rögzítéséhez és átírásához fizetős hozzáférés szükséges. Válasszon egyéni vagy családi hozzáférést: heti, éves vagy élethosszig tartó változatban. A jogosult előfizetések hét nap ingyenes próbaidőt tartalmaznak, majd automatikusan megújulnak a feltüntetett áron, amíg az Apple-fiók beállításaiban le nem mondja őket. A korábbi vásárlások érvényesek maradnak. A meglévő előzmények megtekintése és exportálása nem igényel új vásárlást.
+iPhone-on és iPaden az első 3 jegyzet ingyenes. Ezután új tartalmak rögzítéséhez és átírásához fizetős hozzáférés szükséges. A billentyűzethez, az Apple Watchhoz és a Mac-alkalmazáshoz kezdettől fogva fizetős hozzáférés szükséges. Válasszon egyéni vagy családi hozzáférést: heti, éves vagy élethosszig tartó változatban. A jogosult előfizetések hét nap ingyenes próbaidőt tartalmaznak, majd automatikusan megújulnak a feltüntetett áron, amíg az Apple-fiók beállításaiban le nem mondja őket. A korábbi vásárlások érvényesek maradnak. A meglévő előzmények megtekintése és exportálása nem igényel új vásárlást.
 
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Privacy: https://vox.isolated.tech/privacy.html
