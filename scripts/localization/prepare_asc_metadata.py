@@ -170,6 +170,12 @@ def main() -> int:
     output.mkdir(parents=True, exist_ok=True)
 
     if args.reviewed_only:
+        for locale in ASC_LOCALES:
+            # Keep an existing proposal's descriptions on the approved Fastlane copy.
+            write_text(
+                output / "fastlane" / locale / "description.txt",
+                (source_root / locale / "description.txt").read_text(encoding="utf-8"),
+            )
         for locale, fields_for_locale in METADATA_REVIEWED.items():
             destination = output / "fastlane" / locale
             for field, value in fields_for_locale.items():
@@ -212,9 +218,10 @@ def main() -> int:
     tokenizer = M2M100Tokenizer.from_pretrained(args.model, local_files_only=True)
     model = M2M100ForConditionalGeneration.from_pretrained(args.model, local_files_only=True).to(device).eval()
 
+    # description.txt is not translated: each locale keeps its approved Fastlane copy.
     source_fields = {
         field: (source_root / "en-US" / field).read_text(encoding="utf-8").rstrip()
-        for field in ("description.txt", "release_notes.txt", "promotional_text.txt")
+        for field in ("release_notes.txt", "promotional_text.txt")
     }
     source_fields["promotional_text.txt"] = PROMOTIONAL_TEXT_SOURCE
     all_issues: list[str] = []
