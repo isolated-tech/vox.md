@@ -58,3 +58,4 @@ menu path are written `←`, and arrows pointing back are written `→`; arrows 
 Notes for this catalog: Hebrew has no separate word for "the", so the shared fragment "The" before a link is an invisible
 right-to-left mark and the article is part of the next fragment ("המדריך"). Before `Vox.md` and other names that end in a
 file extension write the prefix with a maqaf (`ב־Vox.md`): with a plain hyphen the catalog check reads the two as one file name.
+File extensions in prose (`.base`, `.md`) take an invisible left-to-right mark before the dot, which keeps the dot on the left.
