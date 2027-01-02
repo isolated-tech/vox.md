@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-search-section="מקטע" data-search-guide="מדריך" data-search-empty="אין תוצאות עבור ״{query}״">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>שמירה מהירה ל-Obsidian ב-iPhone וב-Apple Watch | Vox.md</title>
+  <meta name="description" content="שמרו טקסט, קישורים, תמונות, קבצים, סריקות, שרטוטים ופתקים קוליים פרטיים בכספות Obsidian או בקובצי Markdown מקומיים ב-iPhone.">
+  <link rel="canonical" href="https://vox.isolated.tech/he/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="התיעוד של Vox.md למודלי שפה">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="שמירה מהירה ל-Obsidian ב-iPhone וב-Apple Watch | Vox.md">
+  <meta property="og:description" content="שלחו כל רעיון לכספת, לפתק או לכותרת הנכונים בלי לפתוח את Obsidian. התמלול הקולי נשאר במכשיר שלכם.">
+  <meta property="og:url" content="https://vox.isolated.tech/he/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="שמירה מהירה ל-Obsidian ב-iPhone וב-Apple Watch | Vox.md">
+  <meta name="twitter:description" content="קודם שומרים, ואז Routes מדויקים של Markdown מכניסים כל דבר לפתק הנכון.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Vox.md",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "iOS 17.6+, iPadOS 17.6+, macOS 14+, watchOS 10+, Android 9+",
+  "description": "שמירה מהירה לכספות Obsidian ולפתקי Markdown מקומיים, עם טקסט, קישורים, מדיה, סריקות מסמכים, שרטוטים ותמלול קולי פרטי במכשיר.",
+  "url": "https://vox.isolated.tech/he/",
+  "downloadUrl": [
+    "https://apps.apple.com/us/app/voxboard/id6758967337",
+    "https://play.google.com/store/apps/details?id=md.vox.android"
+  ],
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/",
+    "sameAs": [
+      "https://github.com/CodyBontecou"
+    ]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "featureList": [
+    "שמירת טקסט, קישורים, תמונות, קבצים, סריקות מסמכים, שרטוטים וקול",
+    "כתיבת Markdown תקני לכספות Obsidian או לתיקיות ב״קבצים״",
+    "יצירת פתקים חדשים, עדכון פתקים מתגלגלים או כתיבה לפתקים קיימים",
+    "הוספה בהתחלה, בסוף או מתחת לכותרת שבחרתם",
+    "שימוש במיקום נוכחי חד-פעמי בתבניות, עם אפשרות לפלט של מטא-נתונים",
+    "שימוש בווידג׳טים, בקיצורי דרך, בהרחבת השיתוף או במקלדת",
+    "תמלול קול במכשיר בלי להעלות אודיו"
+  ],
+  "inLanguage": "he"
+}
+</script>
+
+  <link rel="stylesheet" href="/geist.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://isolated.tech/#organization",
+  "name": "Isolated Tech",
+  "url": "https://isolated.tech/",
+  "sameAs": [
+    "https://github.com/CodyBontecou"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "תמיכת לקוחות",
+    "email": "codybontecou@gmail.com",
+    "url": "https://vox.isolated.tech/he/contact",
+    "availableLanguage": "אנגלית"
+  },
+  "inLanguage": "he",
+  "description": "שמרו טקסט, קישורים, תמונות, קבצים, סריקות, שרטוטים ופתקים קוליים פרטיים בכספות Obsidian או בקובצי Markdown מקומיים ב-iPhone."
+}
+</script>
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" title="ממשק ה-API של Vox.md למידע ציבורי">
+<meta name="naver-site-verification" content="cae11a861102ae94853f1f7e773318e17525df3a">
+  <meta name="color-scheme" content="light">
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/InstrumentSerif-Italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/">
+</head>
+<body class="raw">
+<a class="skip-link" href="#main">דילוג לתוכן</a>
+
+<nav aria-label="ניווט ראשי">
+  <div class="r-wrap r-nav">
+    <a href="/he/" class="r-logo" aria-label="דף הבית של Vox.md">
+      <span class="r-logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <span class="r-tab-current" aria-hidden="true">index.md</span>
+    <ul class="r-nav-links">
+      <li><a href="#how">how.md</a></li>
+      <li><a href="#capture">files.md</a></li>
+      <li><a href="#presets">routes.md</a></li>
+      <li><a href="#privacy">privacy.md</a></li>
+      <li><a href="/he/docs/">docs/</a></li>
+      <li><a href="/he/blog/">guides/</a></li>
+      <li><a href="/he/compare/">compare/</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="r-nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_he_8a5edab28263">הורדה בחינם</a>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+<main id="main">
+<section aria-labelledby="hero-title">
+  <div class="r-wrap r-hero">
+    <p class="r-gutter" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20</p>
+    <div class="r-hero-body">
+      <div class="r-hero-copy">
+        <pre class="r-front" aria-label="Vox.md במבט מהיר">---
+app: Vox.md
+for: Obsidian &amp; any Markdown folder
+runs_on: [iPhone, iPad, Mac, Apple Watch, Android]
+transcribes_on: <b>this device</b>
+writes_to: <b>a folder you pick</b>
+copies_on_our_servers: <b class="r-hl">0</b>
+---</pre>
+        <h1 class="r-h1" id="hero-title" aria-label="המחשבות שלכם, בקובץ מקומי."><span class="r-mark" aria-hidden="true">#</span>המחשבות שלכם שמורות <span aria-hidden="true"><del>בענן</del> </span><span class="visually-hidden">מקומית </span><span class="r-voice r-hl">בקובץ.</span><span class="r-caret" aria-hidden="true"></span></h1>
+        <p class="r-hero-lead">שמרו רעיונות ב-Obsidian מ-iPhone, מ-Mac, מ-Apple Watch ומ-Android: הקלידו, צלמו, סרקו, שרטטו או פשוט אמרו בקול. Vox.md מתמללת במכשיר שלכם וכותבת Markdown רגיל ישירות לכספת או לתיקייה ב״קבצים״ שבחרתם, בפתק ומתחת לכותרת שקבעתם.</p>
+        <div class="r-actions">
+          <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="r-btn r-btn-ink" target="_blank" rel="noopener" data-download-campaign="seo_he_8a5edab28263">הורדת Vox.md בחינם</a>
+          <a href="https://play.google.com/store/apps/details?id=md.vox.android" class="r-btn r-btn-line" target="_blank" rel="noopener">להורדה ב-Google Play</a>
+          <a href="/he/blog/obsidian-quick-capture-iphone/" class="r-btn r-btn-line">בחירת שיטת שמירה</a>
+        </div>
+        <p class="r-note">7 ימי ניסיון בחינם · iOS 17.6+ · Android 9+ · בלי חשבון</p>
+        <details class="desktop-download-qr">
+          <summary>סרקו כדי להוריד ל-iPhone שלכם</summary>
+          <div class="download-qr-panel">
+            <a href="https://apps.apple.com/us/app/voxboard/id6758967337" data-download-kind="qr" aria-label="פתיחת Vox.md ב-App Store" data-download-campaign="seo_home_qr">
+              <img src="/assets/download-qr.svg" alt="קוד QR לפתיחת Vox.md ב-App Store" width="176" height="176" decoding="async">
+            </a>
+            <p>סרקו במצלמת ה-iPhone כדי לפתוח את Vox.md ב-App Store.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="r-demo" aria-labelledby="demo-title">
+        <h2 class="visually-hidden" id="demo-title">מה יוצא מכל שמירה</h2>
+        <div class="r-demo-tabs" role="tablist" aria-label="בחרו פריט לשמירה" hidden>
+          <button type="button" role="tab" id="demo-tab-voice" aria-controls="demo-voice" aria-selected="true">תזכורת קולית</button>
+          <button type="button" role="tab" id="demo-tab-link" aria-controls="demo-link" aria-selected="false" tabindex="-1">קישור ששותף</button>
+          <button type="button" role="tab" id="demo-tab-scan" aria-controls="demo-scan" aria-selected="false" tabindex="-1">דף סרוק</button>
+        </div>
+
+        <div class="r-demo-panel" id="demo-voice" role="tabpanel" aria-labelledby="demo-tab-voice">
+          <div class="r-said">
+            <p class="r-said-meta"><span>מה נתתם לה</span><span>קול · 0:03</span></p>
+            <div class="r-wave" aria-hidden="true"><span style="height:8px"></span><span style="height:14px"></span><span style="height:22px"></span><span style="height:30px"></span><span style="height:18px"></span><span style="height:10px"></span><span style="height:26px"></span><span style="height:34px"></span><span style="height:20px"></span><span style="height:12px"></span><span style="height:6px"></span><span style="height:16px"></span><span style="height:28px"></span><span style="height:24px"></span><span style="height:14px"></span><span style="height:8px"></span><span style="height:20px"></span><span style="height:32px"></span><span style="height:26px"></span><span style="height:12px"></span><span style="height:18px"></span><span style="height:30px"></span><span style="height:22px"></span><span style="height:10px"></span><span style="height:6px"></span><span style="height:14px"></span><span style="height:24px"></span><span style="height:34px"></span><span style="height:28px"></span><span style="height:16px"></span><span style="height:10px"></span><span style="height:20px"></span><span style="height:26px"></span><span style="height:14px"></span><span style="height:8px"></span><span style="height:18px"></span></div>
+            <p class="r-voice">״לזכור לקבוע תור לרופא השיניים.״</p>
+          </div>
+          <div class="r-pipe"><ul><li>תומלל במכשיר הזה</li><li>Route: <strong>פתק יומי · Tasks</strong></li><li>שימוש ברשת: <span class="r-hl">אין</span></li></ul></div>
+          <div class="r-out">
+            <p class="r-out-head"><span>Journal/2026-11-06.md</span><span>+ שורה 1</span></p>
+            <pre>## Tasks
+- Remember to book the dentist</pre>
+          </div>
+        </div>
+
+        <div class="r-demo-panel" id="demo-link" role="tabpanel" aria-labelledby="demo-tab-link" hidden>
+          <div class="r-said">
+            <p class="r-said-meta"><span>מה נתתם לה</span><span>תפריט השיתוף · Safari</span></p>
+            <p class="r-voice">קישור שהתכוונתם לקרוא לפני שלושה שבועות, ששותף ישירות מ-Safari.</p>
+          </div>
+          <div class="r-pipe"><ul><li>נשמר כמו שהוא</li><li>Route: <strong>רשימת קריאה</strong></li><li>שימוש ברשת: <span class="r-hl">אין</span></li></ul></div>
+          <div class="r-out">
+            <p class="r-out-head"><span>Inbox/Reading.md</span><span>+ 2 שורות</span></p>
+            <pre>### 14:07
+- https://www.inkandswitch.com/local-first/</pre>
+          </div>
+        </div>
+
+        <div class="r-demo-panel" id="demo-scan" role="tabpanel" aria-labelledby="demo-tab-scan" hidden>
+          <div class="r-said">
+            <p class="r-said-meta"><span>מה נתתם לה</span><span>סריקה · עמוד 1</span></p>
+            <p class="r-voice">העמוד של הבוקר מהמחברת, סרוק במצלמה.</p>
+          </div>
+          <div class="r-pipe"><ul><li>הטקסט חולץ במכשיר הזה</li><li>Route: <strong>דפי יומן</strong></li><li>שימוש ברשת: <span class="r-hl">אין</span></li></ul></div>
+          <div class="r-out">
+            <p class="r-out-head"><span>Journal/Pages/2026-11-06 0912.md</span><span>+ 4 שורות</span></p>
+            <pre>![[scan-2026-11-06-0912.jpg]]
+
+&gt; ship routing first.
+&gt; ask about the watch build</pre>
+          </div>
+        </div>
+        <p class="r-demo-foot">דוגמאות להמחשה. התוצאה תלויה ב-Route ובתמלול שלכם.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="r-zero" id="privacy" aria-labelledby="privacy-title">
+  <div class="r-wrap r-zero-inner">
+    <div class="r-zero-copy">
+      <p class="r-file">## privacy.md</p>
+      <h2 id="privacy-title">0<small>בייטים</small></h2>
+      <p>מהטיוטות, הקבצים המצורפים, נתיבי הפתקים, התבניות, הטקסט שהקלדתם, התמלילים או המיקום שאישרתם לשתף מגיעים לשרתים או לניתוח הנתונים של Vox.md. הקבצים נשלחים רק לתיקייה שבחרתם. אין מעקב מיקום רציף או ברקע, אף פעם.</p>
+    </div>
+    <dl class="r-ledger" aria-label="מה Vox.md מקבלת">
+      <div><dt>אודיו שהועלה</dt><span aria-hidden="true"></span><dd>0 B</dd></div>
+      <div><dt>תמלילים שהועלו</dt><span aria-hidden="true"></span><dd>0 B</dd></div>
+      <div><dt>טיוטות וקבצים מצורפים</dt><span aria-hidden="true"></span><dd>0 B</dd></div>
+      <div><dt>נתיבי פתקים ותבניות</dt><span aria-hidden="true"></span><dd>0 B</dd></div>
+      <div><dt>נדרש חשבון</dt><span aria-hidden="true"></span><dd>לא</dd></div>
+      <div><dt>מיקום ברקע</dt><span aria-hidden="true"></span><dd>אף פעם</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="r-section" id="how" aria-labelledby="how-title">
+  <div class="r-wrap r-stack">
+    <div class="r-head">
+      <p class="r-file">L041 · how.md</p>
+      <h2 class="r-h2" id="how-title"><span class="r-mark" aria-hidden="true">##</span>שלוש תחנות. <span class="r-voice">אף אחת מהן לא שלנו.</span></h2>
+      <p class="r-lead">לפתוח כספת, למצוא פתק ולבחור את המקום הנכון זו יותר מדי עבודה בשביל מחשבה חולפת. מגדירים את ה-Route פעם אחת, ואז שומרים.</p>
+    </div>
+    <ol class="r-stops">
+      <li class="r-stop"><p class="r-stop-meta"><span>01</span><span>התיקייה שלכם</span></p><h3>מחברים כספת</h3><p>בחרו כספת Obsidian או כל תיקייה שניתנת לכתיבה ב״קבצים״. Vox.md עובדת עם קובצי ה-Markdown שכבר שייכים לכם.</p></li>
+      <li class="r-stop"><p class="r-stop-meta"><span>02</span><span>הכיס שלכם</span></p><h3>שומרים כל דבר</h3><p>כתבו, הדביקו קישור, הוסיפו מדיה או קובץ, סרקו מסמך, שרטטו או הקליטו פתק קולי פרטי. הקול מתומלל בו במקום.</p></li>
+      <li class="r-stop"><p class="r-stop-meta"><span>03</span><span>הקובץ שלכם</span></p><h3>ה-Route מתייק</h3><p>צרו פתק, עדכנו פתק מתגלגל או כוונו לפתק קיים. מקמו את הפריט בראש הפתק, בסופו או מתחת לכותרת.</p></li>
+    </ol>
+    <p class="r-skip"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#9A9A93" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.1 9.5 4.25 4.25 0 0 0 7 18z"/><path d="M3 3l18 18"/></svg><span><del>תחנה 2.5: הענן של מישהו אחר</del>. דילגנו. הסנכרון הוא מה שהתיקייה שלכם כבר עושה, לפי התנאים של אותו ספק.</span></p>
+  </div>
+</section>
+
+<section class="r-section" id="capture" aria-labelledby="capture-title">
+  <span class="anchor" id="features" aria-hidden="true"></span>
+  <div class="r-wrap r-split">
+    <div class="r-stack" style="gap: 20px">
+      <p class="r-file">L077 · files.md</p>
+      <h2 class="r-h2" id="capture-title"><span class="r-mark" aria-hidden="true">##</span>אלה <span class="r-voice r-hl">פשוט</span> קבצים.</h2>
+      <p class="r-lead">בלי תוסף, בלי חשבון ענן של Vox.md ובלי פורמט קנייני. Vox.md כותבת Markdown קריא וקישורים בסגנון Obsidian לתיקיות שבשליטתכם, כך שהפתקים שלכם אף פעם לא נעולים באפליקציה.</p>
+      <ul class="r-inputs">
+        <li><code>.md</code><span>פתקים מוקלדים ותמלילים קוליים, ב-Markdown תקני</span></li>
+        <li><code>[[ ]]</code><span>קישורי ויקי וקבצים מצורפים מוטמעים ש-Obsidian מבינה</span></li>
+        <li><code>img</code><span>תמונות, קבצים וסריקות מסמכים עם טקסט שחולץ. <a href="/he/blog/save-links-photos-obsidian-iphone/">המדריך לשמירת מדיה</a></span></li>
+        <li><code>url</code><span>קישורים מכל מקום שאפשר לשתף ממנו</span></li>
+        <li><code>draw</code><span>שרטוטים שניתנים לעריכה</span></li>
+        <li><code>voice</code><span>הקלטה קולית פרטית מהעורך או מהמקלדת; האודיו אף פעם לא מועלה. <a href="/he/blog/voice-notes-to-obsidian-iphone/">המדריך לפתקים קוליים ב-iPhone</a></span></li>
+        <li><code>---</code><span>Markdown או YAML לשימוש חוזר, עם טוקנים של תאריך, שעה, מקור ומזהה</span></li>
+      </ul>
+    </div>
+    <div class="r-tree" role="img" aria-label="עץ תיקיות של כספת עם שלושה פריטים חדשים מודגשים">
+      <p class="r-tree-head"><span>~/Obsidian/Second Brain</span><span>ls -R</span></p>
+      <ul aria-hidden="true">
+        <li>├── Inbox/</li>
+        <li>│   └── Reading.md <mark>just now</mark></li>
+        <li>├── Journal/</li>
+        <li class="old">│   ├── 2026-11-05.md</li>
+        <li>│   ├── 2026-11-06.md <mark>+ ## Tasks</mark></li>
+        <li>│   └── Pages/</li>
+        <li>│       └── 2026-11-06 0912.md <mark>scan</mark></li>
+        <li>├── Meetings/</li>
+        <li class="old">│   └── 2026-11-01.md</li>
+        <li>├── Projects/</li>
+        <li class="old">│   └── Ideas.md</li>
+        <li class="old">└── attachments/</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="r-section" id="presets" aria-labelledby="presets-title">
+  <span class="anchor" id="destinations" aria-hidden="true"></span>
+  <div class="r-wrap r-stack">
+    <div class="r-head">
+      <p class="r-file">L112 · routes.md</p>
+      <h2 class="r-h2" id="presets-title"><span class="r-mark" aria-hidden="true">##</span>מגדירים את ה-Route פעם אחת. <span class="r-voice">ואז פשוט מדברים.</span></h2>
+      <p class="r-lead">Route זוכר איך לעבד ולעצב כל פריט שנשמר, וגם את הכספת, פתק היעד, המיקום בפתק, הקבצים המצורפים, אופן הניסיון החוזר ואת המיקום הנוכחי החד-פעמי, אם בחרתם בו.</p>
+    </div>
+    <div class="r-table-box">
+      <table class="r-table">
+        <caption class="visually-hidden">דוגמאות ל-Routes</caption>
+        <thead><tr><th scope="col">Route</th><th scope="col">קובץ</th><th scope="col">איפה בקובץ</th><th scope="col">באיזו עטיפה</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">פתק יומי · Tasks</th><td>Journal/{date}.md</td><td>בסוף ## Tasks</td><td>- {text}</td></tr>
+          <tr><th scope="row">פתקי פגישה</th><td>Meetings/{date}.md</td><td>מתחת ל-## Notes</td><td>### {time} · {title}</td></tr>
+          <tr><th scope="row">רשימת קריאה</th><td>Inbox/Reading.md</td><td>בראש הקובץ</td><td>### {time}</td></tr>
+          <tr><th scope="row">רעיונות</th><td>Projects/Ideas.md</td><td>בסוף הקובץ</td><td>&gt; {text}</td></tr>
+          <tr><th scope="row">פתק חדש לגמרי</th><td>Inbox/{timestamp}.md</td><td>קובץ חדש</td><td>frontmatter ב-YAML + גוף הפתק</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <dl class="r-targets">
+      <div><dt>פתק קיים <code>Projects/Ideas.md</code></dt><dd>המשיכו להוסיף למסמך שכבר נמצא בכספת שלכם.</dd></div>
+      <div><dt>פתק מתגלגל <code>Journal/&#123;period&#125;.md</code></dt><dd>פתקים יומיים, שבועיים, חודשיים, רבעוניים או שנתיים. <a href="/he/blog/append-to-obsidian-daily-note-iphone/">הגדירו פתקים יומיים ומיקום מתחת לכותרת.</a></dd></div>
+      <div><dt>פתק חדש <code>Inbox/&#123;timestamp&#125;.md</code></dt><dd>יצירת קובץ נקי לכל פריט חדש שנשמר.</dd></div>
+      <div><dt>מיקום מדויק <code>Top · Bottom · Heading</code></dt><dd>מתחת לכותרת בכל רמה, שתיווצר עבורכם אם היא חסרה.</dd></div>
+      <div><dt>תבנית רשומה <code>Markdown · YAML · Tokens</code></dt><dd>שמרו על אחידות בין פריטים חוזרים בלי לעצב אותם מחדש.</dd></div>
+      <div><dt>מיקום נוכחי <code>&#123;location&#125;</code></dt><dd>קישור מפה אחד מרגע השמירה ללא מטא-נתונים, או בחירה ב-frontmatter ובשדות בתוך הטקסט. <a href="/he/docs/location/">קראו את המדריך.</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="r-section" id="everywhere" aria-labelledby="everywhere-title">
+  <div class="r-wrap r-stack" style="gap: 28px">
+    <p class="r-file">L140 · anywhere.md</p>
+    <h2 class="r-h2" id="everywhere-title"><span class="r-mark" aria-hidden="true">##</span>בכל מקום שבו המחשבה <span class="r-voice">צצה</span></h2>
+    <ul class="r-pills" aria-label="נקודות כניסה לשמירה">
+      <li>מקלדת <small>בכל אפליקציה</small></li>
+      <li>Apple Watch <small>על פרק היד</small></li>
+      <li>Mac <small>שמירה מהירה</small></li>
+      <li>תפריט השיתוף <small>כל דבר</small></li>
+      <li>ווידג׳טים <small>מסך הבית ומסך הנעילה</small></li>
+      <li>מרכז הבקרה <small>הקשה אחת</small></li>
+      <li>קיצורי דרך <small>אוטומציה</small></li>
+    </ul>
+    <p class="r-lead"><a href="/he/blog/apple-watch-obsidian-voice-notes/">הגדירו פתקים קוליים מ-Apple Watch ל-Obsidian</a>. הקליטו בשעון, ואז תמללו ומסרו דרך ה-iPhone המקושר.</p>
+  </div>
+</section>
+
+<section class="r-section" id="specs" aria-labelledby="specs-title">
+  <div class="r-wrap r-stack" style="gap: 28px">
+    <p class="r-file">L158 · specs.yml</p>
+    <h2 class="r-h2" id="specs-title"><span class="r-mark" aria-hidden="true">##</span>בנויה סביב קבצים <span class="r-voice">שנשארים שלכם</span></h2>
+    <dl class="r-yaml">
+      <div><dt>capture_types</dt><dd>טקסט, קישורים, תמונות, קבצים, סריקות, שרטוטים וקול</dd></div>
+      <div><dt>note_format</dt><dd>Markdown תקני</dd></div>
+      <div><dt>destinations</dt><dd>כספות Obsidian ותיקיות ב״קבצים״ שניתנות לכתיבה</dd></div>
+      <div><dt>note_targets</dt><dd>פתקים חדשים, מתגלגלים או קיימים</dd></div>
+      <div><dt>placement</dt><dd>בהתחלה, בסוף או מתחת לכותרת</dd></div>
+      <div><dt>rolling_periods</dt><dd>יומי, שבועי, חודשי, רבעוני ושנתי</dd></div>
+      <div><dt>obsidian_syntax</dt><dd>קישורי ויקי וקבצים מצורפים מוטמעים</dd></div>
+      <div><dt>entry_formats</dt><dd>תבניות Markdown ו-YAML לשימוש חוזר</dd></div>
+      <div><dt>entry_points</dt><dd>אפליקציה, ווידג׳טים, קיצורי דרך, הרחבת שיתוף, מקלדת, Apple Watch, Mac ומרכז הבקרה</dd></div>
+      <div><dt>voice_processing</dt><dd>Apple Speech, Whisper או Parakeet במכשיר</dd></div>
+      <div><dt>audio_uploads</dt><dd>אין צורך לתמלול</dd></div>
+      <div><dt>account</dt><dd>לא נדרש</dd></div>
+      <div><dt>platforms</dt><dd>iOS/iPadOS 17.6+, macOS 14+, watchOS 10+, Android 9+</dd></div>
+      <div><dt>location</dt><dd>תמונת מצב חד-פעמית שמופעלת רק בבחירתכם; {location} פועל ללא מטא-נתונים; אין מעקב ברקע</dd></div>
+      <div><dt>location_metadata</dt><dd>הפעלה נפרדת ל-frontmatter או לשדות בתוך הטקסט; ברירת המחדל היא מדויק, ואפשר לעגל לרמת העיר</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="r-dark" id="reviews" aria-labelledby="reviews-title">
+  <div class="r-wrap r-dark-inner">
+    <p class="r-file">L190 · reviews.md · from the App Store</p>
+    <h2 class="r-h2" id="reviews-title"><span class="r-mark" aria-hidden="true">##</span>מה אמרו <span class="r-voice">על</span> האפליקציה</h2>
+    <div class="r-quotes">
+      <figure class="r-quote" data-review-id="00000192-dda8-2903-5b29-4b3500000000">
+        <div>
+          <h3>בדיוק מה שהייתי צריך · <span role="img" aria-label="5 מתוך 5 כוכבים">★★★★★</span></h3>
+          <blockquote><p>״כבר תקופה שאני מחפש דרך לרשום פתקים בקול במהירות, לצרף קבצים, לתמלל מקומית ולסנכרן לתיקיית Obsidian. האפליקציה הזאת עושה את זה בצורה מושלמת.״</p></blockquote>
+          <figcaption><span class="review-author">SteamingCoax</span> · ביקורת ב-App Store · <time datetime="2026-08-11">11 באוגוסט 2026</time></figcaption>
+        </div>
+      </figure>
+      <figure class="r-quote" data-review-id="00000192-dda8-2903-5bf7-fadc00000000">
+        <div>
+          <h3>אלופת השמירה השקטה · <span role="img" aria-label="5 מתוך 5 כוכבים">★★★★★</span></h3>
+          <blockquote>
+            <p>״Vox.md הפכה לאחד הכלים שאני הכי משתמש בהם. התחלתי איתה בשביל תזכורות קוליות ל-Obsidian, והיא שינתה בשקט את כל תהליך השמירה היומי שלי.</p>
+            <p>מערכת ה-Capture Presets מבריקה — לכל פריסט יש יעד, תבנית ומיקום משלו. התזכורות הקוליות שלי נוחתות ישירות בפתק היומי הנכון, מעוצבות בדיוק כמו שאני רוצה, בלי שום חיכוך.״</p>
+          </blockquote>
+          <figcaption><span class="review-author">Eric Know</span> · ביקורת ב-App Store · <time datetime="2026-08-14">14 באוגוסט 2026</time></figcaption>
+        </div>
+      </figure>
+      <figure class="r-quote" data-review-id="00000192-dda8-2903-5a77-5cb500000000">
+        <div>
+          <h3>לא מוערכת מספיק, חומקת מהעין, לא נשכחת · <span role="img" aria-label="5 מתוך 5 כוכבים">★★★★★</span></h3>
+          <blockquote><p>״הופכת במהירות לאחת האפליקציות האהובות והשימושיות ביותר שלי ב-2026!״</p></blockquote>
+          <figcaption><span class="review-author">PromisedOne</span> · ביקורת ב-App Store · <time datetime="2026-08-08">8 באוגוסט 2026</time></figcaption>
+        </div>
+      </figure>
+    </div>
+    <p class="r-fine">ביקורות נבחרות מה-App Store. הציטוט של Eric הוא קטע מתוך הביקורת; הנוסח המקורי באנגלית לא שונה. <a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_he_8a5edab28263">קראו ביקורות ב-App Store <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section class="r-section" id="faq" aria-labelledby="faq-title">
+  <div class="r-wrap r-faq">
+    <div class="r-head">
+      <p class="r-file">L214 · faq.md</p>
+      <h2 class="r-h2" id="faq-title" style="font-size: clamp(36px, 4.4vw, 60px)"><span class="r-mark" aria-hidden="true">##</span>פתחו את <span class="r-voice">השאלות</span></h2>
+      <p class="r-lead">Vox.md עובדת ישירות עם תיקיות Markdown שאתם בוחרים. Obsidian היא התאמה טבעית, אבל היא לא חובה. סמנו שאלה כדי לקרוא את התשובה.</p>
+    </div>
+    <div class="r-faq-list">
+      <details>
+        <summary>האם Vox.md עובדת עם Obsidian?</summary>
+        <p>כן. צרו Route ובחרו את כספת Obsidian שלכם כיעד. Vox.md כותבת Markdown תקני, קישורי ויקי והטמעות של קבצים מצורפים ישירות לכספת. לא נדרש תוסף Obsidian. <a href="/he/compare/vox-md-vs-obsidian-quick-capture/">השוו בין Vox.md לשמירה המובנית של Obsidian.</a> <a href="/he/blog/obsidian-daily-note-iphone/">הגדירו תהליך שמירה לפתק היומי.</a></p>
+      </details>
+      <details>
+        <summary>מה אפשר לשמור?</summary>
+        <p>העורך מקבל טקסט, קישורי אינטרנט, תמונות, קבצים, סריקות מסמכים, שרטוטים וקול. סריקות יכולות לכלול טקסט שחולץ, וקול אפשר לתמלל מקומית.</p>
+      </details>
+      <details>
+        <summary>לאן אפשר לשלוח פריט שנשמר?</summary>
+        <p>לכל Route יש יעד משלו, שיכול ליצור פתק חדש, לעדכן פתק יומי או תקופתי מתגלגל או לכתוב לקובץ Markdown קיים. אפשר לבחור פתק אחר באופן זמני לפריט בודד בלי לשנות את ה-Route.</p>
+      </details>
+      <details>
+        <summary>האם Vox.md יכולה להוסיף מתחת לכותרת?</summary>
+        <p>כן. Route יכול להוסיף בהתחלה, בסוף או מתחת לכותרת ברמה אחת עד שש. אתם בוחרים אם כותרת חסרה תעצור את המסירה או תיווצר אוטומטית, ואם רשומות חדשות ייכנסו ישירות מתחת לכותרת או בסוף המקטע שלה.</p>
+      </details>
+      <details>
+        <summary>אפשר להשתמש בה בלי Obsidian?</summary>
+        <p>כן. Route יכול להשתמש בכל תיקייה שניתנת לכתיבה ונגישה דרך ״קבצים״. הפלט הוא Markdown רגיל עם קבצים מצורפים רגילים, כך שהפתקים לא נעולים ב־Vox.md.</p>
+      </details>
+      <details>
+        <summary>האם Vox.md מעלה את הפתקים או את האודיו שלי?</summary>
+        <p>שום תוכן שנשמר לא נשלח לשרתים של Vox.md. הטיוטות ועיבוד הקול נשארים במכשיר, והקבצים המוכנים נכתבים לתיקייה שבחרתם. אם התיקייה שייכת לספק סנכרון, הספק מטפל בה לפי התנאים שלו. <a href="/he/blog/offline-transcription-iphone-markdown/">בדקו מה נדרש לעבודה ללא חיבור.</a></p>
+      </details>
+      <details>
+        <summary>אפשר להשתמש במיקום בתבנית בלי להוסיף מטא-נתונים?</summary>
+        <p>כן. הפעילו ״שימוש במיקום הנוכחי״ עבור אותו Route, השאירו את ״כתיבת מטא-נתוני מיקום״ כבויה והוסיפו את <code>{location}</code> לעיצוב הרשומה שלו. Vox.md מוסיפה קישור מפה חד-פעמי בלי להוסיף frontmatter או שדות מיקום בתוך הטקסט. <a href="/he/docs/location/">קראו את מדריך המיקום המלא.</a></p>
+      </details>
+      <details>
+        <summary>אפשר לשמור מחוץ לאפליקציה?</summary>
+        <p>כן. Vox.md כוללת ווידג׳טים, פעולות של קיצורי דרך, הרחבת שיתוף ומקלדת קולית. כל נקודות הכניסה האלה מזינות את אותה מערכת שמירה מקומית.</p>
+      </details>
+      <details>
+        <summary>כמה עולה Vox.md?</summary>
+        <p>ב-iPhone וב-iPad, 3 הפתקים הראשונים בחינם לפני שצריך תוכנית. לאחר מכן, הקלטה, תמלול ו-Capture דורשים את Vox.md ללא הגבלה: מינוי שבועי או שנתי עם תקופת ניסיון בחינם של 7 ימים לחשבונות זכאים, או רכישה חד-פעמית לכל החיים. ב-Android, 3 הפתקים הראשונים ב־Vox.md בחינם לפני שצריך תוכנית. ב-App Store וב-Google Play מוצג המחיר המקומי שלכם. אין פרסומות.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="r-cta" id="download" aria-labelledby="download-title">
+  <div class="r-wrap">
+    <div class="r-cta-card">
+      <h2 id="download-title">שימו את המחשבה הבאה <span class="r-voice">בקובץ.</span></h2>
+      <p>חברו כספת או תיקייה מקומית פעם אחת. הרעיון הבא יכול להגיע ישירות לפתק, לכותרת ולפורמט שבחרתם.</p>
+      <div class="r-actions">
+        <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="r-btn r-btn-ink" target="_blank" rel="noopener" data-download-campaign="seo_he_8a5edab28263">הורדת Vox.md בחינם</a>
+        <a href="https://play.google.com/store/apps/details?id=md.vox.android" class="r-btn r-btn-line" target="_blank" rel="noopener">להורדה ב-Google Play</a>
+        <span class="r-note">7 ימי ניסיון בחינם · לא נדרש חשבון</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="r-wrap r-foot">
+    <span class="r-eof" aria-hidden="true">EOF</span>
+    <ul>
+      <li><a href="/he/developers">מפתחים</a></li>
+      <li><a href="/he/about">אודות</a></li>
+      <li><a href="/he/contact">יצירת קשר</a></li>
+      <li><a href="/he/docs/">תיעוד</a></li>
+      <li><a href="/he/blog/">מדריכים</a></li>
+      <li><a href="/he/compare/">השוואה</a></li>
+      <li><a href="/he/privacy">פרטיות</a></li>
+      <li><a href="/he/terms">תנאים</a></li>
+      <li><a href="/llms.txt">llms.txt</a></li>
+      <li><a href="mailto:codybontecou@gmail.com">תמיכה</a></li>
+      <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_he_8a5edab28263">App Store</a></li>
+      <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+    </ul>
+    <p class="r-foot-copy">© 2026 Vox.md · נבנתה על ידי <a href="https://codybontecou.com/">Cody Bontecou</a> מבית <a href="https://isolated.tech/">Isolated Tech</a> · התוכן לא מועלה.</p>
+
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/" lang="en" hreflang="en">English</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+
+<script>
+/* Hero demo tabs. Without JavaScript the first example shows on its own. */
+(function () {
+  var list = document.querySelector('.r-demo-tabs');
+  if (!list) return;
+  var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { select(tab, false); });
+    tab.addEventListener('keydown', function (ev) {
+      var next = ev.key === 'ArrowRight' ? i + 1 : ev.key === 'ArrowLeft' ? i - 1 : ev.key === 'Home' ? 0 : ev.key === 'End' ? tabs.length - 1 : null;
+      if (next === null) return;
+      ev.preventDefault();
+      select(tabs[(next + tabs.length) % tabs.length], true);
+    });
+  });
+  list.hidden = false;
+})();
+</script>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  function checkAnalyticsGate() {
+    fetch('https://img-host.costream.workers.dev/analytics-gate', {
+      cache: 'no-store',
+      priority: 'low',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then(function (response) {
+        return response.ok ? response.json() : { track: false };
+      })
+      .then(function (gate) {
+        if (gate && gate.track) {
+          loadCloudflareBeacon();
+        }
+      })
+      .catch(function () {
+        // Fail closed so excluded IPs are not accidentally tracked.
+      });
+  }
+
+  // Analytics must not compete with the content visitors came to read.
+  function scheduleAnalytics() {
+    requestAnimationFrame(function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(checkAnalyticsGate, { timeout: 2000 });
+      } else {
+        setTimeout(checkAnalyticsGate, 0);
+      }
+    });
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

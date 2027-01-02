@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl" data-search-section="מקטע" data-search-guide="מדריך" data-search-empty="אין תוצאות עבור ״{query}״">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ | Vox.md</title>
+  <meta name="description" content="כלי חינמי בדפדפן לבניית שאילתות של תוסף Tasks ל-Obsidian. בחרו סטטוס, תאריכים, מיקום, עדיפות, מיון וקיבוץ, בדקו אם יש טעויות בבלוק, ואז העתיקו בלוק קוד tasks. כולל עשר שאילתות מוכנות להעתקה. שום דבר לא מועלה.">
+  <link rel="canonical" href="https://vox.isolated.tech/he/blog/obsidian-tasks-query-builder/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="התיעוד של Vox.md למודלי שפה">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ">
+  <meta property="og:description" content="כלי חינמי בדפדפן לבניית שאילתות של תוסף Tasks ל-Obsidian. בחרו סטטוס, תאריכים, מיקום, עדיפות, מיון וקיבוץ, בדקו אם יש טעויות בבלוק, ואז העתיקו בלוק קוד tasks. כולל עשר שאילתות מוכנות להעתקה. שום דבר לא מועלה.">
+  <meta property="og:url" content="https://vox.isolated.tech/he/blog/obsidian-tasks-query-builder/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+  <meta property="article:published_time" content="2026-11-29">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ">
+  <meta name="twitter:description" content="כלי חינמי בדפדפן לבניית שאילתות של תוסף Tasks ל-Obsidian. בחרו סטטוס, תאריכים, מיקום, עדיפות, מיון וקיבוץ, בדקו אם יש טעויות בבלוק, ואז העתיקו בלוק קוד tasks. כולל עשר שאילתות מוכנות להעתקה. שום דבר לא מועלה.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ",
+  "description": "כלי חינמי בדפדפן לבניית שאילתות של תוסף Tasks ל-Obsidian. בחרו סטטוס, תאריכים, מיקום, עדיפות, מיון וקיבוץ, בדקו אם יש טעויות בבלוק, ואז העתיקו בלוק קוד tasks. כולל עשר שאילתות מוכנות להעתקה. שום דבר לא מועלה.",
+  "image": "https://vox.isolated.tech/screenshots/01-route-heading-light.png",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "mainEntityOfPage": "https://vox.isolated.tech/he/blog/obsidian-tasks-query-builder/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "he",
+  "name": "בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/he/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "מדריכים",
+      "item": "https://vox.isolated.tech/he/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ",
+      "item": "https://vox.isolated.tech/he/blog/obsidian-tasks-query-builder/"
+    }
+  ],
+  "inLanguage": "he",
+  "name": "בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ | Vox.md",
+  "description": "כלי חינמי בדפדפן לבניית שאילתות של תוסף Tasks ל-Obsidian. בחרו סטטוס, תאריכים, מיקום, עדיפות, מיון וקיבוץ, בדקו אם יש טעויות בבלוק, ואז העתיקו בלוק קוד tasks. כולל עשר שאילתות מוכנות להעתקה. שום דבר לא מועלה."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-tasks-query-builder/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-tasks-query-builder/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">דילוג למדריך</a>
+<nav aria-label="ניווט ראשי">
+  <div class="nav-inner">
+    <a href="/he/" class="logo" aria-label="דף הבית של Vox.md">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/he/#how">איך זה עובד</a></li>
+      <li><a href="/he/docs/">תיעוד</a></li>
+      <li><a href="/he/blog/">מדריכים</a></li>
+      <li><a href="/he/compare/">השוואה</a></li>
+      <li><a href="/he/privacy">פרטיות</a></li>
+      <li><a href="/he/terms">תנאים</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_he_5451e7d80133">הורדת Vox.md</a>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/blog/obsidian-tasks-query-builder/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-tasks-query-builder/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-tasks-query-builder/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-tasks-query-builder/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-tasks-query-builder/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-tasks-query-builder/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-tasks-query-builder/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-tasks-query-builder/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-tasks-query-builder/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/blog/obsidian-tasks-query-builder/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-tasks-query-builder/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/blog/obsidian-tasks-query-builder/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-tasks-query-builder/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-tasks-query-builder/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-tasks-query-builder/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-tasks-query-builder/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-tasks-query-builder/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-tasks-query-builder/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-tasks-query-builder/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-tasks-query-builder/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-tasks-query-builder/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-tasks-query-builder/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-tasks-query-builder/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-tasks-query-builder/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-tasks-query-builder/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-tasks-query-builder/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-tasks-query-builder/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-tasks-query-builder/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-tasks-query-builder/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">כלי חינמי</div>
+        <h1 class="hero-title">בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ</h1>
+        <p class="hero-subtitle">בנו בלוק קוד tasks תקין באמצעות פקדים במקום התיעוד: משימות פתוחות להיום, באיחור, מתיקייה אחת, מקובצות לפי קובץ. כל הוראה מקושרת לתיעוד הרשמי של Tasks.</p>
+      </div>
+      <aside class="meta-card" aria-label="על המדריך הזה">
+        <dl>
+          <div><dt>מאת</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>עודכן</dt><dd><time datetime="2026-11-29">29 בנובמבר 2026</time></dd></div>
+          <div><dt>דורש</dt><dd>כל דפדפן מודרני, כולל Safari ב-iPhone. כדי להריץ את השאילתות צריך Obsidian עם תוסף הקהילה Tasks. אופציונלי: Vox.md ל-iPhone או ל-Mac כדי לשמור משימות בקול.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="בונה שאילתות Tasks ל-Obsidian: מסננים, תאריכים, מיון וקיבוץ">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">התשובה הקצרה</div>
+        <p>שאילתת Tasks היא בלוק קוד מסוג <code>tasks</code> עם הוראה אחת בכל שורה. כל שורה היא מסנן, מיון, קיבוץ או הגדרת פריסה, והתוסף מציג את המשימות התואמות מהכספת שלכם. הכלי <a href="#tool">בונה שאילתות</a> שלמטה כותב את הבלוק בשבילכם. זו השאילתה השימושית הקצרה ביותר. היא מציגה משימות פתוחות שתאריך היעד שלהן לפני מחר, כלומר משימות באיחור והמשימות של היום:</p>
+      </div>
+      <pre class="guide-code" id="default-query"><code>```tasks
+not done
+due before tomorrow
+```</code></pre>
+      <p>בונה השאילתות פועל כולו בתוך העמוד הזה. שום דבר שאתם מקלידים לא מועלה, והעמוד אינו מבצע בקשות רשת. האיות של ההוראות נבדק מול <a href="https://publish.obsidian.md/tasks/Queries/About+Queries" target="_blank" rel="noopener">התיעוד של Tasks</a> ב-29 בנובמבר 2026.</p>
+      <nav class="toc" aria-label="במדריך הזה"><div class="toc-title">במדריך הזה</div><ol>
+        <li><a href="#tool">בנו את השאילתה שלכם</a></li>
+        <li><a href="#syntax">תחביר השאילתות במבט מהיר</a></li>
+        <li><a href="#examples">שאילתות מוכנות להעתקה</a></li>
+        <li><a href="#dates">התאריכים שתוסף Tasks קורא</a></li>
+        <li><a href="#voice">איסוף משימות שאתם שומרים בקול</a></li>
+        <li><a href="#troubleshooting">פתרון בעיות</a></li>
+        <li><a href="#faq">שאלות</a></li>
+      </ol></nav>
+
+      <h2 id="tool">1. בנו את השאילתה שלכם</h2>
+      <p class="mt-nojs" id="tq-nojs">בונה השאילתות דורש JavaScript. בלעדיו, טבלת התחביר והשאילתות המוכנות להעתקה שלמטה עדיין עובדות.</p>
+      <form class="tq-tool" id="tq-tool" aria-label="בונה השאילתות של Obsidian Tasks" hidden>
+        <fieldset class="mt-group tq-wide">
+          <legend>פריסטים</legend>
+          <div class="mt-actions" id="tq-presets"></div>
+          <p class="mt-hint">פריסט ממלא את הטופס. לאחר מכן אפשר לערוך הכול.</p>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>סטטוס</legend>
+          <label class="mt-field" for="tq-status">הצגת משימות שהסטטוס שלהן <select id="tq-status" data-k="status"></select></label>
+          <p class="mt-hint"><a href="https://publish.obsidian.md/tasks/Queries/Filters" target="_blank" rel="noopener">מסננים</a>: <code>not done</code> וגם <code>done</code>.</p>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>כמה מסננים בבת אחת</legend>
+          <label class="mt-field" for="tq-mode">מסנני תאריך, מיקום ועדיפות חייבים להתאים <select id="tq-mode" data-k="mode"></select></label>
+          <p class="mt-hint">OR נכתב בתור <code>(…) OR (…)</code> בשורה אחת. ראו <a href="https://publish.obsidian.md/tasks/Queries/Combining+Filters" target="_blank" rel="noopener">שילוב מסננים</a>.</p>
+        </fieldset>
+        <fieldset class="mt-group tq-wide">
+          <legend>תאריכים</legend>
+          <div id="tq-date-rows"></div>
+          <div class="mt-actions"><button type="button" class="btn-secondary" id="tq-add-date">הוספת מסנן תאריך</button></div>
+          <p class="mt-hint">התאריכים ב-Tasks הם בפורמט <code>YYYY-MM-DD</code>. ראו <a href="https://publish.obsidian.md/tasks/Queries/Filters" target="_blank" rel="noopener">מסננים</a> וגם <a href="https://publish.obsidian.md/tasks/Getting+Started/Dates" target="_blank" rel="noopener">תאריכים</a>.</p>
+        </fieldset>
+        <fieldset class="mt-group tq-wide">
+          <legend>מיקום וטקסט</legend>
+          <div id="tq-loc-rows"></div>
+          <div class="mt-actions"><button type="button" class="btn-secondary" id="tq-add-loc">הוספת מסנן מיקום</button></div>
+          <p class="mt-hint"><a href="https://publish.obsidian.md/tasks/Queries/Filters" target="_blank" rel="noopener">מסננים</a>: נתיב, תיקייה, שם קובץ, כותרת, תגיות ותיאור.</p>
+        </fieldset>
+        <fieldset class="mt-group tq-wide">
+          <legend>עדיפות</legend>
+          <div id="tq-prio-rows"></div>
+          <div class="mt-actions"><button type="button" class="btn-secondary" id="tq-add-prio">הוספת מסנן עדיפות</button></div>
+          <p class="mt-hint"><a href="https://publish.obsidian.md/tasks/Queries/Filters" target="_blank" rel="noopener">מסננים</a>: <code>priority is above none</code> ודומיו.</p>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>מיון</legend>
+          <div id="tq-sort-rows"></div>
+          <p class="mt-hint"><a href="https://publish.obsidian.md/tasks/Queries/Sorting" target="_blank" rel="noopener">מיון תוצאות</a>: לשורה הראשונה יש העדיפות הגבוהה ביותר.</p>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>קיבוץ</legend>
+          <div id="tq-group-rows"></div>
+          <p class="mt-hint"><a href="https://publish.obsidian.md/tasks/Queries/Grouping" target="_blank" rel="noopener">קיבוץ תוצאות</a>: כותרת אחת לכל ערך.</p>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>פריסה</legend>
+          <label class="mt-option"><input type="checkbox" data-k="tree"> <span><code>show tree</code></span></label>
+          <label class="mt-option"><input type="checkbox" data-k="noedit"> <span><code>hide edit button</code></span></label>
+          <label class="mt-option"><input type="checkbox" data-k="nobacklink"> <span><code>hide backlink</code></span></label>
+          <label class="mt-option"><input type="checkbox" data-k="short"> <span><code>short mode</code></span></label>
+          <label class="mt-field" for="tq-limit">הגבלה למספר המשימות הזה <input type="text" id="tq-limit" data-k="limit" inputmode="numeric" autocomplete="off" placeholder="20"></label>
+          <p class="mt-hint"><a href="https://publish.obsidian.md/tasks/Queries/Layout" target="_blank" rel="noopener">פריסה</a> וגם <a href="https://publish.obsidian.md/tasks/Queries/Limiting" target="_blank" rel="noopener">הגבלת תוצאות</a>.</p>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>אפשרויות</legend>
+          <label class="mt-option"><input type="checkbox" data-k="explain"> <span><code>explain</code></span></label>
+          <label class="mt-option"><input type="checkbox" data-k="ignoreGlobal"> <span><code>ignore global query</code></span></label>
+          <label class="mt-option"><input type="checkbox" data-k="callout"> <span>עטיפת הבלוק ב-callout</span></label>
+          <label class="mt-field" for="tq-callout-type">סוג ה-callout <input type="text" id="tq-callout-type" data-k="calloutType" autocomplete="off" spellcheck="false" autocapitalize="off"></label>
+          <label class="mt-field" for="tq-callout-title">כותרת ה-callout <input type="text" id="tq-callout-title" data-k="calloutTitle" autocomplete="off"></label>
+          <p class="mt-hint"><a href="https://publish.obsidian.md/tasks/Queries/Explaining+Queries" target="_blank" rel="noopener">הסבר על שאילתות</a>, <a href="https://publish.obsidian.md/tasks/Queries/About+Queries" target="_blank" rel="noopener">אודות שאילתות</a>. התחביר של callout הוא של Obsidian. ראו <a href="/he/blog/obsidian-callout-generator/">מחולל callouts</a>.</p>
+        </fieldset>
+        <fieldset class="mt-group tq-wide">
+          <legend>שורות הוראה משלכם (אופציונלי)</legend>
+          <label class="mt-field" for="tq-extra">הוראה אחת בכל שורה. הכלי בודק אותן אבל כותב אותן כפי שהוקלדו. <textarea id="tq-extra" data-k="extra" rows="3" spellcheck="false" autocapitalize="off"></textarea></label>
+        </fieldset>
+      </form>
+      <div class="mt-output-head" id="tq-output-head" hidden>
+        <h3 id="tq-output-title">השאילתה שלכם</h3>
+        <div class="mt-actions"><button type="button" class="btn-primary" id="tq-copy">העתקה</button></div>
+      </div>
+      <p class="mt-status" id="tq-status-msg" role="status"></p>
+      <pre class="guide-code tq-output" id="tq-output" aria-labelledby="tq-output-title" tabindex="0" hidden><code id="tq-output-code"></code></pre>
+      <div id="tq-summary-wrap" hidden>
+        <h3 id="tq-summary-title">מה השאילתה מוצאת</h3>
+        <ul id="tq-summary" aria-labelledby="tq-summary-title"></ul>
+      </div>
+      <div id="tq-issues-wrap" hidden>
+        <h3 id="tq-issues-title">בדיקות</h3>
+        <ul id="tq-issues" aria-labelledby="tq-issues-title"></ul>
+      </div>
+      <div id="tq-docs-wrap" hidden>
+        <h3 id="tq-docs-title">התיעוד של מה שהשתמשתם בו</h3>
+        <ul id="tq-docs" aria-labelledby="tq-docs-title">
+          <li data-doc="filters"><a href="https://publish.obsidian.md/tasks/Queries/Filters" target="_blank" rel="noopener">מסננים</a></li>
+          <li data-doc="combining"><a href="https://publish.obsidian.md/tasks/Queries/Combining+Filters" target="_blank" rel="noopener">שילוב מסננים</a></li>
+          <li data-doc="sorting"><a href="https://publish.obsidian.md/tasks/Queries/Sorting" target="_blank" rel="noopener">מיון תוצאות</a></li>
+          <li data-doc="grouping"><a href="https://publish.obsidian.md/tasks/Queries/Grouping" target="_blank" rel="noopener">קיבוץ תוצאות</a></li>
+          <li data-doc="layout"><a href="https://publish.obsidian.md/tasks/Queries/Layout" target="_blank" rel="noopener">פריסה</a></li>
+          <li data-doc="limiting"><a href="https://publish.obsidian.md/tasks/Queries/Limiting" target="_blank" rel="noopener">הגבלת תוצאות</a></li>
+          <li data-doc="explain"><a href="https://publish.obsidian.md/tasks/Queries/Explaining+Queries" target="_blank" rel="noopener">הסבר על שאילתות</a></li>
+          <li data-doc="about"><a href="https://publish.obsidian.md/tasks/Queries/About+Queries" target="_blank" rel="noopener">אודות שאילתות</a></li>
+        </ul>
+      </div>
+      <div hidden id="tq-messages">
+        <span data-message="copied">הועתק ללוח.</span>
+        <span data-message="copy-failed">ההעתקה נכשלה. בחרו את הטקסט והעתיקו אותו בעצמכם.</span>
+        <span data-message="preset-loaded">ההגדרה המוכנה נטענה: {name}.</span>
+        <span data-message="remove">הסרה</span>
+        <span data-message="mode-and">כולם (AND)</span>
+        <span data-message="mode-or">אחד מהם (OR)</span>
+        <span data-message="st-open">לא בוצע</span>
+        <span data-message="st-done">בוצע</span>
+        <span data-message="st-any">כל סטטוס (ללא שורת סטטוס)</span>
+        <span data-message="none">ללא</span>
+        <span data-message="reverse">בסדר הפוך</span>
+        <span data-message="l-field">שדה תאריך</span>
+        <span data-message="l-cond">תנאי</span>
+        <span data-message="l-date">תאריך</span>
+        <span data-message="l-locfield">שדה מיקום</span>
+        <span data-message="l-locneg">התאמה</span>
+        <span data-message="l-locvalue">טקסט</span>
+        <span data-message="loc-inc">כולל</span>
+        <span data-message="loc-exc">לא כולל</span>
+        <span data-message="l-prel">השוואה</span>
+        <span data-message="l-plevel">רמה</span>
+        <span data-message="l-sort">מיון לפי</span>
+        <span data-message="l-group">קיבוץ לפי</span>
+        <span data-message="s-open">משימות שלא בוצעו: הסטטוס הוא לביצוע, בתהליך או בהמתנה.</span>
+        <span data-message="s-done">משימות שבוצעו: הסטטוס הוא בוצע, בוטל או לא-משימה.</span>
+        <span data-message="s-or">לפחות אחד מהתנאים האלה חייב להתקיים:</span>
+        <span data-message="s-date">השדה ״{field}״ {cond}.</span>
+        <span data-message="f-due">תאריך יעד</span>
+        <span data-message="f-scheduled">תאריך מתוזמן</span>
+        <span data-message="f-starts">תאריך התחלה</span>
+        <span data-message="f-happens">תאריך התרחשות (המוקדם מבין תאריכי ההתחלה, התזמון והיעד)</span>
+        <span data-message="f-done">תאריך ביצוע</span>
+        <span data-message="c-today">הוא היום</span>
+        <span data-message="c-tomorrow">הוא מחר</span>
+        <span data-message="c-before-today">הוא לפני היום</span>
+        <span data-message="c-before-tomorrow">הוא לפני מחר, כלומר היום או מוקדם יותר</span>
+        <span data-message="c-on-or-before-today">הוא היום או מוקדם יותר</span>
+        <span data-message="c-this-week">חל בשבוע הזה</span>
+        <span data-message="c-next-week">חל בשבוע הבא</span>
+        <span data-message="c-last-week">חל בשבוע שעבר</span>
+        <span data-message="c-this-month">חל בחודש הזה</span>
+        <span data-message="c-next-month">חל בחודש הבא</span>
+        <span data-message="c-before-date">הוא לפני {date}</span>
+        <span data-message="c-after-date">הוא אחרי {date}</span>
+        <span data-message="c-on-date">הוא בתאריך {date}</span>
+        <span data-message="c-none">אינו מוגדר</span>
+        <span data-message="c-has">מוגדר</span>
+        <span data-message="s-loc-inc">השדה ״{field}״ כולל ״{value}״.</span>
+        <span data-message="s-loc-exc">השדה ״{field}״ אינו כולל ״{value}״.</span>
+        <span data-message="lf-path">נתיב הקובץ</span>
+        <span data-message="lf-folder">תיקייה</span>
+        <span data-message="lf-filename">שם הקובץ</span>
+        <span data-message="lf-heading">הכותרת שמעל המשימה</span>
+        <span data-message="lf-tags">תגיות</span>
+        <span data-message="lf-description">תיאור</span>
+        <span data-message="s-prio-is">העדיפות היא {level}.</span>
+        <span data-message="s-prio-above">העדיפות גבוהה מ-{level}.</span>
+        <span data-message="s-prio-below">העדיפות נמוכה מ-{level}.</span>
+        <span data-message="s-prio-not">העדיפות אינה {level}.</span>
+        <span data-message="s-sort">ממוין לפי {key}.</span>
+        <span data-message="s-sort-rev">ממוין לפי {key}, בסדר הפוך.</span>
+        <span data-message="s-group">מקובץ לפי {key}.</span>
+        <span data-message="s-group-rev">מקובץ לפי {key}, עם סדר קבוצות הפוך.</span>
+        <span data-message="s-tree">מציג משימות בנות ופריטי רשימה כעץ.</span>
+        <span data-message="s-noedit">מסתיר את לחצן העריכה בכל משימה.</span>
+        <span data-message="s-nobacklink">מסתיר את הקישור חזרה לקובץ בכל משימה.</span>
+        <span data-message="s-short">משתמש במצב קצר: בתוצאות מוצגים רק האמוג׳י, ולא התאריכים או כלל החזרה.</span>
+        <span data-message="s-limit">מציג לכל היותר {n} משימות.</span>
+        <span data-message="s-explain">מוסיף בתחילת התוצאות הסבר על האופן שבו Tasks קורא את השאילתה.</span>
+        <span data-message="s-ignore">מתעלם מהשאילתה הגלובלית (Global Query) שבהגדרות Tasks.</span>
+        <span data-message="s-extra">שורה משלכם: {line}</span>
+        <span data-message="s-callout">הבלוק עטוף ב-callout מסוג {type}.</span>
+        <span data-message="w-no-filter">לא הוגדר מסנן, ולכן השאילתה מציגה את כל המשימות בכספת שלכם.</span>
+        <span data-message="w-empty-value">לשורת מסנן אין ערך, ולכן היא הושמטה.</span>
+        <span data-message="w-date-bad">הערך {date} אינו תאריך במבנה YYYY-MM-DD, ולכן מסנן התאריך הזה הושמט.</span>
+        <span data-message="w-conflict-date">מסנני {field} בשאילתה הזו סותרים זה את זה, ולכן שום דבר לא יכול להתאים כשכולם חייבים להתקיים.</span>
+        <span data-message="w-conflict-prio">מסנני העדיפות מציינים רמות שונות, ולכן שום דבר לא יכול להתאים כשכולם חייבים להתקיים.</span>
+        <span data-message="w-never-done">למשימה שלא בוצעה אין בדרך כלל תאריך ביצוע, ולכן השאילתה הזו כנראה לא תמצא דבר.</span>
+        <span data-message="i-overdue-done">משימות באיחור הן בדרך כלל משימות שלא בוצעו. עם הסטטוס ״בוצע״, תאריך יעד בעבר מתאים למשימות שהושלמו.</span>
+        <span data-message="w-or-single">OR דורש שני מסננים או יותר, ולכן המסנן היחיד נכתב בשורה משלו.</span>
+        <span data-message="w-dup">השורה {line} מופיעה פעמיים.</span>
+        <span data-message="w-sort-dup">המיון לפי {key} מופיע פעמיים. השורה השנייה אינה מוסיפה דבר.</span>
+        <span data-message="w-limit">ההגבלה חייבת להיות מספר שלם גדול מאפס, ולכן היא הושמטה.</span>
+        <span data-message="i-tag-hash">תגית צריכה את הסימן #, ולכן נוסף #: {tag}.</span>
+        <span data-message="w-paren-end">הטקסט {value} מסתיים בסוגר עגול סוגר. בתוך שורת OR זה עלול לשבור את השאילתה. נסחו אותו מחדש, או כתבו את השורה בעצמכם עם [ ] במקום ( ).</span>
+        <span data-message="w-lower-op">יש אופרטור בוליאני באותיות קטנות ב-{line}. ‏AND,‏ OR,‏ NOT ו-XOR חייבים להיכתב באותיות גדולות.</span>
+        <span data-message="w-no-delim">כל מסנן ב-{line} חייב להיות עטוף בזוג סוגריים אחד, למשל (…) OR (…).</span>
+        <span data-message="w-parens">הסוגריים או המירכאות ב-{line} אינם תואמים.</span>
+        <span data-message="w-date-format">התאריך {date} ב-{line} אינו במבנה YYYY-MM-DD, הפורמט היחיד ש-Tasks קורא.</span>
+        <span data-message="i-fence">השמיטו את גדר הקוד. הכלי מוסיף אותה: {line}</span>
+        <span data-message="i-explain">הסירו את explain אחרי שהשאילתה עובדת כראוי, כי היא מוסיפה פלט מעל המשימות שלכם.</span>
+        <span data-message="i-ok">לא נמצאו בעיות.</span>
+      </div>
+
+      <h2 id="syntax">2. תחביר השאילתות במבט מהיר</h2>
+      <p>אלה ההוראות שהכלי כותב, מתוך העמוד <a href="https://publish.obsidian.md/tasks/Queries/About+Queries" target="_blank" rel="noopener">אודות שאילתות</a> ומהעמודים שהוא מקשר אליהם. כל הוראה נכתבת בשורה משלה, בתוך בלוק קוד שבו כתוב <code>tasks</code> אחרי הגדר הפותחת.</p>
+      <div class="docs-table-wrap">
+        <table class="docs-table">
+          <thead><tr><th>סוג</th><th>דוגמאות</th><th>תיעוד</th></tr></thead>
+          <tbody>
+            <tr><td>מסנן סטטוס</td><td><code>not done</code>, <code>done</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/Filters" target="_blank" rel="noopener">מסננים</a></td></tr>
+            <tr><td>מסנן תאריך</td><td><code>due today</code>, <code>due before today</code>, <code>due in this week</code>, <code>no due date</code>, <code>scheduled on or before today</code>, <code>starts after 2026-12-01</code>, <code>happens before tomorrow</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/Filters" target="_blank" rel="noopener">מסננים</a></td></tr>
+            <tr><td>מסנן מיקום</td><td><code>path includes Inbox</code>, <code>folder includes Daily</code>, <code>filename includes Tasks</code>, <code>heading includes Today</code>, <code>tags include #work</code>, <code>description includes call</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/Filters" target="_blank" rel="noopener">מסננים</a></td></tr>
+            <tr><td>מסנן עדיפות</td><td><code>priority is high</code>, <code>priority is above none</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/Filters" target="_blank" rel="noopener">מסננים</a></td></tr>
+            <tr><td>שילוב של מסננים</td><td><code>(path includes Inbox) OR (tags include #todo)</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/Combining+Filters" target="_blank" rel="noopener">שילוב מסננים</a></td></tr>
+            <tr><td>מיון</td><td><code>sort by due</code>, <code>sort by priority</code>, <code>sort by path reverse</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/Sorting" target="_blank" rel="noopener">מיון תוצאות</a></td></tr>
+            <tr><td>קיבוץ</td><td><code>group by filename</code>, <code>group by due</code>, <code>group by folder reverse</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/Grouping" target="_blank" rel="noopener">קיבוץ תוצאות</a></td></tr>
+            <tr><td>פריסה</td><td><code>show tree</code>, <code>hide edit button</code>, <code>hide backlink</code>, <code>short mode</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/Layout" target="_blank" rel="noopener">פריסה</a></td></tr>
+            <tr><td>הגבלה</td><td><code>limit 20</code> (קיצור של <code>limit to 20 tasks</code>)</td><td><a href="https://publish.obsidian.md/tasks/Queries/Limiting" target="_blank" rel="noopener">הגבלת תוצאות</a></td></tr>
+            <tr><td>ניפוי באגים</td><td><code>explain</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/Explaining+Queries" target="_blank" rel="noopener">הסבר על שאילתות</a></td></tr>
+            <tr><td>דילוג על השאילתה הגלובלית</td><td><code>ignore global query</code></td><td><a href="https://publish.obsidian.md/tasks/Queries/About+Queries" target="_blank" rel="noopener">אודות שאילתות</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>סטטוס.</strong> לפי עמוד המסננים, <code>not done</code> מתאים למשימות שסוג הסטטוס שלהן הוא לביצוע, בתהליך או בהמתנה, ואילו <code>done</code> מתאים לבוצע, לבוטל וללא-משימה.</li>
+        <li><strong>כמה מסננים.</strong> שורות משולבות באמצעות AND משתמע. כדי לבטא OR, השתמשו בתחביר של ״שילוב מסננים״: כל מסנן בסוגריים, וביניהם <code>OR</code>. <code>AND</code>, <code>OR</code>, <code>NOT</code> וגם <code>XOR</code> חייבים להיכתב באותיות גדולות. רוב ההוראות האחרות אינן תלויות באותיות גדולות או קטנות.</li>
+        <li><strong>מיון וקיבוץ.</strong> כמה שורות <code>sort by</code> חלות לפי הסדר, ולראשונה יש העדיפות הגבוהה ביותר. הוסיפו <code>reverse</code> אחרי המאפיין כדי להפוך את הסדר. Tasks תמיד מוסיף את מיון ברירת המחדל שלו אחרי המיון שלכם.</li>
+        <li><strong>מה רץ לפני הבלוק שלכם.</strong> לפי העמוד ״אודות שאילתות״, שאילתה מתחילה ברכיב <strong>השאילתה הגלובלית (Global Query)</strong> מהגדרות התוסף (מושמטת אם <code>ignore global query</code> מופיע), אחריו <strong>ברירות המחדל של קובץ השאילתה (Query File Defaults)</strong> ממאפייני הפתק, ואז ההוראות בבלוק שלכם. לכן מסנן שהוגדר באופן גלובלי חל על כל בלוק שאתם כותבים, גם אם הבלוק עצמו אינו מזכיר אותו.</li>
+      </ul>
+
+      <h2 id="examples">3. שאילתות מוכנות להעתקה</h2>
+      <p>אלה ההגדרות המוכנות של הכלי כקוד רגיל, ולכן הן עובדות בלי JavaScript. החליפו את <code>Inbox</code>, <code>Daily</code> ואת שמות התגיות בשמות שלכם. כל הוראה מופיעה בעמודי התיעוד של Tasks שמקושרים למעלה.</p>
+      <h3>יעד להיום</h3>
+      <p>משימות פתוחות שתאריך היעד שלהן הוא היום.</p>
+      <pre class="guide-code" id="example-today"><code>```tasks
+not done
+due today
+```</code></pre>
+      <h3>באיחור</h3>
+      <p>משימות פתוחות שתאריך היעד שלהן לפני היום, מהאיחור הגדול לקטן.</p>
+      <pre class="guide-code" id="example-overdue"><code>```tasks
+not done
+due before today
+sort by due
+```</code></pre>
+      <h3>השבוע, בקיבוץ לפי תאריך יעד</h3>
+      <p>משימות פתוחות שתאריך היעד שלהן בשבוע הנוכחי, תחת כותרת אחת לכל יום.</p>
+      <pre class="guide-code" id="example-week"><code>```tasks
+not done
+due in this week
+group by due
+```</code></pre>
+      <h3>פתק הנכנס בלבד</h3>
+      <p>משימות פתוחות בכל קובץ שהנתיב שלו כולל <code>Inbox</code>.</p>
+      <pre class="guide-code" id="example-inbox"><code>```tasks
+not done
+path includes Inbox
+```</code></pre>
+      <h3>פתקים יומיים, בקיבוץ לפי שם קובץ</h3>
+      <p>משימות פתוחות מתיקייה ששמה כולל <code>Daily</code>, כותרת אחת לכל פתק.</p>
+      <pre class="guide-code" id="example-daily"><code>```tasks
+not done
+folder includes Daily
+group by filename
+```</code></pre>
+      <h3>ללא תאריך יעד</h3>
+      <p>משימות פתוחות ללא תאריך יעד, ממוינות לפי נתיב הקובץ.</p>
+      <pre class="guide-code" id="example-nodue"><code>```tasks
+not done
+no due date
+sort by path
+```</code></pre>
+      <h3>ממוין לפי עדיפות ואז לפי תאריך יעד</h3>
+      <p>משימות פתוחות שהעדיפות שלהן גבוהה מ״ללא״, ממוינות לפי עדיפות ואז לפי תאריך יעד. בעמוד המיון לא מצוין לאיזה כיוון העדיפות ממוינת, לכן הוסיפו <code>reverse</code> אם אצלכם הסדר יוצא הפוך.</p>
+      <pre class="guide-code" id="example-priority"><code>```tasks
+not done
+priority is above none
+sort by priority
+sort by due
+```</code></pre>
+      <h3>בוצעו השבוע</h3>
+      <p>משימות שהושלמו בשבוע הנוכחי, מקובצות לפי היום שבו בוצעו.</p>
+      <pre class="guide-code" id="example-done"><code>```tasks
+done
+done in this week
+group by done
+```</code></pre>
+      <h3>Inbox או עם התגית #todo</h3>
+      <p>משימות פתוחות שנמצאות בקובץ Inbox או שיש להן התגית <code>#todo</code>. זה דפוס ה-OR מהעמוד ״שילוב מסננים״, שבו כותבים באותיות גדולות את <code>OR</code> וכל מסנן בסוגריים.</p>
+      <pre class="guide-code" id="example-or"><code>```tasks
+not done
+(path includes Inbox) OR (tags include #todo)
+```</code></pre>
+      <h3>תיבת נכנס של שמירות קוליות</h3>
+      <p>משימות פתוחות ב-<code>Inbox</code>, מקובצות לפי קובץ. ראו <a href="#voice">החלק על שמירה בקול</a> כדי להבין איך המשימות מגיעות לשם.</p>
+      <pre class="guide-code" id="example-voice"><code>```tasks
+not done
+path includes Inbox
+group by filename
+```</code></pre>
+      <p>רוצים callout סביב הבלוק? סמנו את אפשרות ה-callout בכלי וראו <a href="/he/blog/obsidian-callout-generator/">מחולל callouts</a> לסוגים ולקיפול. לתצוגות של פתקים בסגנון מסד נתונים, ולא של משימות, ראו <a href="/he/blog/obsidian-bases-generator/">מחולל Bases</a>.</p>
+
+      <h2 id="dates">4. התאריכים שתוסף Tasks קורא</h2>
+      <p>מסנני תאריך רואים רק תאריכים שהתוסף יכול לפענח. <a href="https://publish.obsidian.md/tasks/Getting+Started/Dates" target="_blank" rel="noopener">עמוד התאריכים</a> מפרט את סימני האמוג׳י האלה, שאחרי כל אחד מהם בא תאריך בפורמט <code>YYYY-MM-DD</code>:</p>
+      <ul>
+        <li><code>📅</code> יעד: <code>- [ ] Send invoice 📅 2026-12-01</code></li>
+        <li><code>⏳</code> מתוזמן</li>
+        <li><code>🛫</code> התחלה</li>
+      </ul>
+      <p>לפי אותו עמוד, <code>YYYY-MM-DD</code> הוא הפורמט היחיד ש-Tasks מזהה, וטקסט כמו <code>📅 today</code> אינו מובן. משימה ללא תאריך כזה עדיין מתאימה ל-<code>no due date</code>. כדי להוסיף תאריכים לרשימה קיימת, השתמשו בכלי <a href="/he/blog/markdown-checklist-maker/">יוצר רשימות המשימות ב-Markdown</a>, שיכול לכתוב את תאריך היעד בפורמט Tasks.</p>
+
+      <h2 id="voice">5. איסוף משימות שאתם שומרים בקול</h2>
+      <p>ב־Vox.md, מצב העיבוד <strong>רשימת מטלות</strong> הופך פריט שנשמר לפריטי משימה ב-Markdown מסוג <code>- [ ]</code>. ‏Route יכול לכתוב אותם לפתק שבחרתם, למשל <code>Inbox.md</code>, או לפתק יומי מתגלגל מתחת לכותרת. לאחר מכן תוסף Tasks אוסף אותם.</p>
+      <ol>
+        <li>באפליקציית Vox.md, פתחו את <strong>הגדרות ← Routes</strong> וצרו Route. הגדירו את מצב העיבוד ל-<strong>רשימת מטלות</strong> וגם <strong>החלה על</strong> למצב <strong>קול בלבד</strong>. ראו את <a href="/he/docs/#presets">התיעוד של Routes</a>.</li>
+        <li>כוונו אותו אל <code>Inbox.md</code>, או אל פתק יומי מתגלגל מתחת לכותרת כמו <code>## Tasks</code>. <a href="/he/blog/brain-dump-app-iphone/">אפליקציה לפריקת מחשבות ל-iPhone</a> וגם <a href="/he/blog/append-to-obsidian-daily-note-iphone/">הוספה לפתק יומי ב-Obsidian</a> מדריכים אתכם בהגדרות האלה, והכלי <a href="/he/blog/obsidian-daily-note-template/">מחולל תבניות לפתק יומי</a> כותב את מבנה הפתק.</li>
+        <li>ב-Obsidian, הדביקו את השאילתה הזו בכל פתק:</li>
+      </ol>
+      <pre class="guide-code"><code>```tasks
+not done
+path includes Inbox
+group by filename
+```</code></pre>
+      <p><strong>תאריכים.</strong> Vox.md כותבת משימות מסוג <code>- [ ]</code>. בסרגל Capture, הלחצן <strong>קביעת תאריך יעד</strong> כותב <code>(@yyyy-MM-dd)</code>, כפי שמפורט בעמוד <a href="/he/docs/#quick-capture">התיעוד של Vox.md</a>, ולא את תאריכי האמוג׳י של Tasks. התוסף Tasks עדיין מוצא את המשימות, ולכן מסננים לפי סטטוס, נתיב, כותרת ותגית עובדים. למסננים לפי תאריך יעד כמו <code>due today</code>, הוסיפו תאריכי <code>📅</code> בעצמכם או בעזרת מחולל רשימות המשימות. Vox.md אינה מריצה, מציגה או עורכת שאילתות, ואינה צריכה תוסף: היא רק כותבת Markdown לכספת שלכם. פריטי פעולה מפגישות עובדים באותו אופן, ראו <a href="/he/blog/obsidian-meeting-notes-template/">התבנית לפתקי פגישה</a>.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">שמרו משימות בקול לכספת שלכם עם Vox.md</h2>
+        <p>אמרו את המשימות שלכם בקול והן יגיעו כפריטי <code>- [ ]</code> לקובץ Inbox.md או לפתק היומי שלכם, מוכנות לשאילתת Tasks. ב-iPhone וב-iPad, 3 הפתקים הראשונים שלכם בחינם. לאחר מכן, הקלטה, תמלול ו-Capture דורשים Vox.md ללא הגבלה. חשבונות זכאים מקבלים תקופת ניסיון בחינם של 7 ימים.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_he_5451e7d80133">שמרו משימות בקול לכספת שלכם עם Vox.md</a></p>
+        <p>בונה השאילתות שלמעלה עובד במלואו בלי האפליקציה.</p>
+      </section>
+
+      <h2 id="troubleshooting">6. פתרון בעיות</h2>
+      <ul>
+        <li><strong>התוצאה ריקה.</strong> הוסיפו <code>explain</code> וקראו את הפלט: הוא מציג תאריכים כימים ממשיים בלוח השנה, את הלוגיקה הבוליאנית ואת השאילתה הגלובלית או ברירות המחדל של קובץ השאילתה, אם הוגדרו, שעלולות להסתיר משימות שציפיתם להן. הוסיפו <code>ignore global query</code> כדי לבדוק בלי השאילתה הגלובלית. ודאו גם שהמשימות אינן בתוך בלוק קוד, ושהסטטוס מתאים: <code>not done</code> אינו מציג משימות שבוצעו או בוטלו.</li>
+        <li><strong>אותיות קטנות ב-<code>and</code> או <code>or</code>.</strong> <code>AND</code>, <code>OR</code>, <code>NOT</code> וגם <code>XOR</code> חייבים להיכתב באותיות גדולות, וכל מסנן צריך להיות עטוף בסוגריים: <code>(due today) OR (due tomorrow)</code>. הכלי מזהיר על כך בשורות שאתם מוסיפים בעצמכם.</li>
+        <li><strong>מסנן תאריך לא מוצא דבר.</strong> Tasks קורא את הפורמט <code>YYYY-MM-DD</code> בלבד, עם אפסים מובילים. הצורות <code>📅 today</code> וגם <code>25/11/2026</code> אינן מובנות. כתבו <code>📅 2026-11-25</code>.</li>
+        <li><strong>משימות בבלוק קוד אינן מופיעות.</strong> שורה כמו <code>- [ ] task</code> בתוך בלוק קוד מגודר היא קוד, ולא משימה.</li>
+        <li><strong>סוגריים מעורבים.</strong> לפי העמוד ״שילוב מסננים״, יש להשתמש בסוג אחד של תוחם בכל שורה. אל תשלבו <code>( )</code> עם מירכאות באותה שורה.</li>
+      </ul>
+
+      <h2 id="faq">7. שאלות</h2>
+      <h3>האם צריך את תוסף Tasks כדי להשתמש בכלי?</h3>
+      <p>לא. הכלי כותב טקסט ופועל בדפדפן שלכם. כדי לראות תוצאות צריך שתוסף הקהילה Tasks יהיה מותקן ב-Obsidian.</p>
+      <h3>האם הכלי מעלה את השאילתות שלי?</h3>
+      <p>לא. סקריפט בעמוד הזה בונה את הבלוק במכשיר שלכם, והעמוד אינו מבצע בקשות רשת. טעינה מחדש מוחקת הכול.</p>
+      <h3>איך מציגים משימות שתאריך היעד שלהן השבוע?</h3>
+      <p>השתמשו באפשרות <code>due in this week</code>, כאשר <code>not done</code>. בעמוד המסננים מופיעים <code>this</code>, <code>next</code> וגם <code>last</code> לשבוע, לחודש, לרבעון ולשנה.</p>
+      <h3>Dataview במקום Tasks?</h3>
+      <p>אלה תוספים נפרדים עם תחביר נפרד. בלוק <code>tasks</code> משתמש בתוסף Tasks, ובלוק <code>dataview</code> משתמש ב-Dataview. לשאילתות TASK,‏ TABLE,‏ LIST ו-CALENDAR של Dataview, השתמשו בכלי <a href="/he/blog/obsidian-dataview-query-builder/">בונה שאילתות Dataview ל-Obsidian</a>.</p>
+      <h3>האם Vox.md כותבת את תאריכי האמוג׳י של Tasks?</h3>
+      <p>לא. היא כותבת פריטי <code>- [ ]</code>, והלחצן ״קביעת תאריך יעד״ שלה כותב <code>(@yyyy-MM-dd)</code>. הוסיפו <code>📅</code> עם התאריך בעצמכם אם אתם מסננים לפי תאריך יעד.</p>
+
+      <nav class="toc" aria-label="מדריכים קשורים" id="related"><div class="toc-title">המשך ההגדרה</div><ul>
+        <li><a href="/he/blog/markdown-checklist-maker/">יוצר רשימות המשימות ב-Markdown</a></li>
+        <li><a href="/he/blog/obsidian-bases-generator/">מחולל Obsidian Bases</a></li>
+        <li><a href="/he/blog/obsidian-callout-generator/">מחולל callouts ל-Obsidian</a></li>
+        <li><a href="/he/blog/brain-dump-app-iphone/">אפליקציה לפריקת מחשבות ל-iPhone</a></li>
+        <li><a href="/he/blog/append-to-obsidian-daily-note-iphone/">הוספה לפתק יומי ב-Obsidian ב-iPhone</a></li>
+        <li><a href="/he/blog/obsidian-daily-note-template/">מחולל תבניות הפתק היומי ל-Obsidian</a></li>
+        <li><a href="/he/blog/obsidian-meeting-notes-template/">תבנית לפתקי פגישה ב-Obsidian</a></li>
+      </ul></nav>
+<style>
+.tq-tool:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.tq-tool [hidden], #tq-summary-wrap[hidden], #tq-issues-wrap[hidden], #tq-docs-wrap[hidden] { display: none; }
+.tq-wide { grid-column: 1 / -1; min-width: 0; }
+.mt-output-head[hidden], .tq-output[hidden] { display: none; }
+.tq-tool fieldset { min-width: 0; }
+.tq-tool input[type="text"], .tq-tool input[type="date"], .tq-tool textarea, .tq-tool select { font: inherit; font-family: var(--font-mono); font-size: 16px; color: var(--ink); background: var(--paper); border: 1.5px solid var(--ink); border-radius: 10px; padding: 8px 10px; width: 100%; box-sizing: border-box; min-height: 44px; }
+.tq-tool textarea { resize: vertical; min-height: 90px; }
+.tq-tool input:focus-visible, .tq-tool textarea:focus-visible, .tq-tool select:focus-visible, .tq-output:focus-visible, .tq-tool button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.tq-tool .mt-option { min-height: 44px; }
+.tq-tool .mt-option input { width: 22px; height: 22px; }
+.tq-tool button, .mt-actions button { font: inherit; font-size: 15px; min-height: 44px; padding: 0 18px; cursor: pointer; }
+.tq-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin: 8px 0; align-items: end; }
+.tq-row > * { min-width: 0; }
+.tq-output { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 32rem; overflow: auto; }
+.tq-issues-warn, .tq-issues-error { font-weight: 700; }
+#tq-summary ul { margin: 4px 0; }
+</style>
+<script>
+/* Obsidian Tasks query builder. Runs locally: no network requests. */
+(function () {
+  var FIELDS = ['due', 'scheduled', 'starts', 'happens', 'done'];
+  var NOUN = { due: 'due', scheduled: 'scheduled', starts: 'start', happens: 'happens', done: 'done' };
+  var CONDS = ['today', 'tomorrow', 'before-today', 'before-tomorrow', 'on-or-before-today', 'this-week', 'next-week', 'last-week', 'this-month', 'next-month', 'before-date', 'after-date', 'on-date', 'none', 'has'];
+  var COND_TEXT = { 'today': 'today', 'tomorrow': 'tomorrow', 'before-today': 'before today', 'before-tomorrow': 'before tomorrow', 'on-or-before-today': 'on or before today', 'this-week': 'in this week', 'next-week': 'in next week', 'last-week': 'in last week', 'this-month': 'in this month', 'next-month': 'in next month' };
+  var COND_LABEL = { 'before-date': 'before a date', 'after-date': 'after a date', 'on-date': 'on a date', 'none': 'no date', 'has': 'has a date' };
+  var DATE_CONDS = { 'before-date': 'before', 'after-date': 'after', 'on-date': 'on' };
+  var LOCS = { path: ['path includes', 'path does not include'], folder: ['folder includes', 'folder does not include'], filename: ['filename includes', 'filename does not include'], heading: ['heading includes', 'heading does not include'], tags: ['tags include', 'tags do not include'], description: ['description includes', 'description does not include'] };
+  var LOC_KEYS = ['path', 'folder', 'filename', 'heading', 'tags', 'description'];
+  var RELS = ['', 'above', 'below', 'not'];
+  var LEVELS = ['lowest', 'low', 'none', 'medium', 'high', 'highest'];
+  var SORTS = ['due', 'scheduled', 'start', 'happens', 'priority', 'path', 'filename', 'status', 'status.type', 'urgency', 'description', 'done', 'created'];
+  var GROUPS = ['filename', 'folder', 'path', 'due', 'done', 'scheduled', 'start', 'happens', 'priority', 'heading', 'status', 'tags'];
+  var STATUSES = ['not done', 'done', 'any'];
+
+  function bare(s) { return String(s == null ? '' : s).replace(/[\r\n]+/g, ' ').trim(); }
+  function isDate(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+    if (!m) return false;
+    var d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+    return d.getUTCFullYear() === +m[1] && d.getUTCMonth() === +m[2] - 1 && d.getUTCDate() === +m[3];
+  }
+
+  /* Check one line the user typed. Returns false when the line should be skipped. */
+  function checkExtra(line, issues) {
+    if (/^`{3}/.test(line)) { issues.push({ level: 'info', code: 'i-fence', fill: { line: line } }); return false; }
+    var re = /(^|[)\]}"]\s*|\b(?:AND|OR|XOR)\s+)(and|or|xor|not)\s*(?=[(\[{"])/gi;
+    var m;
+    while ((m = re.exec(line))) {
+      if (m[2] !== m[2].toUpperCase()) { issues.push({ level: 'warn', code: 'w-lower-op', fill: { line: line } }); break; }
+    }
+    if (/\s(AND|OR|XOR)\s/.test(line) && !/^(NOT\s*)?[(\[{"]/.test(line)) issues.push({ level: 'warn', code: 'w-no-delim', fill: { line: line } });
+    if (/^\(/.test(line) && (line.split('(').length !== line.split(')').length)) issues.push({ level: 'warn', code: 'w-parens', fill: { line: line } });
+    else if (/^"/.test(line) && (line.split('"').length - 1) % 2) issues.push({ level: 'warn', code: 'w-parens', fill: { line: line } });
+    var dre = /\b(?:due|scheduled|starts?|happens|done|created)\s+(?:(?:on|in|before|after|or)\s+)*(\d[\d\/.\-]*\d)/gi;
+    while ((m = dre.exec(line))) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(m[1])) issues.push({ level: 'warn', code: 'w-date-format', fill: { date: m[1], line: line } });
+    }
+    return true;
+  }
+
+  /* state -> { lines, output, issues, summary, docs } */
+  function build(state) {
+    state = state || {};
+    var issues = [], docs = {}, summary = [], lines = [], filters = [], dateRows = [];
+    var status = STATUSES.indexOf(state.status) !== -1 ? state.status : 'not done';
+    var or = state.mode === 'or';
+
+    if (state.ignoreGlobal) { lines.push('ignore global query'); summary.push({ code: 's-ignore' }); docs.about = 1; }
+    if (status === 'not done') { lines.push('not done'); summary.push({ code: 's-open' }); docs.filters = 1; }
+    if (status === 'done') { lines.push('done'); summary.push({ code: 's-done' }); docs.filters = 1; }
+
+    (state.dates || []).forEach(function (r) {
+      var field = FIELDS.indexOf(r.field) !== -1 ? r.field : 'due';
+      var cond = CONDS.indexOf(r.cond) !== -1 ? r.cond : 'today';
+      var text, fill = { field: field, date: bare(r.date) };
+      if (cond === 'none') text = 'no ' + NOUN[field] + ' date';
+      else if (cond === 'has') text = 'has ' + NOUN[field] + ' date';
+      else if (DATE_CONDS[cond]) {
+        if (!isDate(bare(r.date))) { issues.push({ level: 'warn', code: bare(r.date) ? 'w-date-bad' : 'w-empty-value', fill: fill }); return; }
+        text = field + ' ' + DATE_CONDS[cond] + ' ' + bare(r.date);
+      } else text = field + ' ' + COND_TEXT[cond];
+      filters.push({ text: text, code: 's-date', fill: { field: 'f-' + field, cond: 'c-' + cond, date: bare(r.date) }, msgFill: true });
+      dateRows.push({ field: field, cond: cond });
+    });
+
+    (state.locs || []).forEach(function (r) {
+      var kind = LOCS[r.kind] ? r.kind : 'path';
+      var value = bare(r.value);
+      if (!value) { issues.push({ level: 'warn', code: 'w-empty-value' }); return; }
+      if (kind === 'tags' && value.charAt(0) !== '#') { value = '#' + value; issues.push({ level: 'info', code: 'i-tag-hash', fill: { tag: value } }); }
+      if (or && /\)$/.test(value)) issues.push({ level: 'warn', code: 'w-paren-end', fill: { value: value } });
+      filters.push({ text: LOCS[kind][r.neg ? 1 : 0] + ' ' + value, code: r.neg ? 's-loc-exc' : 's-loc-inc', fill: { field: 'lf-' + kind, value: value }, msgFill: true });
+    });
+
+    var levels = [];
+    (state.prios || []).forEach(function (r) {
+      var rel = RELS.indexOf(r.rel) !== -1 ? r.rel : '';
+      var level = LEVELS.indexOf(r.level) !== -1 ? r.level : 'none';
+      filters.push({ text: 'priority is ' + (rel ? rel + ' ' : '') + level, code: 's-prio-' + (rel || 'is'), fill: { level: level } });
+      if (!rel) levels.push(level);
+    });
+
+    var seen = {}, unique = [];
+    filters.forEach(function (f) {
+      if (seen[f.text]) { issues.push({ level: 'info', code: 'w-dup', fill: { line: f.text } }); return; }
+      seen[f.text] = 1; unique.push(f);
+    });
+    filters = unique;
+    if (filters.length) docs.filters = 1;
+
+    if (!or) {
+      FIELDS.forEach(function (f) {
+        var mine = dateRows.filter(function (d) { return d.field === f; });
+        var none = mine.some(function (d) { return d.cond === 'none'; });
+        if (mine.length > 1 && none) issues.push({ level: 'warn', code: 'w-conflict-date', fill: { field: f } });
+      });
+      var distinct = levels.filter(function (l, i) { return levels.indexOf(l) === i; });
+      if (distinct.length > 1) issues.push({ level: 'warn', code: 'w-conflict-prio' });
+      if (status === 'not done' && dateRows.some(function (d) { return d.field === 'done' && d.cond !== 'none'; })) issues.push({ level: 'warn', code: 'w-never-done' });
+    }
+    if (status === 'done' && dateRows.some(function (d) { return d.field === 'due' && (d.cond === 'before-today' || d.cond === 'before-tomorrow' || d.cond === 'on-or-before-today'); })) issues.push({ level: 'info', code: 'i-overdue-done' });
+
+    if (or && filters.length >= 2) {
+      lines.push(filters.map(function (f) { return '(' + f.text + ')'; }).join(' OR '));
+      summary.push({ code: 's-or', children: filters });
+      docs.combining = 1;
+    } else {
+      if (or && filters.length === 1) issues.push({ level: 'info', code: 'w-or-single' });
+      filters.forEach(function (f) { lines.push(f.text); summary.push(f); });
+    }
+
+    var extra = String(state.extra || '').split(/\r?\n/).map(bare).filter(Boolean);
+    var hasExtra = false;
+    extra.forEach(function (l) {
+      if (checkExtra(l, issues)) { lines.push(l); summary.push({ code: 's-extra', fill: { line: l } }); hasExtra = true; }
+    });
+
+    var sortSeen = {};
+    [1, 2, 3].forEach(function (n) {
+      var k = state['sort' + n];
+      if (SORTS.indexOf(k) === -1) return;
+      var rev = !!state['sort' + n + 'r'];
+      if (sortSeen[k]) { issues.push({ level: 'info', code: 'w-sort-dup', fill: { key: k } }); return; }
+      sortSeen[k] = 1;
+      lines.push('sort by ' + k + (rev ? ' reverse' : ''));
+      summary.push({ code: rev ? 's-sort-rev' : 's-sort', fill: { key: k } });
+      docs.sorting = 1;
+    });
+    if (GROUPS.indexOf(state.group) !== -1) {
+      lines.push('group by ' + state.group + (state.groupr ? ' reverse' : ''));
+      summary.push({ code: state.groupr ? 's-group-rev' : 's-group', fill: { key: state.group } });
+      docs.grouping = 1;
+    }
+    [['tree', 'show tree', 's-tree'], ['noedit', 'hide edit button', 's-noedit'], ['nobacklink', 'hide backlink', 's-nobacklink'], ['short', 'short mode', 's-short']].forEach(function (x) {
+      if (state[x[0]]) { lines.push(x[1]); summary.push({ code: x[2] }); docs.layout = 1; }
+    });
+    var limitText = bare(state.limit);
+    if (limitText) {
+      if (/^\d+$/.test(limitText) && parseInt(limitText, 10) > 0) {
+        var n = parseInt(limitText, 10);
+        lines.push('limit ' + n); summary.push({ code: 's-limit', fill: { n: n } }); docs.limiting = 1;
+      } else issues.push({ level: 'warn', code: 'w-limit' });
+    }
+    if (state.explain) { lines.push('explain'); summary.push({ code: 's-explain' }); docs.explain = 1; issues.push({ level: 'info', code: 'i-explain' }); }
+
+    var hasFilter = status !== 'any' || filters.length || hasExtra;
+    if (!hasFilter) issues.push({ level: 'warn', code: 'w-no-filter' });
+
+    var block = ['```tasks'].concat(lines, ['```']);
+    var output = block.join('\n');
+    if (state.callout) {
+      var type = /^[A-Za-z][\w-]*$/.test(bare(state.calloutType)) ? bare(state.calloutType) : 'note';
+      var title = bare(state.calloutTitle);
+      output = ['> [!' + type + ']' + (title ? ' ' + title : '')].concat(block.map(function (l) { return '> ' + l; })).join('\n');
+      summary.push({ code: 's-callout', fill: { type: type } });
+    }
+    return { lines: lines, output: output, issues: issues, summary: summary, docs: docs };
+  }
+
+  function blank() {
+    return { status: 'not done', mode: 'and', dates: [], locs: [], prios: [], sort1: '', sort1r: false, sort2: '', sort2r: false, sort3: '', sort3r: false, group: '', groupr: false,
+      tree: false, noedit: false, nobacklink: false, short: false, limit: '', explain: false, ignoreGlobal: false, callout: false, calloutType: 'note', calloutTitle: '', extra: '' };
+  }
+  function make(extra) { var s = blank(); Object.keys(extra).forEach(function (k) { s[k] = extra[k]; }); return s; }
+  function D(field, cond, date) { return { field: field, cond: cond, date: date || '' }; }
+  function L(kind, value, neg) { return { kind: kind, value: value, neg: !!neg }; }
+  function P(rel, level) { return { rel: rel, level: level }; }
+  var PRESETS = {
+    today: { name: 'Due today', state: make({ dates: [D('due', 'today')] }) },
+    overdue: { name: 'Overdue', state: make({ dates: [D('due', 'before-today')], sort1: 'due' }) },
+    week: { name: 'This week by due date', state: make({ dates: [D('due', 'this-week')], group: 'due' }) },
+    inbox: { name: 'Inbox note only', state: make({ locs: [L('path', 'Inbox')] }) },
+    daily: { name: 'Daily notes by file', state: make({ locs: [L('folder', 'Daily')], group: 'filename' }) },
+    nodue: { name: 'No due date', state: make({ dates: [D('due', 'none')], sort1: 'path' }) },
+    priority: { name: 'By priority', state: make({ prios: [P('above', 'none')], sort1: 'priority', sort2: 'due' }) },
+    done: { name: 'Done this week', state: make({ status: 'done', dates: [D('done', 'this-week')], group: 'done' }) },
+    or: { name: 'Inbox or #todo', state: make({ mode: 'or', locs: [L('path', 'Inbox'), L('tags', '#todo')] }) },
+    voice: { name: 'Voice-captured inbox', state: make({ locs: [L('path', 'Inbox')], group: 'filename' }) }
+  };
+  var SHORTEST = make({ dates: [D('due', 'before-tomorrow')] });
+
+  function clone(o) { return JSON.parse(JSON.stringify(o)); }
+
+  if (typeof window !== 'undefined') {
+    window.voxTasks = { build: build, presets: PRESETS, shortest: SHORTEST, blank: blank };
+  }
+
+  var form = document.getElementById('tq-tool');
+  if (!form) return;
+  var state = clone(PRESETS.today.state);
+  var statusEl = document.getElementById('tq-status-msg');
+
+  function message(name, fill) {
+    var el = document.querySelector('#tq-messages [data-message="' + name + '"]');
+    var text = el ? el.textContent : name;
+    if (fill) Object.keys(fill).forEach(function (k) { text = text.split('{' + k + '}').join(fill[k]); });
+    return text;
+  }
+  function say(text) {
+    statusEl.textContent = '';
+    window.setTimeout(function () { statusEl.textContent = text; }, 30);
+  }
+  function el(tag, attrs, children) {
+    var e = document.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) {
+      if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]);
+    });
+    (children || []).forEach(function (c) { e.appendChild(c); });
+    return e;
+  }
+  function options(select, values, labels, none) {
+    select.textContent = '';
+    if (none) select.appendChild(el('option', { value: '', text: message('none') }));
+    values.forEach(function (v, i) { select.appendChild(el('option', { value: v, text: labels ? labels[i] : v })); });
+  }
+  function sel(obj, prop, label, values, labels, none) {
+    var s = el('select', { 'aria-label': label });
+    options(s, values, labels, none);
+    s.value = obj[prop];
+    s.addEventListener('change', function () { obj[prop] = s.value; if (prop === 'cond') rebuild(); else render(); });
+    return s;
+  }
+  function txt(obj, prop, label, extra) {
+    var i = el('input', Object.assign({ type: 'text', 'aria-label': label, autocomplete: 'off', spellcheck: 'false', autocapitalize: 'off' }, extra || {}));
+    i.value = obj[prop] || '';
+    i.addEventListener('input', function () { obj[prop] = i.value; render(); });
+    return i;
+  }
+  function removeBtn(list, i) {
+    var b = el('button', { type: 'button', class: 'btn-secondary', text: message('remove') });
+    b.addEventListener('click', function () { list.splice(i, 1); rebuild(); });
+    return b;
+  }
+  function fill(id, list, make) {
+    var box = document.getElementById(id);
+    box.textContent = '';
+    list.forEach(function (_, i) { box.appendChild(make(list, i)); });
+  }
+  function pairRow(box, obj, keyProp, revProp, label, values) {
+    var s = sel(obj, keyProp, label, values, null, true);
+    var cb = el('input', { type: 'checkbox', 'aria-label': label + ': ' + message('reverse') });
+    cb.checked = !!obj[revProp];
+    cb.addEventListener('change', function () { obj[revProp] = cb.checked; render(); });
+    var lab = el('label', { class: 'mt-option' }, [cb, el('span', { text: message('reverse') })]);
+    box.appendChild(el('div', { class: 'tq-row' }, [s, lab]));
+  }
+
+  function rebuild() {
+    var st = document.getElementById('tq-status');
+    options(st, STATUSES, [message('st-open'), message('st-done'), message('st-any')]);
+    var md = document.getElementById('tq-mode');
+    options(md, ['and', 'or'], [message('mode-and'), message('mode-or')]);
+    fill('tq-date-rows', state.dates, function (list, i) {
+      var r = list[i];
+      var cl = CONDS.map(function (c) { return COND_TEXT[c] || COND_LABEL[c]; });
+      var kids = [sel(r, 'field', message('l-field'), FIELDS), sel(r, 'cond', message('l-cond'), CONDS, cl)];
+      if (DATE_CONDS[r.cond]) {
+        var d = el('input', { type: 'date', 'aria-label': message('l-date') });
+        d.value = r.date || '';
+        d.addEventListener('input', function () { r.date = d.value; render(); });
+        kids.push(d);
+      }
+      kids.push(removeBtn(list, i));
+      return el('div', { class: 'tq-row' }, kids);
+    });
+    fill('tq-loc-rows', state.locs, function (list, i) {
+      var r = list[i];
+      var neg = el('select', { 'aria-label': message('l-locneg') });
+      options(neg, ['0', '1'], [message('loc-inc'), message('loc-exc')]);
+      neg.value = r.neg ? '1' : '0';
+      neg.addEventListener('change', function () { r.neg = neg.value === '1'; render(); });
+      return el('div', { class: 'tq-row' }, [sel(r, 'kind', message('l-locfield'), LOC_KEYS), neg, txt(r, 'value', message('l-locvalue')), removeBtn(list, i)]);
+    });
+    fill('tq-prio-rows', state.prios, function (list, i) {
+      var r = list[i];
+      return el('div', { class: 'tq-row' }, [sel(r, 'rel', message('l-prel'), RELS, ['is', 'is above', 'is below', 'is not']), sel(r, 'level', message('l-plevel'), LEVELS), removeBtn(list, i)]);
+    });
+    var sortBox = document.getElementById('tq-sort-rows');
+    sortBox.textContent = '';
+    [1, 2, 3].forEach(function (n) { pairRow(sortBox, state, 'sort' + n, 'sort' + n + 'r', message('l-sort'), SORTS); });
+    var groupBox = document.getElementById('tq-group-rows');
+    groupBox.textContent = '';
+    pairRow(groupBox, state, 'group', 'groupr', message('l-group'), GROUPS);
+    Array.prototype.forEach.call(form.querySelectorAll('[data-k]'), function (c) {
+      var k = c.getAttribute('data-k');
+      if (c.type === 'checkbox') c.checked = !!state[k]; else c.value = state[k];
+    });
+    render();
+  }
+
+  var code = document.getElementById('tq-output-code');
+  function describe(item) {
+    var f = {};
+    if (item.msgFill) {
+      Object.keys(item.fill).forEach(function (k) { f[k] = k === 'field' || k === 'cond' ? message(item.fill[k], item.fill) : item.fill[k]; });
+    } else f = item.fill;
+    return message(item.code, f);
+  }
+  function summaryList(items) {
+    var ul = el('ul');
+    items.forEach(function (it) {
+      var li = el('li', { text: describe(it) });
+      if (it.children) li.appendChild(summaryList(it.children));
+      ul.appendChild(li);
+    });
+    return ul;
+  }
+  function render() {
+    var r = build(state);
+    code.textContent = r.output;
+    document.getElementById('tq-output').hidden = false;
+    document.getElementById('tq-output-head').hidden = false;
+    var sum = document.getElementById('tq-summary');
+    sum.textContent = '';
+    r.summary.forEach(function (it) {
+      var li = el('li', { text: describe(it) });
+      if (it.children) li.appendChild(summaryList(it.children));
+      sum.appendChild(li);
+    });
+    document.getElementById('tq-summary-wrap').hidden = !r.summary.length;
+    var list = document.getElementById('tq-issues');
+    list.textContent = '';
+    var seen = {};
+    (r.issues.length ? r.issues : [{ level: 'info', code: 'i-ok' }]).forEach(function (it) {
+      var text = message(it.code, it.fill);
+      if (seen[text]) return;
+      seen[text] = true;
+      list.appendChild(el('li', { class: 'tq-issues-' + it.level, text: text }));
+    });
+    document.getElementById('tq-issues-wrap').hidden = false;
+    var any = false;
+    Array.prototype.forEach.call(document.querySelectorAll('#tq-docs [data-doc]'), function (li) {
+      var on = !!r.docs[li.getAttribute('data-doc')];
+      li.hidden = !on;
+      any = any || on;
+    });
+    document.getElementById('tq-docs-wrap').hidden = !any;
+    return r;
+  }
+
+  Array.prototype.forEach.call(form.querySelectorAll('[data-k]'), function (c) {
+    var k = c.getAttribute('data-k');
+    var handler = function () { state[k] = c.type === 'checkbox' ? c.checked : c.value; render(); };
+    c.addEventListener(c.tagName === 'SELECT' || c.type === 'checkbox' ? 'change' : 'input', handler);
+  });
+  var presetBox = document.getElementById('tq-presets');
+  Object.keys(PRESETS).forEach(function (k) {
+    var b = el('button', { type: 'button', class: 'btn-secondary', text: PRESETS[k].name });
+    b.addEventListener('click', function () {
+      state = clone(PRESETS[k].state);
+      rebuild();
+      say(message('preset-loaded', { name: PRESETS[k].name }));
+    });
+    presetBox.appendChild(b);
+  });
+  document.getElementById('tq-add-date').addEventListener('click', function () { state.dates.push(D('due', 'today')); rebuild(); });
+  document.getElementById('tq-add-loc').addEventListener('click', function () { state.locs.push(L('path', '')); rebuild(); });
+  document.getElementById('tq-add-prio').addEventListener('click', function () { state.prios.push(P('above', 'none')); rebuild(); });
+  form.addEventListener('submit', function (event) { event.preventDefault(); });
+
+  document.getElementById('tq-copy').addEventListener('click', function () {
+    var text = code.textContent;
+    function fallback() {
+      var range = document.createRange();
+      range.selectNodeContents(code);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      say(message(ok ? 'copied' : 'copy-failed'));
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say(message('copied')); }, fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  document.getElementById('tq-nojs').hidden = true;
+  form.hidden = false;
+  rebuild();
+})();
+</script>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/he/">דף הבית</a></li>
+        <li><a href="/he/docs/">תיעוד</a></li>
+        <li><a href="/he/blog/">מדריכים</a></li>
+        <li><a href="/he/compare/">השוואה</a></li>
+        <li><a href="/he/privacy">פרטיות</a></li>
+        <li><a href="/he/terms">תנאים</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">תמיכה</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_he_5451e7d80133">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · שמירה מהירה לפתקים מקומיים · התוכן לא מועלה.</div>
+    </div>
+  <details class="language-switcher"><summary>שפה</summary><ul><li><a href="/blog/obsidian-tasks-query-builder/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-tasks-query-builder/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-tasks-query-builder/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-tasks-query-builder/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-tasks-query-builder/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-tasks-query-builder/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-tasks-query-builder/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-tasks-query-builder/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-tasks-query-builder/" lang="he" hreflang="he" aria-current="page">עברית</a></li><li><a href="/hi/blog/obsidian-tasks-query-builder/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-tasks-query-builder/" lang="hu" hreflang="hu">Magyar</a></li><li><a href="/id/blog/obsidian-tasks-query-builder/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-tasks-query-builder/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-tasks-query-builder/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-tasks-query-builder/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-tasks-query-builder/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-tasks-query-builder/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-tasks-query-builder/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-tasks-query-builder/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-tasks-query-builder/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-tasks-query-builder/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-tasks-query-builder/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-tasks-query-builder/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-tasks-query-builder/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-tasks-query-builder/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-tasks-query-builder/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-tasks-query-builder/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-tasks-query-builder/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-tasks-query-builder/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

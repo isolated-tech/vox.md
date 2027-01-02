@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hang átírása az Obsidianban, bizalmasan: felvevő, bővítmények vagy készüléken belüli megoldás | Vox.md</title>
+  <meta name="description" content="Az Obsidian Audio recorder alapbővítménye felvesz, de nem ír át. Hasonlítsd össze a felhőalapú API-t használó bővítményeket, a helyi bővítményeket és egy készüléken belül működő, a tárolódba író alkalmazást, aszerint rendezve, hová kerül a hangod.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/obsidian-transcribe-audio/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Hang átírása az Obsidianban, privát módon: hangrögzítő, bővítmények vagy a készüléken">
+  <meta property="og:description" content="Az Obsidian Audio recorder alapbővítménye felvesz, de nem ír át. Hasonlítsd össze a felhőalapú API-t használó bővítményeket, a helyi bővítményeket és egy készüléken belül működő, a tárolódba író alkalmazást, aszerint rendezve, hová kerül a hangod.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/obsidian-transcribe-audio/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-12-01">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hang átírása az Obsidianban, privát módon: hangrögzítő, bővítmények vagy a készüléken">
+  <meta name="twitter:description" content="Az Obsidian Audio recorder alapbővítménye felvesz, de nem ír át. Hasonlítsd össze a felhőalapú API-t használó bővítményeket, a helyi bővítményeket és egy készüléken belül működő, a tárolódba író alkalmazást, aszerint rendezve, hová kerül a hangod.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hang átírása az Obsidianban, privát módon: hangrögzítő, bővítmények vagy a készüléken",
+  "description": "Az Obsidian Audio recorder alapbővítménye felvesz, de nem ír át. Hasonlítsd össze a felhőalapú API-t használó bővítményeket, a helyi bővítményeket és egy készüléken belül működő, a tárolódba író alkalmazást, aszerint rendezve, hová kerül a hangod.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/obsidian-transcribe-audio/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Hang átírása az Obsidianban, bizalmasan: felvevő, bővítmények vagy készüléken belüli megoldás | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hang átírása az Obsidianban, privát módon: hangrögzítő, bővítmények vagy a készüléken",
+      "item": "https://vox.isolated.tech/hu/blog/obsidian-transcribe-audio/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Hang átírása az Obsidianban, bizalmasan: felvevő, bővítmények vagy készüléken belüli megoldás | Vox.md",
+  "description": "Az Obsidian Audio recorder alapbővítménye felvesz, de nem ír át. Hasonlítsd össze a felhőalapú API-t használó bővítményeket, a helyi bővítményeket és egy készüléken belül működő, a tárolódba író alkalmazást, aszerint rendezve, hová kerül a hangod."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-transcribe-audio/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-transcribe-audio/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_aa04426cc857">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-transcribe-audio/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-transcribe-audio/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-transcribe-audio/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-transcribe-audio/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-transcribe-audio/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-transcribe-audio/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-transcribe-audio/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-transcribe-audio/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-transcribe-audio/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-transcribe-audio/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-transcribe-audio/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-transcribe-audio/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-transcribe-audio/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-transcribe-audio/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-transcribe-audio/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-transcribe-audio/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-transcribe-audio/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-transcribe-audio/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-transcribe-audio/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-transcribe-audio/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-transcribe-audio/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-transcribe-audio/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-transcribe-audio/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-transcribe-audio/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-transcribe-audio/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-transcribe-audio/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-transcribe-audio/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-transcribe-audio/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-transcribe-audio/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Obsidian · Hang átírása · Adatvédelem</div>
+        <h1 class="hero-title">Hang átírása az Obsidianban, privát módon: hangrögzítő, bővítmények vagy a készüléken</h1>
+        <p class="hero-subtitle">Mit tud a beépített felvevő, milyen három módon lesz a hangból szöveg, és pontosan mi hagyja el a készülékedet az egyes esetekben.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-12-01">2026. december 1.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Obsidian-bővítmények: lásd az egyes bővítmények oldalát. Vox.md: iPhone, iPad, Mac vagy Apple Watch.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Hang átírása az Obsidianban, privát módon: hangrögzítő, bővítmények vagy a készüléken">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer">
+        <div class="label">A rövid válasz</div>
+        <p>Az Obsidian alapbővítménye, a <strong>hangfelvevő (Audio recorder)</strong> hangot vesz fel, és beágyazza egy jegyzetbe; a súgóoldala nem ír le semmilyen átírást. Ha szöveget szeretnél, közösségi bővítmény kell (olyan, amely felhőalapú API-t hív, vagy olyan, amely a készülékeden futtat modellt), vagy egy alkalmazás, amely a tárolódba ír. Ha számít az adatvédelem, válassz helyi megoldást.</p>
+      </div>
+      <p>Az Obsidianról vagy egy bővítményről szóló alábbi állítások mindegyike az adott termék saját oldalára hivatkozik, az ellenőrzés napja 2026-12-01. A bővítmények adatlapjai változnak, és ezek külső projektek, ezért telepítés előtt nézd meg őket.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban">
+        <div class="toc-title">Ebben az útmutatóban</div>
+        <ol>
+          <li><a href="#audio-recorder">Mit tud az Obsidian hangfelvevője?</a></li>
+          <li><a href="#three-ways">Háromféleképpen juthatsz átirathoz</a></li>
+          <li><a href="#cloud-plugins">Bővítmények, amelyek API-nak küldik a hangot</a></li>
+          <li><a href="#local-plugins">Bővítmények, amelyek a készülékeden futnak</a></li>
+          <li><a href="#vox-md">Felvétel az Obsidianon kívül, átírás a készüléken</a></li>
+          <li><a href="#privacy">Mi hagyja el a készülékedet?</a></li>
+          <li><a href="#faq">GYIK</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="audio-recorder">Mit tud az Obsidian hangfelvevője?</h2>
+      <p>Az Audio recorder alapbővítmény. Kapcsold be itt: <code>Settings → Core plugins</code>, majd nyisd meg a parancspalettát, és futtasd ezt: <code>Audio recorder: Start recording audio</code>. A befejezéshez futtasd ezt: <code>Audio recorder: Stop recording audio</code>. Forrás: a <a href="https://obsidian.md/help/plugins/audio-recorder">hangfelvevő (Audio recorder) súgóoldala</a>, amely szerint az Obsidian „a felvett hangfájlt a tárolódba menti, és beágyazza az aktív jegyzet végére”. A felvételek a beágyazás eltávolítása után is a tárolóban maradnak; magát a fájlt a fájlkezelőben törölheted.</p>
+      <p>A fájl helyét ez határozza meg: <code>Settings → Files &amp; Links → Default location for new attachments</code>. Forrás: a <a href="https://obsidian.md/help/attachments">mellékletek súgóoldala</a>, amely szerint a mellékletek alapértelmezés szerint a tároló gyökerébe kerülnek.</p>
+      <p>Az a súgóoldal semmit sem mond az átírásról, és azt sem írja, milyen hangformátumban ment a felvevő. Nézd meg a saját felvételed kiterjesztését. Azt, hogy az Obsidian mit tud megnyitni, a hangformátumoknál találod ebben a listában: <a href="https://obsidian.md/help/file-formats">elfogadott fájlformátumok</a> (ellenőrizve: 2026-12-01).</p>
+
+      <h2 id="three-ways">Háromféleképpen juthatsz átirathoz</h2>
+      <p>Aszerint rendezve, hová kerül a hang. A „Nincs megadva” azt jelenti, hogy az általunk megnézett forrásoldal nem írja. A táblázat semmit sem állít a pontosságról vagy a sebességről.</p>
+      <p class="guide-table-hint">Kis képernyőn húzd oldalra a táblázatot.</p>
+      <div class="guide-comparison" role="region" aria-label="A hang átírásának módjai az Obsidianhoz; kis képernyőn görgess vízszintesen" tabindex="0">
+        <table class="comparison">
+          <caption>A hang átírásának módjai az Obsidianhoz, ellenőrizve: 2026-12-01</caption>
+          <thead><tr><th scope="col">&nbsp;</th><th scope="col">Felhőalapú API-t használó bővítmény (példa: nikdanilov Whisper bővítménye)</th><th scope="col">Helyi bővítmény (példa: Offline Whisper)</th><th scope="col">Vox.md</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Hol történik a hang feldolgozása?</th><td>Az általad beállított API-szolgáltatónál (OpenAI, Groq, Azure vagy más, Whisper-kompatibilis API)</td><td>A készülékeden, egy modell letöltése után</td><td>A készülékeden, az esetleg szükséges modell letöltése után</td></tr>
+            <tr><th scope="row">API-kulcs</th><td>Igen, a bővítmény beállításaiban kell megadni</td><td>Nincs megadva</td><td>Nem</td></tr>
+            <tr><th scope="row">Platformok</th><td>Számítógép és mobil</td><td>Számítógép (whisper.cpp) és mobil (WebAssembly)</td><td>iPhone, iPad, Mac, Apple Watch</td></tr>
+            <tr><th scope="row">Működik a tárolóban már meglévő fájlokkal</th><td>Nincs megadva</td><td>Nincs megadva</td><td>Nem automatikusan; importáld a fájlt a Vox.md-be</td></tr>
+            <tr><th scope="row">Az Obsidianon belül fut</th><td>Igen, bővítmény</td><td>Igen, bővítmény</td><td>Nem, külön alkalmazás, amely a tároló mappájába ír</td></tr>
+            <tr><th scope="row">Forrás</th><td><a href="https://github.com/nikdanilov/whisper-obsidian-plugin">README a GitHubon</a></td><td><a href="https://community.obsidian.md/plugins/offline-whisper">A bővítmény oldala</a></td><td><a href="/hu/docs/#models">Modellek</a>, <a href="/hu/docs/#presets">Route-ok</a>, <a href="/hu/docs/#mac">Mac</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="cloud-plugins">Bővítmények, amelyek API-nak küldik a hangot</h2>
+      <p>A <a href="https://github.com/nikdanilov/whisper-obsidian-plugin">Whisper bővítmény (nikdanilov)</a> az egyik példa. A README-je szerint „működik az OpenAI, a Groq, az Azure vagy bármely más, Whisper-kompatibilis API-val”, számítógépen és mobilon is használható, és a beállításaiban kell megadni egy API-kulcsot. Az ilyen bővítménynél a hangod ahhoz a szolgáltatóhoz kerül, amelynek az API-ját beállítod, és rá annak a szolgáltatónak a feltételei vonatkoznak.</p>
+
+      <h2 id="local-plugins">Bővítmények, amelyek a készülékeden futnak</h2>
+      <p>A <a href="https://community.obsidian.md/plugins/offline-whisper">bővítményoldal (Offline Whisper)</a> szerint a bővítmény helyben, Whisper modellekkel írja át a beszédet szöveggé, számítógépen a whisper.cpp-t, mobilon a WebAssemblyn keresztül futó transformers.js-t használja, „minden hangadatot helyben dolgoz fel”, és a modell első letöltése után teljesen offline működésre készült.</p>
+      <p>A bővítmények adatlapjai változnak, és ezek külső projektek, ezért olvasd el magad az aktuális oldalt és az engedélyeket. Ez az útmutató nem rangsorolja a bővítményeket.</p>
+
+      <h2 id="vox-md">Felvétel az Obsidianon kívül, átírás a készüléken, mentés a tárolóba</h2>
+      <p>A Vox.md nem Obsidian-bővítmény. iPhone-ra, iPadre, Macre, Apple Watchra és Androidra készült alkalmazás, amely a készüléken végzi az átírást, és Markdown-fájlt ír egy általad választott mappába, például a tárolódba. Az Obsidian ezután ugyanúgy mutatja a fájlt, mint bármely más jegyzetet.</p>
+      <ol>
+        <li><strong>Állíts be egy Route-ot</strong>, amely a tárolód mappájára mutat. Lásd: <a href="/hu/docs/#presets">Route-ok</a> a dokumentációban, vagy <a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a> a lépésenkénti leírásért.</li>
+        <li><strong>Felvétel</strong> iPhone-on, iPaden, Macen vagy Apple Watchon.</li>
+        <li><strong>Írd át helyben</strong> az Automatikus beállítással (Apple Speech, támogatott iOS 26-os készüléken és nyelven), illetve Whisper vagy Parakeet modellel. Lásd: <a href="/hu/docs/#models">Modellek</a>és <a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a> a választáshoz.</li>
+        <li><strong>Válaszd ki a kimenetet</strong>: új jegyzet, gördülő napi jegyzet vagy egy címsor alatti hely. A napi jegyzet beállításához lásd: <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">hozzáfűzés egy Obsidian napi jegyzethez</a>.</li>
+        <li><strong>Ha szeretnéd, tartsd meg a hangot</strong>, és ágyazd be a jegyzetbe Obsidian-szintaxissal, például: <code>![[recording.m4a]]</code>.</li>
+        <li><strong>Ha szeretnéd, adj hozzá beszélőcímkéket.</strong> A Beszélők azonosítása névtelen, legjobb tudás szerinti címkéket ad hozzá.</li>
+      </ol>
+      <h3>Már meglévő fájl importálása</h3>
+      <p>iPhone-on és iPaden ezt használd: <strong>Hang vagy videó importálása</strong>; Macen pedig ezt: <strong>Hang importálása…</strong>. A dokumentáció szerint az importálás hang- és filmfájlokat fogad. A gyakorlatban ez az Apple rendszerkeretrendszerei által megnyitható formátumokat jelenti, például az M4A-t, az MP3-at, a WAV-ot, az MP4-et és a MOV-ot (az M4A-hoz lásd: <a href="/hu/blog/m4a-to-text/">M4A-ból szöveg iPhone-on vagy Macen</a>). Ha a felvételed az Obsidian felvevőjéből származik, előbb nézd meg a fájl kiterjesztését; ez az útmutató nem állítja, hogy minden, az Obsidian által lejátszható formátum importálható. A Vox.md nem olvas ki magától fájlokat a tárolódból: te választod ki a fájlt. Lásd: <a href="/hu/blog/transcribe-audio-file-mac/">hangfájl átírása Macen</a> a Macre vonatkozó lépésekért.</p>
+      <h3>Kinek érdemes bővítménynél maradnia?</h3>
+      <ul>
+        <li><strong>A Windows- vagy Linux-felhasználóknak.</strong> A Vox.md Apple-készülékeken és Androidon fut, Windowson és Linuxon nem.</li>
+        <li><strong>Mindenkinek, aki az Obsidian elhagyása nélkül szeretne szöveget.</strong> A Vox.md nem ad élő átiratot egy megnyitott Obsidian-jegyzetbe, és nem bővítmény. Ha a tárolódban már meglévő fájlokat az Obsidianon belül írnád át, nézd meg a bővítmények fenti oldalait.</li>
+      </ul>
+      <p>A Vox.md Obsidianhoz való beállításai itt folytatódnak: <a href="/hu/blog/offline-transcription-iphone-markdown/">offline átírás iPhone-on</a>, <a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések az Obsidianba</a>, <a href="/hu/blog/obsidian-meeting-notes-template/">a megbeszélésjegyzet-sablon</a> és <a href="/hu/blog/record-and-transcribe-lectures/">előadások felvétele</a>.</p>
+
+      <h2 id="privacy">Mi hagyja el a készülékedet?</h2>
+      <ul>
+        <li><strong>Felhőalapú API-t használó bővítmény:</strong> a hang az általad beállított API-szolgáltatóhoz kerül, a szolgáltató feltételei szerint.</li>
+        <li><strong>Helyi bővítmény:</strong> az oldala szerint a hang feldolgozása helyben történik; a hálózatot igénylő lépés a modell egyszeri letöltése.</li>
+        <li><strong>Vox.md:</strong> az átírás a készüléken fut, és a rögzített tartalom nem kerül a Vox.md szervereire. A modell egyszeri letöltése közvetlenül a Hugging Face-ről vagy a FluidAudio közvetítésével történik. A Vox.md billentyűzete és annak Teljes hozzáférés beállítása nem része ennek a munkafolyamatnak. Lásd: <a href="/hu/privacy">adatvédelmi irányelvek</a>.</li>
+        <li><strong>A tároló szinkronizálása:</strong> ha a tárolódat az iCloud vagy az Obsidian Sync szinkronizálja, az a szolgáltatás a saját feltételei szerint szinkronizálja az átiratot, és ha megtartottad, a hangot is.</li>
+      </ul>
+
+      <h2 id="faq">GYIK</h2>
+      <h3>Átírja magától az Obsidian a hangot?</h3>
+      <p>A <a href="https://obsidian.md/help/plugins/audio-recorder">hangfelvevő (Audio recorder) súgóoldala</a> csak a felvételt és a beágyazást írja le; átírásról nem szól.</p>
+      <h3>Átírhatok iPhone-on API-kulcs nélkül?</h3>
+      <p>A Vox.md-vel igen: az átírás az iPhone-on fut az Automatikus beállítással, Whisper vagy Parakeet modellel, és nem kell hozzá API-kulcs. Lásd: <a href="/hu/blog/offline-transcription-iphone-markdown/">offline átírás iPhone-on</a>.</p>
+      <h3>Hová kerülnek az Obsidian felvételei?</h3>
+      <p>A tárolódba, az „Új mellékletek alapértelmezett helye” beállítás szerint. Alapértelmezés szerint ez a tároló gyökere.</p>
+      <h3>Kell Obsidian-bővítmény a Vox.md-hez?</h3>
+      <p>Nem. A Vox.md Markdown-fájlokat ír az általad választott mappába, az Obsidian pedig beolvassa őket.</p>
+
+      <p>Több eszközt is összehasonlítanál? Lásd: <a href="/hu/compare/obsidian-voice-notes-apps/">az összes módszer, amellyel hangjegyzeteket vihetsz az Obsidianba</a>, aszerint rendezve, hogy hová kerül a hanganyagod.</p>
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Vedd fel iPhone-on vagy Macen, írasd át a készüléken, mentsd a tárolódba.</h2>
+        <p>Állíts be egy Route-ot, készíts egy rövid próbafelvételt, és nyisd meg a jegyzetet az Obsidianban. A beállítást a <a href="/hu/docs/">dokumentáció</a> ismerteti.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_aa04426cc857">A Vox.md ingyenes letöltése</a></p>
+        <p>7 napos ingyenes próbaidőszak a jogosult fiókoknak · nem kell fiók</p>
+      </section>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók">
+        <div class="toc-title">Folytatás</div>
+        <ul>
+          <li><a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a></li>
+          <li><a href="/hu/blog/transcribe-audio-file-mac/">Hangfájl átírása Macen</a></li>
+          <li><a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a></li>
+          <li><a href="/hu/blog/obsidian-quick-capture-iphone/">iPhone-os rögzítési módok az Obsidianhoz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_aa04426cc857">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-transcribe-audio/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-transcribe-audio/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-transcribe-audio/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-transcribe-audio/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-transcribe-audio/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-transcribe-audio/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-transcribe-audio/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-transcribe-audio/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-transcribe-audio/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-transcribe-audio/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-transcribe-audio/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-transcribe-audio/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-transcribe-audio/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-transcribe-audio/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-transcribe-audio/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-transcribe-audio/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-transcribe-audio/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-transcribe-audio/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-transcribe-audio/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-transcribe-audio/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-transcribe-audio/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-transcribe-audio/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-transcribe-audio/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-transcribe-audio/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-transcribe-audio/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-transcribe-audio/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-transcribe-audio/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-transcribe-audio/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-transcribe-audio/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vox.md-blog: gyorsrögzítés, Obsidian és helyi jegyzetek</title>
+  <meta name="description" content="Útmutatók és termékjegyzetek a gyorsrögzítésről, az Obsidian-munkafolyamatokról, a helyi Markdownról és a privát, készüléken belüli hangátírásról.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Vox.md-blog: gyorsrögzítés és helyi Markdown">
+  <meta property="og:description" content="Gyakorlati jegyzetek arról, hogyan juttass szöveget, hivatkozásokat, médiát és hangot az Obsidianba vagy helyi Markdown-fájlokba.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vox.md-blog: gyorsrögzítés és helyi jegyzetek">
+  <meta name="twitter:description" content="Obsidian-munkafolyamatok, Markdown-rögzítés, termékfrissítések és privát hangeszközök.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": "Vox.md-blog",
+  "description": "Útmutatók és termékjegyzetek a gyorsrögzítésről, az Obsidian-munkafolyamatokról, a helyi Markdownról és a privát hangeszközökről.",
+  "url": "https://vox.isolated.tech/hu/blog/",
+  "publisher": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "blogPost": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian Dataview-lekérdezéskészítő: TABLE, LIST, TASK és CALENDAR",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-dataview-query-builder/",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian Tasks-lekérdezéskészítő: szűrők, dátumok, rendezés és csoportosítás",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-tasks-query-builder/",
+      "datePublished": "2026-11-29"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian Templater-puska: beállítás, szintaxis és másolható példák",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-templater/",
+      "datePublished": "2026-11-28"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian Bases-generátor: szűrők, nézetek és képletek",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-bases-generator/",
+      "datePublished": "2026-11-28"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Gondolatürítő alkalmazás iPhone-ra: mondd ki, és kapj Markdown-feladatlistát",
+      "url": "https://vox.isolated.tech/hu/blog/brain-dump-app-iphone/",
+      "datePublished": "2026-11-27"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian URI-készítő és -ellenőrző: megnyitás, új, hozzáfűzés és napi hivatkozások",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-uri-builder/",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian callout-generátor: minden típus, alias és összecsukási lehetőség",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-callout-generator/",
+      "datePublished": "2026-11-27"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan vegyél fel telefonhívást iPhone-on, és írd át privát módon",
+      "url": "https://vox.isolated.tech/hu/blog/record-phone-call-iphone/",
+      "datePublished": "2026-11-27"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan vegyél fel és írj át előadásokat iPhone-on, iPaden vagy Macen",
+      "url": "https://vox.isolated.tech/hu/blog/record-and-transcribe-lectures/",
+      "datePublished": "2026-11-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan vegyél fel hangot Macen: a saját hangodat vagy egy alkalmazás hangját",
+      "url": "https://vox.isolated.tech/hu/blog/record-audio-on-mac/",
+      "datePublished": "2026-11-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "M4A szöveggé: hangfájl átírása iPhone-on vagy Macen, feltöltés nélkül",
+      "url": "https://vox.isolated.tech/hu/blog/m4a-to-text/",
+      "datePublished": "2026-12-19"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Videó átírása szöveggé iPhone-on vagy Macen, feltöltés nélkül",
+      "url": "https://vox.isolated.tech/hu/blog/transcribe-video-to-text/",
+      "datePublished": "2026-11-25"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Beszédidő-kalkulátor: szavakból percek, és a valódi tempód",
+      "url": "https://vox.isolated.tech/hu/blog/speech-time-calculator/",
+      "datePublished": "2026-11-25"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan írj át egy interjút privát módon, beszélőcímkékkel",
+      "url": "https://vox.isolated.tech/hu/blog/transcribe-interview/",
+      "datePublished": "2026-11-24"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Markdown-táblázatkészítő az Obsidianhoz: beillesztés Excelből, Sheetsből vagy CSV-ből",
+      "url": "https://vox.isolated.tech/hu/blog/markdown-table-maker/",
+      "datePublished": "2026-11-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel",
+      "url": "https://vox.isolated.tech/hu/blog/markdown-checklist-maker/",
+      "datePublished": "2026-11-24"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan alakíts beszédet szöveggé Androidon, egy privát helyi lehetőséggel",
+      "url": "https://vox.isolated.tech/hu/blog/speech-to-text-android/",
+      "datePublished": "2026-12-11"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan alakíts beszédet szöveggé iPaden, egy privát helyi lehetőséggel",
+      "url": "https://vox.isolated.tech/hu/blog/speech-to-text-ipad/",
+      "datePublished": "2026-11-24"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "SRT- és VTT-átalakító szöveggé vagy Markdownná",
+      "url": "https://vox.isolated.tech/hu/blog/srt-vtt-to-text-markdown/",
+      "datePublished": "2026-11-23"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan alakíts beszédet szöveggé iPhone-on, egy privát helyi lehetőséggel",
+      "url": "https://vox.isolated.tech/hu/blog/speech-to-text-iphone/",
+      "datePublished": "2026-11-23"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-properties-generator/",
+      "datePublished": "2026-11-22"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian Markdown-puska: minden szintaxis másológombokkal",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-markdown-cheat-sheet/",
+      "datePublished": "2026-12-04"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol található a tárolód)",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-sync-iphone/",
+      "datePublished": "2026-12-04"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hang átírása az Obsidianban, privát módon: hangrögzítő, bővítmények vagy a készüléken",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-transcribe-audio/",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hangfájl átírása Macen, helyben, Markdownba",
+      "url": "https://vox.isolated.tech/hu/blog/transcribe-audio-file-mac/",
+      "datePublished": "2026-11-22"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan diktálj Macen, és egy privát helyi lehetőség",
+      "url": "https://vox.isolated.tech/hu/blog/dictation-on-mac/",
+      "datePublished": "2026-11-22"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian napijegyzetsablon-generátor",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-daily-note-template/",
+      "datePublished": "2026-11-22"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Kézzel írt jegyzetek az Obsidianba iPhone-ról (Markdown-szövegként)",
+      "url": "https://vox.isolated.tech/hu/blog/handwritten-notes-to-obsidian-iphone/",
+      "datePublished": "2026-11-20"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Vezess privát hangnaplót iPhone-on (Markdownként mentve)",
+      "url": "https://vox.isolated.tech/hu/blog/private-voice-journal-iphone/",
+      "datePublished": "2026-11-20"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Granola-alternatíva, amely a Maceden írja át a megbeszéléseket: Vox.md-összehasonlítás",
+      "url": "https://vox.isolated.tech/hu/compare/granola-alternative/",
+      "datePublished": "2026-12-06"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "AudioPen-alternatívák összehasonlítva: készüléken belüli és felhőalapú hangjegyzet-alkalmazások (2026)",
+      "url": "https://vox.isolated.tech/hu/compare/audiopen-alternative/",
+      "datePublished": "2026-12-03"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Just Press Record-alternatíva, amely Markdownba és az Obsidianba ment: Vox.md-összehasonlítás",
+      "url": "https://vox.isolated.tech/hu/compare/just-press-record-alternative/",
+      "datePublished": "2026-12-02"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Otter.ai-alternatíva, amely a készülékeden ír át: Vox.md-összehasonlítás",
+      "url": "https://vox.isolated.tech/hu/compare/otter-ai-alternative/",
+      "datePublished": "2026-12-01"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Superwhisper-alternatívák összehasonlítva: helyi és felhőalapú diktáló alkalmazások (2026)",
+      "url": "https://vox.isolated.tech/hu/compare/superwhisper-alternative/",
+      "datePublished": "2026-11-30"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hangjegyzetek az Obsidianban: alkalmazások és bővítmények összehasonlítva (2026)",
+      "url": "https://vox.isolated.tech/hu/compare/obsidian-voice-notes-apps/",
+      "datePublished": "2026-12-06"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Gyorsrögzítő alkalmazások az Obsidianhoz iPhone-on, összehasonlítva (2026)",
+      "url": "https://vox.isolated.tech/hu/compare/obsidian-quick-capture-apps/",
+      "datePublished": "2026-12-09"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Offline átíró alkalmazások iPhone-ra, összehasonlítva (2026)",
+      "url": "https://vox.isolated.tech/hu/compare/offline-transcription-apps-iphone/",
+      "datePublished": "2026-12-10"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Whisper Notes-alternatívák összehasonlítva: offline átíró alkalmazások iPhone-ra, Macre és Androidra (2026)",
+      "url": "https://vox.isolated.tech/hu/compare/whisper-notes-alternative/",
+      "datePublished": "2026-12-19"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hangjegyzeteket Markdownná alakító alkalmazások, összehasonlítva (2026)",
+      "url": "https://vox.isolated.tech/hu/compare/voice-notes-to-markdown-apps/",
+      "datePublished": "2026-12-10"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "MacWhisper-alternatíva iPhone-ra és az Obsidianhoz: Vox.md-összehasonlítás",
+      "url": "https://vox.isolated.tech/hu/compare/macwhisper-alternative/",
+      "datePublished": "2026-11-29"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Wispr Flow-alternatívák összehasonlítva: helyi és felhőalapú diktáló alkalmazások (2026)",
+      "url": "https://vox.isolated.tech/hu/compare/wispr-flow-alternative/",
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-12-07"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Whisper vagy Parakeet iPhone-on és Macen: melyik helyi modellt válaszd?",
+      "url": "https://vox.isolated.tech/hu/compare/whisper-vs-parakeet/",
+      "datePublished": "2026-11-20"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian-megbeszélésjegyzetsablon-generátor",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-meeting-notes-template/",
+      "datePublished": "2026-11-19"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Mac-megbeszélések átírása a hang feltöltése nélkül",
+      "url": "https://vox.isolated.tech/hu/blog/transcribe-meetings-mac-obsidian/",
+      "datePublished": "2026-11-18"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan írd át szöveggé az iPhone Hangjegyzetek felvételeit",
+      "url": "https://vox.isolated.tech/hu/blog/transcribe-voice-memos-iphone/",
+      "datePublished": "2026-10-30"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Gyorsrögzítés az Obsidianba iPhone-on: válassz módszert",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-quick-capture-iphone/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hogyan ments iPhone-os hangjegyzeteket az Obsidianba",
+      "url": "https://vox.isolated.tech/hu/blog/voice-notes-to-obsidian-iphone/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Apple Watch-hangjegyzetek küldése az Obsidianba",
+      "url": "https://vox.isolated.tech/hu/blog/apple-watch-obsidian-voice-notes/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Szöveg és hang hozzáfűzése egy Obsidian napi jegyzethez iPhone-on",
+      "url": "https://vox.isolated.tech/hu/blog/append-to-obsidian-daily-note-iphone/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "A legjobb beszédfelismerő alkalmazások iPhone-ra: billentyűzetek összehasonlítva (2026)",
+      "url": "https://vox.isolated.tech/hu/blog/best-voice-to-text-keyboard-iphone/",
+      "datePublished": "2026-06-13"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hang offline átírása Markdownba iPhone-on",
+      "url": "https://vox.isolated.tech/hu/blog/offline-transcription-iphone-markdown/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Hivatkozások, fotók és beolvasások mentése az Obsidianba iPhone-ról",
+      "url": "https://vox.isolated.tech/hu/blog/save-links-photos-obsidian-iphone/",
+      "datePublished": "2026-10-26"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Obsidian-rögzítési sablonok beérkezőhöz, naplóhoz és feladatlistához",
+      "url": "https://vox.isolated.tech/hu/blog/obsidian-capture-templates/",
+      "datePublished": "2026-10-26"
+    }
+  ],
+  "inLanguage": "hu"
+}
+</script>
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/geist.css">
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" title="A Vox.md nyilvános információs API-ja">
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/">
+</head>
+<body>
+
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/" aria-current="page">Blog</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_68a120ac7e20">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+<main>
+  <section class="blog-hero" aria-labelledby="blog-title">
+    <div class="wrap">
+      <p class="hero-label">Vox.md-jegyzetek · Obsidian-munkafolyamatok · Termékfrissítések</p>
+      <h1 class="hero-title" id="blog-title">Jegyzetek a gyorsabb rögzítésről</h1>
+      <p class="hero-subtitle">Termékjegyzetek és gyakorlati útmutatók, hogy kevesebb rendezgetéssel, koppintással és alkalmazásváltással kerüljenek az ötleteid helyi Markdownba.</p>
+      <p class="mono-note"><strong>Válaszd ki a rögzítési munkafolyamatodat.</strong> Válassz a natív Obsidian, a Parancsok és a Vox.md közül, majd kövess egy beállítási útmutatót az iPhone-os hanghoz, a Watch-felvételekhez vagy a napi jegyzetbe irányításhoz.</p>
+    </div>
+  </section>
+
+  <section class="blog-section" aria-labelledby="latest-posts">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 56px; padding-top: 16px; padding-bottom: 96px">
+      <div class="section-head">
+        <p class="section-label">01 / Útmutatók</p>
+        <h2 class="section-title" id="latest-posts">A rögzítési munkafolyamatok itt kezdődnek</h2>
+        <p class="section-kicker">Útmutatók a Vox.md használatához az Obsidiannal, helyi Markdown-mappákkal, a rendszer rögzítőeszközeivel és privát, készüléken belüli hanggal.</p>
+      </div>
+
+      <div class="post-grid">
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-12-03">2026. dec. 3.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-uri-builder/">Obsidian URI-készítő és -ellenőrző: megnyitás, új, hozzáfűzés és napi hivatkozások</a></h3>
+          <p class="post-desc">Készíts obsidian:// hivatkozásokat megnyitáshoz, új jegyzethez, hozzáfűzéshez és a napi jegyzethez, minden érték kódolásával, és ellenőrizd a beillesztett hivatkozások hibáit. Semmi sem kerül feltöltésre.</p>
+          <span class="post-more" aria-hidden="true">Készítsd el a hivatkozásodat →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-12-01">2026. dec. 1.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-dataview-query-builder/">Obsidian Dataview-lekérdezéskészítő: TABLE, LIST, TASK és CALENDAR</a></h3>
+          <p class="post-desc">Készíts Dataview-lekérdezést egy űrlapból: lekérdezéstípus, FROM, WHERE, SORT, GROUP BY és LIMIT. Ellenőrizd a sorrendet, majd másold ki a kódblokkot. Semmi sem kerül feltöltésre.</p>
+          <span class="post-more" aria-hidden="true">Készítsd el a lekérdezésedet →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-29">2026. nov. 29.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-tasks-query-builder/">Obsidian Tasks-lekérdezéskészítő: szűrők, dátumok, rendezés és csoportosítás</a></h3>
+          <p class="post-desc">Készíts lekérdezést a Tasks bővítményhez vezérlőkből: állapot, dátumok, hely, prioritás, rendezés és csoportosítás. Ellenőrizd a hibákat, majd másold ki a kódblokkot. Semmi sem kerül feltöltésre.</p>
+          <span class="post-more" aria-hidden="true">Készítsd el a lekérdezésedet →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Útmutató · <time datetime="2026-11-28">2026. nov. 28.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-templater/">Obsidian Templater-puska: beállítás, szintaxis és másolható példák</a></h3>
+          <p class="post-desc">Állítsd be a Templater bővítményt, ismerd meg a címkéit, és másolj ki nyolc sablont a kimenetükkel együtt: napi, megbeszélés, heti, kérdések, kurzor és beillesztések.</p>
+          <span class="post-more" aria-hidden="true">A Templater használata →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-28">2026. nov. 28.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-bases-generator/">Obsidian Bases-generátor: szűrők, nézetek és képletek</a></h3>
+          <p class="post-desc">Készíts érvényes Obsidian Bases YAML-t szűrőkkel, képletekkel, nézetekkel és összesítésekkel, majd másold ki .base fájlként vagy base kódblokként. Semmi sem kerül feltöltésre.</p>
+          <span class="post-more" aria-hidden="true">Készítsd el a base-edet →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Útmutató · <time datetime="2026-11-27">2026. nov. 27.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/brain-dump-app-iphone/">Gondolatürítő alkalmazás iPhone-ra: mondd ki, és kapj Markdown-feladatlistát</a></h3>
+          <p class="post-desc">Egy 10 perces gondolatürítési módszer, amely bármely alkalmazással működik, majd egy Vox.md Route, amely a hangodból Markdown-jelölőnégyzeteket készít az Obsidianban vagy egy Fájlok-mappában.</p>
+          <span class="post-more" aria-hidden="true">Gondolatürítés hanggal →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-27">2026. nov. 27.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-callout-generator/">Obsidian callout-generátor: minden típus, alias és összecsukási lehetőség</a></h3>
+          <p class="post-desc">Válassz típust, címet, törzsszöveget, összecsukást és beágyazást, és másolj ki egy érvényes &gt; [!type] calloutot. Minden beépített típust és aliast felsorol. Semmi sem kerül feltöltésre.</p>
+          <span class="post-more" aria-hidden="true">Készítsd el a calloutodat →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">iPhone · <time datetime="2026-11-27">2026. nov. 27.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/record-phone-call-iphone/">Hogyan vegyél fel telefonhívást iPhone-on, és írd át privát módon</a></h3>
+          <p class="post-desc">Az Apple beépített hívásfelvétele lépésről lépésre, majd a hang mentése a Jegyzetekből és átírása az iPhone-odon a Vox.md-vel, Markdown-jegyzetként.</p>
+          <span class="post-more" aria-hidden="true">Telefonhívás felvétele →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Diákoknak · <time datetime="2026-11-26">2026. nov. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/record-and-transcribe-lectures/">Hogyan vegyél fel és írj át előadásokat iPhone-on, iPaden vagy Macen</a></h3>
+          <p class="post-desc">Ellenőrizd, hogy szabad-e felvenned, szerezz használható hangot egy előadóteremből, és alakítsd az átiratot Markdown-tanulójegyzetté. A Vox.md a készülékeden ír át.</p>
+          <span class="post-more" aria-hidden="true">Előadások felvétele és átírása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-26">2026. nov. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/markdown-table-maker/">Markdown-táblázatkészítő az Obsidianhoz: beillesztés Excelből, Sheetsből vagy CSV-ből</a></h3>
+          <p class="post-desc">Illessz be táblázatcellákat, CSV-t vagy TSV-t, és másolj ki egy érvényes Markdown-táblázatot, amelyben a wikilinkaliasok és a képméretek függőleges vonalai az Obsidianhoz igazítva, escape-elve vannak, a cellákon belüli sortörések pedig kezelve. Semmi sem kerül feltöltésre.</p>
+          <span class="post-more" aria-hidden="true">Készítsd el a táblázatodat →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Mac · <time datetime="2026-11-26">2026. nov. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/record-audio-on-mac/">Hogyan vegyél fel hangot Macen: a saját hangodat vagy egy alkalmazás hangját</a></h3>
+          <p class="post-desc">Vegyél fel a QuickTime Playerrel, a Hangjegyzetekkel vagy a Shift-Command-5 billentyűkkel, majd rögzítsd helyben egyetlen alkalmazás hangját a mikrofonoddal együtt, és tartsd a hangot egy Markdown-jegyzet mellett.</p>
+          <span class="post-more" aria-hidden="true">Hang felvétele Macen →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Hang · <time datetime="2026-12-19">2026. dec. 19.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/m4a-to-text/">M4A szöveggé: hangfájl átírása iPhone-on vagy Macen, feltöltés nélkül</a></h3>
+          <p class="post-desc">Importálj egy M4A- vagy MP3-fájlt a Vox.md-be, írasd át a készülékeden, és kapj egy saját Markdown-jegyzetet. Az ingyenes Apple-lehetőségekkel kezdődik, és azzal, amit azok nem dokumentálnak.</p>
+          <span class="post-more" aria-hidden="true">M4A szöveggé →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Videó · <time datetime="2026-11-25">2026. nov. 25.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/transcribe-video-to-text/">Videó átírása szöveggé iPhone-on vagy Macen, feltöltés nélkül</a></h3>
+          <p class="post-desc">Importálj egy MP4- vagy MOV-fájlt a Vox.md-be, írasd át a készülékeden, és kapj egy saját Markdown-jegyzetet. Arról is szól, mit tegyél a Fotókban lévő videókkal.</p>
+          <span class="post-more" aria-hidden="true">Videó átírása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-25">2026. nov. 25.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/speech-time-calculator/">Beszédidő-kalkulátor: szavakból percek, és a valódi tempód</a></h3>
+          <p class="post-desc">Számíts ki egy szövegkönyvből perceket, percekből szavakat, vagy mérd meg a saját tempódat egy próba átiratából. Markdownt kezelő szószámlálás; semmi sem kerül feltöltésre.</p>
+          <span class="post-more" aria-hidden="true">Számítsd ki a beszédidődet →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Interjúk · <time datetime="2026-11-24">2026. nov. 24.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/transcribe-interview/">Hogyan írj át egy interjút privát módon, beszélőcímkékkel</a></h3>
+          <p class="post-desc">Módszer a hozzájáruláshoz, a felvételhez, a szó szerinti vagy letisztított szöveghez és az átnézéshez, majd egy készüléken belüli megoldás választható névtelen beszélőcímkékkel és saját Markdown-jegyzettel.</p>
+          <span class="post-more" aria-hidden="true">Interjú átírása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Android-diktálás · <time datetime="2026-12-11">2026. dec. 11.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/speech-to-text-android/">Hogyan alakíts beszédet szöveggé Androidon, egy privát helyi lehetőséggel</a></h3>
+          <p class="post-desc">Kapcsold be a hangalapú gépelést a Gboardban vagy a Samsung billentyűzeten, javítsd meg, ha nem működik, majd hasonlítsd össze a Vox.md-billentyűzettel és a telefonon átíró Route-okkal.</p>
+          <span class="post-more" aria-hidden="true">Android-diktálás beállítása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-24">2026. nov. 24.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/markdown-checklist-maker/">Markdown-ellenőrzőlista-készítő: alakíts bármilyen listát feladatokká, határidőkkel</a></h3>
+          <p class="post-desc">Illessz be egy listát, és másolj ki érvényes - [ ] feladatokat az Obsidianhoz vagy a GitHubhoz, a beágyazás megtartásával és választható Tasks-, Dataview- vagy Reminder-határidőkkel. Semmi sem kerül feltöltésre.</p>
+          <span class="post-more" aria-hidden="true">Készítsd el az ellenőrzőlistádat →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">iPad-diktálás · <time datetime="2026-11-24">2026. nov. 24.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/speech-to-text-ipad/">Hogyan alakíts beszédet szöveggé iPaden, egy privát helyi lehetőséggel</a></h3>
+          <p class="post-desc">Kapcsold be a Diktálást, diktálj Magic Keyboarddal, javítsd meg, ha nem működik, majd hasonlítsd össze a Vox.md-billentyűzettel és a helyi modelleket használó Route-okkal.</p>
+          <span class="post-more" aria-hidden="true">iPad-diktálás beállítása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-23">2026. nov. 23.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/srt-vtt-to-text-markdown/">SRT- és VTT-átalakító szöveggé vagy Markdownná</a></h3>
+          <p class="post-desc">Alakítsd a Zoom, a Teams vagy a YouTube feliratfájlját sima szöveggé vagy beszélőváltásokat jelölő Markdown-átirattá, vagy válts az SRT és a VTT között. Semmi sem kerül feltöltésre.</p>
+          <span class="post-more" aria-hidden="true">Az átalakító megnyitása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">iPhone-diktálás · <time datetime="2026-11-23">2026. nov. 23.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/speech-to-text-iphone/">Hogyan alakíts beszédet szöveggé iPhone-on, egy privát helyi lehetőséggel</a></h3>
+          <p class="post-desc">Kapcsold be a Diktálást lépésről lépésre, javítsd meg, ha nem működik, majd hasonlítsd össze a Vox.md-billentyűzettel és a helyi modelleket használó, jegyzetekbe mentő Route-okkal.</p>
+          <span class="post-more" aria-hidden="true">iPhone-diktálás beállítása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-22">2026. nov. 22.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-properties-generator/">Obsidian-jegyzettulajdonságok (YAML-frontmatter) generátora és ellenőrzője</a></h3>
+          <p class="post-desc">Készíts érvényes tulajdonságokat minden típushoz, vagy illessz be frontmattert, és kapj sorszámozott javításokat az Obsidian súgójának szabályai alapján.</p>
+          <span class="post-more" aria-hidden="true">Az eszköz megnyitása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Obsidian Markdown · <time datetime="2026-12-04">2026. dec. 4.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-markdown-cheat-sheet/">Obsidian Markdown-puska: minden szintaxis másológombokkal</a></h3>
+          <p class="post-desc">Egyetlen táblázat a félkövérhez, kiemeléshez, wikilinkekhez, beágyazásokhoz, lábjegyzetekhez, megjegyzésekhez, matematikához és máshoz, jelölve, hogy csak az Obsidianban működik, vagy szabványos Markdown, javításokkal arra, ami nem jelenik meg.</p>
+          <span class="post-more" aria-hidden="true">A puska megnyitása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Obsidian-szinkronizálás · <time datetime="2026-12-04">2026. dec. 4.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-sync-iphone/">Az Obsidian szinkronizálása iPhone-on: iCloud, Obsidian Sync vagy Git (és hol található a tárolód)</a></h3>
+          <p class="post-desc">Döntési táblázat az Obsidian súgója alapján: hol van a tároló a Fájlok alkalmazásban az egyes módszereknél, megoldások a hiányzó tárolóra, és hogyan adnak hozzá jegyzeteket más alkalmazások.</p>
+          <span class="post-more" aria-hidden="true">Szinkronizálási módszer választása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Obsidian-átírás · <time datetime="2026-12-01">2026. dec. 1.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-transcribe-audio/">Hang átírása az Obsidianban, privát módon: hangrögzítő, bővítmények vagy a készüléken</a></h3>
+          <p class="post-desc">Mit tud az alapbővítményként elérhető hangrögzítő, valamint felhő-API-s bővítmények, helyi bővítmények és egy készüléken belüli alkalmazás aszerint rendezve, hova kerül a hangod.</p>
+          <span class="post-more" aria-hidden="true">A lehetőségek összehasonlítása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Hangfájlok Macen · <time datetime="2026-11-22">2026. nov. 22.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/transcribe-audio-file-mac/">Hangfájl átírása Macen, helyben, Markdownba</a></h3>
+          <p class="post-desc">Nézd meg az ingyenes lehetőségeket a Hangjegyzetekben és a Jegyzetekben, majd importálj egy fájlt a Vox.md-be, és ments helyi átiratot Markdown-jegyzetként.</p>
+          <span class="post-more" aria-hidden="true">Fájl átírása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Mac-diktálás · <time datetime="2026-11-22">2026. nov. 22.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/dictation-on-mac/">Hogyan diktálj Macen, és egy privát helyi lehetőség</a></h3>
+          <p class="post-desc">Kapcsold be az Apple Diktálást lépésről lépésre, javítsd meg, ha nem működik, majd hasonlítsd össze egy Vox.md-billentyűparanccsal, amely helyben ír át, és kimásolja a szöveget.</p>
+          <span class="post-more" aria-hidden="true">Mac-diktálás beállítása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-22">2026. nov. 22.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-daily-note-template/">Obsidian napijegyzetsablon-generátor</a></h3>
+          <p class="post-desc">Készíts napi jegyzetsablont a Core Templates vagy a Templater bővítményhez, és nézd meg előre, milyen fájlnevet és mappát ad a dátumformátumod.</p>
+          <span class="post-more" aria-hidden="true">Készítsd el a sablonodat →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Papírjegyzetek · <time datetime="2026-11-20">2026. nov. 20.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/handwritten-notes-to-obsidian-iphone/">Kézzel írt jegyzetek az Obsidianba iPhone-ról (Markdown-szövegként)</a></h3>
+          <p class="post-desc">Fotózd le a papírlapokat, nézd át a készüléken felismert szöveget, és küldd az általad választott Obsidian-jegyzetbe. Az oldalképet a Dokumentum beolvasása funkcióval őrizheted meg.</p>
+          <span class="post-more" aria-hidden="true">Digitalizáld a jegyzeteidet →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Hangnaplózás · <time datetime="2026-11-20">2026. nov. 20.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/private-voice-journal-iphone/">Vezess privát hangnaplót iPhone-on (Markdownként mentve)</a></h3>
+          <p class="post-desc">Hasonlítsd össze a hangnapló vezetésének módjait, majd írj át az iPhone-odon, és adj minden bejegyzést egy saját, dátumozott Markdown-fájlhoz.</p>
+          <span class="post-more" aria-hidden="true">Hangnapló beállítása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-12-06">2026. dec. 6.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/granola-alternative/">Granola-alternatíva, amely a Maceden írja át a megbeszéléseket: Vox.md-összehasonlítás</a></h3>
+          <p class="post-desc">Mit írnak a Granola saját oldalai az átírási szolgáltatókról, a hangról és a felhőtárhelyről, egy döntési táblázat, és kinek érdemes maradnia. A Vox.md a készüléken ír át egy Mac-hívást, és Markdownt ír.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-12-03">2026. dec. 3.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/audiopen-alternative/">AudioPen-alternatívák összehasonlítva: készüléken belüli és felhőalapú hangjegyzet-alkalmazások (2026)</a></h3>
+          <p class="post-desc">Hangjegyzet-alkalmazások egymás mellett: hol ír át és fogalmaz újra mindegyik, platformok, mentés Markdownba és az Obsidianba, valamint ár, az egyes gyártók saját oldalai alapján. Közzéteszi a Vox.md.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-12-02">2026. dec. 2.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/just-press-record-alternative/">Just Press Record-alternatíva, amely Markdownba és az Obsidianba ment: Vox.md-összehasonlítás</a></h3>
+          <p class="post-desc">Mit írnak a Just Press Record saját oldalai a Watch-átvitelről, az átiratok tárolási helyéről és az exportálásról, egy döntési táblázat, és mikor illenek hozzád a Vox.md Markdown-jegyzetei, és mikor érdemes maradni.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-12-01">2026. dec. 1.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/otter-ai-alternative/">Otter.ai-alternatíva, amely a készülékeden ír át: Vox.md-összehasonlítás</a></h3>
+          <p class="post-desc">Mit írnak az Otter saját oldalai a korlátokról, a megbeszélésbotról és a felhőalapú feldolgozásról, egy döntési táblázat, és mikor illenek hozzád a Vox.md készüléken belül készülő Markdown-jegyzetei, és mikor érdemes az Otternél maradni.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-11-30">2026. nov. 30.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/superwhisper-alternative/">Superwhisper-alternatívák összehasonlítva: helyi és felhőalapú diktáló alkalmazások (2026)</a></h3>
+          <p class="post-desc">Kilenc diktáló alkalmazás aszerint rendezve, hol fut az átírás, platformokkal, árazási modellel és azzal, hogy mentenek-e jegyzetekbe, mindegyik a gyártó saját oldalai alapján.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-12-06">2026. dec. 6.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/obsidian-voice-notes-apps/">Hangjegyzetek az Obsidianban: alkalmazások és bővítmények összehasonlítva (2026)</a></h3>
+          <p class="post-desc">Beépített Gyorsrögzítés, közösségi bővítmények és szinkronizáló alkalmazások aszerint rendezve, hova kerül a hangod, mindegyikhez forrással és ellenőrzési dátummal.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-12-09">2026. dec. 9.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/obsidian-quick-capture-apps/">Gyorsrögzítő alkalmazások az Obsidianhoz iPhone-on, összehasonlítva (2026)</a></h3>
+          <p class="post-desc">A beépített Gyorsrögzítés, célalkalmazások, a Drafts, a Parancsok és a Vox.md aszerint rendezve, hogyan érik el a tárolódat, mindegyikhez forrással és ellenőrzési dátummal.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-12-10">2026. dec. 10.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/offline-transcription-apps-iphone/">Offline átíró alkalmazások iPhone-ra, összehasonlítva (2026)</a></h3>
+          <p class="post-desc">A Hangjegyzetek, a Jegyzetek, a Diktálás, a Whisper Notes, az Aiko, a Superwhisper és a Vox.md aszerint rendezve, mit jelent náluk az offline, mindegyikhez forrással és ellenőrzési dátummal.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-12-19">2026. dec. 19.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/whisper-notes-alternative/">Whisper Notes-alternatívák összehasonlítva: offline átíró alkalmazások iPhone-ra, Macre és Androidra (2026)</a></h3>
+          <p class="post-desc">Melyik „Whisper Notes” melyik, majd hét alkalmazás platform, a hang feldolgozásának helye és kimenet szerint rendezve, mindegyikhez forrással és ellenőrzési dátummal.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-12-10">2026. dec. 10.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/voice-notes-to-markdown-apps/">Hangjegyzeteket Markdownná alakító alkalmazások, összehasonlítva (2026)</a></h3>
+          <p class="post-desc">Tizenegy alkalmazás a kimenet (saját fájl, exportálás vagy az alkalmazásban maradó szöveg) és a hang feldolgozásának helye szerint rendezve, mindegyikhez forrással és ellenőrzési dátummal.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-11-29">2026. nov. 29.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/macwhisper-alternative/">MacWhisper-alternatíva iPhone-ra és az Obsidianhoz: Vox.md-összehasonlítás</a></h3>
+          <p class="post-desc">Mindkettő a készülékeden futtatja a Whispert. Nézd meg, mit írnak a MacWhisper saját oldalai, hol jobb választás, és hogyan rögzít a Vox.md hangot Markdown-jegyzetekbe.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-11-28">2026. nov. 28.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/wispr-flow-alternative/">Wispr Flow-alternatívák összehasonlítva: helyi és felhőalapú diktáló alkalmazások (2026)</a></h3>
+          <p class="post-desc">Kilenc diktáló alkalmazás egyetlen táblázatban, aszerint rendezve, hova kerül a hang, az egyes gyártók saját oldalaira hivatkozva, dátummal. Közzéteszi a Vox.md, amely maga is szerepel köztük.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-11-20">2026. nov. 20.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet iPhone-on és Macen: melyik helyi modellt válaszd?</a></h3>
+          <p class="post-desc">Apple Speech, Whisper vagy Parakeet? Hasonlítsd össze a méreteket, a nyelveket, valamint az élő és a kötegelt használatot, majd próbálj ki két modellt a saját hangfelvételeiden.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Ingyenes eszköz · <time datetime="2026-11-19">2026. nov. 19.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-meeting-notes-template/">Obsidian-megbeszélésjegyzetsablon-generátor</a></h3>
+          <p class="post-desc">Válassz tulajdonságokat és szakaszokat, majd másolj ki egy megbeszélésjegyzet-sablont a Core Templates, a Templater vagy a sima Markdown számára. A teendők feladatként jelennek meg.</p>
+          <span class="post-more" aria-hidden="true">Készítsd el a sablonodat →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Mac-megbeszélések · <time datetime="2026-11-18">2026. nov. 18.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések átírása a hang feltöltése nélkül</a></h3>
+          <p class="post-desc">Írj át egy hívást a Maceden helyi modellel, megbeszélésbot nélkül. Hasonlítsd össze a Vox.md, a MacWhisper, a Superwhisper, a Hangjegyzetek és a whisper.cpp megoldását, majd ments egy Markdown-jegyzetet.</p>
+          <span class="post-more" aria-hidden="true">A Mac-megbeszélések útmutatójának követése →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Meglévő felvételek · <time datetime="2026-10-30">2026. okt. 30.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/transcribe-voice-memos-iphone/">Hogyan írd át szöveggé az iPhone Hangjegyzetek felvételeit</a></h3>
+          <p class="post-desc">Használd az Apple Átirat megtekintése funkcióját iPhone 12-n vagy újabbon, nézd meg, mit tehetsz, ha hiányzik, vagy importáld a hangjegyzetet a Vox.md-be egy privát Markdown-jegyzethez.</p>
+          <span class="post-more" aria-hidden="true">Az importálási útmutató követése →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Itt kezdd · <time datetime="2026-10-26">2026. okt. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-quick-capture-iphone/">Gyorsrögzítés az Obsidianba iPhone-on: válassz módszert</a></h3>
+          <p class="post-desc">Hasonlítsd össze a beépített rögzítést, a Parancsokat és a Vox.md-t, majd válassz részletes beállítási útmutatót a menteni kívánt jegyzethez.</p>
+          <span class="post-more" aria-hidden="true">Rögzítési módszer választása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Összehasonlítás · <time datetime="2026-10-26">2026. okt. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/compare/vox-md-vs-obsidian-quick-capture/">Vox.md vagy az Obsidian Gyorsrögzítés funkciója</a></h3>
+          <p class="post-desc">Mikor elég a beépített lehetőség, hova illik a Vox.md, és milyen beállítást igényelnek az egyes munkafolyamatok.</p>
+          <span class="post-more" aria-hidden="true">Az összehasonlítás elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Obsidian-munkafolyamat · <time datetime="2026-10-26">2026. okt. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/voice-notes-to-obsidian-iphone/">Hogyan ments iPhone-os hangjegyzeteket az Obsidianba</a></h3>
+          <p class="post-desc">Csatlakoztasd a tárolódat, válassz helyi átírást, és küldj egy felvételt új jegyzetbe vagy napi jegyzetbe. Minta-Markdownt, a beállítás korlátait és az Obsidian beépített lehetőségét is tartalmazza.</p>
+          <span class="post-more" aria-hidden="true">A hangjegyzet-útmutató elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Obsidian-munkafolyamat · <time datetime="2026-10-26">2026. okt. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/apple-watch-obsidian-voice-notes/">Apple Watch-hangjegyzetek küldése az Obsidianba</a></h3>
+          <p class="post-desc">Vegyél fel Apple Watchon, és küldj hangjegyzeteket az Obsidianba az iPhone-odon keresztül. Állíts be egy Capture-előbeállítást, ismerd meg a várólistát, és hárítsd el a kézbesítési hibákat.</p>
+          <span class="post-more" aria-hidden="true">Az útmutató elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Obsidian-munkafolyamat · <time datetime="2026-10-26">2026. okt. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Szöveg és hang hozzáfűzése egy Obsidian napi jegyzethez iPhone-on</a></h3>
+          <p class="post-desc">Állíts be egy Vox.md-előbeállítást, amely szöveget vagy hangot fűz egy Obsidian napi jegyzethez. Egyeztesd a fájlneveket, szúrj be címsorok alá, és formázz feladatokat kettőzött előtagok nélkül.</p>
+          <span class="post-more" aria-hidden="true">Az útmutató elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Privát átírás · <time datetime="2026-10-26">2026. okt. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/offline-transcription-iphone-markdown/">Hang offline átírása Markdownba iPhone-on</a></h3>
+          <p class="post-desc">Készítsd elő a helyi átírást a Vox.md-ben, vegyél fel vagy importálj hangot, és ments Markdownt iPhone-on. Ismerd meg a modell-letöltéseket, a mappák elérhetőségét és az offline ellenőrzéseket.</p>
+          <span class="post-more" aria-hidden="true">Az útmutató elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Médiarögzítés · <time datetime="2026-10-26">2026. okt. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/save-links-photos-obsidian-iphone/">Hivatkozások, fotók és beolvasások mentése az Obsidianba iPhone-ról</a></h3>
+          <p class="post-desc">Rögzíts URL-eket, fotókat, fájlokat és dokumentumbeolvasásokat egy Obsidian-tárolóba a Vox.md-vel. Ismerd meg a Markdown-hivatkozásokat, a mellékletek útvonalait, az OCR-t és a fájlszolgáltatói hozzáférést.</p>
+          <span class="post-more" aria-hidden="true">Az útmutató elolvasása →</span>
+        </article>
+        <article class="post-card">
+          <p class="post-meta">Sablonok · <time datetime="2026-10-26">2026. okt. 26.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-capture-templates/">Obsidian-rögzítési sablonok beérkezőhöz, naplóhoz és feladatlistához</a></h3>
+          <p class="post-desc">Másolj ki Markdown-szerkezeteket, és állíts be Vox.md-előtagokat egy Obsidian-beérkezőhöz, napi naplóhoz és feladatlistához. Útvonalrecepteket, időbélyegtokeneket és kimeneti példákat is tartalmaz.</p>
+          <span class="post-more" aria-hidden="true">Az útmutató elolvasása →</span>
+        </article>
+
+        <article class="post-card">
+          <dl class="post-preview" aria-label="Példa rögzítési Route-ra">
+            <div><dt>Route</dt><dd>Daily Inbox</dd></div>
+            <div><dt>Jegyzet</dt><dd>Journal/{period}.md</dd></div>
+            <div><dt>Címsor</dt><dd>## Inbox</dd></div>
+          </dl>
+          <p class="post-meta">Munkafolyamat-útmutató · <time datetime="2026-10-25">2026. okt. 25.</time></p>
+          <h3 class="post-title"><a href="/hu/blog/obsidian-daily-note-iphone/">Rögzítés egy Obsidian napi jegyzetbe iPhone-ról</a></h3>
+          <p class="post-desc">Állíts be egy Route-ot, válassz napi jegyzetet és címsort, ellenőrizd a mentett Markdownt, és állítsd helyre a sikertelen kézbesítéseket.</p>
+          <span class="post-more" aria-hidden="true">A napi jegyzet útmutatójának elolvasása →</span>
+        </article>
+
+        <article class="post-card">
+          <div class="post-preview post-preview-rec" aria-hidden="true">
+            <span class="rec-dot"></span>
+            <span class="rec-text">és a frissített előbeállításlista…</span>
+          </div>
+          <p class="post-meta">Útmutató · <time datetime="2026-06-13">2026. jún. 13.</time> · 6 perc olvasás</p>
+          <h3 class="post-title"><a href="/hu/blog/best-voice-to-text-keyboard-iphone/">A legjobb beszédfelismerő alkalmazások iPhone-ra: billentyűzetek összehasonlítva (2026)</a></h3>
+          <p class="post-desc">Beszédfelismerő alkalmazások és billentyűzetek iPhone-ra, offline használat, Teljes hozzáférés, ár és iOS-verzió szerint összehasonlítva, mindegyikhez forrással. Közzéteszi a Vox.md.</p>
+          <span class="post-more" aria-hidden="true">Útmutató elolvasása →</span>
+        </article>
+      </div>
+
+      <div class="start-here">
+        <div>
+          <p class="section-label">Itt kezdd</p>
+          <h2>Olvasd el a termék- és adatvédelmi jegyzeteket</h2>
+          <p>A kezdőlap és a jogi oldalak elmagyarázzák, hogyan kezeli a Vox.md a rögzítési piszkozatokat, a Markdown-célhelyeket, a mellékleteket, a helyi átírást és a fájlszolgáltatói szinkronizálást.</p>
+        </div>
+        <div class="btn-row" aria-label="Kezdő hivatkozások">
+          <a class="btn-secondary" href="/hu/docs/">Funkciódokumentáció</a>
+          <a class="btn-secondary" href="/hu/#how">Termékbemutató</a>
+          <a class="btn-secondary" href="/hu/privacy">Adatvédelmi irányelvek</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/developers">Fejlesztőknek</a></li>
+        <li><a href="/hu/about">Névjegy</a></li>
+        <li><a href="/hu/contact">Kapcsolat</a></li>
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/" aria-current="page">Blog</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_68a120ac7e20">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Nincs tartalomfeltöltés</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  function checkAnalyticsGate() {
+    fetch('https://img-host.costream.workers.dev/analytics-gate', {
+      cache: 'no-store',
+      priority: 'low',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then(function (response) {
+        return response.ok ? response.json() : { track: false };
+      })
+      .then(function (gate) {
+        if (gate && gate.track) {
+          loadCloudflareBeacon();
+        }
+      })
+      .catch(function () {
+        // Fail closed so excluded IPs are not accidentally tracked.
+      });
+  }
+
+  // Analytics must not compete with the content visitors came to read.
+  function scheduleAnalytics() {
+    requestAnimationFrame(function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(checkAnalyticsGate, { timeout: 2000 });
+      } else {
+        setTimeout(checkAnalyticsGate, 0);
+      }
+    });
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

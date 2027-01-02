@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hangfájl átírása Macen, helyben, Markdownba | Vox.md</title>
+  <meta name="description" content="Nézd meg, mit kínál ingyen a Hangjegyzetek és a Jegyzetek Macen, majd importálj egy meglévő hang- vagy videofájlt a Maces Vox.md-be, írasd át a Maceden a Whisper vagy a Parakeet segítségével, és mentsd saját Markdown-jegyzetként.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/transcribe-audio-file-mac/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Hangfájl átírása Macen, helyben, Markdownba">
+  <meta property="og:description" content="Nézd meg, mit kínál ingyen a Hangjegyzetek és a Jegyzetek Macen, majd importálj egy meglévő hang- vagy videofájlt a Maces Vox.md-be, írasd át a Maceden a Whisper vagy a Parakeet segítségével, és mentsd saját Markdown-jegyzetként.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/transcribe-audio-file-mac/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-11-22">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hangfájl átírása Macen, helyben, Markdownba">
+  <meta name="twitter:description" content="Nézd meg, mit kínál ingyen a Hangjegyzetek és a Jegyzetek Macen, majd importálj egy meglévő hang- vagy videofájlt a Maces Vox.md-be, írasd át a Maceden a Whisper vagy a Parakeet segítségével, és mentsd saját Markdown-jegyzetként.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hangfájl átírása Macen, helyben, Markdownba",
+  "description": "Nézd meg, mit kínál ingyen a Hangjegyzetek és a Jegyzetek Macen, majd importálj egy meglévő hang- vagy videofájlt a Maces Vox.md-be, írasd át a Maceden a Whisper vagy a Parakeet segítségével, és mentsd saját Markdown-jegyzetként.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-22",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/transcribe-audio-file-mac/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Hangfájl átírása Macen, helyben, Markdownba | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hangfájl átírása Macen, helyben, Markdownba",
+      "item": "https://vox.isolated.tech/hu/blog/transcribe-audio-file-mac/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Hangfájl átírása Macen, helyben, Markdownba | Vox.md",
+  "description": "Nézd meg, mit kínál ingyen a Hangjegyzetek és a Jegyzetek Macen, majd importálj egy meglévő hang- vagy videofájlt a Maces Vox.md-be, írasd át a Maceden a Whisper vagy a Parakeet segítségével, és mentsd saját Markdown-jegyzetként."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/transcribe-audio-file-mac/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/transcribe-audio-file-mac/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_5aaec3f62945">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/transcribe-audio-file-mac/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/transcribe-audio-file-mac/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/transcribe-audio-file-mac/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/transcribe-audio-file-mac/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/transcribe-audio-file-mac/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/transcribe-audio-file-mac/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/transcribe-audio-file-mac/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/transcribe-audio-file-mac/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/transcribe-audio-file-mac/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/transcribe-audio-file-mac/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/transcribe-audio-file-mac/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/transcribe-audio-file-mac/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/transcribe-audio-file-mac/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/transcribe-audio-file-mac/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/transcribe-audio-file-mac/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/transcribe-audio-file-mac/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/transcribe-audio-file-mac/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/transcribe-audio-file-mac/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/transcribe-audio-file-mac/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/transcribe-audio-file-mac/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/transcribe-audio-file-mac/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/transcribe-audio-file-mac/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/transcribe-audio-file-mac/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/transcribe-audio-file-mac/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/transcribe-audio-file-mac/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/transcribe-audio-file-mac/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/transcribe-audio-file-mac/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/transcribe-audio-file-mac/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/transcribe-audio-file-mac/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Mac · Hangfájlok · Helyi átírás</div>
+        <h1 class="hero-title">Hangfájl átírása Macen, helyben, Markdownba</h1>
+        <p class="hero-subtitle">Először az ingyenes beépített lehetőségek, majd egy helyi megoldás, amellyel egy már meglévő fájlból Markdown-jegyzet lesz az Obsidianban vagy bármelyik mappában.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-11-22">2026. november 22.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Vox.md: macOS 14 vagy újabb · letöltött beszédmodell. Az Apple beépített átírásához lásd az Apple támogatási oldalait a Macedhez és a nyelvedhez.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Hangfájl átírása Macen, helyben, Markdownba">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p>Az Apple Hangjegyzetek és Jegyzetek alkalmazása Macen ingyen át tud írni hanganyagot, és ez sokaknak elég. Ha egy meglévő hang- vagy videofájlból Markdown-jegyzetet készítenél, nyisd meg a Maces Vox.md-t, és válaszd ezt: <strong>Hang importálása…</strong> a menüsorban (vagy importáld a fájlt a Capture-munkaterületen), írasd át egy helyi Whisper- vagy Parakeet-modellel, nézd át a szöveget, majd küldd el a Route-od jegyzetébe.</p>
+      </div>
+      <p>Az Apple alábbi adatai az Apple támogatási oldalairól származnak: <a href="https://support.apple.com/guide/voice-memos/vm4a03609f0d/mac">Átirat megtekintése a Mac Hangjegyzetek alkalmazásában</a> és <a href="https://support.apple.com/guide/notes/apdb5106e334/mac">Hang rögzítése és átírása a Mac Jegyzetek alkalmazásában</a>, 2026. november 22-én olvasva. Az Apple oldalai változhatnak, ezért nézd meg, mi érvényes a te Macedre. A Vox.md lépéseinek alapja: <a href="/hu/docs/#mac">Mac-dokumentáció</a>.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#built-in">Ingyenes lehetőségek, amelyek már ott vannak a Maceden</a></li>
+        <li><a href="#choose">Melyik módszer illik hozzád?</a></li>
+        <li><a href="#prepare">A Maces Vox.md előkészítése</a></li>
+        <li><a href="#import">A fájl importálása és átírása</a></li>
+        <li><a href="#verify">A Markdown-jegyzet ellenőrzése</a></li>
+        <li><a href="#privacy">Mi hagyja el a Macedet</a></li>
+        <li><a href="#troubleshooting">Hibaelhárítás</a></li>
+        <li><a href="#related">Kapcsolódó útmutatók</a></li>
+      </ol></nav>
+
+      <p>A felvételt még el kell készítened? Lásd: <a href="/hu/blog/record-audio-on-mac/">hang felvétele Macen</a>.</p>
+
+      <h2 id="built-in">Ingyenes lehetőségek, amelyek már ott vannak a Maceden</h2>
+      <h3>Hangjegyzetek</h3>
+      <p>Az Apple Hangjegyzetekről szóló oldala szerint felvétel közben kattints az <strong>Átirat</strong> gombra, ha élőben szeretnéd látni a szöveget, vagy jelölj ki egy kész felvételt, és kattints ugyanerre a gombra. A felvételek listájában a címben vagy az átiratban szereplő szövegre is kereshetsz, az átirat szövegét pedig kijelöléssel és Control-kattintással másolhatod, ezt választva: <strong>Másolás</strong>. Az Apple szerint ha olyan felvételt nyitsz meg, amely macOS 14 vagy korábbi rendszeren, illetve az átírást nem támogató készüléken készült, a Hangjegyzetek automatikusan átírja, a hangátírás pedig nem érhető el minden országban vagy régióban.</p>
+      <h3>Jegyzetek</h3>
+      <p>Az Apple Jegyzetekről szóló oldala a jegyzeten belüli hangfelvételt írja le: kattints a Melléklet gombra, válaszd ezt: <strong>Hang felvétele</strong>, készítsd el a felvételt, majd kattints az Átirat gombra az átirat megtekintéséhez. Az oldal szerint a hangátírás M1-es vagy újabb chippel rendelkező Mac gépeken érhető el, az ott felsorolt készüléknyelveken. Ha az Átirat gomb nem jelenik meg, az Apple szerint a Maced nem felel meg a minimális követelményeknek, vagy nem észlel támogatott nyelvet.</p>
+      <h3>A korlátok</h3>
+      <p>A szöveg ezekben az alkalmazásokban marad, amíg ki nem másolod. A Jegyzeteknél az Apple szerint a hangfelvétel törlése az átiratot is törli. Hogy a két alkalmazás milyen fájltípusokat tud behozni, azt az Apple oldalaiból nem tudjuk alátámasztani, ezért a saját felvételedhez nézz utána; ez az útmutató erről nem állít semmit.</p>
+      <p>Végső megoldásként van, aki lejátssza a hangot, és egy szövegszerkesztőbe diktálja. Ez kerülőút, nem fájlátírás; lásd: <a href="/hu/blog/dictation-on-mac/">diktálás Macen</a> – ha maga a diktálás érdekel.</p>
+
+      <h2 id="choose">Melyik módszer illik hozzád?</h2>
+      <p>A táblázat csak azt sorolja fel, amit az Apple oldalai vagy a Vox.md dokumentációja állít. A „Nincs dokumentálva” azt jelenti, hogy a hivatkozott forrás nem írja. A pontosságról és a sebességről nem állít semmit.</p>
+      <p class="guide-table-hint">Kis képernyőn húzd oldalra a táblázatot.</p>
+      <div class="guide-comparison" role="region" aria-label="Maces hangátírási lehetőségek összehasonlítása; kis képernyőn görgess vízszintesen" tabindex="0">
+        <table class="comparison">
+          <caption>Maces hangátírási lehetőségek, ellenőrizve 2026. november 22-én</caption>
+          <thead><tr><th scope="col">&nbsp;</th><th scope="col">Hangjegyzetek</th><th scope="col">Jegyzetek</th><th scope="col">Vox.md Macre</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Hová kerül a szöveg</th><td>A Hangjegyzetekbe; te másolod ki</td><td>A jegyzetbe, a hangfelvétellel együtt</td><td>Markdown-jegyzetbe az általad választott mappában vagy tárolóban</td></tr>
+            <tr><th scope="row">Mi fut a Macen</th><td>Nincs dokumentálva</td><td>Nincs dokumentálva</td><td>Az átírás, egy általad letöltött Whisper- vagy Parakeet-modellel</td></tr>
+            <tr><th scope="row">Fájlimportálás</th><td>Nincs dokumentálva</td><td>Nincs dokumentálva</td><td>A Hang importálása… hang- és videofájlokat fogad</td></tr>
+            <tr><th scope="row">Markdown-kimenet</th><td>Nincs dokumentálva</td><td>Nincs dokumentálva</td><td>Igen</td></tr>
+            <tr><th scope="row">Beszélőcímkék</th><td>Nincs dokumentálva</td><td>Nincs dokumentálva</td><td>Választható, a Beszélők azonosításával (lásd: <a href="/hu/blog/transcribe-interview/">interjúátírás</a>)</td></tr>
+            <tr><th scope="row">Költség</th><td>A macOS része</td><td>A macOS része</td><td>Heti vagy éves előfizetés 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Ha a szövegnek elég a Hangjegyzetekben vagy a Jegyzetekben lennie, használd azokat. A Vox.md akkor való neked, ha saját, egyszerű fájlt, egy konkrét helyi modellt szeretnél, vagy a tárolódban kell a szöveg.</p>
+
+      <h2 id="prepare">A Maces Vox.md előkészítése</h2>
+      <ol>
+        <li><strong>Telepítsd.</strong> A Maces Vox.md-hez macOS 14 vagy újabb kell. Az alábbi App Store-hivatkozásról szerezheted be.</li>
+        <li><strong>Tölts le egy modellt.</strong> Nyisd meg: <strong>Beállítások → Modellek</strong> és tölts le egyet: Whisper a Tiny (75 MB) modelltől a Large v3 Turbo (1,6 GB) modellig, Parakeet v2 (körülbelül 800 MB, angol) vagy Parakeet v3 (körülbelül 800 MB, 25 nyelv). Az átírás nyelvét ugyanezen a képernyőn állítsd be. A Whisper a támogatott Maceken Metal-gyorsítást használ. A modell letöltése az egyetlen hálózati lépés. Lásd: <a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a> a választáshoz. <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a> futtatja a Whisper-modelleket, a <a href="https://github.com/FluidInference/FluidAudio">FluidAudio</a> pedig a Parakeetet.</li>
+        <li><strong>Válassz vagy hozz létre egy Route-ot.</strong> A Route tartalmazza a célmappát vagy a tárolót és a céljegyzetet: új jegyzetet, gördülő napi jegyzetet vagy egy meglévő jegyzet valamelyik címsorát. Lásd: <a href="/hu/docs/#presets">Route-ok a dokumentációban</a>.</li>
+      </ol>
+      <p>A MacWhisperrel vetnéd össze? <a href="/hu/compare/macwhisper-alternative/">MacWhisper-alternatíva iPhone-ra és az Obsidianhoz</a> bemutatja, melyik alkalmazás mire készült, a feliratexportálást is beleértve.</p>
+      <p>Hanganyag helyett már van feliratfájlod (.srt vagy .vtt)? Nem kell semmit átírnod; erre való ez az eszköz: <a href="/hu/blog/srt-vtt-to-text-markdown/">SRT- és VTT-átalakító szöveggé vagy Markdownná</a> – a böngésződben megtisztítja a fájlt.</p>
+      <p>Ha a fájl az Obsidian Hangrögzítőjéből származik, <a href="/hu/blog/obsidian-transcribe-audio/">ez az útmutató a hang átírásáról az Obsidianban</a> bemutatja a bővítményes és a készüléken belüli lehetőségeket.</p>
+      <section class="cta" aria-labelledby="guide-cta-mid">
+        <h2 id="guide-cta-mid">Szerezd be a Maces Vox.md-t.</h2>
+        <p>A 7 napos ingyenes próbaidőszak elég egy felvétel kipróbálásához.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_5aaec3f62945">Szerezd be a Vox.md-t Macre</a></p>
+      </section>
+
+      <h2 id="import">A fájl importálása és átírása</h2>
+      <ol>
+        <li><strong>Importálj.</strong> A Vox.md menüsorában válaszd ezt: <strong>Hang importálása…</strong>, vagy importáld, illetve húzd a hanganyagot a Capture-munkaterületre. A dokumentáció szerint hang- és videofájlokat is fogad, és ezek ugyanazon a helyi átíráson mennek keresztül, mint a felvételek. Kifejezetten videofájlokhoz lásd: <a href="/hu/blog/transcribe-video-to-text/">videó átírása szöveggé</a>. Van egy M4A-fájlod az iPhone-odról? Lásd: <a href="/hu/blog/m4a-to-text/">M4A-ból szöveg iPhone-on vagy Macen</a>.</li>
+        <li><strong>Válaszd a Hozzáadás a piszkozathoz vagy az Azonnali küldés lehetőséget.</strong> Ha ez áll: <strong>Azonnali küldés</strong> az átirat az elkészültekor azonnal célba ér. A másik lehetőség: <strong>Hozzáadás a piszkozathoz</strong> – így előbb átnézheted. A neveket, számokat és dátumokat vesd össze a hanganyaggal.</li>
+        <li><strong>Nem kötelező: Beszélők azonosítása.</strong> Kapcsold be ezt: <strong>Beszélők azonosítása</strong> a Route-nál, ha névtelen, a lehetőségekhez mért pontosságú beszélőcímkéket szeretnél. Első alkalommal egy külön modellt készít elő. Ha nem tud futni, az egyszerű átirat megmarad, az ok pedig a Könyvtárban látható.</li>
+        <li><strong>Nem kötelező: feldolgozási mód.</strong> Egy Route az Eredeti megtartása, a Letisztított szöveg, a Megbeszélésjegyzet, a Teendőlista vagy az Egyéni utasítás módot használhatja. Az Apple Intelligence-módokhoz kompatibilis, macOS 26-ot futtató hardver kell. Enélkül a Teendőlista és a Megbeszélésjegyzet beépített formázót használ, a Letisztított szöveg és az Egyéni utasítás pedig megtartja az eredeti szöveget.</li>
+        <li><strong>Küldd el.</strong> A Command-Return lenyomásával küldheted a rögzítést a Route jegyzetébe.</li>
+      </ol>
+
+      <h2 id="verify">A Markdown-jegyzet ellenőrzése</h2>
+      <p>Válaszd ezt: <strong>Utolsó export megjelenítése</strong> a menüsorban, vagy keresd meg a bejegyzést a Könyvtárban, és mutasd meg a Finderben, majd nyisd meg a fájlt az Obsidianban. Ha csak a szöveg kell, válaszd ezt: <strong>Utolsó átirat másolása</strong>. Ha egy felvételből kitölthető jegyzetszerkezetet keresel, lásd: <a href="/hu/blog/obsidian-meeting-notes-template/">megbeszélésjegyzetsablon-generátor</a>.</p>
+      <p>Ha a felvétel egy előadás próbája, illeszd be az átiratot és a felvétel hosszát ide: <a href="/hu/blog/speech-time-calculator/">beszédidő-kalkulátor</a> és megmérheted a percenkénti szószámodat, valamint a szöveged beszédidejét a saját tempódban.</p>
+
+      <h2 id="privacy">Mi hagyja el a Macedet</h2>
+      <p>Az átírás a Macen fut, és a Vox.md nem küld rögzített tartalmat a Vox.md szervereire. A modellek letöltése a Hugging Face vagy a FluidAudio infrastruktúrájához kapcsolódik. Ha a célmappa az iCloudon vagy más szolgáltatáson keresztül szinkronizálódik, a fájlt az a szolgáltatás a saját feltételei szerint kezeli. Lásd: <a href="/hu/privacy">adatvédelmi irányelvek</a>.</p>
+
+      <h2 id="troubleshooting">Hibaelhárítás</h2>
+      <ul>
+        <li><strong>Nincs átirat, vagy rossz a nyelve.</strong> Ellenőrizd a Beállítások → Modellek alatt, hogy van-e letöltött és kiválasztott modell, és be van-e állítva a nyelv.</li>
+        <li><strong>Nem jelenik meg jegyzet.</strong> Ellenőrizd a Route célmappáját, és hogy a Vox.md hozzáfér-e.</li>
+        <li><strong>Egy hosszú fájl sokáig tart.</strong> A nagyobb modelleknek több idő kell egy hosszú felvételhez. Előbb próbálj ki egy kisebbet, aztán hasonlítsd össze őket.</li>
+        <li><strong>Nincs aktív csomag.</strong> A felvételhez, az átíráshoz és a Capture funkcióhoz Vox.md Korlátlan szükséges. Az App Store-ban látható ár az irányadó; lásd: <a href="/hu/docs/#pricing-limits">csomagok és árak</a>.</li>
+      </ul>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Készíts a felvételből saját jegyzetet.</h2>
+        <p>Kezdd egy rövid, nem érzékeny felvétellel az ingyenes próbaidőszakban, majd nyisd meg a Markdown-fájlt.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_5aaec3f62945">Szerezd be a Vox.md-t Macre</a></p>
+      </section>
+      <p>Egy óra felvételét írnád át? Lásd: <a href="/hu/blog/record-and-transcribe-lectures/">előadások felvétele és átírása</a>, azt is beleértve, hogy szabad-e felvételt készítened.</p>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytatás</div><ul>
+        <li><a href="/hu/blog/transcribe-meetings-mac-obsidian/">Inkább élő hívást vennél fel: Mac-megbeszélések az Obsidianba</a></li>
+        <li><a href="/hu/blog/dictation-on-mac/">Diktálás Macen</a></li>
+        <li><a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a></li>
+        <li><a href="/hu/blog/transcribe-voice-memos-iphone/">iPhone-os hangjegyzetek átírása Markdown-fájlba</a></li>
+        <li><a href="/hu/blog/obsidian-meeting-notes-template/">Obsidian-megbeszélésjegyzetsablon-generátor</a></li>
+        <li><a href="/hu/blog/transcribe-interview/">Interjú átírása privát módon, beszélőcímkékkel</a></li>
+        <li><a href="/hu/docs/#mac">Mac-dokumentáció</a></li>
+      </ul></nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_5aaec3f62945">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/transcribe-audio-file-mac/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/transcribe-audio-file-mac/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/transcribe-audio-file-mac/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/transcribe-audio-file-mac/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/transcribe-audio-file-mac/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/transcribe-audio-file-mac/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/transcribe-audio-file-mac/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/transcribe-audio-file-mac/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/transcribe-audio-file-mac/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/transcribe-audio-file-mac/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/transcribe-audio-file-mac/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/transcribe-audio-file-mac/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/transcribe-audio-file-mac/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/transcribe-audio-file-mac/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/transcribe-audio-file-mac/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/transcribe-audio-file-mac/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/transcribe-audio-file-mac/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/transcribe-audio-file-mac/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/transcribe-audio-file-mac/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/transcribe-audio-file-mac/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/transcribe-audio-file-mac/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/transcribe-audio-file-mac/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/transcribe-audio-file-mac/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/transcribe-audio-file-mac/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/transcribe-audio-file-mac/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/transcribe-audio-file-mac/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/transcribe-audio-file-mac/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/transcribe-audio-file-mac/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/transcribe-audio-file-mac/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

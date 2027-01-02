@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple Watch-hangjegyzetek küldése az Obsidianba | Vox.md</title>
+  <meta name="description" content="Vegyél fel Apple Watchon, és küldj hangjegyzeteket az Obsidianba az iPhone-odon keresztül. Állíts be egy Capture-előbeállítást, ismerd meg a várólistát, és hárítsd el a kézbesítési hibákat.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/apple-watch-obsidian-voice-notes/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Apple Watch-hangjegyzetek küldése az Obsidianba">
+  <meta property="og:description" content="Vegyél fel Apple Watchon, és küldj hangjegyzeteket az Obsidianba az iPhone-odon keresztül. Állíts be egy Capture-előbeállítást, ismerd meg a várólistát, és hárítsd el a kézbesítési hibákat.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/apple-watch-obsidian-voice-notes/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/watch-ready.png">
+  <meta property="article:published_time" content="2026-10-26">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apple Watch-hangjegyzetek küldése az Obsidianba">
+  <meta name="twitter:description" content="Vegyél fel Apple Watchon, és küldj hangjegyzeteket az Obsidianba az iPhone-odon keresztül. Állíts be egy Capture-előbeállítást, ismerd meg a várólistát, és hárítsd el a kézbesítési hibákat.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/watch-ready.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Apple Watch-hangjegyzetek küldése az Obsidianba",
+  "description": "Vegyél fel Apple Watchon, és küldj hangjegyzeteket az Obsidianba az iPhone-odon keresztül. Állíts be egy Capture-előbeállítást, ismerd meg a várólistát, és hárítsd el a kézbesítési hibákat.",
+  "image": "https://vox.isolated.tech/screenshots/watch-ready.png",
+  "datePublished": "2026-10-26",
+  "dateModified": "2026-10-26",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/apple-watch-obsidian-voice-notes/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Apple Watch-hangjegyzetek küldése az Obsidianba | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Apple Watch-hangjegyzetek küldése az Obsidianba",
+      "item": "https://vox.isolated.tech/hu/blog/apple-watch-obsidian-voice-notes/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Apple Watch-hangjegyzetek küldése az Obsidianba | Vox.md",
+  "description": "Vegyél fel Apple Watchon, és küldj hangjegyzeteket az Obsidianba az iPhone-odon keresztül. Állíts be egy Capture-előbeállítást, ismerd meg a várólistát, és hárítsd el a kézbesítési hibákat."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/apple-watch-obsidian-voice-notes/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/apple-watch-obsidian-voice-notes/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_267f01bcd146">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/apple-watch-obsidian-voice-notes/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/apple-watch-obsidian-voice-notes/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/apple-watch-obsidian-voice-notes/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/apple-watch-obsidian-voice-notes/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/apple-watch-obsidian-voice-notes/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/apple-watch-obsidian-voice-notes/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/apple-watch-obsidian-voice-notes/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/apple-watch-obsidian-voice-notes/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/apple-watch-obsidian-voice-notes/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/apple-watch-obsidian-voice-notes/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/apple-watch-obsidian-voice-notes/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/apple-watch-obsidian-voice-notes/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/apple-watch-obsidian-voice-notes/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/apple-watch-obsidian-voice-notes/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/apple-watch-obsidian-voice-notes/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/apple-watch-obsidian-voice-notes/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/apple-watch-obsidian-voice-notes/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/apple-watch-obsidian-voice-notes/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/apple-watch-obsidian-voice-notes/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/apple-watch-obsidian-voice-notes/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/apple-watch-obsidian-voice-notes/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/apple-watch-obsidian-voice-notes/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/apple-watch-obsidian-voice-notes/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/apple-watch-obsidian-voice-notes/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/apple-watch-obsidian-voice-notes/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/apple-watch-obsidian-voice-notes/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/apple-watch-obsidian-voice-notes/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/apple-watch-obsidian-voice-notes/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/apple-watch-obsidian-voice-notes/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Apple Watch · Hangrögzítés · Obsidian</div>
+        <h1 class="hero-title">Apple Watch-hangjegyzetek küldése az Obsidianba</h1>
+        <p class="hero-subtitle">Vegyél fel egy gondolatot a csuklódon. Az iPhone-od átírja, és Markdownként az általad választott jegyzetbe írja.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-10-26">2026. október 26.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>watchOS 10+ · párosított iPhone</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Apple Watch-hangjegyzetek küldése az Obsidianba">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer">
+        <div class="label">A rövid válasz</div>
+        <p>A Vox.md helyben vesz fel hangot az Apple Watchon, átviszi a párosított iPhone-odra, és a kiválasztott Capture-előbeállítás alapján átírja, majd kézbesíti egy Obsidian-tárolómappába. A Watch vesz fel; az iPhone írja át és írja ki a jegyzetet. Nincs szükség Obsidian-bővítményre.</p>
+      </div>
+      <p>Először készítsd elő a célhelyet az iPhone-on, majd készíts egy rövid Watch-felvételt, és győződj meg róla, hogy a jegyzet megérkezett, mielőtt a telefonodtól távol is erre a munkafolyamatra hagyatkoznál.</p>
+      <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_267f01bcd146">A Vox.md ingyenes letöltése</a></p>
+      <p>A felvételhez, az átíráshoz és a Capture használatához Vox.md Korlátlan szükséges: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. Az App Store a helyi árat mutatja.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#setup">Készítsd elő az iPhone-odat és a tárolódat</a></li>
+        <li><a href="#record">Válassz előbeállítást, és vegyél fel a Watchon</a></li>
+        <li><a href="#delivery">Ellenőrizd a Markdown-kézbesítést</a></li>
+        <li><a href="#away-from-phone">Felvétel a telefonodtól távol</a></li>
+        <li><a href="#troubleshooting">A várólistán lévő vagy sikertelen felvételek javítása</a></li>
+      </ol></nav>
+
+      <h2 id="setup">1. Készítsd elő az iPhone-odat és a tárolódat</h2>
+      <ul>
+        <li>Telepítsd a Vox.md-t egy párosított, iOS 17.6-os vagy újabb rendszerű iPhone-ra és egy watchOS 10-es vagy újabb rendszerű Apple Watchra.</li>
+        <li>Nyisd meg a Vox.md-t iPhone-on, add meg a mikrofonengedélyt, és készíts elő egy elérhető helyi beszédmotort. A motorok és a nyelvek támogatása telefononként és operációs rendszerenként eltér; a modell vagy a nyelv első előkészítéséhez letöltésre lehet szükség.</li>
+        <li>Kapcsolj be egy Capture-előbeállítást, és csatlakoztasd a célhelyét egy, a Fájlokon keresztül elérhető tárolómappához. Kezdd Új jegyzet céllal, hogy az első eredményt könnyen megtaláld.</li>
+        <li>Készíts egy rögzítést iPhone-on, és ellenőrizd a létrejött fájlt az Obsidianban. Ha az iPhone-os Route működik, a mappa- és modellbeállítási problémák elkülöníthetők a Watch-átvitel problémáitól.</li>
+      </ul>
+      <p>A <a href="/hu/blog/voice-notes-to-obsidian-iphone/">Hangjegyzet-útmutató iPhone-hoz</a> végigvezet ezeken a lépéseken. A Vox.md egy kiválasztott mappába ír; nem kapcsolódik közvetlenül az Obsidian Sync szolgáltatáshoz. Ha a tároló nem választható ki a Fájlokon keresztül, az a célhely még nem áll készen erre a munkafolyamatra.</p>
+
+      <h2 id="record">2. Válassz előbeállítást, és vegyél fel a Watchon</h2>
+      <ol>
+        <li>Nyisd meg a Vox.md-t iPhone-on, hogy a bekapcsolt Capture-előbeállítások szinkronizálódhassanak a Watchra.</li>
+        <li>Nyisd meg a Vox.md-t a Watchon. A <strong>Capture-előbeállítás</strong> kártyán válaszd ki a kívánt előbeállítást, majd felvétel előtt ellenőrizd a megjelenített választást.</li>
+        <li>Koppints erre: <strong>Felvétel</strong>, és mondj ki egy rövid gondolatot. Szükség esetén használd a Szünet és a Folytatás műveletet; a szüneteltetéssel egyetlen felvétel marad.</li>
+        <li>Koppints erre: <strong>Leállítás</strong>, ha végeztél. A Watch várólistára teszi a felvételt az átvitelhez. A Mégse elveti a felvételt, ezért használd a Leállítást, ha meg szeretnéd tartani.</li>
+      </ol>
+      <p>Hanggal vezetsz naplót? Hozz létre egy Napló előbeállítást az itt leírtak szerint: <a href="/hu/blog/private-voice-journal-iphone/">privát hangnapló vezetése iPhone-on</a>, majd válaszd ki itt.</p>
+      <p>Ha az iPhone nem érhető el, amikor másik előbeállítást kérsz, a választás függőben maradhat, és az utoljára megerősített előbeállítás marad aktív. Indulás előtt, amíg az eszközök kommunikálni tudnak, válaszd ki és ellenőrizd a Route-odat.</p>
+      <figure class="guide-figure">
+        <img src="/screenshots/watch-ready.png" alt="A Vox.md Apple Watchon, készen a hangfelvételre és az iPhone-nal való szinkronizálásra" width="396" height="484" loading="lazy" decoding="async">
+        <figcaption>A Watch felvételi felülete. A meglévő termékképernyőkép a Felvétel műveletet mutatja; a vezérlők és az előbeállítás elhelyezése verziónként eltér.</figcaption>
+      </figure>
+      <p>A gyorsabb eléréshez add hozzá ezt: <strong>Hangjegyzet felvétele</strong> – ez a komplikáció kompatibilis óralapra kerülhet. Az elérhető megjelenése az óralaptól és a komplikáció helyétől függ. Lásd: <a href="/hu/docs/#watch-complication">komplikációreferencia</a>.</p>
+
+      <h2 id="delivery">3. Ellenőrizd a Markdown-kézbesítést</h2>
+      <p>Az iPhone-od megkapja a hangot, a készüléken átírja, és a kiválasztott előbeállítás szerint menti. A Watch közben várólistás, átírási, mentési, elküldött vagy beavatkozást igénylő állapotot mutathat. A várólistán lévő felvétel nem jelenti azt, hogy a Markdown már megérkezett a tárolódba.</p>
+      <p>Az első ellenőrzéshez nyisd meg a Vox.md-t iPhone-on, és nézd meg ezt: <strong>Watch-felvételek</strong>. Sikeres kézbesítés után nyisd meg a célfájlt az Obsidianban. Egy olyan kimondott gondolatból, mint a „Nézd meg az ösvénytérképet szombat előtt”, ez az egyszerű jegyzetszöveg lehet:</p>
+      <pre class="guide-code"><code>Look up the trail map before Saturday.</code></pre>
+      <p>Ez szemléltető kimenet. A felismerés, az írásjelek, a fájlnév, a metaadatok és a feldolgozás a felvételedtől és az előbeállítástól függ. A fontos átiratokat nézd át.</p>
+      <p>Ha a kézbesítés már működik, használj napi Gördülő jegyzetet vagy Meglévő jegyzetet, hogy ne készüljön minden alkalommal új fájl. Kövesd ezt: <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">napijegyzet-útválasztási útmutató</a>, hogy a naplóbejegyzések vagy a feladatok egy kiválasztott címsor alatt maradjanak.</p>
+
+      <h2 id="away-from-phone">Mi történik a telefonodtól távol?</h2>
+      <p>A Watch helyben meg tudja tartani a felvételt, amíg az átvitelre vár. Az átíráshoz és a Markdown-kézbesítéshez továbbra is kell a párosított iPhone, egy előkészített beszédmotor és a célmappához való hozzáférés. Ez késleltetett kézbesítés, nem önálló átírás a Watchon.</p>
+      <p>A felvételek a Watchon maradnak, amíg az iPhone meg nem erősíti a kézbesítést vagy az elvetést. Az iOS késleltetheti a háttérbeli feldolgozást. Ha az iPhone-on kényszerítve kilépsz a Vox.md-ből, a háttérbeli kézbesítés leáll, amíg újra meg nem nyitod az alkalmazást. Ha egy jegyzet sürgős, ellenőrizd a kézbesített fájlt, ne feltételezd, hogy az átvitel befejeződött.</p>
+      <p>A helyi átírás azt sem határozza meg, hogyan szinkronizálódik a tárolód. Egy felhőalapú célhelynek kapcsolatra lehet szüksége a fájlok eléréséhez vagy a későbbi szinkronizáláshoz, az adott szolgáltató feltételei szerint.</p>
+
+      <h2 id="troubleshooting">A várólistán lévő vagy sikertelen felvételek javítása</h2>
+      <h3>A felvétel a várólistán marad</h3>
+      <p>Nyisd meg a Vox.md-t iPhone-on, nyisd meg a Watch-felvételeket, és használd a Frissítés vagy az Újra lehetőséget, ha megjelenik. Ellenőrizd, hogy az előbeállítás be van-e kapcsolva, a beszédmotor készen áll-e, és a mappaengedély még működik-e. Hagyd az alkalmazást telepítve és elérhetően az átadáshoz.</p>
+      <h3>A kiválasztott célhely már nem érhető el</h3>
+      <p>Az iPhone várólistáján válassz érvényes előbeállítást, vagy a mappahozzáférés helyreállítása után próbáld újra. Ha az alkalmazás felajánlja, átirat nélkül is rögzíthetsz. Az Elvetés eltávolítja a megőrzött hangot és a várólistán lévő kézbesítést, ezért csak akkor használd, ha már nincs szükséged a felvételre.</p>
+      <h3>Csak a hangfájlra van szükségem</h3>
+      <p>Állíts be egy előbeállítást ezzel a kimenettel: <strong>Csak felvétel</strong>, és válaszd ki a felvételek mappáját az iPhone-on. Ez átírás nélkül másolja az M4A-hangot; nem hozza létre az itt leírt Markdown-átiratot. Lásd: <a href="/hu/docs/#watch-recording-only">A Csak felvétel mód beállítása</a>.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Rögzíts a csuklódon.<br>Találd meg a gondolatot a jegyzeteidben.</h2>
+        <p>Állítsd be egyszer az iPhone-os célhelyet, ellenőrizd a Watch-előbeállítást, és próbálj ki egy rövid felvételt.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_267f01bcd146">A Vox.md ingyenes letöltése</a></p>
+      </section>
+      <p><a href="/hu/blog/obsidian-quick-capture-iphone/">Válassz az iPhone-os rögzítési módszerek közül</a>, vagy <a href="/hu/compare/vox-md-vs-obsidian-quick-capture/">hasonlítsd össze a natív Obsidiant a Vox.md-vel</a>. Másik Watch-felvevőről váltasz? Lásd: <a href="/hu/compare/just-press-record-alternative/">Just Press Record-alternatíva</a> – összehasonlítás.</p>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók"><div class="toc-title">Folytasd a beállítást</div><ul>
+        <li><a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek az Obsidianba</a></li>
+        <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Napi jegyzetek, címsorok és feladatrögzítés</a></li>
+        <li><a href="/hu/docs/#apple-watch">Apple Watch-referencia és várólista-vezérlők</a></li>
+      </ul></nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_267f01bcd146">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/apple-watch-obsidian-voice-notes/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/apple-watch-obsidian-voice-notes/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/apple-watch-obsidian-voice-notes/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/apple-watch-obsidian-voice-notes/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/apple-watch-obsidian-voice-notes/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/apple-watch-obsidian-voice-notes/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/apple-watch-obsidian-voice-notes/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/apple-watch-obsidian-voice-notes/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/apple-watch-obsidian-voice-notes/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/apple-watch-obsidian-voice-notes/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/apple-watch-obsidian-voice-notes/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/apple-watch-obsidian-voice-notes/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/apple-watch-obsidian-voice-notes/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/apple-watch-obsidian-voice-notes/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/apple-watch-obsidian-voice-notes/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/apple-watch-obsidian-voice-notes/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/apple-watch-obsidian-voice-notes/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/apple-watch-obsidian-voice-notes/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/apple-watch-obsidian-voice-notes/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/apple-watch-obsidian-voice-notes/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/apple-watch-obsidian-voice-notes/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/apple-watch-obsidian-voice-notes/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/apple-watch-obsidian-voice-notes/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/apple-watch-obsidian-voice-notes/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/apple-watch-obsidian-voice-notes/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/apple-watch-obsidian-voice-notes/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/apple-watch-obsidian-voice-notes/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/apple-watch-obsidian-voice-notes/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/apple-watch-obsidian-voice-notes/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

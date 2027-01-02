@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mac-megbeszélések átírása a hanganyag feltöltése nélkül | Vox.md</title>
+  <meta name="description" content="Írd át a Maces megbeszéléseidet a készüléken, megbeszélésbot nélkül. Hasonlítsd össze a Vox.md, a MacWhisper, a Superwhisper, a Hangjegyzetek és a whisper.cpp megoldását, majd ments Markdown-jegyzetet az Obsidianba.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/transcribe-meetings-mac-obsidian/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Mac-megbeszélések átírása a hang feltöltése nélkül">
+  <meta property="og:description" content="Írd át a Maces megbeszéléseidet a készüléken, megbeszélésbot nélkül. Hasonlítsd össze a Vox.md, a MacWhisper, a Superwhisper, a Hangjegyzetek és a whisper.cpp megoldását, majd ments Markdown-jegyzetet az Obsidianba.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/transcribe-meetings-mac-obsidian/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-11-18">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mac-megbeszélések átírása a hang feltöltése nélkül">
+  <meta name="twitter:description" content="Írd át a Maces megbeszéléseidet a készüléken, megbeszélésbot nélkül. Hasonlítsd össze a Vox.md, a MacWhisper, a Superwhisper, a Hangjegyzetek és a whisper.cpp megoldását, majd ments Markdown-jegyzetet az Obsidianba.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Mac-megbeszélések átírása a hang feltöltése nélkül",
+  "description": "Írd át a Maces megbeszéléseidet a készüléken, megbeszélésbot nélkül. Hasonlítsd össze a Vox.md, a MacWhisper, a Superwhisper, a Hangjegyzetek és a whisper.cpp megoldását, majd ments Markdown-jegyzetet az Obsidianba.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-11-18",
+  "dateModified": "2026-12-08",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/transcribe-meetings-mac-obsidian/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Mac-megbeszélések átírása a hanganyag feltöltése nélkül | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mac-megbeszélések átírása a hang feltöltése nélkül",
+      "item": "https://vox.isolated.tech/hu/blog/transcribe-meetings-mac-obsidian/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Mac-megbeszélések átírása a hanganyag feltöltése nélkül | Vox.md",
+  "description": "Írd át a Maces megbeszéléseidet a készüléken, megbeszélésbot nélkül. Hasonlítsd össze a Vox.md, a MacWhisper, a Superwhisper, a Hangjegyzetek és a whisper.cpp megoldását, majd ments Markdown-jegyzetet az Obsidianba."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/transcribe-meetings-mac-obsidian/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/transcribe-meetings-mac-obsidian/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_f0ba2ed6ae97">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/transcribe-meetings-mac-obsidian/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/transcribe-meetings-mac-obsidian/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/transcribe-meetings-mac-obsidian/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/transcribe-meetings-mac-obsidian/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/transcribe-meetings-mac-obsidian/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/transcribe-meetings-mac-obsidian/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/transcribe-meetings-mac-obsidian/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/transcribe-meetings-mac-obsidian/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/transcribe-meetings-mac-obsidian/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/transcribe-meetings-mac-obsidian/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/transcribe-meetings-mac-obsidian/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/transcribe-meetings-mac-obsidian/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/transcribe-meetings-mac-obsidian/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/transcribe-meetings-mac-obsidian/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/transcribe-meetings-mac-obsidian/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/transcribe-meetings-mac-obsidian/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/transcribe-meetings-mac-obsidian/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/transcribe-meetings-mac-obsidian/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/transcribe-meetings-mac-obsidian/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/transcribe-meetings-mac-obsidian/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/transcribe-meetings-mac-obsidian/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/transcribe-meetings-mac-obsidian/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/transcribe-meetings-mac-obsidian/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/transcribe-meetings-mac-obsidian/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/transcribe-meetings-mac-obsidian/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/transcribe-meetings-mac-obsidian/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/transcribe-meetings-mac-obsidian/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/transcribe-meetings-mac-obsidian/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/transcribe-meetings-mac-obsidian/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Mac · Megbeszélések · Markdown</div>
+        <h1 class="hero-title">Mac-megbeszélések átírása a hang feltöltése nélkül</h1>
+        <p class="hero-subtitle">Vedd fel a hívást a Maceden, írasd át egy helyi modellel, és őrizd meg Markdown-jegyzetként a tárolódban. Hasonlítsd össze a helyi eszközöket, és ellenőrizd, mi marad a Maceden.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-12-08">2026. december 8.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>macOS 14+ · letöltött beszédmodell · írható tárolómappa</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Mac-megbeszélések átírása a hang feltöltése nélkül">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p>Ha a hanganyag feltöltése nélkül írnál át egy megbeszélést a Maceden, vedd fel a hívást a Macen, és írasd át egy helyi beszédmodellel, például a Whisper vagy a Parakeet segítségével, ahelyett hogy egy felhőalapú jegyzetelőnek küldenéd. A helyi lehetőségek közé tartozik a Maces Vox.md (a mi alkalmazásunk), a MacWhisper, a Superwhisper, az Apple Hangjegyzetek és a whisper.cpp; <a href="#local-options">az alábbi táblázat</a> azt hasonlítja össze, hogyan hallják a hívás többi résztvevőjét.</p>
+        <p>A Vox.md egy alkalmazás hangját és a mikrofonodat külön sávra veszi, mindkettőt átírja a Maceden, ezekkel a címkékkel látja el őket: <code>You</code> és <code>Speaker 2</code>, majd Markdown-jegyzetet ment az általad választott mappába. Az Otterről váltanál? Lásd: <a href="/hu/compare/otter-ai-alternative/">Otter.ai alternatívája</a> (összehasonlítás), vagy: <a href="/hu/compare/granola-alternative/">a Granola alternatívája</a> (szintén összehasonlítás).</p>
+      </div>
+      <p>Ez az útmutató egy működő beállítást mutat be, attól a Route-tól kezdve, amely ide ír: <code>Meetings/</code> a tárolódban, egészen a kész jegyzetig. A lépések alapja: <a href="/hu/docs/#mac-meeting">a Mac-megbeszélésrögzítés dokumentációja</a> valamint az alkalmazás kiadott verziójának működése. Az alább látható Markdown szemléltető példa, nem egy valódi hívás felvétele.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#local-options">Megbeszélés helyi átírásának módjai Macen</a></li>
+        <li><a href="#requirements">Amire szükséged van</a></li>
+        <li><a href="#prepare-route">Megbeszélés-Route előkészítése</a></li>
+        <li><a href="#record">A hívás felvétele</a></li>
+        <li><a href="#stop-transcribe">Leállítás, átírás és kézbesítés</a></li>
+        <li><a href="#recovery">Ha a felvétel megszakad</a></li>
+        <li><a href="#consent">Szólj, hogy felvételt készítesz</a></li>
+        <li><a href="#compare">Jegyzetelőbot vagy helyi rögzítés?</a></li>
+        <li><a href="#verify-local">Ellenőrizd, hogy a hang a Maceden marad</a></li>
+        <li><a href="#limitations">Korlátok, amelyeket egy hosszú hívás előtt érdemes ismerni</a></li>
+      </ol></nav>
+
+      <h2 id="local-options">Megbeszélés helyi átírásának módjai Macen</h2>
+      <p>A Vox.md a mi alkalmazásunk, ezért a sorát ennek tudatában olvasd. Minden más sor az adott termék saját oldaláról származik, és ha egy oldal nem ír valamiről, a cella ezt jelzi. A legtöbb válasz abban az oszlopban homályos, hogy az eszköz hogyan hallja a hívás többi résztvevőjét: az alkalmazás hangjából, csak a mikrofonból, vagy egy általad beállított virtuális hangillesztőn keresztül.</p>
+      <p class="guide-table-hint">Kis képernyőn húzd oldalra a táblázatot az eszközök összehasonlításához.</p>
+      <div class="guide-comparison" role="region" aria-label="Helyi megbeszélésátíró eszközök Macre; kis képernyőn görgess vízszintesen" tabindex="0">
+        <table class="comparison">
+          <caption>Áttekintve 2026. december 8-án; vásárlás előtt nézd meg az egyes gyártók oldalát</caption>
+          <thead><tr><th scope="col">Eszköz</th><th scope="col">Hogyan hallja a hívás többi résztvevőjét</th><th scope="col">Hol fut az átírás</th><th scope="col">Kimenet</th><th scope="col">Ármodell</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Vox.md Macre (a mi alkalmazásunk)</th><td>Egy kiválasztott alkalmazás hangját és a mikrofonodat külön sávra veszi, az Apple ScreenCaptureKit keretrendszerével</td><td>A Maceden, letöltött Whisper- vagy Parakeet-modellel</td><td>Beszélőcímkés Markdown-jegyzet (<code>You</code> / <code>Speaker 2</code>) a tárolódban vagy mappádban</td><td>Ingyenesen letölthető; a felvételhez Vox.md Korlátlan kell: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy élethosszig tartó vásárlás. Lásd: <a href="/hu/docs/#pricing-limits">csomagok és árak</a></td></tr>
+            <tr><th scope="row"><a href="https://www.macwhisper.com/" target="_blank" rel="noopener">MacWhisper</a></th><td>A webhelye szerint „minden online megbeszélésedet felveszi”, „csatlakozó botok nélkül”, és „a Maceden bármelyik alkalmazás hangját rögzíteni és átírni” képes</td><td>Alapértelmezés szerint helyben. Az <a href="https://docs.macwhisper.com/article/52-keeping-transcriptions-private" target="_blank" rel="noopener">adatvédelmi cikke</a> a felhőalapú átírási szolgáltatókat (Groq, ElevenLabs, Deepgram), a DeepL-fordítást és az MI-utasításokat (például OpenAI vagy Anthropic) olyan funkcióként sorolja fel, amely adatokat küld ki a Macről</td><td>Exportálási formátumai többek között: .txt, .md, .pdf, .html, .docx, .srt és .vtt</td><td>Ingyenes szint és egyszeri díjas Pro licenc; a webhely az áttekintés napján 64 €-t tüntetett fel. Lásd: <a href="https://www.macwhisper.com/" target="_blank" rel="noopener">a macwhisper.com webhely</a>. Összehasonlítás itt: <a href="/hu/compare/macwhisper-alternative/">MacWhisper-alternatíva</a></td></tr>
+            <tr><th scope="row"><a href="https://superwhisper.com/offline-transcription" target="_blank" rel="noopener">Superwhisper alkalmazás</a></th><td>Az offline átírásról szóló oldala nem írja, és nem említi a megbeszélések vagy az alkalmazáshang rögzítését. Nézd meg, hogy a te verziód felveszi-e az alkalmazások hangját</td><td>Az oldala szerint az offline modellek egyszer töltődnek le, utána helyben futnak, és a hang nem kerül az internetre</td><td>A gyártó nem írja</td><td>Az oldala szerint az offline módhoz nem kell fiók, és van le nem járó ingyenes szintje; más csomagokról ott nem ír. Összehasonlítás itt: <a href="/hu/compare/superwhisper-alternative/">Superwhisper-alternatíva</a></td></tr>
+            <tr><th scope="row"><a href="https://support.apple.com/guide/voice-memos/view-a-transcription-of-a-recording-vm4a03609f0d/mac" target="_blank" rel="noopener">Apple Hangjegyzetek (macOS)</a></th><td>Az Apple nem írja. Az Apple útmutatója a felvételt és az átirat megtekintését írja le, a hívásalkalmazások hangjáról nem szól</td><td>Az Apple nem írja</td><td>Átirat, amelyet a Hangjegyzetekben megtekinthetsz, kereshetsz benne, és másolhatod</td><td>Azon az oldalon nem szerepel. Az Apple szerint az átírás nem érhető el minden országban vagy régióban, és ott nem ad meg minimális macOS-verziót; az útmutatója a macOS 27, a Tahoe 26 és a Sequoia 15 rendszerre vonatkozik</td></tr>
+            <tr><th scope="row"><a href="https://github.com/ggml-org/whisper.cpp" target="_blank" rel="noopener">whisper.cpp</a></th><td>Nem vesz fel hívásokat. Előbb te veszed fel a hangot, például egy virtuális hangvisszacsatoló illesztővel, mint a <a href="https://github.com/ExistentialAudio/BlackHole" target="_blank" rel="noopener">BlackHole illesztő</a>, majd átírod a fájlt</td><td>A saját gépeden; a README az Apple Silicon chipeken Metal és Core ML segítségével futó következtetést írja le</td><td>Parancssori eszköz; a kimeneti lehetőségeket lásd a README-ben</td><td>Ingyenes és nyílt forráskódú (MIT). A BlackHole GPL-3.0 licencű, és a README-je szerint a nem GPL-3.0 licencű projekteknek licenc kell</td></tr>
+            <tr><th scope="row"><a href="https://github.com/mraza007/minute" target="_blank" rel="noopener">Minute alkalmazás</a></th><td>A README-je szerint egy kis buborék felajánlja a felvételt, amikor hívás kezdődik a Zoom, a Teams, a Slack, a FaceTime, a Webex vagy a Discord alkalmazásban, illetve egy böngészőben. Hogy a hangot miként rögzíti, azt ott nem írja</td><td>A README-je szerint a felvétel és az átírás a Maceden fut, és nem használ hálózatot, kivéve a modellek letöltését vagy listázását és a frissítések keresését</td><td>Összefoglaló, valamint keresés és Ask; a fájlformátumot nem írja</td><td>Ingyenes és nyílt forráskódú (MIT); macOS 11 vagy újabb kell hozzá</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_f0ba2ed6ae97">Próbáld ki a Vox.md-t egy rövid próbahíváson</a></p>
+      <p>Bizonyos esetekben egy másik eszköz a jobb választás. Ha csak meglévő felvételeid vannak, és sok exportformátumot szeretnél, a MacWhisper több formátumot sorol fel, mint a Vox.md Markdown-jegyzete. Ha ingyenes parancssori eszközt szeretnél, és nem gond, hogy magad állítod be a hang rögzítését, a whisper.cpp megfelel. A Vox.md akkor jobb választás, ha a jegyzetet az Obsidianban vagy bármely Markdown-mappában szeretnéd, téged és a másik oldalt címkékkel megjelölve, fiók nélkül. Ez a táblázat nem mond semmit arról, melyik eszköz ír át pontosabban vagy gyorsabban.</p>
+
+      <h2 id="requirements">1. Amire szükséged van</h2>
+      <ul>
+        <li><strong>macOS 14-et vagy újabbat futtató Mac</strong> a Vox.md Mac-alkalmazásával, amelyet ugyanarról az App Store-oldalról telepítesz, mint az iPhone-alkalmazást.</li>
+        <li><strong>Mikrofon-hozzáférés</strong> a Vox.md számára, hogy a saját hangod is felvételre kerüljön.</li>
+        <li><strong>Hozzáférés a képernyő és a rendszerhang felvételéhez.</strong> A megbeszélésrögzítés az Apple következő technológiáját használja: <a href="https://developer.apple.com/documentation/screencapturekit" target="_blank" rel="noopener">ScreenCaptureKit keretrendszer</a> – ezzel veszi fel a kiválasztott alkalmazás hangját. Ha a macOS rákérdez, engedélyezd. Mindkét engedélyt a Rendszerbeállítások → Adatvédelem és biztonság alatt tekintheted át; az Apple itt magyarázza el a beállítást: <a href="https://support.apple.com/guide/mac-help/control-access-screen-system-audio-recording-mchld6aa7d23/mac" target="_blank" rel="noopener">A képernyő és a rendszerhang felvételéhez való hozzáférés szabályozása Macen</a>.</li>
+        <li><strong>Letöltött Whisper- vagy Parakeet-modell.</strong> Nyisd meg a Mac Modellek képernyőjét, tölts le egy modellt, és állítsd be az átírás nyelvét. További segítség: <a href="/hu/docs/#models">modellreferencia</a> – a választásban pedig ez segít: <a href="/hu/compare/whisper-vs-parakeet/">Whisper vagy Parakeet</a> (ezek segítenek a választásban). A Whisper futtatója a <a href="https://github.com/ggml-org/whisper.cpp" target="_blank" rel="noopener">whisper.cpp</a> és a Parakeeté a <a href="https://github.com/FluidInference/FluidAudio" target="_blank" rel="noopener">FluidAudio</a>.</li>
+        <li><strong>Írható mappa</strong>, például az Obsidian-tárolód vagy azon belül egy <code>Meetings</code> mappa.</li>
+        <li>Csak egy egyszerű felvétel kell? Lásd: <a href="/hu/blog/record-audio-on-mac/">hang felvétele Macen</a>.</li>
+      </ul>
+      <p>A választható Apple Intelligence-feldolgozáshoz, amellyel a Megbeszélésjegyzet mód átszervezi az átiratot, macOS 26-ot futtató, kompatibilis Mac kell. Enélkül a Vox.md egy determinisztikus formázót használ, így a Route továbbra is működik.</p>
+
+      <h2 id="prepare-route">2. Megbeszélés-Route előkészítése</h2>
+      <p>A Route dönti el, hogyan dolgozza fel a rendszer a rögzítést, és hová írja a Markdownt. A Mac-alkalmazás egyes verziói a Route-okat Capture-előbeállításként jelölik a Beállításokban.</p>
+      <ol>
+        <li>Nyisd meg a Beállításokat a Mac-alkalmazásban, és hozz létre egy új Route-ot, például ezzel a névvel: <em>Megbeszélések</em>.</li>
+        <li>A célhelyénél válaszd a tárolódat mappaként. Céljegyzetnek válaszd ezt: <strong>Új jegyzet</strong> – így minden megbeszélés külön fájlt kap.</li>
+        <li>Adj meg egy útvonalsablont, például <code>Meetings/{date}-{hour}{minute}.md</code>. Ha az idő is benne van, az ugyanazon a napon tartott két megbeszélés külön jegyzetbe kerül. Lásd: <a href="/hu/blog/obsidian-capture-templates/">Obsidian-rögzítési sablonok</a> – ahol további útvonal- és tokenrecepteket találsz.</li>
+        <li>Válassz feldolgozási módot. A beállítás neve: <strong>Mód</strong>. <strong>Eredeti megtartása</strong> a felismert formájában kézbesíti a címkézett átiratot. <strong>Megbeszélésjegyzet</strong> létrehoz egy <code>## Notes</code> szakaszt, és ha a szövegben teendők vannak, egy <code>## Action Items</code> ellenőrzőlistát. A napirendnek és a döntéseknek is szeretnél címsort? <a href="/hu/blog/obsidian-meeting-notes-template/">Megbeszélésjegyzet-sablon készítése</a>.</li>
+        <li>Nem kötelező: kapcsold be ezt: <strong>Beszélők azonosítása</strong> – ha több távoli résztvevő beszél. A beszélőmodell akkor töltődik le, amikor ez a Route először használja.</li>
+        <li>Nem kötelező: állítsd be ezt: <strong>Hang mentése</strong> – ha a felvételt a jegyzet mellett vagy egy mellékletmappában szeretnéd megőrizni. Hagyd kikapcsolva, ha csak a szöveg kell.</li>
+      </ol>
+
+      <h2 id="record">3. A hívás felvétele</h2>
+      <ol>
+        <li>Csatlakozz a híváshoz a saját alkalmazásában: Zoom, Microsoft Teams, FaceTime vagy a Google Meetet futtató böngésző.</li>
+        <li>A Vox.md Capture-ablakában válaszd a <em>Megbeszélések</em> Route-ot.</li>
+        <li>Állítsd a hangforrást erre: <strong>Megbeszélés</strong>; az alapértelmezett érték: <strong>Mikrofon</strong>. Az alkalmazás verziójától függően ez a vezérlő a Capture-ablakban vagy a menüsor Capture → Hangforrás pontja alatt található.</li>
+        <li>Indítsd el a felvételt. A macOS megjeleníti a tartalomválasztóját; pontosan egy alkalmazást válassz. A Vox.md a saját hangját soha nem veszi fel. Böngészőben zajló hívásnál a böngészőt válaszd. A hangja egészében kerül felvételre, ezért némítsd el a többi hangot adó lapot.</li>
+        <li>Felvétel közben az állapotsor élő Rendszer és Mikrofon szintmérőt, az egyes források állapotát és az esetleges rögzítési figyelmeztetéseket mutatja. Ellenőrizd, hogy mindkét mérő mozog-e, amikor valaki beszél.</li>
+      </ol>
+      <p>A megbeszélésrögzítés nem szüneteltethető. A mikrofonos felvételeknél van Szünet és Folytatás, a megbeszélés viszont az indítástól a leállításig fut. Menet közben másik alkalmazásra sem válthatsz; állítsd le, és indíts új felvételt.</p>
+      <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_f0ba2ed6ae97">A Vox.md ingyenes letöltése</a></p>
+      <p>A felvételhez, az átíráshoz és a Capture használatához Vox.md Korlátlan szükséges: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. Az App Store a helyi árat mutatja.</p>
+
+      <h2 id="stop-transcribe">4. Leállítás, átírás és kézbesítés</h2>
+      <p>A hívás végén nyomd meg a Leállítás gombot. A Vox.md a Maceden, az általad választott modellel külön írja át a két sávot, majd közös idővonalon összefésüli őket. A mikrofonsávod címkéje <code>You</code>, az alkalmazássáv pedig távoli beszélőként kap címkét, például <code>Speaker 2</code>. Az Eredeti megtartása beállítással egy rövid megbeszélésből például ilyen szemléltető jegyzetszöveg születhet:</p>
+      <pre class="guide-code"><code>You:
+Thanks for joining. Can we start with the launch checklist?
+
+Speaker 2:
+Sure. The release notes are ready, but we still need screenshots.
+
+You:
+I’ll take the screenshots by Friday.</code></pre>
+      <p>Ha a Beszélők azonosítása be van kapcsolva, a Vox.md megpróbálja több címkére bontani a távoli sávot, például <code>Speaker 2</code> és <code>Speaker 3</code>. Ezek a címkék névtelenek, és a lehetőségekhez mérten pontosak. Ha az azonosítás nem tud futni, a normál átirat megmarad, és az alkalmazás megmutatja az okát.</p>
+      <p>A külön sávoknak köszönhető, hogy a <code>You</code> címke működik. A te hangod a mikrofonsávból, a többi résztvevőé az alkalmazás sávjából érkezik, így a Vox.md-nek nem egyetlen kevert felvételből kell kitalálnia, hogy a hívás melyik oldala mit mondott. A címkék így is lehetnek hibásak. Ha például nem viselsz fejhallgatót, a mikrofon felveheti a hangszóróid hangját.</p>
+      <p>A folytatás attól függ, melyik felvételi lehetőséget választottad az indítás előtt:</p>
+      <ul>
+        <li><strong>Hozzáadás a piszkozathoz</strong> a Capture szerkesztőjébe teszi az átiratot. Nézd át és szerkeszd, majd a Command-Return lenyomásával küldd el a Route-on keresztül.</li>
+        <li><strong>Azonnali küldés</strong> az átírás végeztével azonnal kézbesíti a jegyzetet a Route-on keresztül.</li>
+      </ul>
+      <p>Az átirat a vágólap-beállításaidat is követi, mint bármely más felvételnél. A két sáv lejátszási keveréke megmarad a felvétel hanganyagaként, de a jegyzettel együtt csak akkor mentődik, ha a Route Hang mentése beállítása megőrzi a hangot. Nyisd meg egyszer a jegyzetet az Obsidianban, és ellenőrizd, hogy az útvonal és a címkék olyanok-e, amilyennek várod.</p>
+
+      <h2 id="recovery">5. Ha a felvétel megszakad</h2>
+      <p>Mindkét sáv tartós darabokban, helyreállítási jegyzékkel kerül a lemezre. Ha az adatfolyam leáll, a mikrofont kihúzzák, vagy a Vox.md-t kényszerítve bezárják, az addig felvett darabok még véglegesíthetők és átírhatók. A helyreállítás akkor fut le, amikor a felvételi várólista folytatódik, például a Vox.md következő megnyitásakor.</p>
+      <p>A hiányos rögzítésből készült jegyzet egy figyelmeztető sorral kezdődik, amely megmondja, melyik rész hiányzott, így tudod, hogy az átirat hézagos lehet.</p>
+
+      <h2 id="consent">6. Szólj, hogy felvételt készítesz</h2>
+      <p>A felvételkészítésre vonatkozó jogszabályok és munkahelyi szabályzatok helyenként és szervezetenként eltérnek. Van, ahol mindenki beleegyezése kell. Mondd el a többi résztvevőnek, hogy felvételt és átiratot készítesz, és az indítás előtt kérd a beleegyezésüket. Ez nem jogi tanács; nézz utána a rád vonatkozó szabályoknak.</p>
+
+      <h2 id="compare">7. Jegyzetelőbot vagy helyi rögzítés?</h2>
+      <p>A jegyzetelőbotok résztvevőként csatlakoznak a híváshoz, a felhőalapú, bot nélküli alkalmazások pedig a számítógépeden készítenek felvételt; általában mindkettő a gyártó szerverein dolgozza fel a hangot, és a gyártó munkaterületén tárolja a jegyzeteket. Hogy hol dolgozzák fel a hangot, és hol tárolják a jegyzeteket, annak az adott gyártó saját dokumentációjában nézz utána. A Granola esetében mi ezt itt tettük meg: <a href="/hu/compare/granola-alternative/">olyan Granola-alternatíva, amely a Maceden ír át</a>, az Otterhez pedig lásd: <a href="/hu/compare/otter-ai-alternative/">Otter.ai alternatívája</a>. A helyi rögzítésnél a felvétel és az átírás a Maceden marad, és egyszerű fájlok kerülnek az általad választott mappába. A felhőalapú eszközök olyan funkciókat is kínálhatnak, amelyeket egy helyi alkalmazás nem, például közös munkaterületeket vagy sok megbeszélésre kiterjedő összefoglalókat, ezért aszerint válassz, hol szeretnéd feldolgoztatni a hangot, és hová kerüljenek a jegyzetek. A <a href="#local-options">megnevezett eszközök táblázata</a> a helyi lehetőségeket hasonlítja össze.</p>
+
+      <h2 id="verify-local">Ellenőrizd, hogy a hang a Maceden marad</h2>
+      <p>Ez a tanács a táblázat bármelyik eszközére érvényes, nem csak a Vox.md-re.</p>
+      <ol>
+        <li><strong>Előbb töltsd le a modellt.</strong> A helyi átíráshoz a beszédmodellnek már a felvétel előtt a lemezen kell lennie.</li>
+        <li><strong>Helyi modellt válassz, ne felhőszolgáltatót.</strong> Egyes alkalmazások mindkettőt kínálják; azt válaszd, amelyik a Macen fut.</li>
+        <li><strong>Végezz egy 1 perces próbahívást kikapcsolt Wi-Fi mellett.</strong> Vegyél fel és írass át egy rövid hívást egy kollégáddal, aki beleegyezett. Ha az átirat így is megjelenik, az átíráshoz nem kellett a hálózat.</li>
+        <li><strong>Kapcsold ki a felhőalapú MI- és fordítási funkciókat</strong> bármelyik alkalmazásban, amelyet használsz. Ezek akkor is küldhetnek szöveget vagy hangot a Macen kívülre, ha az átírás helyben történik.</li>
+        <li><strong>Ellenőrizd, hogy a célmappa szinkronizálódik-e.</strong> Az iCloud Drive-ban vagy az Obsidian Syncben lévő tároló vagy mappa az adott szolgáltatásba másolja a kész jegyzetet.</li>
+      </ol>
+      <p>Hogy a Vox.md esetében mi hagyja el a Macet, azt itt olvashatod: <a href="/hu/privacy#third-party-services">adatvédelmi irányelvek</a>.</p>
+
+      <h2 id="limitations">8. Korlátok, amelyeket egy hosszú hívás előtt érdemes ismerni</h2>
+      <ul>
+        <li><strong>Felvételenként egy alkalmazás.</strong> A megbeszélésrögzítés egyetlen alkalmazást és a mikrofonodat veszi fel.</li>
+        <li><strong>A címkék a lehetőségekhez mérten pontosak.</strong> A beszélőcímkék a tiszta, elkülönülő hangtól függenek, és a beszélőazonosítás összevonhat vagy szétválaszthat hangokat.</li>
+        <li><strong>A minőség a modelltől és a nyelvtől függ.</strong> A nagyobb modellek több tárhelyet és időt igényelnek. A fontos megfogalmazásokat vesd össze a hanganyaggal, mielőtt támaszkodnál rájuk.</li>
+        <li><strong>A felvételhez Vox.md Korlátlan kell.</strong> A jogosult fiókok 7 napos ingyenes próbaidőszakot kapnak; lásd: <a href="/hu/docs/#pricing-limits">csomagok és árak</a>.</li>
+        <li><strong>Néhány dolog elhagyja a Macedet.</strong> A felvétel és az átírás a készüléken marad, és a hanganyag nem töltődik fel az átíráshoz. Egy Whisper- vagy Parakeet-modell letöltése a Hugging Face szolgáltatáshoz kapcsolódik, ahogy itt olvasható: <a href="/hu/privacy#third-party-services">adatvédelmi irányelvek</a>, és a beszélőmodell is egyszeri letöltés. Ha a tárolód az iCloud Drive vagy az Obsidian Sync segítségével szinkronizálódik, a kész jegyzet az adott szolgáltatás feltételei szerint szinkronizálódik. A Vox.md fájlokat ír; a szinkronizálásról te döntesz.</li>
+      </ul>
+      <p>Inkább gyorsan, a hangoddal gépelnél? A Mac-alkalmazás billentyűparancsa, az <strong>Átírás a vágólapra</strong> helyi átiratot másol a vágólapra, így jegyzet létrehozása nélkül bármelyik alkalmazásba beillesztheted; lásd: <a href="/hu/blog/dictation-on-mac/">diktálás Macen</a> és <a href="/hu/docs/#mac-keybinds">globális billentyűparancsok</a>.</p>
+      <p>Már van felvételed? <a href="/hu/blog/transcribe-audio-file-mac/">Hangfájl átírása Macen.</a> Már van átiratod a Zoomból vagy a Teamsből .srt vagy .vtt fájlként? Az <a href="/hu/blog/srt-vtt-to-text-markdown/">SRT- és VTT-fájlokat Markdownná alakító konverter</a> a böngésződben jegyzetet készít belőle.</p>
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">A megbeszéléseid<br>a saját fájljaidként.</h2>
+        <p>Próbáld ki egy rövid próbahíváson egy kollégáddal, aki beleegyezett, majd nézd meg a Markdown-jegyzetet a tárolódban.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_f0ba2ed6ae97">A Vox.md ingyenes letöltése</a></p>
+        <p>7 napos ingyenes próbaidőszak · nem kell fiók</p>
+      </section>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytasd a beállítást</div><ul>
+        <li><a href="/hu/blog/transcribe-interview/">Négyszemközti interjút vennél fel? Módszer, beleegyezés és átnézés</a></li>
+        <li><a href="/hu/docs/#mac-meeting">A Mac-megbeszélésrögzítés leírása</a></li>
+        <li><a href="/hu/docs/#models">Beszédmodellek és nyelvek</a></li>
+        <li><a href="/hu/blog/obsidian-capture-templates/">Útvonal- és sablonreceptek</a></li>
+        <li><a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a></li>
+        <li><a href="/hu/blog/offline-transcription-iphone-markdown/">A helyi átírás és egy Markdown-célhely előkészítése</a></li>
+        <li><a href="/hu/compare/vox-md-vs-obsidian-quick-capture/">A Vox.md és az Obsidian gyorsrögzítésének összehasonlítása</a></li>
+      </ul></nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_f0ba2ed6ae97">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/transcribe-meetings-mac-obsidian/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/transcribe-meetings-mac-obsidian/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/transcribe-meetings-mac-obsidian/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/transcribe-meetings-mac-obsidian/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/transcribe-meetings-mac-obsidian/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/transcribe-meetings-mac-obsidian/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/transcribe-meetings-mac-obsidian/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/transcribe-meetings-mac-obsidian/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/transcribe-meetings-mac-obsidian/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/transcribe-meetings-mac-obsidian/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/transcribe-meetings-mac-obsidian/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/transcribe-meetings-mac-obsidian/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/transcribe-meetings-mac-obsidian/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/transcribe-meetings-mac-obsidian/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/transcribe-meetings-mac-obsidian/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/transcribe-meetings-mac-obsidian/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/transcribe-meetings-mac-obsidian/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/transcribe-meetings-mac-obsidian/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/transcribe-meetings-mac-obsidian/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/transcribe-meetings-mac-obsidian/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/transcribe-meetings-mac-obsidian/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/transcribe-meetings-mac-obsidian/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/transcribe-meetings-mac-obsidian/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/transcribe-meetings-mac-obsidian/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/transcribe-meetings-mac-obsidian/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/transcribe-meetings-mac-obsidian/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/transcribe-meetings-mac-obsidian/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/transcribe-meetings-mac-obsidian/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/transcribe-meetings-mac-obsidian/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

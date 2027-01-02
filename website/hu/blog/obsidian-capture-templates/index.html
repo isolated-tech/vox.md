@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian-rögzítési sablonok bejövő jegyzethez, naplóhoz és feladatlistához | Vox.md</title>
+  <meta name="description" content="Másolj ki Markdown-szerkezeteket, és állíts be Vox.md-előtagokat egy Obsidian-beérkezőhöz, napi naplóhoz és feladatlistához. Útvonalrecepteket, időbélyegtokeneket és kimeneti példákat is tartalmaz.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/obsidian-capture-templates/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Obsidian-rögzítési sablonok beérkezőhöz, naplóhoz és feladatlistához">
+  <meta property="og:description" content="Másolj ki Markdown-szerkezeteket, és állíts be Vox.md-előtagokat egy Obsidian-beérkezőhöz, napi naplóhoz és feladatlistához. Útvonalrecepteket, időbélyegtokeneket és kimeneti példákat is tartalmaz.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/obsidian-capture-templates/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+  <meta property="article:published_time" content="2026-10-26">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Obsidian-rögzítési sablonok beérkezőhöz, naplóhoz és feladatlistához">
+  <meta name="twitter:description" content="Másolj ki Markdown-szerkezeteket, és állíts be Vox.md-előtagokat egy Obsidian-beérkezőhöz, napi naplóhoz és feladatlistához. Útvonalrecepteket, időbélyegtokeneket és kimeneti példákat is tartalmaz.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Obsidian-rögzítési sablonok beérkezőhöz, naplóhoz és feladatlistához",
+  "description": "Másolj ki Markdown-szerkezeteket, és állíts be Vox.md-előtagokat egy Obsidian-beérkezőhöz, napi naplóhoz és feladatlistához. Útvonalrecepteket, időbélyegtokeneket és kimeneti példákat is tartalmaz.",
+  "image": "https://vox.isolated.tech/screenshots/01-route-heading-light.png",
+  "datePublished": "2026-10-26",
+  "dateModified": "2026-10-26",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/obsidian-capture-templates/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Obsidian-rögzítési sablonok bejövő jegyzethez, naplóhoz és feladatlistához | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Obsidian-rögzítési sablonok beérkezőhöz, naplóhoz és feladatlistához",
+      "item": "https://vox.isolated.tech/hu/blog/obsidian-capture-templates/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Obsidian-rögzítési sablonok bejövő jegyzethez, naplóhoz és feladatlistához | Vox.md",
+  "description": "Másolj ki Markdown-szerkezeteket, és állíts be Vox.md-előtagokat egy Obsidian-beérkezőhöz, napi naplóhoz és feladatlistához. Útvonalrecepteket, időbélyegtokeneket és kimeneti példákat is tartalmaz."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-capture-templates/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-capture-templates/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_32fa42cf87f1">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-capture-templates/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-capture-templates/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-capture-templates/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-capture-templates/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-capture-templates/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-capture-templates/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-capture-templates/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-capture-templates/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-capture-templates/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-capture-templates/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-capture-templates/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-capture-templates/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-capture-templates/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-capture-templates/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-capture-templates/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-capture-templates/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-capture-templates/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-capture-templates/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-capture-templates/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-capture-templates/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-capture-templates/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-capture-templates/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-capture-templates/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-capture-templates/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-capture-templates/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-capture-templates/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-capture-templates/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-capture-templates/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-capture-templates/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Obsidian · Rögzítési sablonok · Markdown</div>
+        <h1 class="hero-title">Obsidian-rögzítési sablonok beérkezőhöz, naplóhoz és feladatlistához</h1>
+        <p class="hero-subtitle">Használj néhány kiszámítható formátumot. Igazítsd a jegyzetet, a címsort és a bejegyzés stílusát ahhoz, milyen gondolatot mentesz.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-10-26">2026. október 26.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Beállított Vox.md-célhely</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Obsidian-rögzítési sablonok beérkezőhöz, naplóhoz és feladatlistához">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p>Kezdd három egyszerű recepttel: egy felsoroláselem az Inbox alatt, egy időbélyeges naplóbejegyzés és egy jelölőnégyzet a Tasks alatt. A célhelyet és a bejegyzés előtagját egy Vox.md-s Capture-előbeállításban add meg. Tartsd meg a napi jegyzeteid meglévő útvonalát, és minden formázójelet csak egyetlen helyen adj hozzá. Ha inkább hivatkozásból vagy parancsból fűznél hozzá szöveget, az <a href="/hu/blog/obsidian-uri-builder/">Obsidian URI-készítő</a> elkészíti ezt: <code>obsidian://</code> hivatkozás.</p>
+      </div>
+      <p>Az alábbi példák egyszerű Markdown-szerkezetek és előbeállítási beállítások, nem olyan fájlok, amelyek automatikusan importálnak egy Vox.md-előbeállítást. Szükség esetén illeszd be a jegyzetszerkezetet egy jegyzetbe; az útvonalat és az előtagot a célhely szerkesztőjében add meg. A bemutatott eredmények szemléltető jellegűek.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#inbox">Egyszerű gyűjtőjegyzet</a></li>
+        <li><a href="#journal">Időbélyeges napi napló</a></li>
+        <li><a href="#tasks">Tömör feladatlista</a></li>
+        <li><a href="#tokens">Használd a megfelelő tokenszintaxist</a></li>
+        <li><a href="#check">Ellenőrizd az eredményt, mielőtt újra használnál egy előbeállítást</a></li>
+      </ol></nav>
+
+      <h2 id="inbox">1. recept: egyszerű gyűjtőjegyzet</h2>
+      <p>Használj Meglévő jegyzet célt, például ezt: <code>Inbox.md</code>, vagy napi Gördülő jegyzetet, ha minden napra új gyűjtőfájlt szeretnél. Válaszd a címsor alatti elhelyezést egy második szintű Inbox címsorral, és a szakasz végére való beszúrást.</p>
+      <p>Egy minimális jegyzetszerkezet:</p>
+      <pre class="guide-code"><code>## Inbox</code></pre>
+      <p>Válaszd az Eredeti megtartása feldolgozást. A célhely bejegyzésformázásánál előtagnak adj meg egy kötőjelet és utána egy szóközt:</p>
+      <pre class="guide-code"><code>- </code></pre>
+      <p>Egy rövid rögzítésből, amelynek szövege „Nézd át a vázlattervezetet”, ekkor ez lehet:</p>
+      <pre class="guide-code"><code>## Inbox
+- Review the draft outline</code></pre>
+      <p>Az előtagot a beállításban add meg, ne minden egyes rögzített gondolatban. Ha a rögzített szöveg már felsorolásjellel kezdődik, ne adj hozzá vaktában még egyet, hanem nézd meg a kimenetet. Hiányzó címsor esetére ízlésed szerint válaszd a Címsor létrehozása vagy a Hiba megjelenítése lehetőséget.</p>
+
+      <h2 id="journal">2. recept: időbélyeges napi napló</h2>
+      <p>Használj napi Gördülő jegyzetet, és igazodj a tárolódban már használt fájlnév-konvencióhoz. Az ilyen fájlokhoz: <code>Journal/2026-10-26.md</code>, az útvonalminta ez: <code>Journal/{period}.md</code>, napi időszakkal. Válassz egy második szintű Journal címsort, és a szakasz végére való beszúrást.</p>
+      <p>Hagyd változatlanul a rögzített szöveget, és a tömör időbélyeghez használd ezt az előtagot:</p>
+      <pre class="guide-code"><code>- **{hour}:{minute}** </code></pre>
+      <p>Egy 14:05-kor készült rögzítésnél egy szemléltető szakasz:</p>
+      <pre class="guide-code"><code>## Journal
+- **14:05** A short walk helped me settle on the next step.</code></pre>
+      <p>Az óra- és perctokeneket a Vox.md bejegyzésformázója helyettesíti be. A környező címsorokat egy jegyzetszintű sablonfájl adhatja, az egyes rögzítéseket pedig a bejegyzés előtagja formázza. Tartsd külön ezt a két feladatot, hogy a későbbi bejegyzések ne szúrják be újra meg újra a teljes napijegyzet-szerkezetet.</p>
+      <p>A napi jegyzet sablonjának elkészítéséhez és a dátumformátum ellenőrzéséhez használd ezt: <a href="/hu/blog/obsidian-daily-note-template/">napijegyzetsablon-generátor</a>. Ha egy teljes hangnaplót építenél erre a receptre, lásd: <a href="/hu/blog/private-voice-journal-iphone/">privát hangnapló vezetése iPhone-on</a>. Ha papíron vezeted a naplódat, <a href="/hu/blog/handwritten-notes-to-obsidian-iphone/">fotózd le az oldalakat, és küldd a szöveget ugyanebbe a jegyzetbe</a>.</p>
+      <p>A Route részletes beállításához lásd: <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">napi jegyzetek útvonalai és címsor alatti elhelyezés</a>.</p>
+      <figure class="guide-figure">
+        <img src="/screenshots/optimized/01-route-heading-light-640.webp" alt="A Vox.md célhelyszerkesztője, ahol a céljegyzet és a címsor alatti elhelyezés állítható be" width="1206" height="2622" loading="lazy" decoding="async">
+        <figcaption>A célt és a bejegyzés formázását az előbeállítás célhelyénél állítsd be. Az egyetlen rögzítésre szóló felülbírálás nem módosítja ezeket a mentett alapértékeket.</figcaption>
+      </figure>
+
+      <h2 id="tasks">3. recept: tömör feladatlista</h2>
+      <p>Válassz Meglévő jegyzetet vagy napi Gördülő jegyzetet egy második szintű Tasks címsorral. Rövid, begépelt, szövegfeldolgozás nélküli feladatokhoz használd az Eredeti megtartása módot és ezt az előtagot:</p>
+      <pre class="guide-code"><code>- [ ] </code></pre>
+      <p>Két rögzítésből így ez lehet:</p>
+      <pre class="guide-code"><code>## Tasks
+- [ ] Review the draft outline
+- [ ] Send the reading list</code></pre>
+      <p>Ha inkább a Teendőlista feldolgozást kapcsolod be, bízd a feldolgozásra az ellenőrzőlista jeleit. Ne állíts be mellé még egy jelölőnégyzet-előtagot. A begépelt és a vegyes szöveg feldolgozását külön kell bekapcsolni; a hangfeldolgozás és a szövegszerkesztő beállításai nem cserélhetők fel egymással.</p>
+      <p>Ha egy meglévő listát alakítanál ilyen elemekké: <code>- [ ]</code> (feladatokká, beágyazással és igény szerint határidővel), illeszd be ide: <a href="/hu/blog/markdown-checklist-maker/">Markdown-ellenőrzőlista-készítő</a>.</p>
+      <p>Egy feladat csak akkor hasznos, ha a szavai helyesek. Hangrögzítésnél nézd át az átiratot, ha egy felismerési hiba megváltoztathatná az utasítást. Az <a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangútmutató</a> elmagyarázza a Hozzáadás a piszkozathoz és az Azonnali küldés lehetőséget.</p>
+      <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_32fa42cf87f1">A Vox.md ingyenes letöltése</a></p>
+      <p>iPhone-on és iPaden az első 3 jegyzeted ingyenes. Ezután a felvételhez, az átíráshoz és a Capture használatához Vox.md Korlátlan szükséges: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. Az App Store a helyi árat mutatja.</p>
+
+      <h2 id="tokens">Használd a megfelelő tokenszintaxist</h2>
+      <p>A Vox.md útvonal- és bejegyzésbeállításai ilyen tokeneket használnak: <code>{period}</code>, <code>{date}</code>, <code>{hour}</code> és <code>{minute}</code>. Ezek a példák nem az Obsidian alap Templates bővítményének vagy a Templaternek a kifejezései. A sablonrendszerek saját szintaxisát az adott rendszer beállításaiban használd; az <a href="/hu/blog/obsidian-templater/">Obsidian Templater puskalap</a> elmagyarázza a Templater <code>&lt;% %&gt;</code> parancsokat.</p>
+      <p>Használd ezt: <code>{hour}:{minute}</code> (az itt látható, kettősponttal tagolt időhöz). A Vox.md <code>{time}</code> tokenje tömör időérték, ezért ne cseréld be a receptbe azzal a feltételezéssel, hogy ugyanúgy jelenik meg.</p>
+      <p>A rögzített tartalom nem sablonszerkesztő. Egy gondolatba írt token szó szerinti szöveg maradhat; a tokenek behelyettesítését a célhely támogatott formázási beállításaiban add meg. Lásd a <a href="/hu/docs/#placement-templates">tokenek és sablonok referenciáját</a> az elérhető mezőkért.</p>
+      <p>Ha YAML-metaadatokat adsz hozzá, különböztesd meg a jegyzetszintű frontmattert a gördülő jegyzet egyes bejegyzéseihez szánt mezőktől. A teljes fájl egyik tulajdonsága nem lesz automatikusan minden naplóbejegyzés külön tulajdonsága. Kezdj további metaadatok nélkül, és akkor add hozzá őket, amikor már tudod, hogyan fogod lekérdezni. A <a href="/hu/blog/obsidian-properties-generator/">tulajdonságok generátora és ellenőrzője</a> érvényes YAML-t készít a választott metaadatokhoz.</p>
+
+      <h2 id="check">Ellenőrizd az eredményt, mielőtt újra használnál egy előbeállítást</h2>
+      <ol>
+        <li>Győződj meg róla, hogy a célhely előnézete a kívánt fájlt mutatja.</li>
+        <li>Küldj egy rövid, begépelt rögzítést a kiválasztott előbeállítással.</li>
+        <li>Nyisd meg a fájlt az Obsidianban, és nézd meg a címsort és az előtagot.</li>
+        <li>Küldj egy második rögzítést, és ellenőrizd a sorrendet, a térközöket és az ismétlődő jeleket.</li>
+        <li>Csak ezután adj hozzá hangot, mellékleteket, választható feldolgozást vagy metaadatokat.</li>
+      </ol>
+      <p>Megbeszélésekhez egy ilyen Új jegyzet útvonal: <code>Meetings/{date}-{hour}{minute}.md</code> minden hívásnak külön fájlt ad; lásd: <a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések átírása az Obsidianba</a>. Ha napirend- és döntéscímsorokat adnál ezekhez a jegyzetekhez, <a href="/hu/blog/obsidian-meeting-notes-template/">készíts megbeszélésjegyzet-sablont</a>.</p>
+      <p>Ezek a receptek egyetlen napi fájlban is megférnek egymás mellett, külön címsorok alatt. Elérhető mappa esetén ugyanez az előbeállítás olyan átiratot is fogadhat, amelyet ez a folyamat kézbesít: <a href="/hu/blog/apple-watch-obsidian-voice-notes/">rögzítés az óráról az iPhone-ra</a>. Ha egy rögzítés függőben marad, gondolj a mappaengedélyekre és a fájlszolgáltató elérhetőségére.</p>
+      <p>Emelj ki egy összefoglalót vagy figyelmeztetést egy rögzített jegyzetben callouttal; az <a href="/hu/blog/obsidian-callout-generator/">Obsidian calloutgenerátor</a> elkészíti a beilleszthető Markdown-szöveget.</p>
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Legyen kiszámítható a formátum.<br>Hagyj helyet a gondolatnak.</h2>
+        <p>Kezdd egy címsorral és egy előtaggal. Csak akkor bővítsd a szerkezetet, ha az segít a rögzített jegyzet használatában.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_32fa42cf87f1">A Vox.md ingyenes letöltése</a></p>
+      </section>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók"><div class="toc-title">Folytasd a beállítást</div><ul>
+        <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Napi jegyzet útvonalának beállítása</a></li>
+        <li><a href="/hu/blog/save-links-photos-obsidian-iphone/">Fotók, beolvasások és hivatkozások egy jegyzetben</a></li>
+        <li><a href="/hu/blog/obsidian-quick-capture-iphone/">Válassz rögzítési módszert</a></li>
+        <li><a href="/hu/blog/brain-dump-app-iphone/">Gondolatürítés hanggal egy gyűjtőszakaszba</a></li>
+      </ul></nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_32fa42cf87f1">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-capture-templates/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-capture-templates/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-capture-templates/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-capture-templates/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-capture-templates/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-capture-templates/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-capture-templates/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-capture-templates/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-capture-templates/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-capture-templates/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-capture-templates/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-capture-templates/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-capture-templates/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-capture-templates/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-capture-templates/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-capture-templates/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-capture-templates/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-capture-templates/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-capture-templates/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-capture-templates/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-capture-templates/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-capture-templates/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-capture-templates/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-capture-templates/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-capture-templates/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-capture-templates/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-capture-templates/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-capture-templates/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-capture-templates/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

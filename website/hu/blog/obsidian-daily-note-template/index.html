@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian napijegyzetsablon-generátor | Vox.md</title>
+  <meta name="description" content="Készíts Obsidian napijegyzet-sablont a böngésződben az alap Templates vagy a Templater bővítményhez, nézd meg előre, milyen fájlnevet és mappát ad a dátumformátumod, majd másold ki, vagy töltsd le .md fájlként.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/obsidian-daily-note-template/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Obsidian napijegyzetsablon-generátor">
+  <meta property="og:description" content="Készíts Obsidian napijegyzet-sablont a böngésződben az alap Templates vagy a Templater bővítményhez, nézd meg előre, milyen fájlnevet és mappát ad a dátumformátumod, majd másold ki, vagy töltsd le .md fájlként.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/obsidian-daily-note-template/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+  <meta property="article:published_time" content="2026-11-22">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Obsidian napijegyzetsablon-generátor">
+  <meta name="twitter:description" content="Készíts Obsidian napijegyzet-sablont a böngésződben az alap Templates vagy a Templater bővítményhez, nézd meg előre, milyen fájlnevet és mappát ad a dátumformátumod, majd másold ki, vagy töltsd le .md fájlként.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/01-route-heading-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Obsidian napijegyzetsablon-generátor",
+  "description": "Készíts Obsidian napijegyzet-sablont a böngésződben az alap Templates vagy a Templater bővítményhez, nézd meg előre, milyen fájlnevet és mappát ad a dátumformátumod, majd másold ki, vagy töltsd le .md fájlként.",
+  "image": "https://vox.isolated.tech/screenshots/01-route-heading-light.png",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-22",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/obsidian-daily-note-template/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Obsidian napijegyzetsablon-generátor | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Obsidian napijegyzetsablon-generátor",
+      "item": "https://vox.isolated.tech/hu/blog/obsidian-daily-note-template/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Obsidian napijegyzetsablon-generátor | Vox.md",
+  "description": "Készíts Obsidian napijegyzet-sablont a böngésződben az alap Templates vagy a Templater bővítményhez, nézd meg előre, milyen fájlnevet és mappát ad a dátumformátumod, majd másold ki, vagy töltsd le .md fájlként."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-daily-note-template/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-daily-note-template/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_de230f3c515d">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-daily-note-template/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-daily-note-template/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-daily-note-template/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-daily-note-template/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-daily-note-template/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-daily-note-template/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-daily-note-template/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-daily-note-template/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-daily-note-template/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-daily-note-template/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-daily-note-template/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-daily-note-template/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-daily-note-template/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-daily-note-template/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-daily-note-template/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-daily-note-template/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-daily-note-template/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-daily-note-template/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-daily-note-template/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-daily-note-template/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-daily-note-template/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-daily-note-template/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-daily-note-template/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-daily-note-template/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-daily-note-template/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-daily-note-template/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-daily-note-template/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-daily-note-template/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-daily-note-template/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Ingyenes eszköz</div>
+        <h1 class="hero-title">Obsidian napijegyzetsablon-generátor</h1>
+        <p class="hero-subtitle">Válassz tulajdonságokat és szakaszokat, állítsd be a dátumformátumot és a mappát, és másolj ki egy sablont, amely az általad használt bővítmény szintaxisával készült.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-11-22">2026. november 22.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Obsidian (bármilyen platformon). Nem kötelező: Vox.md iPhone-ra vagy Macre, hogy a telefonodról bővíthesd a mai jegyzetet.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Obsidian napijegyzetsablon-generátor">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p>Mentsd ezt <code>Daily.md</code> néven a sablonmappádba, majd nyisd meg a Beállítások → Napi jegyzetek részt, és állítsd be a <strong>Sablonfájl helye</strong> mezőben ezt a jegyzetet. Az Obsidian a következő napi jegyzet létrehozásakor alkalmazza. Az alap Templates bővítmény szintaxisát használja, így a dátum és a cím a jegyzet létrehozásakor töltődik ki.</p>
+      </div>
+      <pre class="guide-code" id="default-template"><code>---
+date: {{date:YYYY-MM-DD}}
+weekday: {{date:dddd}}
+tags:
+  - daily
+---
+# {{title}}
+
+## Top 3
+- [ ]&#32;
+- [ ]&#32;
+- [ ]&#32;
+
+## Tasks
+- [ ]&#32;
+
+## Journal
+
+
+## Inbox
+-&#32;
+</code></pre>
+      <p>Templatert, más dátumformátumot vagy más szakaszokat használsz? A lenti generátor megírja a sablont, és megmutatja a hozzá tartozó Napi jegyzetek beállításokat. Teljes egészében ezen az oldalon fut: semmi sem kerül elküldésre abból, amit választasz. Ha parancsból vagy hivatkozásból adnál szöveget a napi jegyzethez, lásd: <a href="/hu/blog/obsidian-uri-builder/">Obsidian URI-készítő</a>.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#generator">Készítsd el a sablonodat</a></li>
+        <li><a href="#settings">Állítsd be a Napi jegyzetek bővítményben</a></li>
+        <li><a href="#date-format">Dátumformátumok és mappák</a></li>
+        <li><a href="#templater">Alap Templates vagy Templater</a></li>
+        <li><a href="#capture">Bővítsd a mai jegyzetet iPhone-ról vagy Macről</a></li>
+        <li><a href="#faq">Kérdések</a></li>
+      </ol></nav>
+
+      <h2 id="generator">1. Készítsd el a sablonodat</h2>
+      <p class="mt-nojs" id="mt-nojs">A generátorhoz JavaScript kell. Nélküle a fenti alapértelmezett sablon úgy használható, ahogy van.</p>
+      <form class="mt-tool" id="mt-tool" aria-label="Napijegyzetsablon-generátor">
+        <fieldset class="mt-group">
+          <legend>Sablonrendszer</legend>
+          <label class="mt-option"><input type="radio" name="system" value="core" checked> <span>Az Obsidian alap Templates bővítménye</span></label>
+          <label class="mt-option"><input type="radio" name="system" value="templater"> <span>Templater közösségi bővítmény</span></label>
+          <label class="mt-option"><input type="radio" name="system" value="plain"> <span>Egyszerű Markdown (semmi sem töltődik ki)</span></label>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>Tulajdonságok (YAML-frontmatter)</legend>
+          <label class="mt-option"><input type="checkbox" name="prop" value="date" checked> <span>Dátum</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="weekday" checked> <span>A hét napja</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="tags" checked> <span>Címkék</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="mood"> <span>Hangulat (üres)</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="energy"> <span>Energia (üres)</span></label>
+          <label class="mt-field" for="mt-tag">Címke neve <input type="text" id="mt-tag" name="tag" value="daily" autocomplete="off" spellcheck="false"></label>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>Szakaszok</legend>
+          <p class="mt-hint" id="mt-order-hint">A sorrendet a Fel és Le gombokkal módosíthatod.</p>
+          <ol class="mt-sections" id="mt-sections" aria-describedby="mt-order-hint">
+            <li data-section="focus"><label class="mt-option"><input type="checkbox" name="section" value="focus" checked> <span>A 3 legfontosabb / Fókusz</span></label></li>
+            <li data-section="tasks"><label class="mt-option"><input type="checkbox" name="section" value="tasks" checked> <span>Tasks</span></label></li>
+            <li data-section="journal"><label class="mt-option"><input type="checkbox" name="section" value="journal" checked> <span>Napló / Jegyzetek</span></label></li>
+            <li data-section="inbox"><label class="mt-option"><input type="checkbox" name="section" value="inbox" checked> <span>Inbox (rögzített tartalmakhoz)</span></label></li>
+            <li data-section="meetings"><label class="mt-option"><input type="checkbox" name="section" value="meetings"> <span>Megbeszélések</span></label></li>
+            <li data-section="gratitude"><label class="mt-option"><input type="checkbox" name="section" value="gratitude"> <span>Hála</span></label></li>
+            <li data-section="log"><label class="mt-option"><input type="checkbox" name="section" value="log"> <span>Napló / Idővonal</span></label></li>
+            <li data-section="review"><label class="mt-option"><input type="checkbox" name="section" value="review"> <span>Nap végi áttekintés</span></label></li>
+          </ol>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>Dátumok és hivatkozások</legend>
+          <label class="mt-option"><input type="checkbox" name="nav" value="nav"> <span>Hivatkozás az előző és a következő napra</span></label>
+          <label class="mt-option"><input type="checkbox" name="titledate" value="titledate"> <span>Dátum kiolvasása a fájlnévből</span></label>
+          <p class="mt-hint" data-system-note="core">Az előző és a következő napra mutató hivatkozásokhoz és a dátum fájlnévből való kiolvasásához Templater kell. Az alap Templates oldala nem dokumentál dátumeltolást, ezért ezek a lehetőségek az alap Templates esetén ki vannak kapcsolva.</p>
+          <p class="mt-hint" data-system-note="templater" hidden>A Templaterrel a dátumtulajdonságok a jegyzet létrehozásának napja helyett a jegyzet fájlnevéből is származhatnak. Mindkét lehetőség feltételezi, hogy a fájlnév megfelel a lenti dátumformátumnak.</p>
+          <p class="mt-hint" data-system-note="plain" hidden>Az egyszerű Markdownban nincsenek változók, ezért ezek a lehetőségek ki vannak kapcsolva, a dátumtulajdonságok pedig üresen maradnak, hogy te töltsd ki őket.</p>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>Dátumformátum és mappa</legend>
+          <label class="mt-field" for="mt-format">Dátumformátum (Moment-tokenek) <input type="text" id="mt-format" name="dateformat" value="YYYY-MM-DD" autocomplete="off" spellcheck="false"></label>
+          <label class="mt-field" for="mt-folder">Új fájl helye (nem kötelező) <input type="text" id="mt-folder" name="folder" value="" placeholder="Napló" autocomplete="off" spellcheck="false"></label>
+          <label class="mt-field" for="mt-preview-date">Az előnézet dátuma <input type="date" id="mt-preview-date" name="previewdate"></label>
+        </fieldset>
+      </form>
+      <div class="mt-output-head">
+        <h3 id="mt-output-title">A sablonod</h3>
+        <div class="mt-actions" id="mt-actions" hidden>
+          <button type="button" class="btn-primary" id="mt-copy">Másolás</button>
+          <button type="button" class="btn-secondary" id="mt-download">.md letöltése</button>
+          <button type="button" class="btn-secondary" id="mt-reset">Visszaállítás</button>
+        </div>
+      </div>
+      <p class="mt-status" id="mt-status" role="status"></p>
+      <pre class="guide-code" id="mt-output" aria-labelledby="mt-output-title" aria-live="polite" tabindex="0"><code id="mt-output-code">---
+date: {{date:YYYY-MM-DD}}
+weekday: {{date:dddd}}
+tags:
+  - daily
+---
+# {{title}}
+
+## Top 3
+- [ ]&#32;
+- [ ]&#32;
+- [ ]&#32;
+
+## Tasks
+- [ ]&#32;
+
+## Journal
+
+
+## Inbox
+-&#32;
+</code></pre>
+      <div class="mt-notes">
+        <p data-system-note="core"><strong>Alap Templates bővítmény:</strong> <code>{{date}}</code> és <code>{{title}}</code> a sablon alkalmazásakor töltődik ki, a jegyzet létrehozásának napja alapján. A kettőspont utáni dátumformátum Moment.js-tokeneket használ.</p>
+        <p data-system-note="templater" hidden><strong>Templater bővítmény:</strong> a <code>&lt;% %&gt;</code> parancsok akkor futnak le, amikor a Templater feldolgozza a jegyzetet. Az alap Templates bővítmény nem futtatja őket, ezért a Napi jegyzetek által létrehozott jegyzetekhez használd a Templater saját sablonmappáját, vagy kapcsold be a Templaterben az új fájl létrehozásakor való indítást.</p>
+        <p data-system-note="plain" hidden><strong>Egyszerű Markdown:</strong> csak címsorok és üres tulajdonságok. Semmi sem töltődik ki automatikusan.</p>
+        <p class="mt-hint" id="mt-warning" role="status" hidden></p>
+      </div>
+      <dl class="mt-filenames">
+        <div><dt>A napi jegyzet útvonalának előnézete</dt><dd><code id="mt-path">2026-11-22.md</code></dd></div>
+        <div><dt>Napi jegyzetek → Dátumformátum</dt><dd><code id="mt-out-format">YYYY-MM-DD</code></dd></div>
+        <div><dt>Napi jegyzetek → Új fájl helye</dt><dd id="mt-out-folder">Itt nincs beállítva</dd></div>
+        <div><dt>Napi jegyzetek → Sablonfájl helye</dt><dd>Az a jegyzet, amelyként a sablont mented, például <code>Templates/Daily</code></dd></div>
+        <div><dt>Vox.md Gördülő jegyzet útvonala (napi időszak)</dt><dd id="mt-out-vox"><code>{period}.md</code></dd></div>
+      </dl>
+      <p class="mt-hint" id="mt-vox-hint" hidden>A dátumformátumod nem egyszerűen <code>YYYY-MM-DD</code>. A Vox.md napi időszakú Gördülő jegyzete a <code>{period}</code> tokent dátummá alakítja, például: <code>2026-11-21</code>, ezért az útvonalának ugyanarra a fájlra kell mutatnia, amelyet az Obsidian létrehoz. A legegyszerűbb megoldás, ha megtartod a <code>YYYY-MM-DD</code> formátumú fájlneveket. Különben nézd meg a támogatott útvonaltokeneket itt: <a href="/hu/docs/#presets">Route-ok dokumentációja</a>, mielőtt más formátumra építenél.</p>
+      <div hidden id="mt-messages">
+        <span data-message="copied">A sablon a vágólapra másolva.</span>
+        <span data-message="copy-failed">A másolás nem sikerült. Jelöld ki a sablont, és másold ki kézzel.</span>
+        <span data-message="downloaded">Letöltve: daily-template.md.</span>
+        <span data-message="reset">A választásaid visszaálltak az alapértelmezett sablonra.</span>
+        <span data-message="moved-up">Feljebb helyezve: {section}.</span>
+        <span data-message="moved-down">Lejjebb helyezve: {section}.</span>
+        <span data-message="up">{section} feljebb helyezése</span>
+        <span data-message="down">{section} lejjebb helyezése</span>
+        <span data-message="up-text">Fel</span>
+        <span data-message="down-text">Le</span>
+        <span data-message="not-previewed">Ezekről itt nincs előnézet: {tokens}. Nézd meg őket a Moment.js formátumdokumentációjában.</span>
+        <span data-message="bad-chars">Ezek a karakterek nem minden rendszeren engedélyezettek a fájlnevekben: {chars}</span>
+        <span data-message="subfolders">A dátumformátumban lévő perjelek almappákat hoznak létre.</span>
+        <span data-message="folder-none">Itt nincs beállítva</span>
+        <span data-message="vox-differs">Nem ugyanaz a fájl, mint amelyet az Obsidian létrehoz. Lásd a lenti megjegyzést.</span>
+      </div>
+
+      <h2 id="settings">2. Állítsd be a Napi jegyzetek bővítményben</h2>
+      <p>Mentsd az elkészült szöveget jegyzetként a sablonmappádba, például: <code>Templates/Daily.md</code>. Ezután nyisd meg ezt: <strong>Beállítások → Napi jegyzetek</strong>, és a bővítmény beállításainál adj meg három dolgot:</p>
+      <ol>
+        <li><strong>Dátumformátum</strong>: így nevezi el az Obsidian a napi jegyzeteket, és ebből építi fel az útvonalukat. Másold ide az előnézet fölött látható értéket.</li>
+        <li><strong>Új fájl helye</strong>: az a mappa, ahol az Obsidian az új napi jegyzeteket létrehozza, ha külön szeretnéd tartani őket a többi jegyzettől.</li>
+        <li><strong>Sablonfájl helye</strong>: az imént mentett jegyzet.</li>
+      </ol>
+      <p>Az Obsidian csak akkor használja a sablont, amikor a beállítása után új napi jegyzetet hoz létre, így a meglévő jegyzetek nem változnak. A kipróbálásához nyiss meg egy olyan napot, amelyhez még nincs jegyzet. Lásd: <a href="https://obsidian.md/help/plugins/daily-notes" target="_blank" rel="noopener">Napi jegyzetek</a> az Obsidian súgójában.</p>
+      <p>A dátum, a hét napja és a címkék az alábbi <code>---</code> sorok között a jegyzet tulajdonságai lesznek; lásd: <a href="https://obsidian.md/help/properties" target="_blank" rel="noopener">Tulajdonságok</a>. A hangulat és az energia üres, hogy szövegként tölthesd ki őket. Ha e tulajdonságok szerint listáznád a napi jegyzeteidet, kérdezd le őket egy base-zel: az <a href="/hu/blog/obsidian-bases-generator/">Obsidian Bases-generátor</a> elkészít egyet. Más tulajdonságok ellenőrzéséhez vagy elkészítéséhez használd ezt: <a href="/hu/blog/obsidian-properties-generator/">tulajdonságok generátora és ellenőrzője</a>. Ha egy már meglévő listából töltenéd ki a Tasks szakaszt, használd ezt: <a href="/hu/blog/markdown-checklist-maker/">Markdown-ellenőrzőlista-készítő</a>.</p>
+
+      <h2 id="date-format">3. Dátumformátumok és mappák</h2>
+      <p>A dátumformátum ezeket használja: <a href="https://momentjs.com/docs/#/displaying/format/" target="_blank" rel="noopener">Moment.js-formátumtokenek</a>. A generátor ezeknek a gyakori tokeneknek az előnézetét mutatja, angolul:</p>
+      <div class="docs-table-wrap">
+        <table class="docs-table">
+          <thead><tr><th>Token</th><th>Jelentés</th><th>Példa</th></tr></thead>
+          <tbody>
+            <tr><td><code>YYYY</code></td><td>Négyjegyű évszám</td><td>2026</td></tr>
+            <tr><td><code>YY</code></td><td>Kétjegyű évszám</td><td>26</td></tr>
+            <tr><td><code>MM</code></td><td>A hónap száma, két számjeggyel</td><td>11</td></tr>
+            <tr><td><code>M</code></td><td>A hónap száma</td><td>11</td></tr>
+            <tr><td><code>MMM</code></td><td>A hónap rövid neve</td><td>Nov</td></tr>
+            <tr><td><code>MMMM</code></td><td>A hónap teljes neve</td><td>November</td></tr>
+            <tr><td><code>DD</code></td><td>A hónap napja, két számjeggyel</td><td>21</td></tr>
+            <tr><td><code>D</code></td><td>A hónap napja</td><td>21</td></tr>
+            <tr><td><code>ddd</code></td><td>A hét napjának rövid neve</td><td>Sat</td></tr>
+            <tr><td><code>dddd</code></td><td>A hét napjának teljes neve</td><td>Saturday</td></tr>
+            <tr><td><code>ww</code></td><td>A hét száma az évben, két számjeggyel (angol hétszabályok: a hét vasárnap kezdődik, és az 1. hét tartalmazza január 1-jét)</td><td>47</td></tr>
+            <tr><td><code>Q</code></td><td>Negyedév</td><td>4</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>A szögletes zárójelben lévő szöveg, például <code>[Week]</code>, változatlanul íródik ki. Más Moment-tokenről nincs előnézet; a generátor felsorolja, a Moment.js dokumentációja pedig leírja.</p>
+      <p>A dátumformátumban lévő perjel almappákat hoz létre. Az Obsidian saját példája: <code>YYYY/MMMM/YYYY-MMM-DD</code>, amelyből ilyen jegyzetek lesznek: <code>2023/January/2023-Jan-01</code>: az év mappája, a hónap mappája, majd a fájlnév. Ha az Új fájl helye is be van állítva, a dátummappák azon belülre kerülnek, tehát a <code>Journal</code> ezzel együtt: <code>YYYY/MM/YYYY-MM-DD</code> eredménye: <code>Journal/2026/11/2026-11-21.md</code>.</p>
+      <p>A napok és a hónapok neve az előnézetben angol. Az Obsidian a saját nyelveden is mutathatja őket, a hétszámok pedig a területi beállításod hétszabályait követhetik.</p>
+
+      <h2 id="templater">4. Alap Templates vagy Templater</h2>
+      <p><strong>Az alap Templates</strong> az Obsidian része. Támogatja ezeket: <code>{{title}}</code>, <code>{{date}}</code> és <code>{{time}}</code>, valamint a kettőspont utáni formátumot, például: <code>{{date:YYYY-MM-DD}}</code>. <code>{{date}}</code> a sablon beszúrásának dátuma, nem pedig a jegyzet nevéből kiolvasott dátum. A <a href="https://obsidian.md/help/plugins/templates" target="_blank" rel="noopener">Templates súgóoldala</a> nem dokumentál dátumeltolást, ezért az alap Templates bővítményhez nem készülnek az előző és a következő napra mutató hivatkozások.</p>
+      <p><strong>A Templater</strong> közösségi bővítmény. A benne lévő <code>tp.date.now</code> egy formátumot, igény szerint napokban megadott eltolást, igény szerint egy viszonyítási dátumot, például a jegyzet címét, valamint az annak beolvasásához használt formátumot fogadja. A generátor előző és következő napra mutató hivatkozásai ezt a formát használják:</p>
+      <pre class="guide-code"><code>[[&lt;% tp.date.now("YYYY-MM-DD", -1, tp.file.title, "YYYY-MM-DD") %&gt;]]
+[[&lt;% tp.date.now("YYYY-MM-DD", 1, tp.file.title, "YYYY-MM-DD") %&gt;]]</code></pre>
+      <p>Mivel a fájlnevet olvassák, akkor is a jegyzet napjához igazodnak, ha másik napra hozod létre a jegyzetet. Az utolsó argumentumban lévő formátumnak egyeznie kell a fájlneved formátumával. Ha a dátumformátumban perjelek vannak, a generátor az utolsó perjel utáni részt használja, mert az a fájlnév. Lásd a Templater dokumentációjában: <a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/date-module.html" target="_blank" rel="noopener">dátummodul</a>. A beállításhoz, a teljes parancslistához és további példákhoz olvasd el ezt: <a href="/hu/blog/obsidian-templater/">Obsidian Templater puskalap</a>.</p>
+
+      <h2 id="capture">5. Bővítsd a mai jegyzetet iPhone-ról vagy Macről</h2>
+      <p>A sablon adja a jegyzet formáját. A Vox.md napközben bővítheti: mondj vagy gépelj be egy gondolatot, és az bekerül az aznapi jegyzetbe. A hang átírása a készülékeden történik. Egy Capture-előbeállításban válaszd ezt: <strong>Gördülő jegyzet</strong>, és mellé ezt: <strong>Napi</strong> időszakot, valamint egy ilyen útvonalat: <code>Journal/{period}.md</code>. Napi időszaknál a <code>{period}</code> ilyen dátumra oldódik fel: <code>2026-11-21</code>.</p>
+      <p>Válaszd ezt: <strong>Címsor</strong> (ez az elhelyezés), valamint a sablonod egyik címsorát, például: <code>## Inbox</code>, és az új bejegyzések az alá kerülnek. Ha a címsor hiányzik, választhatsz: <strong>Hiba megjelenítése</strong> vagy <strong>Címsor létrehozása</strong>. Adj meg egy bejegyzés-előtagot, például <code>- </code>, hogy minden rögzítés listaelem legyen; a generátor Inbox szakasza ugyanezt a felsorolásjelet használja.</p>
+      <p>A Vox.md nem alkalmazza az Obsidian-sablonodat, amikor fájlba ír. Ha szeretnéd a sablont, előbb nyisd meg a mai jegyzetet az Obsidianban, és utána küldd a rögzítéseket. Az útvonalnak arra a fájlra kell mutatnia, amelyet az Obsidian használ, ezért tartsd meg a <code>YYYY-MM-DD</code> formátumú fájlneveket, hacsak nem ellenőrizted az egyezést. További útmutató: <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Szöveg és hang hozzáfűzése egy Obsidian napi jegyzethez</a> a teljes beállítást leírja; a <a href="/hu/docs/#presets">Route-referencia</a> felsorolja a lehetőségeket.</p>
+      <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_de230f3c515d">Bővítsd a mai jegyzetet a telefonodról</a></p>
+
+      <h2 id="faq">6. Kérdések</h2>
+      <h3>Miért nem lépett életbe a sablonom?</h3>
+      <p>Az Obsidian csak új napi jegyzet létrehozásakor használja a sablont, ezért a már létező jegyzetek nem változnak. Ellenőrizd, hogy a <strong>Sablonfájl helye</strong> a Beállítások → Napi jegyzetek részben a megfelelő jegyzetre mutat-e. Ha a sablonban olyan <code>&lt;% %&gt;</code> parancsok vannak, amelyek szövegként maradnak meg, azok Templater-parancsok: használd a Templater mappasablonját a napi jegyzetek mappájához, vagy készítsd el az alap Templates változatot.</p>
+      <h3>Miért rossz mappában van a napi jegyzetem?</h3>
+      <p>Két beállítás határozza meg az útvonalat: az <strong>Új fájl helye</strong> és a perjelek ebben: <strong>Dátumformátum</strong>. A fenti előnézet együtt mutatja a kettőt. Ha egy ilyen formátum: <code>YYYY/MM/YYYY-MM-DD</code> nem kívánt év- és hónapmappákat hoz létre, használj egyszerű formátumot, és csak a mappát állítsd be.</p>
+      <h3>Használhatom a Dataview-t?</h3>
+      <p>A sablon egyszerű Markdown, ezért beillesztés után kézzel bármilyen bővítményhez hozzáadhatsz kódblokkot. A generátor nem ír helyetted bővítménykódot.</p>
+      <h3>Elküldi valahová a generátor a választásaimat?</h3>
+      <p>Nem. A sablont egy ezen az oldalon lévő szkript készíti el. A legutóbbi választásaidat a böngésződ helyi tárhelyére menti, így legközelebb is ott lesznek; a Visszaállítás törli őket.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Töltsd meg a jegyzetet egész nap.</h2>
+        <p>Rögzíts egy gondolatot hanggal vagy szöveggel, és a Vox.md hozzáadja az aznapi Markdown-jegyzethez.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_de230f3c515d">Bővítsd a mai jegyzetet a telefonodról</a></p>
+      </section>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytasd a beállítást</div><ul>
+        <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Hozzáfűzés egy Obsidian napi jegyzethez</a></li>
+        <li><a href="/hu/blog/obsidian-capture-templates/">Útvonal- és sablonreceptek</a></li>
+        <li><a href="/hu/blog/obsidian-meeting-notes-template/">Obsidian-megbeszélésjegyzetsablon-generátor</a></li>
+        <li><a href="/hu/blog/private-voice-journal-iphone/">Vezess privát hangnaplót iPhone-on</a></li>
+        <li><a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a></li>
+        <li><a href="/hu/docs/#presets">Route-referencia</a></li>
+      </ul></nav>
+<script>
+/* Daily note template generator. Runs locally: no network requests. */
+(function () {
+  var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var TOKEN = /\[[^\]]*\]|Do|DDDD|DDD|Mo|Qo|wo|YYYY|YY|MMMM|MMM|MM|M|DD|D|dddd|ddd|ww|Q|[A-Za-z]+/g;
+
+  function pad(n, len) { var s = String(n); while (s.length < len) s = '0' + s; return s; }
+  function parseDate(value) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value || '');
+    if (!m) return null;
+    var d = new Date(+m[1], +m[2] - 1, +m[3], 12);
+    return d.getFullYear() === +m[1] && d.getMonth() === +m[2] - 1 && d.getDate() === +m[3] ? d : null;
+  }
+  function isoDate(d) { return pad(d.getFullYear(), 4) + '-' + pad(d.getMonth() + 1, 2) + '-' + pad(d.getDate(), 2); }
+  /* English (US) week rules: weeks start on Sunday and week 1 contains January 1. */
+  function weekOfYear(d) {
+    var saturday = new Date(d.getFullYear(), d.getMonth(), d.getDate() + (6 - d.getDay()), 12);
+    var days = Math.round((Date.UTC(saturday.getFullYear(), saturday.getMonth(), saturday.getDate()) - Date.UTC(saturday.getFullYear(), 0, 1)) / 86400000);
+    return Math.floor(days / 7) + 1;
+  }
+  function formatMoment(format, d) {
+    var unsupported = [];
+    var text = format.replace(TOKEN, function (token) {
+      switch (token) {
+        case 'YYYY': return pad(d.getFullYear(), 4);
+        case 'YY': return pad(d.getFullYear() % 100, 2);
+        case 'MMMM': return MONTHS[d.getMonth()];
+        case 'MMM': return MONTHS[d.getMonth()].slice(0, 3);
+        case 'MM': return pad(d.getMonth() + 1, 2);
+        case 'M': return String(d.getMonth() + 1);
+        case 'DD': return pad(d.getDate(), 2);
+        case 'D': return String(d.getDate());
+        case 'dddd': return DAYS[d.getDay()];
+        case 'ddd': return DAYS[d.getDay()].slice(0, 3);
+        case 'ww': return pad(weekOfYear(d), 2);
+        case 'Q': return String(Math.floor(d.getMonth() / 3) + 1);
+      }
+      if (token.charAt(0) === '[' && token.charAt(token.length - 1) === ']') return token.slice(1, -1);
+      if (unsupported.indexOf(token) === -1) unsupported.push(token);
+      return token;
+    });
+    return { text: text, unsupported: unsupported };
+  }
+  function cleanFolder(value) { return value.trim().replace(/\\/g, '/').replace(/^\/+|\/+$/g, ''); }
+  function fileTitleFormat(format) { var parts = format.split('/'); return parts[parts.length - 1]; }
+  function previewPath(folder, format, d) {
+    var name = formatMoment(format, d).text;
+    var dir = cleanFolder(folder);
+    return (dir ? dir + '/' : '') + name + '.md';
+  }
+  function cleanTag(value) {
+    var tag = value.trim().replace(/^#+/, '').replace(/\s+/g, '-').replace(/[^\w\/-]/g, '');
+    return tag || 'daily';
+  }
+  function quote(value) { return value.replace(/\\/g, '\\\\').replace(/"/g, '\\"'); }
+
+  var HEADINGS = {
+    focus: ['## Top 3', '- [ ] \n- [ ] \n- [ ] '],
+    tasks: ['## Tasks', '- [ ] '],
+    journal: ['## Journal', ''],
+    inbox: ['## Inbox', '- '],
+    meetings: ['## Meetings', '- '],
+    gratitude: ['## Gratitude', '- '],
+    log: ['## Log', '- '],
+    review: ['## End-of-day review', '- Went well: \n- To change: \n- Tomorrow: ']
+  };
+
+  function build(state) {
+    var system = state.system;
+    var fromTitle = system === 'templater' && state.titledate;
+    var titleFormat = quote(fileTitleFormat(state.format || 'YYYY-MM-DD'));
+    function dateExpr(fmt) {
+      if (system === 'core') return '{{date:' + fmt + '}}';
+      if (system === 'plain') return '';
+      return fromTitle
+        ? '<% tp.date.now("' + fmt + '", 0, tp.file.title, "' + titleFormat + '") %>'
+        : '<% tp.date.now("' + fmt + '") %>';
+    }
+    var lines = [];
+    if (state.props.length) {
+      lines.push('---');
+      ['date', 'weekday', 'tags', 'mood', 'energy'].forEach(function (p) {
+        if (state.props.indexOf(p) === -1) return;
+        if (p === 'date') lines.push('date: ' + dateExpr('YYYY-MM-DD'));
+        if (p === 'weekday') lines.push('weekday: ' + dateExpr('dddd'));
+        if (p === 'tags') { lines.push('tags:'); lines.push('  - ' + cleanTag(state.tag)); }
+        if (p === 'mood') lines.push('mood: ');
+        if (p === 'energy') lines.push('energy: ');
+      });
+      lines.push('---');
+    }
+    lines.push(system === 'core' ? '# {{title}}' : system === 'templater' ? '# <% tp.file.title %>' : '# Daily note');
+    if (system === 'templater' && state.nav) {
+      var link = function (n) {
+        return '[[<% tp.date.now("' + titleFormat + '", ' + n + ', tp.file.title, "' + titleFormat + '") %>]]';
+      };
+      lines.push('');
+      lines.push('Previous: ' + link(-1) + ' | Next: ' + link(1));
+    }
+    state.order.forEach(function (id) {
+      if (state.sections.indexOf(id) === -1) return;
+      lines.push('');
+      lines.push(HEADINGS[id][0]);
+      lines.push(HEADINGS[id][1]);
+    });
+    while (lines.length && lines[lines.length - 1] === '') lines.pop();
+    return lines.join('\n') + '\n';
+  }
+
+  if (typeof window !== 'undefined') {
+    window.voxDailyTemplate = { formatMoment: formatMoment, previewPath: previewPath, build: build, weekOfYear: weekOfYear, parseDate: parseDate, fileTitleFormat: fileTitleFormat };
+  }
+
+  var form = document.getElementById('mt-tool');
+  if (!form) return;
+  var STORAGE_KEY = 'vox-daily-template-v1';
+  var list = document.getElementById('mt-sections');
+  var code = document.getElementById('mt-output-code');
+  var status = document.getElementById('mt-status');
+  var tagInput = document.getElementById('mt-tag');
+  var formatInput = document.getElementById('mt-format');
+  var folderInput = document.getElementById('mt-folder');
+  var previewInput = document.getElementById('mt-preview-date');
+  var navBox = form.elements.nav;
+  var titleBox = form.elements.titledate;
+  var defaultOrder = Array.prototype.map.call(list.children, function (li) { return li.getAttribute('data-section'); });
+  previewInput.value = isoDate(new Date());
+  var defaults = snapshot();
+
+  function message(name, fill) {
+    var el = document.querySelector('#mt-messages [data-message="' + name + '"]');
+    var text = el ? el.textContent : '';
+    if (fill) Object.keys(fill).forEach(function (key) { text = text.split('{' + key + '}').join(fill[key]); });
+    return text;
+  }
+  function sectionName(li) { return li.querySelector('label span').textContent; }
+  function checked(name) {
+    return Array.prototype.filter.call(form.elements[name], function (i) { return i.checked; }).map(function (i) { return i.value; });
+  }
+  function radio(name) { return checked(name)[0]; }
+
+  function snapshot() {
+    return {
+      system: radio('system'), props: checked('prop'), tag: tagInput.value,
+      sections: checked('section'), nav: navBox.checked, titledate: titleBox.checked,
+      format: formatInput.value, folder: folderInput.value,
+      order: Array.prototype.map.call(list.children, function (li) { return li.getAttribute('data-section'); })
+    };
+  }
+  function apply(state) {
+    Array.prototype.forEach.call(form.elements.system, function (i) { i.checked = i.value === state.system; });
+    Array.prototype.forEach.call(form.elements.prop, function (i) { i.checked = state.props.indexOf(i.value) !== -1; });
+    Array.prototype.forEach.call(form.elements.section, function (i) { i.checked = state.sections.indexOf(i.value) !== -1; });
+    navBox.checked = state.nav;
+    titleBox.checked = state.titledate;
+    tagInput.value = state.tag;
+    formatInput.value = state.format;
+    folderInput.value = state.folder;
+    state.order.forEach(function (id) {
+      var li = list.querySelector('[data-section="' + id + '"]');
+      if (li) list.appendChild(li);
+    });
+  }
+  function valid(state) {
+    return state && (state.system === 'core' || state.system === 'templater' || state.system === 'plain') &&
+      Array.isArray(state.props) && Array.isArray(state.sections) && typeof state.tag === 'string' &&
+      typeof state.format === 'string' && typeof state.folder === 'string' &&
+      typeof state.nav === 'boolean' && typeof state.titledate === 'boolean' &&
+      Array.isArray(state.order) && state.order.length === defaultOrder.length &&
+      defaultOrder.every(function (id) { return state.order.indexOf(id) !== -1; });
+  }
+  function save(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) { /* storage unavailable */ }
+  }
+
+  function update(store) {
+    var state = snapshot();
+    var format = state.format.trim() || 'YYYY-MM-DD';
+    state.format = format;
+    var templater = state.system === 'templater';
+    navBox.disabled = !templater;
+    titleBox.disabled = !templater;
+    code.textContent = build(state);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-system-note]'), function (p) {
+      p.hidden = p.getAttribute('data-system-note') !== state.system;
+    });
+
+    var day = parseDate(previewInput.value) || new Date();
+    var result = formatMoment(format, day);
+    document.getElementById('mt-path').textContent = previewPath(state.folder, format, day);
+    document.getElementById('mt-out-format').textContent = format;
+    var folder = cleanFolder(state.folder);
+    var folderCell = document.getElementById('mt-out-folder');
+    folderCell.textContent = '';
+    if (folder) {
+      var folderCode = document.createElement('code');
+      folderCode.textContent = folder;
+      folderCell.appendChild(folderCode);
+    } else {
+      folderCell.textContent = message('folder-none');
+    }
+    var plainFormat = format === 'YYYY-MM-DD';
+    var voxCell = document.getElementById('mt-out-vox');
+    voxCell.textContent = '';
+    if (plainFormat) {
+      var voxCode = document.createElement('code');
+      voxCode.textContent = (folder ? folder + '/' : '') + '{period}.md';
+      voxCell.appendChild(voxCode);
+    } else {
+      voxCell.textContent = message('vox-differs');
+    }
+    document.getElementById('mt-vox-hint').hidden = plainFormat;
+
+    var warnings = [];
+    if (result.unsupported.length) warnings.push(message('not-previewed', { tokens: result.unsupported.join(', ') }));
+    var bad = format.replace(/\[[^\]]*\]/g, '').match(/[\\:*?"<>|]/g);
+    if (bad) warnings.push(message('bad-chars', { chars: bad.filter(function (c, i) { return bad.indexOf(c) === i; }).join(' ') }));
+    if (format.indexOf('/') !== -1) warnings.push(message('subfolders'));
+    var warning = document.getElementById('mt-warning');
+    warning.textContent = warnings.join(' ');
+    warning.hidden = !warnings.length;
+
+    Array.prototype.forEach.call(list.children, function (li, index) {
+      var name = sectionName(li);
+      var up = li.querySelector('.mt-up');
+      var down = li.querySelector('.mt-down');
+      up.setAttribute('aria-label', message('up', { section: name }));
+      down.setAttribute('aria-label', message('down', { section: name }));
+      up.disabled = index === 0;
+      down.disabled = index === list.children.length - 1;
+    });
+    if (store) save(snapshot());
+  }
+  function say(text) {
+    status.textContent = '';
+    window.setTimeout(function () { status.textContent = text; }, 30);
+  }
+
+  Array.prototype.forEach.call(list.children, function (li) {
+    var controls = document.createElement('span');
+    controls.className = 'mt-move';
+    [['mt-up', 'up-text', -1], ['mt-down', 'down-text', 1]].forEach(function (spec) {
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'mt-move-button ' + spec[0];
+      button.textContent = message(spec[1]);
+      button.addEventListener('click', function () {
+        var sibling = spec[2] < 0 ? li.previousElementSibling : li.nextElementSibling;
+        if (!sibling) return;
+        list.insertBefore(li, spec[2] < 0 ? sibling : sibling.nextElementSibling);
+        update(true);
+        var target = button.disabled ? li.querySelector(spec[2] < 0 ? '.mt-down' : '.mt-up') : button;
+        target.focus();
+        say(message(spec[2] < 0 ? 'moved-up' : 'moved-down', { section: sectionName(li) }));
+      });
+      controls.appendChild(button);
+    });
+    li.appendChild(controls);
+  });
+
+  try {
+    var stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    if (valid(stored)) apply(stored);
+  } catch (e) { /* ignore unreadable saved choices */ }
+
+  form.addEventListener('change', function () { update(true); });
+  form.addEventListener('input', function () { update(true); });
+  form.addEventListener('submit', function (event) { event.preventDefault(); });
+
+  document.getElementById('mt-copy').addEventListener('click', function () {
+    var text = code.textContent;
+    function fallback() {
+      var range = document.createRange();
+      range.selectNodeContents(code);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      say(message(ok ? 'copied' : 'copy-failed'));
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say(message('copied')); }, fallback);
+    } else {
+      fallback();
+    }
+  });
+  document.getElementById('mt-download').addEventListener('click', function () {
+    var blob = new Blob([code.textContent], { type: 'text/markdown;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'daily-template.md';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    say(message('downloaded'));
+  });
+  document.getElementById('mt-reset').addEventListener('click', function () {
+    apply(defaults);
+    previewInput.value = isoDate(new Date());
+    try { localStorage.removeItem(STORAGE_KEY); } catch (e) { /* storage unavailable */ }
+    update(false);
+    say(message('reset'));
+  });
+
+  document.getElementById('mt-nojs').hidden = true;
+  document.getElementById('mt-actions').hidden = false;
+  form.classList.add('is-ready');
+  update(false);
+})();
+</script>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_de230f3c515d">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-daily-note-template/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-daily-note-template/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-daily-note-template/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-daily-note-template/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-daily-note-template/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-daily-note-template/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-daily-note-template/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-daily-note-template/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-daily-note-template/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-daily-note-template/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-daily-note-template/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-daily-note-template/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-daily-note-template/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-daily-note-template/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-daily-note-template/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-daily-note-template/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-daily-note-template/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-daily-note-template/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-daily-note-template/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-daily-note-template/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-daily-note-template/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-daily-note-template/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-daily-note-template/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-daily-note-template/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-daily-note-template/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-daily-note-template/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-daily-note-template/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-daily-note-template/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-daily-note-template/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

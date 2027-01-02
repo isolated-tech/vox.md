@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iPhone-hangjegyzetek mentése az Obsidianba | Vox.md</title>
+  <meta name="description" content="Vegyél fel egy hangjegyzetet iPhone-on, írasd át a készüléken, és mentsd Markdownként az Obsidian-tárolódba. Állíts be új jegyzeteket vagy napi jegyzetbe irányítást a Vox.md-vel.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/voice-notes-to-obsidian-iphone/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Hogyan ments iPhone-os hangjegyzeteket az Obsidianba">
+  <meta property="og:description" content="Vegyél fel egy hangjegyzetet iPhone-on, írasd át a készüléken, és mentsd Markdownként az Obsidian-tárolódba. Állíts be új jegyzeteket vagy napi jegyzetbe irányítást a Vox.md-vel.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/voice-notes-to-obsidian-iphone/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-10-26">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hogyan ments iPhone-os hangjegyzeteket az Obsidianba">
+  <meta name="twitter:description" content="Vegyél fel egy hangjegyzetet iPhone-on, írasd át a készüléken, és mentsd Markdownként az Obsidian-tárolódba. Állíts be új jegyzeteket vagy napi jegyzetbe irányítást a Vox.md-vel.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Hogyan ments iPhone-os hangjegyzeteket az Obsidianba",
+  "description": "Vegyél fel egy hangjegyzetet iPhone-on, írasd át a készüléken, és mentsd Markdownként az Obsidian-tárolódba. Állíts be új jegyzeteket vagy napi jegyzetbe irányítást a Vox.md-vel.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-10-26",
+  "dateModified": "2026-10-26",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/voice-notes-to-obsidian-iphone/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "iPhone-hangjegyzetek mentése az Obsidianba | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hogyan ments iPhone-os hangjegyzeteket az Obsidianba",
+      "item": "https://vox.isolated.tech/hu/blog/voice-notes-to-obsidian-iphone/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "iPhone-hangjegyzetek mentése az Obsidianba | Vox.md",
+  "description": "Vegyél fel egy hangjegyzetet iPhone-on, írasd át a készüléken, és mentsd Markdownként az Obsidian-tárolódba. Állíts be új jegyzeteket vagy napi jegyzetbe irányítást a Vox.md-vel."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/voice-notes-to-obsidian-iphone/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/voice-notes-to-obsidian-iphone/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_45e81e2e5027">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/voice-notes-to-obsidian-iphone/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/voice-notes-to-obsidian-iphone/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/voice-notes-to-obsidian-iphone/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/voice-notes-to-obsidian-iphone/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/voice-notes-to-obsidian-iphone/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/voice-notes-to-obsidian-iphone/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/voice-notes-to-obsidian-iphone/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/voice-notes-to-obsidian-iphone/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/voice-notes-to-obsidian-iphone/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/voice-notes-to-obsidian-iphone/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/voice-notes-to-obsidian-iphone/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/voice-notes-to-obsidian-iphone/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/voice-notes-to-obsidian-iphone/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/voice-notes-to-obsidian-iphone/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/voice-notes-to-obsidian-iphone/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/voice-notes-to-obsidian-iphone/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/voice-notes-to-obsidian-iphone/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/voice-notes-to-obsidian-iphone/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/voice-notes-to-obsidian-iphone/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/voice-notes-to-obsidian-iphone/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/voice-notes-to-obsidian-iphone/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/voice-notes-to-obsidian-iphone/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/voice-notes-to-obsidian-iphone/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/voice-notes-to-obsidian-iphone/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/voice-notes-to-obsidian-iphone/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/voice-notes-to-obsidian-iphone/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/voice-notes-to-obsidian-iphone/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/voice-notes-to-obsidian-iphone/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/voice-notes-to-obsidian-iphone/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">iPhone-hangjegyzetek · Obsidian · Helyi Markdown</div>
+        <h1 class="hero-title">Hogyan ments iPhone-os hangjegyzeteket az Obsidianba</h1>
+        <p class="hero-subtitle">Mondd ki a gondolatodat, írasd át az iPhone-odon, és tedd a szöveget az általad választott tárolóba, jegyzetbe vagy címsor alá.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-10-26">2026. október 26.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>iPhone · iOS 17.6+</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Hogyan ments iPhone-os hangjegyzeteket az Obsidianba">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer">
+        <div class="label">A rövid válasz</div>
+        <p>A Vox.md-ben kapcsolj egy Capture-előbeállítást egy Obsidian-tároló mappájához, készíts elő egy helyi átírómotort, és készíts felvételt a gyorsrögzítésben. Küldd az átiratot új Markdown-jegyzetbe, vagy fűzd egy meglévő vagy napi jegyzet végéhez. Nem kell hozzá Obsidian-bővítmény vagy Vox.md-fiók.</p>
+      </div>
+      <p>Az Obsidian saját rögzítési eszközöket is kínál. <a href="#native-obsidian">Nézd meg lentebb a beépített lehetőséget</a> – mielőtt másik alkalmazást telepítenél. A Vox.md akkor hasznos, ha a rögzítési előbeállításait, a helyi beszédmodellek közötti választást, valamint a szöveget, a médiát és a hangot egyetlen munkafolyamatban szeretnéd használni.</p>
+      <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_45e81e2e5027">A Vox.md ingyenes letöltése</a></p>
+      <p>iPhone-on és iPaden az első 3 jegyzeted ingyenes. Ezután a felvételhez, az átíráshoz és a Capture használatához Vox.md Korlátlan szükséges: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. Az App Store a helyi árat mutatja.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban">
+        <div class="toc-title">Ebben az útmutatóban</div>
+        <ol>
+          <li><a href="#before-you-start">Mielőtt elkezded</a></li>
+          <li><a href="#connect-vault">Az Obsidian-tárolód csatlakoztatása</a></li>
+          <li><a href="#transcription">A helyi átírás előkészítése</a></li>
+          <li><a href="#record">Hangjegyzet felvétele és mentése</a></li>
+          <li><a href="#daily-note">Hang küldése napi jegyzetbe vagy címsor alá</a></li>
+          <li><a href="#native-obsidian">Amikor a beépített Obsidian is elég</a></li>
+          <li><a href="#troubleshooting">Hibaelhárítás és offline használat</a></li>
+        </ol>
+      </nav>
+
+      <p>Már felvettél egy hangjegyzetet az Apple Hangjegyzetek alkalmazásában? Lásd: <a href="/hu/blog/transcribe-voice-memos-iphone/">iPhone-hangjegyzetek átírása szöveggé</a>.</p>
+      <p>Nem tudod, melyik alkalmazást használd? Lásd: <a href="/hu/compare/voice-notes-to-markdown-apps/">hangjegyzeteket Markdownná alakító alkalmazások összehasonlítása</a>.</p>
+
+      <h2 id="before-you-start">Mielőtt elkezded</h2>
+      <ul>
+        <li><strong>iOS 17.6 vagy újabb rendszerű iPhone.</strong> Az elérhető beszédmotorok a készüléktől, az operációs rendszertől és a nyelvtől függenek. Az élő Apple Speech motorhoz támogatott iOS 26-os készülék és nyelv kell.</li>
+        <li><strong>A Fájlokon keresztül kiválasztható tárolómappa.</strong> A Vox.md-nek írási engedélyre van szüksége ehhez a mappához. Az Obsidianban látható tároló nem feltétlenül érhető el más alkalmazások számára a Fájlokon keresztül.</li>
+        <li><strong>Előkészített átírómotor.</strong> Az Automatikus beállításhoz nyelvi előkészítésre lehet szükség; a választható Whisper- vagy Parakeet-modelleket először le kell tölteni. Ezt akkor intézd el, amikor van kapcsolat, mielőtt az offline átírásra támaszkodnál.</li>
+        <li><strong>Mikrofonengedély.</strong> Ehhez az útmutatóhoz a billentyűzet nem kötelező. A fő alkalmazásban egyéni billentyűzet vagy teljes hozzáférés engedélyezése nélkül is készíthetsz felvételt.</li>
+      </ul>
+      <p>Ha az Obsidian Syncet használod, ellenőrizd, hogy a tárolód mappája elérhető-e a Fájlok választójában. A Vox.md fájlokat ír; nem kapcsolódik szolgáltatásként az Obsidian Synchez. Csak ennek az útmutatónak a kedvéért ne módosítsd a meglévő szinkronizálásodat, és ne kombinálj több szinkronizálási szolgáltatót. Nem tudod, melyik szinkronizálási mód tartja a tárolódat olyan mappában, amelyet a választó lát? Lásd: <a href="/hu/blog/obsidian-sync-iphone/">az Obsidian szinkronizálása iPhone-on</a>.</p>
+
+      <h2 id="connect-vault">1. Az Obsidian-tárolód csatlakoztatása</h2>
+      <ol>
+        <li>Nyisd meg a Vox.md-t. A gyorsrögzítésben válassz egy Capture-előbeállítást. Használhatsz egy meglévőt, vagy létrehozhatsz egyet itt: <strong>Beállítások → Capture-előbeállítások</strong>.</li>
+        <li>Válaszd ezt: <strong>Célhely beállítása</strong> – ha az előbeállításnak nincs célhelye. A Fájlok választójában jelöld ki azt a mappát, amely a tárolód Markdown-fájljait tartalmazza.</li>
+        <li>Kezdd ezzel a céllal: <strong>Új jegyzet</strong> – hogy minden rögzítés saját fájlt hozzon létre. Ha együtt szeretnéd tartani ezeket a jegyzeteket, válassz egy beérkező almappát.</li>
+        <li>Mentés előtt ellenőrizd a célhely előnézetét. Az első rögzítésnél a feldolgozás legyen <strong>Eredeti megtartása</strong> – így az átiratot nem írja át egy választható feldolgozási lépés.</li>
+      </ol>
+      <p>Az előbeállítás megjegyzi a célhelyet. A későbbi rögzítések ugyanezt az útvonalat használhatják. Lásd: <a href="/hu/docs/#presets">az előbeállítások és célhelyek leírása</a> a sablonokhoz, a mellékletmappákhoz és a beszúrási szabályokhoz.</p>
+      <figure class="guide-figure">
+        <img src="/screenshots/optimized/00-capture-light-640.webp" alt="A Vox.md gyorsrögzítő szerkesztője hang- és célhelyvezérlőkkel" width="1206" height="2622" loading="lazy" decoding="async">
+        <figcaption>A gyorsrögzítés szerkesztője. Felvétel előtt válaszd ki az előbeállítást és a célhelyet. A feliratok az alkalmazás verziójától függően eltérhetnek.</figcaption>
+      </figure>
+
+      <h2 id="transcription">2. A helyi átírás előkészítése</h2>
+      <p>Nyisd meg a modellbeállításokat, és válassz egy, a telefonod és a nyelved által támogatott motort. A Vox.md az Apple Speech motort, valamint választható Whisper- és Parakeet-modelleket támogat. Az első felvétel előtt fejezd be az előkészítést vagy a modell letöltését. Ha választanál közülük: <a href="/hu/compare/whisper-vs-parakeet/">a Whisper és a Parakeet összehasonlítása</a>.</p>
+      <p>Az Automatikus beállítással a támogatott iOS 26-os készülékeken az Apple Speech már felvétel közben megjelenítheti a szöveget. A kifejezetten kiválasztott Whisper- és Parakeet-modellek a felvétel leállítása után írnak át. Hangjegyzet mentéséhez nem szükséges élő előnézet.</p>
+      <p>A készüléken belüli átíráshoz nem kell felhőalapú átírási fiók. A modellek elérhetősége, a felismerés minősége és a feldolgozási idő eltérő. Olvasd el ezt: <a href="/hu/docs/#models">a modellek követelményei és előkészítésük lépései</a> – ha a kívánt motor nem érhető el.</p>
+
+      <h2 id="record">3. Hangjegyzet felvétele és mentése</h2>
+      <ol>
+        <li>Válaszd ki a beállított előbeállításodat a gyorsrögzítésben. Felvétel előtt válaszd ezt: <strong>Hozzáadás a piszkozathoz</strong> a hangvezérlőknél, hogy átnézhesd az első átiratot, majd indítsd el a felvételt.</li>
+        <li>Mondj egy rövid gondolatot, például: „Ne felejts el időpontot kérni a fogorvoshoz.” Ha végeztél, állítsd le a felvételt.</li>
+        <li>A Hozzáadás a piszkozathoz lehetőséggel várd meg az átiratot, javítsd ki a felismerési hibákat a szerkesztőben, majd koppints erre: <strong>Küldés</strong>. Ha viszont ezt választod: <strong>Azonnali küldés</strong> még a felvétel előtt, az előbeállítás a felvétel végén azonnal továbbítja az átiratot.</li>
+        <li>Győződj meg a kézbesítésről a Vox.md-ben, majd nyisd meg a célmappát az Obsidianban, és nézd meg az új jegyzetet.</li>
+      </ol>
+      <p>Az Eredeti megtartása feldolgozással készült egyszerű átiratnál a jegyzet szövege így nézhet ki. Ez szemléltető példa, nem ígéret a pontos felismerésre vagy írásjelezésre:</p>
+      <pre class="guide-code"><code>Remember to book the dentist.</code></pre>
+      <p>A fájlnév és az esetleges frontmatter az előbeállításból származik. Megőrizheted az eredeti hangot, ha mellékletként szeretnéd; az átirat hangmelléklet nélkül is hasznos az Obsidianban.</p>
+      <p>A billentyűzet külön úton működik: a diktált szöveget az aktív szövegmezőbe szúrja be. Ha egy Capture-előbeállításon keresztül Markdown-fájlba irányítanád a hangot, az itt leírt rögzítési folyamatot használd. Lásd: <a href="/hu/blog/best-voice-to-text-keyboard-iphone/">beszédfelismerő alkalmazások iPhone-ra, összehasonlítva</a> – ha más alkalmazásokba diktálnál, vagy: <a href="/hu/blog/speech-to-text-iphone/">a beszédből szöveg bekapcsolása iPhone-on</a>. Az iPad ugyanígy működik; lásd: <a href="/hu/blog/speech-to-text-ipad/">beszédből szöveg iPaden</a>.</p>
+
+      <h2 id="daily-note">Hang küldése napi jegyzetbe vagy címsor alá</h2>
+      <p>Ha az új jegyzetbe rögzítés már működik, állítsd át az előbeállítás célhelyét erre: <strong>Gördülő jegyzet</strong> – napi időszakkal. Igazodj ahhoz a mappához és fájlnév-formátumhoz, amelyet az Obsidian napi jegyzeteid már használnak. A Vox.md nem deríti fel automatikusan a Napi jegyzetek bővítmény beállításait.</p>
+      <p>Ha együtt tartanád a diktált feladatokat, válaszd a beszúrást a második szintű <strong>Tasks</strong> címsor alá. Döntsd el, hogy a Vox.md hozza-e létre a címsort, ha hiányzik, és hogy a bejegyzések a szakasz elejére vagy végére kerüljenek. Egy feladatokra szánt előbeállítás Teendőlista feldolgozást használhat; folyó szöveghez az Eredeti megtartása módot használd.</p>
+      <p>Például egy napi feladat-előbeállítás, amelynek célja <code>Journal/2026-10-26.md</code> – ezt eredményezheti:</p>
+      <pre class="guide-code"><code>## Tasks
+- Remember to book the dentist.</code></pre>
+      <p>Ez a példa egy beállított kimenetet mutat, nem alapértelmezett formátumot. Tartsd meg a meglévő dátumformátumodat, és nézd meg a célhely előnézetét, nehogy véletlenül egy második napi jegyzetet hozz létre. Ha inkább egyetlen folyamatos beérkező jegyzetet szeretnél, válaszd ezt: <strong>Meglévő jegyzet</strong> és annak a végéhez fűzz hozzá.</p>
+      <figure class="guide-figure">
+        <img src="/screenshots/optimized/01-route-heading-light-640.webp" alt="A Vox.md célhely-beállításai a céljegyzet és a címsor szerinti elhelyezés megadásához" width="1206" height="2622" loading="lazy" decoding="async">
+        <figcaption>A célhely beállításaiban választhatod ki a céljegyzetet és a beszúrás helyét. Igazítsd a Route-ot a tárolódban már bevált szokásaidhoz.</figcaption>
+      </figure>
+
+      <h2 id="native-obsidian">Amikor a beépített Obsidian is elég</h2>
+      <p>Az Obsidian <a href="https://obsidian.md/help/ios">hivatalos iOS-útmutatója</a> a natív Quick Capture funkciót ismerteti, amely az 1.14-es vagy újabb verzióban, iOS 26 vagy újabb rendszeren érhető el. Widgetekből és a Parancsokból tud jegyzetet létrehozni vagy frissíteni. Ha csak egyszerű szövegrögzítésre van szükséged a tárolódba, kezdd ott.</p>
+      <p>Az Obsidian Mobile 1.15 nyilvánosan elérhetővé tette a hangrögzítést; a kiadás napja: <a href="https://obsidian.md/changelog/2026-11-02-mobile-v1.15.0/">2026. november 2.</a>. A Quick Capture beszéd közben rögzít és átír, a zárolási képernyőről is, és iOS 26 szükséges hozzá. Lásd: <a href="/hu/compare/obsidian-voice-notes-apps/">az Obsidianhoz való hangjegyzet-alkalmazások és bővítmények összehasonlítása</a> (a többi lehetőségről).</p>
+      <p>Akkor válaszd a Vox.md-t, ha arra a kombinációra van szükséged, amelyet kínál: választható helyi beszédfelismerő motorok, beállítható feldolgozás és célba juttatás, valamint vegyesen szöveg, fotók, beolvasott dokumentumok, fájlok és hang. Olyan írható Markdown-mappával is használhatod, amely nem Obsidian-tároló. Egyik appnak sem kell leváltania a másikat: az Obsidian továbbra is az a hely maradhat, ahol a jegyzeteidet rendszerezed és olvasod.</p>
+
+      <p>Ha az AudioPent és annak Obsidian-bővítményét használod, lásd: <a href="/hu/compare/audiopen-alternative/">AudioPen-alternatíva</a> (összehasonlítás arról, miben más az egyirányú szinkronizálása, mint amikor a Markdown közvetlenül a tárolódba íródik).</p>
+
+      <h2 id="troubleshooting">Hibaelhárítás és offline használat</h2>
+      <h3>A tároló nem jelenik meg a Fájlok appban</h3>
+      <p>Ellenőrizd, hogy a mappa elérhető-e valamelyik fájlszolgáltatón keresztül, és kiválaszthatja-e egy másik app. Ha nem érhető el, használj egy írható mappát, és a munkafolyamat kipróbálásához helyezz át kézzel egy minta Markdown-jegyzetet az Obsidianba. Ne vedd biztosra, hogy egy Obsidian Sync-tároló elérhető a Vox.md számára.</p>
+      <h3>Az átirat hiányzik vagy pontatlan</h3>
+      <p>Ellenőrizd a mikrofonhoz való hozzáférést, a motor előkészítését és a nyelvi támogatást. Az Apple Speech élő szövege a támogatott operációs rendszer és készülék párosításától függ; a letöltött modellek másképp működhetnek. Küldés előtt nézd át a fontos szövegeket. Lásd: <a href="/hu/docs/#models">Modellek és átírás</a> (az elérhető lehetőségekről).</p>
+      <h3>Egy rögzítés függőben van, vagy nem sikerült menteni</h3>
+      <p>Ellenőrizd a célhely engedélyeit és a fájlszolgáltató elérhetőségét. Nézd át a függőben lévő vagy sikertelen elemet, és a célhely javítása után próbáld újra, ahelyett hogy ugyanazt a gondolatot még egyszer rögzítenéd. A Vox.md a helyreállításhoz megőrzi a függőben lévő kézbesítések adatait. Lásd: <a href="/hu/docs/#troubleshooting">kézbesítési hibák elhárítása</a>.</p>
+      <h3>Működik ez offline is?</h3>
+      <p>A hang átírása a motor előkészítése után a készülékeden fut. A jegyzet kiírásához az is kell, hogy a kiválasztott mappa helyben elérhető és írható legyen. Egy felhőalapú mappához kapcsolat kellhet a fájlok eléréséhez vagy a későbbi szinkronizáláshoz. A helyi átírás nem jelenti azt, hogy a választott szinkronizálási szolgáltató soha nem kapja meg a kész jegyzetet.</p>
+      <h3>Mennyibe kerül a Vox.md?</h3>
+      <p>iPhone-on és iPaden az első 3 jegyzeted ingyenes. Ezután a felvételhez, az átíráshoz és a Capture használatához Vox.md Korlátlan szükséges: heti vagy éves előfizetés, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy egyszeri, élethosszig tartó vásárlás. Az App Store a helyi árat mutatja.</p>
+
+      <p>Már az Obsidianban rögzítesz hangot? Lásd: <a href="/hu/blog/obsidian-transcribe-audio/">hang privát átírása az Obsidianban</a> (arról, mit tud az alap Audio recorder, és milyen bővítmények közül választhatsz).</p>
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">A következő gondolatod már a megfelelő jegyzetbe kerülhet.</h2>
+        <p>Csatlakoztass egy mappát, készítsd elő a helyi átírást, és próbálj ki egy rövid hangrögzítést, mielőtt részletesebb előbeállítást készítenél.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_45e81e2e5027">A Vox.md ingyenes letöltése</a></p>
+        <p>7 napos ingyenes próbaidőszak · nem kell fiók</p>
+      </section>
+      <p><a href="/hu/blog/obsidian-quick-capture-iphone/">Válassz az iPhone-os rögzítési módszerek közül</a>, vagy <a href="/hu/compare/vox-md-vs-obsidian-quick-capture/">hasonlítsd össze a natív Obsidiant a Vox.md-vel</a>.</p>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók">
+        <div class="toc-title">Folytasd a beállítást</div>
+        <ul>
+          <li><a href="/hu/blog/private-voice-journal-iphone/">Következő lépés: vezess privát hangnaplót</a></li>
+          <li><a href="/hu/blog/offline-transcription-iphone-markdown/">Az átírás és egy Markdown-célhely előkészítése offline használatra</a></li>
+          <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Szöveg és hang hozzáfűzése egy napi jegyzet címsora alá</a></li>
+          <li><a href="/hu/blog/apple-watch-obsidian-voice-notes/">Apple Watch-felvételek küldése az Obsidianba</a></li>
+          <li><a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések átírása az Obsidianba</a></li>
+          <li><a href="/hu/docs/#presets">Capture-előbeállítások és Markdown-célhelyek</a></li>
+          <li><a href="/hu/docs/#models">Helyi beszédfelismerő modellek és nyelvek</a></li>
+          <li><a href="/hu/blog/best-voice-to-text-keyboard-iphone/">Beszédfelismerő alkalmazások iPhone-ra, összehasonlítva</a></li>
+        </ul>
+      </nav>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_45e81e2e5027">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/voice-notes-to-obsidian-iphone/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/voice-notes-to-obsidian-iphone/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/voice-notes-to-obsidian-iphone/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/voice-notes-to-obsidian-iphone/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/voice-notes-to-obsidian-iphone/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/voice-notes-to-obsidian-iphone/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/voice-notes-to-obsidian-iphone/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/voice-notes-to-obsidian-iphone/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/voice-notes-to-obsidian-iphone/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/voice-notes-to-obsidian-iphone/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/voice-notes-to-obsidian-iphone/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/voice-notes-to-obsidian-iphone/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/voice-notes-to-obsidian-iphone/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/voice-notes-to-obsidian-iphone/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/voice-notes-to-obsidian-iphone/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/voice-notes-to-obsidian-iphone/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/voice-notes-to-obsidian-iphone/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/voice-notes-to-obsidian-iphone/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/voice-notes-to-obsidian-iphone/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/voice-notes-to-obsidian-iphone/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/voice-notes-to-obsidian-iphone/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/voice-notes-to-obsidian-iphone/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/voice-notes-to-obsidian-iphone/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/voice-notes-to-obsidian-iphone/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/voice-notes-to-obsidian-iphone/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/voice-notes-to-obsidian-iphone/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/voice-notes-to-obsidian-iphone/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/voice-notes-to-obsidian-iphone/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/voice-notes-to-obsidian-iphone/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Vox.md dokumentációja: teljes funkcióismertető</title>
+  <meta name="description" content="A Vox.md teljes dokumentációja: Gyorsrögzítés, Route-ok, Markdown-célhelyek, az iOS-billentyűzet, helyi átírási modellek, widgetek, Parancsok, Apple Watch és Mac.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/docs/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="A Vox.md dokumentációja: teljes funkcióismertető">
+  <meta property="og:description" content="Ismerd meg a Vox.md minden megjelent funkcióját, a tartós Markdown-rögzítéstől és a Route-októl a helyi beszédmodelleken át a billentyűzetig, az Apple Watchig és a Macig.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/docs/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="A Vox.md dokumentációja">
+  <meta name="twitter:description" content="A Vox.md rögzítésének, útválasztásának, átírásának és rendszerintegrációinak teljes útmutatója.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "A Vox.md teljes funkcióismertetője",
+  "description": "A Vox.md minden megjelent rögzítési, útválasztási, átírási, billentyűzet-, rendszerintegrációs, Apple Watch- és Mac-funkciójának dokumentációja.",
+  "dateModified": "2026-10-26",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Cody Bontecou"
+  },
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/docs/",
+  "inLanguage": "hu",
+  "name": "A Vox.md dokumentációja: teljes funkcióismertető"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dokumentáció",
+      "item": "https://vox.isolated.tech/hu/docs/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "A Vox.md dokumentációja: teljes funkcióismertető",
+  "description": "A Vox.md teljes dokumentációja: Gyorsrögzítés, Route-ok, Markdown-célhelyek, az iOS-billentyűzet, helyi átírási modellek, widgetek, Parancsok, Apple Watch és Mac."
+}
+</script>
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/geist.css">
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" title="A Vox.md nyilvános információs API-ja">
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/docs/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/docs/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/docs/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/docs/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/docs/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/docs/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/docs/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/docs/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/docs/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/docs/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/docs/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/docs/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/docs/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/docs/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/docs/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/docs/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/docs/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/docs/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/docs/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/docs/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/docs/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/docs/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/docs/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/docs/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/docs/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/docs/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/docs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/docs/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/docs/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/docs/">
+</head>
+<body>
+
+<header class="docs-header">
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner docs-header-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md <span class="logo-sub">/ dokumentáció</span></span>
+    </a>
+    <form class="docs-search" role="search" action="./" onsubmit="return false">
+      <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+      <input id="docs-search-input" type="search" placeholder="Keresés a dokumentációban" aria-label="Keresés a dokumentációban" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="docs-search-results" aria-keyshortcuts="/">
+      <kbd aria-hidden="true">/</kbd>
+      <ul class="docs-search-results" id="docs-search-results" role="listbox" aria-label="Keresési eredmények" hidden></ul>
+    </form>
+    <ul class="docs-header-links">
+      <li><a href="/hu/blog/">Blog</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a class="mono" href="/llms.txt">llms.txt</a></li>
+    </ul>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/docs/" lang="en" hreflang="en">English</a></li><li><a href="/ar/docs/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/docs/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/docs/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/docs/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/docs/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/docs/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/docs/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/docs/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/docs/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/docs/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/docs/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/docs/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/docs/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/docs/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/docs/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/docs/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/docs/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/docs/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/docs/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/docs/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/docs/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/docs/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/docs/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/docs/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/docs/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/docs/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/docs/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/docs/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+</header>
+
+<main>
+
+
+  <div class="docs-shell">
+    <aside class="docs-sidebar" aria-label="Ezen az oldalon">
+      <div class="docs-sidebar-title">Ezen az oldalon</div>
+      <ol>
+        <li><a href="#getting-started">Első lépések</a></li>
+        <li><a href="#quick-capture">Gyorsrögzítés</a></li>
+        <li><a href="#presets">Route-ok</a></li>
+        <li><a href="/hu/docs/location/">Aktuális hely és {location}</a></li>
+        <li><a href="#models">Modellek és átírás</a></li>
+        <li><a href="#keyboard">iOS-billentyűzet</a></li>
+        <li><a href="#system-integrations">Rendszerintegrációk</a></li>
+        <li><a href="#apple-watch">Apple Watch</a></li>
+        <li><a href="#mac">Mac-társalkalmazás</a></li>
+        <li><a href="#history-settings">Könyvtár, beállítások és adatvédelem</a></li>
+        <li><a href="#troubleshooting">Hibaelhárítás</a></li>
+      </ol>
+    </aside>
+
+    <div class="docs-main">
+      <header class="docs-intro" aria-labelledby="docs-title">
+      <div class="page-eyebrow">Dokumentáció · Aktuális termékismertető</div>
+      <h1 class="page-title" id="docs-title">Minden, amit a Vox.md-vel megtehetsz</h1>
+      <p class="docs-hero-copy">Teljes útmutató a rögzítéshez, a Route-okhoz, a Markdown-útválasztáshoz, a hangbillentyűzethez, a helyi modellekhez, az Apple rendszerintegrációihoz, az Apple Watchhoz, a Machez, az előzményekhez, a beállításokhoz és az adatvédelemhez.</p>
+      <div class="docs-meta-row" aria-label="A dokumentáció adatai">
+        <span>Frissítve: 2026. okt. 26.</span>
+        <span>iOS 17.6+</span>
+        <span>macOS 14+</span>
+        <span>watchOS 10+</span>
+      </div>
+      </header>
+
+      <section class="docs-directory" aria-labelledby="browse-docs">
+      <h2 class="visually-hidden" id="browse-docs">Böngészés kategória szerint</h2>
+      <div class="docs-category-grid">
+        <a class="docs-category-card" href="#getting-started"><span>01</span><strong>Első lépések</strong><small>Platformok, beállítás, engedélyek és az első rögzítés</small></a>
+        <a class="docs-category-card" href="#quick-capture"><span>02</span><strong>Gyorsrögzítés</strong><small>Szerkesztő, média, hang, rögzítősáv és piszkozatok</small></a>
+        <a class="docs-category-card" href="#presets"><span>03</span><strong>Route-ok</strong><small>Feldolgozás, metaadatok, célhelyek és sablonok</small></a>
+        <a class="docs-category-card is-guide" href="/hu/docs/location/"><span>Útmutató</span><strong>Aktuális hely és <code>{location}</code></strong><small>Csak tokenes hivatkozások, választható metaadatok, pontosság, adatvédelem és átállás</small></a>
+        <a class="docs-category-card" href="#models"><span>04</span><strong>Modellek</strong><small>Automatikus, Apple Speech, Whisper és Parakeet</small></a>
+        <a class="docs-category-card" href="#keyboard"><span>05</span><strong>Billentyűzet</strong><small>Beállítás, diktálás, beszúrás, haptika és automatikus leállítás</small></a>
+        <a class="docs-category-card" href="#system-integrations"><span>06</span><strong>Rendszerintegrációk</strong><small>Widgetek, megosztási menü, Parancsok és mélyhivatkozások</small></a>
+        <a class="docs-category-card" href="#apple-watch"><span>07</span><strong>Apple Watch</strong><small>Felvétel, Route-szinkronizálás, várólista és komplikációk</small></a>
+        <a class="docs-category-card" href="#mac"><span>08</span><strong>Mac</strong><small>Megbeszélések rögzítése, munkaterület, menüsor és globális billentyűparancsok</small></a>
+        <a class="docs-category-card" href="#history-settings"><span>09</span><strong>Könyvtár és beállítások</strong><small>Helyreállítás, statisztikák, adatvédelem, korlátok, vásárlás és támogatás</small></a>
+      </div>
+      </section>
+
+
+    <article class="docs-content">
+      <section class="docs-section" id="getting-started">
+        <div class="docs-section-label">01 / Első lépések</div>
+        <h2>Rögzíts Markdownba anélkül, hogy új jegyzetsilót építenél</h2>
+        <p>A Vox.md helyi működésű gyorsrögzítő alkalmazás. Szabványos Markdownt és mellékleteket ír egy Obsidian-tárolóba vagy egy másik írható mappába, amelyet a Fájlokon keresztül választasz ki. Nem kell hozzá Vox.md-fiók, bővítmény vagy távoli jegyzetadatbázis.</p>
+
+        <p>A teljes hangos munkafolyamathoz <a href="/hu/blog/voice-notes-to-obsidian-iphone/">kövesd az iPhone-os hangjegyzetek Obsidianba küldéséről szóló útmutatót</a>a mappa kiválasztásától a kész Markdown ellenőrzéséig.</p>
+
+        <p>Rögzítési módszert választasz? Olvasd el: <a href="/hu/blog/obsidian-quick-capture-iphone/">iPhone-os rögzítési döntési útmutató</a> vagy <a href="/hu/compare/vox-md-vs-obsidian-quick-capture/">hasonlítsd össze a Vox.md-t a natív Obsidiannal</a>.</p>
+
+        <div class="docs-table-wrap" id="platform-availability">
+          <table class="docs-table">
+            <thead><tr><th>Platform</th><th>Követelmény</th><th>Ami elérhető</th></tr></thead>
+            <tbody>
+              <tr><td>iPhone és iPad</td><td class="req">iOS/iPadOS 17.6+</td><td>Gyorsrögzítés, billentyűzet, megosztási menü, widgetek, Parancsok, élő tevékenységek, előzmények és beállítások</td></tr>
+              <tr><td>Mac</td><td class="req">macOS 14+</td><td>Rögzítési munkaterület, felvétel/importálás, Route-ok, modellek, előzmények, menüsor és globális billentyűparancsok</td></tr>
+              <tr><td>Apple Watch</td><td class="req">watchOS 10+</td><td>Helyi felvétel, Route-választás, szinkronizálási várólista, csak felvételes kézbesítés és komplikáció</td></tr>
+              <tr><td>Android-telefonok és -táblagépek</td><td class="req">Android 9+, innen: <a href="https://play.google.com/store/apps/details?id=md.vox.android">Google Play</a></td><td>Rögzítés, Route-ok, készüléken belüli átírás, billentyűzet (beviteli mód), megosztási menü, widgetek, Gyorsbeállítások-csempe és előzmények</td></tr>
+              <tr><td>Wear OS</td><td class="req">Wear OS 3+, az Android-alkalmazással párosítva</td><td>Helyi felvétel, Route-választás, csempe, komplikáció és szinkronizálás a telefonra</td></tr>
+              <tr><td>Vezérlőközpont-vezérlők</td><td class="req">iOS 18+</td><td>Gyorsrögzítés és Route-ot kezelő felvételi vezérlők</td></tr>
+              <tr><td>Apple Speech Automatikus motor</td><td class="req">Támogatott iOS 26-os készülék és nyelv</td><td>A rendszer által kezelt, készüléken belüli élő és kötegelt átírás</td></tr>
+              <tr><td>Apple Intelligence-feldolgozás</td><td class="req">Kompatibilis iOS/macOS 26-os készülék</td><td>Készüléken belüli letisztítás, strukturált kimenet és egyéni utasítások tartalék megoldásokkal</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="docs-callout">
+          <p><strong>Az alapvető munkafolyamat.</strong> Válassz egy Route-ot, csatlakoztasd a célhelyét, gépelj vagy adj hozzá tartalmat a Gyorsrögzítésben, majd koppints a Küldés gombra. A Route dönti el, hogyan dolgozza fel, formázza és helyezi el a tartalmat a jegyzeteidben.</p>
+        </div>
+
+
+        <h3 id="first-capture">Készítsd el az első rögzítésedet</h3>
+        <ol class="docs-steps">
+          <li><strong>Nyisd meg a Vox.md-t.</strong><span>Az alkalmazás közvetlenül a tartós Markdown-szerkesztőben nyílik meg.</span></li>
+          <li><strong>Válassz egy Route-ot.</strong><span>A beépített Alapértelmezett Route nem törölhető, de letiltható. Legalább egy Route maradjon bekapcsolva, és legyen célhelye.</span></li>
+          <li><strong>Állítsd be a célhelyét.</strong><span>Koppints erre: <em>Célhely beállítása</em>, válassz egy Obsidian-tárolót vagy Fájlok-mappát, majd egy új, gördülő vagy meglévő jegyzetet.</span></li>
+          <li><strong>Adj hozzá tartalmat.</strong><span>Írj Markdownt, vagy adj hozzá hivatkozást, fotót, fájlt, beolvasást, vázlatot, helyet vagy hangfelvételt.</span></li>
+          <li><strong>Koppints a Küldés gombra.</strong><span>A Vox.md a kiválasztott Route szerint ment, és ezt jelzi: <em>Rögzítés elküldve</em>. A sikertelen vagy várólistán lévő munka továbbra is helyreállítható.</span></li>
+        </ol>
+
+        <h3 id="permissions">Engedélyek és rendszerhozzáférés</h3>
+        <ul>
+          <li><strong>Mikrofon:</strong> hangfelvétel, helyi átírás, billentyűzetes figyelés és hangrögzítés. A Gyorsrögzítés ezt a kérést már a munkaterület első megnyitásakor megjelenítheti, mielőtt elindítanál egy felvételt.</li>
+          <li><strong>Beszédfelismerés:</strong> Apple Speech a támogatott rendszereken.</li>
+          <li><strong>Mappahozzáférés a Fájlokban:</strong> célhelyek, sablonok, importálások és a csak felvételes Watch-kimenet.</li>
+          <li><strong>Kamera és kiválasztott fotók:</strong> csak akkor, ha médiát, képernyőképeket, naplófotókat vagy beolvasásokat adsz hozzá.</li>
+          <li><strong>Hely az alkalmazás használatakor:</strong> csak a rögzítősáv önálló Aktuális hely parancsához, vagy amikor egy erre beállított Route-nak szüksége van az egyetlen, a rögzítés pillanatához tartozó helyre. A Vox.md soha nem követi a helyedet folyamatosan vagy a háttérben.</li>
+          <li><strong>Értesítések:</strong> választható kézbesítési állapot, beleértve a felügyelet nélküli Apple Watch-hibákat.</li>
+          <li><strong>Teljes hozzáférés engedélyezése a billentyűzetnek:</strong> szükséges ahhoz, hogy a Vox.md-billentyűzet használhassa a megosztott, készüléken belüli alkalmazás-munkafolyamatát. Lásd: <a href="#keyboard-setup">A billentyűzet beállítása</a>.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section" id="quick-capture">
+        <div class="docs-section-label">02 / Gyorsrögzítés</div>
+        <h2>Egyetlen tartós szerkesztő szöveghez, médiához, fájlokhoz és hanghoz</h2>
+        <p>A Gyorsrögzítés az iOS és az iPadOS fő munkaterülete. A Route menü az aktuális munkafolyamatot váltja; a célhelymenü megmutatja vagy ideiglenesen felülírja, hova kerül ez a piszkozat. Az alsó sáv a Könyvtárat és a Beállításokat is megnyitja, és meg tudja jeleníteni vagy el tudja rejteni a szoftveres billentyűzetet.</p>
+
+        <h3 id="durable-drafts">Tartós piszkozatok és biztonságos kézbesítés</h3>
+        <ul>
+          <li>A szöveg, a mellékletek, a kiválasztott Route, a célhely-felülbírálások és a rögzítés forrása megmarad felfüggesztés és újraindítás után is.</li>
+          <li>A módosítások rövid késleltetés után mentődnek, és ha az alkalmazás a háttérbe kerül, azonnal megtörténik a mentés.</li>
+          <li>Ha küldés közben tovább szerkesztesz, az újabb módosítások nem vesznek el, hanem új piszkozatba kerülnek.</li>
+          <li>A kézbesítéshez előbb be kell állítani egy célhelyet. A szerkesztő ezt mutatja: <em>A célhely nincs beállítva</em>, szükség esetén Beállítás művelettel.</li>
+          <li>Az újrapróbálható rögzítési kérések helyi naplóba kerülnek, így egy engedélyezési, fájlszolgáltatói vagy szinkronizálási hiba után újra megpróbálhatók.</li>
+          <li>Az üres szerkesztő egy gyorsítótárazott inspiráló idézetet mutat, amíg szöveget nem adsz hozzá, akkor is, ha Route-ot választottál vagy fájlt csatoltál; az idézetlekérések soha nem tartalmazzák a piszkozatodat.</li>
+        </ul>
+
+        <p>Feladatközpontú bemutató: <a href="/hu/blog/save-links-photos-obsidian-iphone/">hivatkozások, fotók és beolvasások mentése az Obsidianba</a>.</p>
+
+        <h3 id="capture-types">Rögzítéstípusok</h3>
+        <div class="docs-feature-grid">
+          <div><strong>Szöveg és Markdown</strong><p>Írj közvetlenül egy kijelölést kezelő Markdown-szerkesztőben, illessz be meglévő szöveget, és kombináld a szöveget más tartalommal.</p></div>
+          <div><strong>Webes hivatkozások</strong><p>Adj hozzá HTTP- vagy HTTPS-URL-t Markdown-hivatkozás formájában.</p></div>
+          <div><strong>Fotók és kamera</strong><p>Válassz fotókat vagy képernyőképeket, vagy készíts új fotót. A képek előkészítés után beágyazva kerülnek a kézbesített jegyzetbe.</p></div>
+          <div><strong>Fájlok</strong><p>Válassz ki több elemet a Fájlokból. A képekből beágyazás lesz, a hang hanganyag marad, a többi fájl Obsidian-stílusú hivatkozást kap.</p></div>
+          <div><strong>Dokumentumbeolvasások</strong><p>Olvass be oldalakat a VisionKittel. A Vox.md megőrzi az oldalképeket, PDF-et készít, és a lehetőségekhez mért, készüléken belüli OCR-t is mellékel.</p></div>
+          <div><strong>Napló-OCR</strong><p>Rögzíts legfeljebb 10 naplóoldalt kézi exponálással, vagy válassz naplófotókat. A pontos Vision OCR automatikus nyelvfelismerést használ. Lásd: <a href="/hu/blog/handwritten-notes-to-obsidian-iphone/">kézzel írt jegyzetek az Obsidianba</a>.</p></div>
+          <div><strong>Vázlatok</strong><p>Rajzolj fehér PencilKit-vászonra fekete tollal. A Vox.md szerkeszthető rajzadatokat és PNG-előnézetet tárol.</p></div>
+          <div><strong>Aktuális hely művelet</strong><p>Egyetlen helyet kér le, és ellenőrzött Google Maps Markdown-hivatkozást szúr be a piszkozatba. A rögzítősáv ezen önálló művelete nem módosítja a Route-onkénti helybeállítások egyikét sem.</p></div>
+          <div><strong>Hang és importált hanganyag</strong><p>Vegyél fel a szerkesztőből, vagy importálj hangot/videót, írasd át helyben, és add az eredményt a piszkozathoz, vagy küldd el azonnal.</p></div>
+        </div>
+        <p class="docs-note">Akadálymentesség: az OCR „Szöveg kinyerése ezen a készüléken” folyamatjelző sávot mutat, a VoiceOver pedig a rögzítési folyamatok során bemondja az OCR előrehaladását és befejezését, a „Rögzítés elküldve” és az „Átirat hozzáadva a Capture-höz” üzenetet.</p>
+
+        <h3 id="capture-bar">Rögzítősáv</h3>
+        <p>A Beállítások → Rögzítősáv menüpontban átrendezheted vagy elrejtheted a műveleteket. Alapértelmezés szerint minden művelet látható.</p>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>Művelet</th><th>Működés</th></tr></thead>
+            <tbody>
+              <tr><td>Média hozzáadása</td><td>Megnyitja a Vázlat, Kamera, Fotó, Képernyőkép és Webes hivatkozás lehetőségeket.</td></tr>
+              <tr><td>Fájlok hozzáadása</td><td>Több fájlt választ ki a Fájlokból, és előkészíti őket a piszkozathoz.</td></tr>
+              <tr><td>Dokumentum beolvasása</td><td>Többoldalas beolvasást, PDF-et, oldalképeket és a lehetőségekhez mért OCR-t rögzít.</td></tr>
+              <tr><td>Szöveg kinyerése</td><td>A Naplóoldalak rögzítése és a Naplófotók kiválasztása lehetőséget kínálja OCR-központú rögzítéshez.</td></tr>
+              <tr><td>Visszavonás</td><td>Visszavonja az utolsó szerkesztési műveletet.</td></tr>
+              <tr><td>Markdown formázása</td><td>Félkövér, dőlt, hashtag vagy 1–6. szintű címsor formázást alkalmaz.</td></tr>
+              <tr><td>Markdown-hivatkozás</td><td>Ezt szúrja be: <code>[link text](url)</code>, és kijelöli a szerkeszthető részt.</td></tr>
+              <tr><td>Belső hivatkozás</td><td>Beszúr egy Obsidian-stílusú <code>[[Target]]</code> wikilinket.</td></tr>
+              <tr><td>Határidő beállítása</td><td>Választható a Ma, a Holnap vagy az Ezen a hétvégén; megadható időpont; és ±15m, ±30m vagy ±1h módosítás. Ezt szúrja be: <code>(@yyyy-MM-dd)</code> vagy ennek időpontos változatát.</td></tr>
+              <tr><td>Ellenőrzőlista</td><td>A Markdown-feladat előtagját alkalmazza: <code>- [ ]</code>.</td></tr>
+              <tr><td>Felsorolás</td><td>Markdown-felsorolásjelet alkalmaz előtagként.</td></tr>
+              <tr><td>Beillesztés</td><td>Beilleszti a vágólap szövegét az aktuális kijelöléshez.</td></tr>
+              <tr><td>Vázlat</td><td>Megnyitja a szerkeszthető PencilKit-vázlatrögzítést.</td></tr>
+              <tr><td>Aktuális hely</td><td>Egyetlen helyet kér le, és beszúr egy Google Maps-hivatkozást.</td></tr>
+              <tr><td>Időbélyeg beszúrása</td><td>Beszúrja a helyi időt és dátumot ebben a formában: <code>h:mm a yyyy-MM-dd</code>.</td></tr>
+              <tr><td>Dátum beszúrása</td><td>Ezt szúrja be: <code>yyyy-MM-dd</code>.</td></tr>
+              <tr><td>Kis- és nagybetűk módosítása</td><td>Kisbetűs, NAGYBETŰS, Mondatkezdő nagybetűs, Szókezdő Nagybetűs és slug formátumot kínál.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="docs-note">A formázás figyelembe veszi az aktuális kijelölést, egységesíti a sorvégeket, korlátozza az érvénytelen kijelölési tartományokat, és nem vágja ketté az összetett karaktereket, például az emojikat.</p>
+
+        <h3 id="inline-voice">Hangvezérlők a szerkesztőben</h3>
+        <ul>
+          <li>Koppints a hanggombra az indításhoz vagy a leállításhoz. Tartsd nyomva körülbelül 0,45 másodpercig a részletes vezérlők megjelenítéséhez.</li>
+          <li>Felvétel közben egy <strong>Szünet</strong> gomb jelenik meg a hanggomb mellett: egy koppintás szünetelteti, egy koppintás folytatja a felvételt. A végső jegyzet egyetlen felvétel marad, a szünet alatti hang és idő nélkül. A szünet az élő átirat-előnézetet és a hang automatikus leállítását is felfüggeszti, amíg nem folytatod.</li>
+          <li><strong>Hozzáadás a piszkozathoz</strong> a piszkozat végére fűzi a kész átiratot. <strong>Azonnali küldés</strong> lefuttatja a kiválasztott Route-ot, és kézbesít a célhelyére.</li>
+          <li><strong>Alapértelmezetten az Azonnali küldés van kiválasztva</strong> az iOS és a Mac rögzítési munkaterületén. Ha az iOS hangműveletét így nyitod meg: <code>voxboard://capture?action=voice</code>, az a felvétel a Hozzáadás a piszkozathoz módra vált.</li>
+          <li>A <strong>Hang</strong> beállítás kérésre a forrásfelvételt is megőrzi a piszkozat részeként.</li>
+          <li><strong>Hang importálása</strong> hang- vagy filmfájlokat fogad, és ugyanazt a helyi átírási folyamatot használja.</li>
+          <li><strong>Beszélők azonosítása</strong> a Route választható hangfeldolgozási lépése felvételekhez és importált hanganyagokhoz. Első használatkor előkészít egy külön beszélőmodellt, helyben, a lehetőségekhez mérten névtelen címkéket ad hozzá, és ha nem tud lefutni, megőrzi a sima átiratot, a Könyvtárban látható indoklással.</li>
+          <li>Az Automatikus mód felvétel közben közvetlenül a szerkeszthető felületen tudja megjeleníteni az Apple Speech véglegesített és ideiglenes szövegét. A kifejezetten kiválasztott Whisper- és Parakeet-modellek a felvétel leállítása után írnak át.</li>
+          <li>A sikertelen átírás nem semmisíti meg a forrásfelvételt; az helyreállítható marad.</li>
+          <li>A folyamatos billentyűzetes figyelés csak akkor marad meg az indítások között, ha kifejezetten bekapcsoltad. Az egyszeri, alkalmazásbeli felvétel után a hangmunkamenet tétlen állapotba tér vissza.</li>
+        </ul>
+
+        <h3 id="capture-limits">A rögzítés bemeneti korlátai</h3>
+        <div class="docs-callout docs-callout-neutral">
+          <p>Egy kérés legfeljebb ennyit tartalmazhat: <strong>100 000 karakter</strong> megosztott szöveg, <strong>10 megosztott elem</strong>és <strong>250 MB</strong> előkészített melléklet összesen. A fotó- és képernyőkép-választó legfeljebb 10 elemet fogad; a naplórögzítés legfeljebb 10 oldalt. A Vox.md a korláton felüli tartalmat elutasítja, nem pedig csendben eldobja.</p>
+        </div>
+      </section>
+
+      <section class="docs-section" id="presets">
+        <div class="docs-section-label">03 / Route-ok</div>
+        <h2>Mentsd el a teljes munkafolyamatot, ne csak egy mappát</h2>
+        <p>A Route azt tárolja, mit jelent egy rögzítés, feldolgozza-e a szöveget, hogyan kezeli a metaadatokat és a hangot, és pontosan hova írja a Markdownt. A Route-ok a gépelt szövegre, hivatkozásokra, médiára, beolvasásokra, fájlokra, vázlatokra, hangra, Parancsokra, widgetekre, a megosztási menüre, a Watchra és a Macre is érvényesek.</p>
+
+        <h3 id="preset-management">Route-ok létrehozása és kezelése</h3>
+        <ul>
+          <li>A Beállítások → Route-ok menüpontban hozhatsz létre, nevezhetsz át, kapcsolhatsz be és ki, láthatsz el ikonnal vagy törölhetsz egyéni Route-ot.</li>
+          <li>A kereshető ikonválasztó Írás, Hang, Feladatok, Személyes és Munka csoportokba rendezi a szimbólumokat.</li>
+          <li>A letiltott Route-ok nem jelennek meg a szokásos választókban. A beépített Alapértelmezett Route nem törölhető.</li>
+          <li>A beépített Alapértelmezett Route beállításai: a hullámforma szimbólum, ez a kérő szöveg: <em>Rögzíts egy ötletet, feladatot, hivatkozást, fájlt, beolvasást vagy felvételt.</em>, <code>type: capture</code> metaadat, Letisztított szöveg feldolgozás, továbbá <strong>Az Apple Intelligence használata</strong> kikapcsolva, és a hangmentés is kikapcsolva.</li>
+          <li>Az új egyéni Route kezdeti neve <em>Egyéni Route</em>, a csúszka ikont és ezt a kérő szöveget használja: <em>Mit szeretnél rögzíteni?</em> Kezdetben az Egyéni utasítás van kiválasztva, de <strong>Az Apple Intelligence használata</strong> kikapcsolva.</li>
+        </ul>
+
+        <h3 id="processing-modes">Feldolgozási módok</h3>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>Mód</th><th>Eredmény</th><th>Tartalék működés</th></tr></thead>
+            <tbody>
+              <tr><td>Eredeti megtartása</td><td>Megőrzi a rögzített szöveget MI-átfogalmazás nélkül.</td><td>Az eredeti szöveg kerül kézbesítésre.</td></tr>
+              <tr><td>Letisztított szöveg</td><td>Rendbe teszi a kis- és nagybetűket és az írásjeleket, miközben megőrzi a jelentést és a Markdownt.</td><td>Az eredeti szöveg, ha a készüléken belüli feldolgozás nem érhető el.</td></tr>
+              <tr><td>Teendőlista</td><td>Markdown-formátumú <code>- [ ]</code> feladatelemeket készít.</td><td>Determinisztikus ellenőrzőlista-formázó.</td></tr>
+              <tr><td>Megbeszélésjegyzet</td><td>Létrehoz egy <code>## Notes</code> szakaszt, és ha van hozzá tartalom, ezt is: <code>## Action Items</code>.</td><td>Determinisztikus megbeszélésjegyzet-szerkezet a hangátiratokhoz; a rögzített szöveg változatlanul kerül kézbesítésre.</td></tr>
+              <tr><td>Egyéni utasítás</td><td>Az utasításodat követi a készüléken belüli Apple Intelligence segítségével, ha elérhető.</td><td>Az eredeti szöveg, ha az utasítás nem tud helyben lefutni.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Ha napirendi, résztvevői és döntési címsorokat szeretnél a Megbeszélésjegyzet kimenete köré, <a href="/hu/blog/obsidian-meeting-notes-template/">készíts Obsidian-megbeszélésjegyzetsablont</a>. Ha egy meglévő listából <code>- [ ]</code> feladatokat készítenél, használd ezt: <a href="/hu/blog/markdown-checklist-maker/">Markdown-ellenőrzőlista-készítő</a>.</p>
+        <p><strong>Az Apple Intelligence használata</strong>, amely alapértelmezés szerint ki van kapcsolva, bekapcsolja a Route feldolgozási módját. <strong>Alkalmazás erre</strong> : ez a beállítás választja ki ezután, mit dolgozzon fel: <strong>Hang és szöveg</strong> (az alapértelmezett), <strong>Csak hang</strong> vagy <strong>Csak szöveg</strong>. A szöveg a gépelt Markdownt, a fotókból vagy beolvasásokból kinyert szöveget és más szöveget hordozó rögzítéseket jelenti; válaszd ezt: <strong>Csak hang</strong>, ha nem szeretnéd, hogy az általad írt Markdown átíródjon. Kikapcsolt beállításnál a hangátiratok továbbra is megkapják a determinisztikus Teendőlista- és Megbeszélésjegyzet-szerkezetet, a rögzített szöveg pedig változatlanul kerül kézbesítésre. A pontos, feldolgozott kérés a kézbesítés előtt mentődik, így az újrapróbálkozások nem futtatják újra a feldolgozást megváltozott beállításokkal.</p>
+
+        <h3 id="preset-metadata">Metaadatok</h3>
+        <ul>
+          <li>A statikus metaadatokat soronként egy <code>key: value</code> párral add meg, például: <code>tags: [journal, idea]</code>. Érvényes frontmatter készítéséhez a Jegyzet-frontmatter beállításhoz használd ezt: <a href="/hu/blog/obsidian-properties-generator/">tulajdonsággenerátor</a>.</li>
+          <li><strong>Jegyzet-frontmatter</strong> dokumentumszinten írja a metaadatokat.</li>
+          <li><strong>Soron belüli bejegyzésmezők</strong> : ez a beállítás ilyen <code>key:: value</code> mezőket ír minden bejegyzés mellé a gördülő jegyzetben.</li>
+          <li>Ha elérhető, a készüléken belüli feldolgozás címet, címkéket, kategóriát és letisztított szöveget is hozzáadhat a Route statikus metaadatai mellé.</li>
+        </ul>
+
+        <h3 id="preset-location">Választható helyadat</h3>
+        <p>Az Aktuális hely alapértelmezés szerint ki van kapcsolva, és Route-onként állítható. Ha be van kapcsolva, a Vox.md egyetlen helyet kér le a rögzítés kiindulópontján: a Küldéskor az iOS/iPadOS, a megosztási menü, a mélyhivatkozás/szerkesztő, a Mac és a szerkesztőt megnyitó rendszerműveletek esetén; a meghíváskor a közvetlenül várólistára kerülő szöveg-, hivatkozás- és fájlműveleteknél; vagy amikor leáll egy azonnali hangfelvétel, egy billentyűzetről indított Route-felvétel, egy widget-/vezérlőfelvétel vagy egy szokásos Capture-kézbesítéssel továbbított Apple Watch-felvétel. A Watch Csak felvétel kimenete nyers hanganyag exportálása a Fájlokba, Markdown-helyfelület nélkül, ezért nem kér le helyet. A Vox.md soha nem figyeli folyamatosan a helyedet, és soha nem futtat helykövetést a háttérben.</p>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>Beállítás</th><th>Működés</th></tr></thead>
+            <tbody>
+              <tr><td>Aktuális hely használata</td><td>Egyetlen, a rögzítés pillanatához tartozó helyet kér le ehhez a Route-hoz, és ebből működik ez a token: <code>{location}</code>. Nem ír automatikusan metaadatokat.</td></tr>
+              <tr><td>Pontos (alapértelmezett)</td><td>Megtartja az adatvédelmi szempontból beállított kiindulási pozíciót, és érdekespont-címkét is tartalmazhat, ha a kiválasztott metaadatokhoz szükség van rá.</td></tr>
+              <tr><td>Város</td><td>Két tizedesjegyre kerekíti a szélességet és a hosszúságot, és elhagyja az érdekespont-címkéket. Minden származtatott mező és hivatkozás ezeket a kerekített koordinátákat használja.</td></tr>
+              <tr><td>Helymetaadatok írása</td><td>Külön engedélyezi a strukturált vagy speciális metaadatokat, az esetleges <code>{location}</code> bejegyzéssablon-hivatkozáson felül.</td></tr>
+              <tr><td>Strukturált mezők</td><td>Kiválaszthatod és átnevezheted a következőket: koordináták, szélesség, hosszúság, hely, város, régió, ország, Apple Maps, Google Maps, OpenStreetMap, <code>geo:</code> URI, pontosság, időbélyeg, forrás és rögzítésazonosító.</td></tr>
+              <tr><td>Speciális YAML-sablon</td><td>Ellenőrzött, korlátozott YAML-t használ a Jegyzet-frontmatterhez. Nem írhat felül hozzá nem tartozó frontmattert, és soron belüli bejegyzésmezőkhöz nem érhető el.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Ha a Helymetaadatok írása be van kapcsolva, dokumentumszinten minden eredmény a beállított frontmatter-gyűjtemény végére kerül, a rögzítésazonosító szerint. Egy jegyzet több helyet is megőrizhet, az idempotens újrapróbálkozás viszont nem tudja kétszer hozzáfűzni ugyanazt a helyet. Bejegyzésszinten ehelyett a kiválasztott strukturált mezők így jelennek meg: <code>key:: value</code> az adott rögzített bejegyzés mellett.</p>
+        <p>A hely, a város, a régió és az ország csak akkor használja az Apple rendszerszintű fordított geokódolóját, ha a bekapcsolt metaadatmezőknek szükségük van rá. A csak tokenes helyadat kihagyja a fordított geokódolást. A szolgáltatás ingyenes, és nem igényel API-kulcsot, de hálózati kapcsolatot használhat; ha a lekérdezés sikertelen, a Capture csak koordinátákat tartalmazó metaadatokkal folytatja. A bejegyzések előtagjai, utótagjai és a tárolóban lévő Markdown-sablonok használhatják ezt: <code>{location}</code>, hogy kattintható Google Maps-hivatkozást szúrjanak be a Route elérhető, adatvédelmi szempontból beállított pillanatképéből, a metaadat-kimenet bekapcsolása nélkül; a token üres, ha az Aktuális hely ki van kapcsolva vagy nem érhető el. A szolgáltatói hivatkozás létrehozása nem lép kapcsolatba az Apple, a Google vagy az OpenStreetMap szolgáltatásával. A megnyitása a hivatkozásban tárolt, ugyanazon pontos vagy kerekített koordinátákat adja át az adott szolgáltatónak.</p>
+        <p>Az új és a korábban helyadat nélkül használt Route-oknál mindkét beállítás kikapcsolva marad. Azoknál a Route-oknál, amelyek már írtak helymetaadatokat, a frissítés után mindkét beállítás bekapcsolva marad, így a meglévő kimenetük nem változik.</p>
+        <div class="docs-callout">
+          <strong>Az Aktuális hely teljes útmutatója</strong>
+          <p>Lásd: <a href="/hu/docs/location/">Aktuális hely, <code>{location}</code>és metaadatok</a> – beállítási minták, példák, a rögzítési források időzítése, átállás, adatvédelem és hibaelhárítás.</p>
+        </div>
+        <div class="docs-callout docs-callout-neutral">
+          <strong>Nem elérhető hely</strong>
+          <p>Az interaktív felületeken újrapróbálhatod, megszakíthatod, egyszer elküldheted hely nélkül, vagy választhatod ezt: <em>Küldés mindig hely nélkül</em> az adott Route-hoz. Ezt a mentett választást a Route helybeállításaiban állíthatod vissza. A felügyelet nélküli <em>Rákérdezés</em> módú rögzítés megőrzi, hogy a kiinduláskor nem volt elérhető hely, amíg nem döntesz; az újrapróbálkozás és a helyreállítás soha nem kér le későbbi helyet.</p>
+        </div>
+
+        <h3 id="destinations">Markdown-célhelyek</h3>
+        <p>Minden Route-nak egy célhelye van, amely egy Obsidian-tárolóban vagy egy írható Fájlok-mappában található.</p>
+        <div class="docs-feature-grid docs-feature-grid-three">
+          <div><strong>Új jegyzet</strong><p>Minden rögzítéshez külön Markdown-fájl jön létre, például ezekkel a tokenekkel: <code>{timestamp}</code>, <code>{date}</code>, <code>{time}</code>, <code>{year}</code>, <code>{YR}</code>, <code>{month}</code>, <code>{day}</code>, <code>{id8}</code>és <code>{id}</code>.</p></div>
+          <div><strong>Gördülő jegyzet</strong><p>Hozzáfűzés napi, heti, havi, negyedéves vagy éves jegyzetekhez. Az útvonalakban ezek is használhatók: <code>{period}</code> és <code>{week}</code>. Új célhely alapértéke: <code>Journal/{period}.md</code> napi időszakkal.</p></div>
+          <div><strong>Meglévő jegyzet</strong><p>Válassz egy Markdown-fájlt, amely már a kiválasztott tárolóban vagy mappában van. A Vox.md ellenőrzi, hogy a cél biztonságosan ezen a gyökérmappán belül marad-e.</p></div>
+        </div>
+
+        <p>Teljes Route-recept: <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">szöveg és hang hozzáfűzése egy Obsidian napi jegyzethez</a>.</p>
+
+        <p><a href="/hu/blog/obsidian-capture-templates/">Használj beérkező-, napló- vagy feladatsablon-receptet,</a> hogy a bejegyzések formázása kiszámítható maradjon.</p>
+
+        <h3 id="placement-templates">Elhelyezés, címsorok és sablonok</h3>
+        <ul>
+          <li><strong>Vége</strong> : hozzáfűzés a végére; <strong>Eleje</strong> : beszúrás az elejére; <strong>Címsor</strong> : beszúrás egy kiválasztott, 1–6. szintű címsor alá.</li>
+          <li>Ha egy címsor hiányzik, válaszd ezt: <strong>Hiba megjelenítése</strong> vagy <strong>Címsor létrehozása</strong>.</li>
+          <li>Használj élő Markdown-sablonfájlt a tárolóból, újrahasznosítható Bejegyzéssablont vagy egyéni elő- és utótagszöveget.</li>
+          <li>A bejegyzésformázásban használható: <code>{date}</code>, <code>{time}</code>, <code>{hour}</code>, <code>{minute}</code>, <code>{second}</code>, <code>{timestamp}</code>, <code>{year}</code>, <code>{YR}</code>, <code>{month}</code>, <code>{day}</code>, <code>{week}</code>, <code>{source}</code>, <code>{id8}</code>, <code>{id}</code>és <code>{location}</code>.</li>
+          <li>A mellékletek alapértelmezett almappája: <code>attachments</code>.</li>
+          <li><strong>Ismétlésvédelem</strong>, amely alapértelmezés szerint ki van kapcsolva, látható <code>vox-capture</code> HTML-megjegyzést ír, hogy az ismétlődő újrapróbálkozások felismerhetők legyenek.</li>
+          <li>A Vox.md elutasítja az abszolút útvonalakat, a fordított perjeleket, a könyvtárbejárást, a nem biztonságos neveket és a szimbolikus linkekkel való kilépést.</li>
+        </ul>
+
+        <h3 id="capture-overrides">Egyetlen rögzítésre szóló felülbírálások</h3>
+        <p>A Célhely vezérlővel használhatod a Route alapértelmezését, ezt a rögzítést az elejére vagy a végére teheted, egyszeri Bejegyzéssablont alkalmazhatsz, vagy másik jegyzetet választhatsz ugyanabban a tárolóban. <strong>A Route célhely-alapértékeinek használata</strong> eltávolítja a felülbírálást. Ezek a választások csak az aktuális piszkozatra hatnak, és soha nem módosítják a Route-ot.</p>
+
+        <h3 id="audio-export">Hangmegőrzés és kompatibilitási exportálás</h3>
+        <ul>
+          <li>A hangmentési módok: <strong>Ki</strong>, <strong>A jegyzet mellé</strong>, vagy <strong>Mellékletek mappa</strong>.</li>
+          <li>A Markdown az elején vagy a végén ágyazhatja be a megőrzött hanganyagot Obsidian-szintaxissal, például: <code>![[recording.m4a]]</code>.</li>
+          <li>A régi, közvetlen hangbeállításoknál, amelyekhez nem tartozik egységes Markdown-célhely, a <strong>Jegyzetek mentése fájlokba</strong> támogatja a TXT, MD, JSON és YAML formátumot; az Új fájl vagy a Hozzáfűzés módot; a modellt és a nyelvet is tartalmazó fájlnévtokeneket; a Markdown-sablonokat; az Obsidian Bases beállításait (ha egy base-zel kérdeznéd le a jegyzeteidet, lásd: <a href="/hu/blog/obsidian-bases-generator/">Obsidian Bases-generátor</a>); a választható YAML-tulajdonságokat; és a választható <code>.md</code> kiterjesztést YAML-hez.</li>
+          <li>A kompatibilitási exportálás beállításai csak a közvetlen hangos futtatásokra érvényesek, ha a Route-nak nincs egységes Capture-célhelye.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section" id="models">
+        <div class="docs-section-label">04 / Modellek és átírás</div>
+        <h2>Válassz rendszermotort vagy egy választható helyi modellt</h2>
+        <p>Minden átírás a készülékeden fut. iOS-en az Automatikus az alapértelmezett. Az Android-alkalmazás a beépített Whisper Small modellel indul. A választható Whisper- és Parakeet-modellfájlok csak akkor töltődnek le, ha kéred; kiválaszthatók, letöltés közben megszakíthatók, később pedig törölhetők.</p>
+
+        <p><a href="/hu/blog/offline-transcription-iphone-markdown/">Készíts elő egy offline átírási munkafolyamatot</a> helyi motorral és írható célhellyel.</p>
+
+        <h3 id="model-options">Elérhető átírási lehetőségek</h3>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>Lehetőség</th><th>Hozzávetőleges méret</th><th>Mire a legjobb</th></tr></thead>
+            <tbody>
+              <tr><td>Automatikus</td><td>A rendszer kezeli</td><td>Támogatott iOS 26-os készüléken és nyelvnél az Apple Speechet részesíti előnyben; csak olyan helyi modellre vált át, amelyet kifejezetten letöltöttél.</td></tr>
+              <tr><td>Whisper Tiny</td><td>75 MB</td><td>A legkisebb letöltés és a leggyorsabb Whisper-lehetőség.</td></tr>
+              <tr><td>Whisper Base</td><td>142 MB</td><td>Kiegyensúlyozott, kis helyi modell; a Mac korábbi alapértelmezése.</td></tr>
+              <tr><td>Whisper Small</td><td>466 MB</td><td>Nagyobb pontosság, több tárhely- és számításigénnyel.</td></tr>
+              <tr><td>Whisper Medium</td><td>1.5 GB</td><td>Nagyobb, többnyelvű Whisper-modell.</td></tr>
+              <tr><td>Whisper Large v3 Turbo</td><td>1.6 GB</td><td>A legnagyobb elérhető Whisper-lehetőség.</td></tr>
+              <tr><td>Parakeet v2</td><td>~800 MB</td><td>Angolra optimalizált Core ML/FluidAudio-modell.</td></tr>
+              <tr><td>Parakeet v3</td><td>~800 MB</td><td>25 nyelvet támogató Core ML/FluidAudio-modell.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Nem tudod, melyik modellt töltsd le? <a href="/hu/compare/whisper-vs-parakeet/">Hasonlítsd össze a Whispert és a Parakeetet</a>, és próbáld ki mindkettőt a saját hangfelvételeiden.</p>
+
+        <h3 id="automatic-model">Hogyan működik az Automatikus mód</h3>
+        <ul>
+          <li>Támogatott iOS 26-os készüléken az Automatikus mód a kiválasztott nyelvhez ellenőrzi az Apple rendszerszinten kezelt beszédfelismerőjét, és szükség esetén előkészíti a nyelvi csomagját.</li>
+          <li><strong>Rendszernyelv</strong> a készülék nyelvét követi. Válassz konkrét nyelvet, ha a felvétel más nyelvű.</li>
+          <li>Az Automatikus mód soha nem tölt le csendben Whisper- vagy Parakeet-tartalékot. Csak olyan modellt használhat, amelynek a letöltését korábban te választottad.</li>
+          <li>Az élő Apple Speech megkülönbözteti a biztonságosan beszúrható, véglegesített szöveget a még változható, ideiglenes szövegtől.</li>
+          <li>A kifejezetten kiválasztott Whisper és Parakeet kötegelt átírást használ a szakasz vége után.</li>
+        </ul>
+
+        <h3 id="model-languages">Nyelvek</h3>
+        <ul>
+          <li><strong>Whisper:</strong> Automatikus felismerés, angol, spanyol, francia, német, olasz, portugál, holland, lengyel, orosz, kínai, japán, koreai, arab, hindi, török, vietnámi, thai, ukrán, svéd, dán, norvég és finn.</li>
+          <li><strong>Automatikus:</strong> a Rendszernyelv, valamint a Whispernél felsorolt konkrét nyelvek, ha az Apple támogatja az adott területi beállítást.</li>
+          <li><strong>Parakeet v2:</strong> angol.</li>
+          <li><strong>Parakeet v3:</strong> bolgár, horvát, cseh, dán, holland, angol, észt, finn, francia, német, görög, magyar, olasz, lett, litván, máltai, lengyel, portugál, román, szlovák, szlovén, spanyol, svéd, orosz és ukrán. A Parakeet-munkafolyamat automatikusan felismeri a nyelvet.</li>
+        </ul>
+
+        <h3 id="parakeet-autostop">A Parakeet automatikus leállítása a billentyűzeten</h3>
+        <p>Egy választható, körülbelül 1 MB-os <strong>hangszünet-felismerő</strong> modell a csend után le tudja állítani a kifejezetten Parakeet v2-vel vagy v3-mal készülő billentyűzetes felvételt. Kapcsold be ezt: <strong>A Parakeet leállítása szünet után</strong>, és válassz körülbelül 0,5, 0,75, 1, 1,5 vagy 2 másodpercet. Alapértelmezés szerint be van kapcsolva 0,75 másodperces szünettel, miután a kiegészítő modell elérhetővé vált. Az Automatikus és a Whisper-munkafolyamatokat továbbra is kézzel kell leállítani.</p>
+
+        <h3 id="audio-pipeline">Helyi hangkezelés</h3>
+        <ul>
+          <li>A Whisper bemenete 16 kHz-es, mono, 16 bites hangra van egységesítve.</li>
+          <li>A folyamatos iOS-figyelés 10 perces körkörös puffert használ, és egy szakasz kezdetekor kétmásodperces előzményt is belefoglal.</li>
+          <li>A Whisper ezt használja: <code>whisper.cpp</code>; a Parakeet a FluidAudio és a Core ML megoldást. A Whisper Macen Metal-gyorsítást használ.</li>
+          <li>A modellek letöltéséhez hálózati kapcsolat kell, de az átírás helyben fut, miután a kiválasztott motor készen áll.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section" id="keyboard">
+        <div class="docs-section-label">05 / iOS-billentyűzet</div>
+        <h2>Diktálj abba a szövegmezőbe, amelyet éppen szerkesztesz</h2>
+        <p>A Vox.md-billentyűzet olyan alkalmazásokban működik, mint az Üzenetek, a Jegyzetek, a Mail, a Safari, a Slack, és bármely más alkalmazás, amely elfogadja a szabványos iOS-billentyűzetet. A KeyboardKit-elrendezés fölött egy hangeszköztár található, amely a privát, megosztott App Groupon keresztül kommunikál a fő Vox.md-alkalmazással.</p>
+
+        <h3 id="keyboard-setup">Állítsd be a billentyűzetet</h3>
+        <ol class="docs-steps">
+          <li><strong>Készítsd elő az átírást a Vox.md-ben.</strong><span>Hagyd az Automatikus lehetőséget kiválasztva egy támogatott készüléken, vagy tölts le és válassz ki egy Whisper- vagy Parakeet-modellt a Beállítások → Modellek menüpontban.</span></li>
+          <li><strong>Add hozzá a billentyűzetet.</strong><span>Nyisd meg az iOS Beállítások → Általános → Billentyűzet → Billentyűzetek → Új billentyűzet hozzáadása menüpontot, és válaszd a Vox.md-t.</span></li>
+          <li><strong>Kapcsold be a Teljes hozzáférés engedélyezését.</strong><span>A jelenlegi billentyűzetes munkafolyamatnak erre szüksége van ahhoz, hogy használja a megosztott App Group állapotát, és összehangolja a felvételt a fő alkalmazással.</span></li>
+          <li><strong>Válts billentyűzetet.</strong><span>Nyiss meg egy szövegmezőt, a földgömb gombbal válaszd ki a Vox.md-t, majd koppints a mikrofonra.</span></li>
+        </ol>
+        <div class="docs-callout">
+          <strong>Mire szolgál itt a Teljes hozzáférés</strong>
+          <p>Az iOS tágan fogalmazza meg ezt az engedélyt. A Vox.md a készüléken belüli alkalmazás-/billentyűzet-munkafolyamatához, a megosztott állapothoz és a választható haptikához használja. A Vox.md nem tölt fel billentyűleütéseket, diktált szöveget, átiratokat vagy mikrofonhangot a Vox.md szervereire. Lásd: <a href="/hu/privacy">Adatvédelmi irányelvek</a>.</p>
+        </div>
+
+        <h3 id="keyboard-workflow">Hangeszköztár és beszúrás</h3>
+        <ul>
+          <li>Az eszköztár az aktuális motort, az állapotot, a felvétel hosszát, az élő hullámformát és a mikrofon/leállítás műveletet mutatja.</li>
+          <li>Az előző és a következő vezérlővel az elérhető letöltött motorok között lépkedhetsz.</li>
+          <li>Ha a figyelés nem aktív, a billentyűzet egyszer megnyitja a Vox.md-t, elindítja a figyelést, és vissza tud vinni az eredeti szövegmezőbe.</li>
+          <li>Automatikus módban a véglegesített átiratrészek beszéd közben kerülnek be; az ideiglenes szavak csak megjelennek, amíg az Apple nem véglegesíti őket.</li>
+          <li>Whisper vagy Parakeet használatakor a kész átirat azután kerül be, hogy leállítottad a szakaszt, vagy az automatikusan leállt.</li>
+          <li>Ha a beszúrás megszakad vagy felfüggesztődik, a függőben lévő szöveg megmarad, és a billentyűzet következő megjelenésekor újra beszúrásra kerül.</li>
+          <li>Az eszköztár többek között ezeket az állapotokat jelzi: <em>A Vox.md megnyitása</em>, <em>Átírás…</em>és <em>Teljes hozzáférés bekapcsolása</em>.</li>
+        </ul>
+
+        <h3 id="keyboard-customization">A billentyűzet testreszabása</h3>
+        <ul>
+          <li><strong>Haptikus visszajelzés</strong> alapértelmezés szerint be van kapcsolva, és a Vox.md beállításaiban módosítható.</li>
+          <li>A hosszan nyomva tartással előhívható alternatív karakterek angol, német, spanyol, francia, olasz, portugál, holland, svéd, dán és norvég nyelven érhetők el.</li>
+          <li>Ha kifejezetten a Parakeetet használod, a Beállítások → Modellek menüpontban szünetalapú automatikus leállítást is bekapcsolhatsz.</li>
+          <li>A billentyűzetes diktáláshoz Vox.md Korlátlan kell, ahogy az alkalmazásbeli felvételekhez és importálásokhoz is.</li>
+        </ul>
+      </section>
+
+      <section class="docs-section" id="system-integrations">
+        <div class="docs-section-label">06 / Rendszerintegrációk</div>
+        <h2>Indíts rögzítést a megosztási menüből, a főképernyőről, a zárolási képernyőről vagy a Parancsokból</h2>
+
+        <h3 id="share-extension">Megosztási bővítmény</h3>
+        <p>Az iOS megosztási menüjében a művelet neve <strong>Rögzítés a Vox.md-be</strong>. Szöveget, HTTP/HTTPS-URL-eket, képeket, fájlokat és filmeket fogad, a megosztott elemekre és mellékletekre vonatkozó korlátokig. Válassz Route-ot és célhelyet, írj hozzá megjegyzést, ha szeretnél, majd koppints a Küldésre. Ha az adott Route használja az Aktuális helyet, a megosztás ennél a Küldésnél kéri le az egyetlen, kiinduláskori helyet, akár be van kapcsolva a metaadat-kimenet, akár nem. A tartalom a privát App Groupba kerül, tartós várólistára áll, és a Vox.md-ben nyílik meg kézbesítésre. Ha a kézbesítéshez a fő alkalmazás kell, használd ezt: <strong>A Vox.md megnyitása</strong>.</p>
+
+        <h3 id="widgets">Főképernyős és zárolási képernyős widgetek</h3>
+        <div class="docs-feature-grid docs-feature-grid-three">
+          <div><strong>Gyorsrögzítés</strong><p>Tartós Markdown-piszkozatot nyit meg. A közepes és nagy widgetek Jegyzet, Fotó, Képernyőkép, Kamera, Fájl, Hivatkozás, Beolvasás, Vázlat és Hang műveleteket kínálnak.</p></div>
+          <div><strong>Gyors felvétel</strong><p>Elindítja a beállított felvételi folyamatot, és a támogatott főképernyős és zárolási képernyős widgetcsaládokon mutatja a kész, a figyelő vagy a letiltott állapotot.</p></div>
+          <div><strong>Biztonsági beállítás a widgethez</strong><p>Ha a Beállításokban kikapcsolod a Felvétel gombot a zárolási képernyőn, a widget kikapcsolt állapotot mutat, és nem indít azonnal felvételt.</p></div>
+        </div>
+
+        <h3 id="control-center-live-activities">Vezérlőközpont, élő tevékenységek és Dynamic Island</h3>
+        <ul>
+          <li>iOS 18+ rendszeren add hozzá az elérhető Vox.md rögzítési és felvételi vezérlőket a Vezérlőközpontból. Állítsd be a Route-ot és a telepített verziód által kínált lehetőségeket.</li>
+          <li>Felvételi vezérlő használata előtt fejezd be a mikrofon, a modell és a célhely beállítását a Vox.md-ben. Az iOS és a telepített alkalmazás verziójától függően a felvétel megnyithatja az alkalmazást. Ellenőrizd egy rövid felvétellel a készülékeden, mielőtt a háttérben történő rögzítésre hagyatkoznál.</li>
+          <li>A <strong>Live Activity-figyelő</strong> beállítás szabályozza a felvétel állapotát és a Felvétel/Leállítás műveleteket a zárolási képernyőn és a Dynamic Islanden.</li>
+          <li>Az élő tevékenység állapotai: Felvétel, időzítő, Feldolgozás, Kész, Felvétel indítása és Leállítás.</li>
+          <li>Az élő tevékenységek iOS 17-től érhetők el; a Vezérlőközpont-vezérlőkhöz iOS 18 kell.</li>
+        </ul>
+
+        <h3 id="shortcuts">Parancsok és App Intents</h3>
+        <p>A Route-ok kiválasztható elemként jelennek meg a Parancsokban és a támogatott vezérlőkben. Ha az Aktuális hely használata be van kapcsolva, a közvetlenül várólistára kerülő szöveg-, hivatkozás- és fájlműveletek a meghíváskor kérik le a helyet; a Gyorsrögzítést megnyitó műveletek a Küldéskor; a felvételi műveletek pedig a felvétel leállásakor. A metaadat-kimenet ezen az időzítésen nem változtat. Ha egy felügyelet nélküli <em>Rákérdezés</em> módú kérés nem kap helyet, a kiinduláskor nem elérhető eredmény megmarad egy későbbi döntéshez, és nem történik új lekérés. Használd a Vox.md telepített verziójában elérhető műveleteket. A rögzítési műveletek többek között:</p>
+        <ul class="docs-columns">
+          <li>Gyorsrögzítés megnyitása</li>
+          <li>Rögzítés felvétele</li>
+          <li>Képernyőkép rögzítése</li>
+          <li>Szöveg rögzítése Markdownba</li>
+          <li>Hivatkozás rögzítése Markdownba</li>
+          <li>Fájl rögzítése Markdownba</li>
+        </ul>
+
+        <h3 id="action-button-recording">Felvétel beállítása a Műveletgombra</h3>
+        <p>Nyisd meg egyszer a Vox.md-t, hogy megadd a mikrofonengedélyt, előkészítsd az átírási motort, és egy Route-ot célhelyhez csatlakoztass. A Parancsokban adj hozzá egy elérhető Vox.md rögzítési műveletet, és válaszd ki a Route-odat. Futtasd a parancsot feloldott telefonnal, hogy meggyőződj róla, a kívánt jegyzetbe ment, mielőtt hozzárendelnéd a Beállítások → Műveletgomb → Parancs menüpontban.</p>
+        <p class="docs-note">Az elérhető műveletek és a háttérbeli felvétel működése a telepített verziótól és az iOS-től függ. A készüléked Parancsok alkalmazásában látható műveleteket használd. Ha a felvételhez meg kell nyitni az alkalmazást, nyisd meg a Vox.md-t, és ott vegyél fel. Az, hogy egy parancs megjelenik a választóban, nem garantálja, hogy zárolt telefonról is lehet vele felvenni.</p>
+
+        <h3 id="deep-links">Mélyhivatkozások</h3>
+        <p>A Vox.md ezt az <code>voxboard://</code> URL-sémát regisztrálja. A lekérdezési értékekhez használj URL-kódolást.</p>
+        <div class="docs-table-wrap">
+          <table class="docs-table docs-code-table">
+            <thead><tr><th>URL</th><th>Működés</th></tr></thead>
+            <tbody>
+              <tr><td><code>voxboard://capture</code></td><td>A tartós Gyorsrögzítés szerkesztő megnyitása.</td></tr>
+              <tr><td><code>voxboard://capture?action=photos</code></td><td>A fotóválasztó megnyitása. További műveletek: <code>screenshots</code>, <code>camera</code>, <code>files</code>, <code>scan</code>, <code>sketch</code>, <code>link</code>és <code>voice</code>.</td></tr>
+              <tr><td><code>voxboard://capture?text=...</code></td><td>Piszkozat megnyitása korlátozott hosszúságú szöveggel.</td></tr>
+              <tr><td><code>voxboard://capture?url=https%3A%2F%2F...</code></td><td>Piszkozat megnyitása HTTP/HTTPS-hivatkozással.</td></tr>
+              <tr><td><code>voxboard://capture?route=...</code></td><td>Egy bekapcsolt Route kiválasztása. Kombinálható támogatott művelettel, szöveggel vagy URL-lel.</td></tr>
+              <tr><td><code>voxboard://capture-request?id=...</code></td><td>Egy rendszerbővítmény vagy intent által létrehozott tartós kérés átvétele.</td></tr>
+              <tr><td><code>voxboard://listen</code></td><td>A billentyűzetes figyelés indítási folyamatának elindítása.</td></tr>
+              <tr><td><code>voxboard://record</code></td><td>Régi felvételi belépési pont, amely a figyeléshez irányít át.</td></tr>
+              <tr><td><code>voxboard://widget-record</code></td><td>Régi, widgetes felvételi belépési pont.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="docs-note">Az ismeretlen vagy ismétlődő paramétereket, a hibás UUID-ket, a nem biztonságos Route-azonosítókat, a nem HTTP-alapú URL-eket és a megosztási korlátnál hosszabb szöveget a rendszer elutasítja.</p>
+      </section>
+
+      <section class="docs-section" id="apple-watch">
+        <div class="docs-section-label">07 / Apple Watch</div>
+        <h2>Vegyél fel helyben a Watchon, majd kézbesíts az iPhone-on keresztül</h2>
+
+        <p><a href="/hu/blog/apple-watch-obsidian-voice-notes/">Kövesd az Apple Watch és az Obsidian összekapcsolásának útmutatóját</a> a Route-választáshoz, az átvitelhez és a kézbesítés ellenőrzéséhez.</p>
+
+        <h3 id="watch-recording">Felvételi munkafolyamat</h3>
+        <ul>
+          <li>A Watch-alkalmazás a Kész, Felvétel, Szüneteltetve, Szinkronizálás, Várólistán, Átírás, Mentés, Elküldve és Beavatkozást igényel állapotokat mutatja.</li>
+          <li>Használd a Felvétel, Szünet/Folytatás, Leállítás, Mégse, Szinkronizálás és Frissítés műveleteket. A Szünet alatt összeszedheted a gondolataidat anélkül, hogy kettévágnád a jegyzetet: a szünet megállítja az időzítőt, és nem kerül bele a felvételbe. A Mégse kifejezetten törli a helyi felvételt, nem szinkronizálja.</li>
+          <li>A felvételek helyi naplóba kerülnek, és megszakítás vagy összeomlás után helyreállnak.</li>
+          <li>A felvétel a Watchon marad, amíg az iPhone meg nem erősíti a kézbesítést vagy az elvetést.</li>
+          <li>Ha a Route-nál be van kapcsolva az Aktuális hely használata, és szokásos Capture-kézbesítéssel továbbít, a Watch a felvétel leállásakor egyetlen, a Watchról származó helyet kér le, és ezt az adatvédelmi szempontból beállított eredményt a Route pillanatképével együtt viszi át. Az iPhone soha nem helyettesíti a saját helyével. A Csak felvétel mód kihagyja a helyet, mert nyers hangot exportál Markdown-felület nélkül.</li>
+        </ul>
+
+        <h3 id="watch-presets">Route-ok a Watchon</h3>
+        <p>Válassz egy bekapcsolt iPhone-os Route-ot a Watch <strong>Route</strong> kártyáján. A Vox.md biztonságos pillanatképet visz át a felvétellel együtt. Ha az iPhone nem érhető el, a kért választás függőben marad, és az utoljára megerősített Route marad aktív.</p>
+
+        <h3 id="watch-queue">A Watch-felvételek várólistája az iPhone-on</h3>
+        <p>Az iPhone várólistája a felvétel idejét, hosszát, Route-ját, feldolgozási állapotát és a kézbesítési műveleteket mutatja. A sikertelen elemeket újrapróbálhatod, másik Route-hoz rendelheted, elvetheted vagy átirat nélkül rögzítheted. Az elvetés eltávolítja a megőrzött hangot és a várólistán lévő kézbesítést.</p>
+
+        <h3 id="watch-recording-only">Csak felvétel kimenet</h3>
+        <ul>
+          <li>Állítsd a Route Kimenet beállítását erre: <strong>Csak felvétel</strong>, ha az M4A-hangot átírás, MI-feldolgozás és az átírási keret felhasználása nélkül egy Fájlok-mappába szeretnéd másolni.</li>
+          <li>Az alapértelmezett fájlnévsablon: <code>recording-{timestamp}-{id8}</code>.</li>
+          <li>A Route használata előtt válaszd ki egyszer a felvételek mappáját az iPhone-on.</li>
+          <li>A háttérben történő kézbesítést az iOS késleltetheti. Ha kényszerítve kilépsz a Vox.md-ből, nem lesz kézbesítés, amíg újra meg nem nyitod az alkalmazást.</li>
+        </ul>
+
+        <h3 id="watch-complication">Komplikáció és widget</h3>
+        <p>A <strong>Hangjegyzet felvétele</strong> komplikáció a kör, téglalap, soron belüli és sarok elrendezést támogatja. Megnyitja vagy be- és kikapcsolja a helyi Watch-felvételt, és időzítőt vagy állapotfüggő feliratot mutat.</p>
+      </section>
+
+      <section class="docs-section" id="mac">
+        <div class="docs-section-label">08 / Mac-társalkalmazás</div>
+        <h2>Használd ugyanazt a rögzítési rendszert macOS-ről</h2>
+        <p>A Mac-alkalmazásban Capture, Könyvtár és Beállítások nézet van, és ugyanazt a helyi modell-, Route-, exportálási és újrapróbálási architektúrát használja, mint az iOS.</p>
+
+        <h3 id="mac-workspace">Rögzítési munkaterület</h3>
+        <ul>
+          <li>Írj és szerkessz Markdownt, illessz be, vagy húzz be fájlokat, képeket és hangot.</li>
+          <li>Használd a beépített, a külső vagy a Kamerafolytonosság funkcióval csatlakozó kamerákat.</li>
+          <li>Importálj beolvasást vagy PDF-et, rajzolj vázlatot egérrel, trackpaddel vagy csatlakoztatott táblagéppel, és adj hozzá hivatkozásokat, wikilinkeket, határidőket és szövegátalakításokat.</li>
+          <li>Vegyél fel így: <strong>Hozzáadás a piszkozathoz</strong> vagy <strong>Azonnali küldés</strong>; piszkozat módban a Hang is megőrizhető.</li>
+          <li><strong>Szünet</strong> és <strong>Folytatás</strong> : mindkettő elérhető a mikrofonos felvételhez az állapotsávon. A szünet alatti hang kimarad, így egyetlen kész jegyzetet több részletben is felvehetsz. A megbeszélésrögzítés nem szüneteltethető.</li>
+          <li>Importálj hangot vagy videót helyi átíráshoz.</li>
+          <li>A rögzítés küldéséhez nyomd meg a Command-Return billentyűket. Az a Route, amelynél be van kapcsolva az Aktuális hely használata, egyetlen, a Macről származó helyet kér le a Küldéskor vagy a felvétel leállásakor, akár be van kapcsolva a metaadat-kimenet, akár nem.</li>
+          <li>A célhely-beállítási sáv és a Route-vizsgáló megmutatja a kiválasztott Route tényleges jegyzetét és az elhelyezést.</li>
+        </ul>
+        <p>Lépésenkénti beállítás: <a href="/hu/blog/transcribe-audio-file-mac/">hangfájl átírása Macen, helyben, Markdownba</a>, vagy <a href="/hu/blog/record-audio-on-mac/">hang felvétele Macen</a>.</p>
+
+        <h3 id="mac-meeting">Megbeszélések rögzítése külön hangsávokkal</h3>
+        <p>Lépésenkénti beállítás: <a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések helyi átírása az Obsidianba</a>.</p>
+        <p>Állítsd át a bemenetimód-választót erről: <strong>Mikrofon</strong> erre: <strong>Megbeszélés</strong>, hogy a Maceden egy alkalmazás által lejátszott hangot és a saját mikrofonodat két tisztán elválasztott hangsávként vedd fel. A Vox.md egyalkalmazásos módban használja a ScreenCaptureKitet, így pontosan egy alkalmazást választasz ki, és maga a Vox.md soha nem kerül bele a felvételbe.</p>
+        <ul>
+          <li>Felvétel közben az állapotsáv élő szintmérőt mutat a rendszerhanghoz és a mikrofonhoz, forrásonkénti állapotot és az esetleges rögzítési figyelmeztetéseket.</li>
+          <li>Mindkét sáv tartós szakaszokban íródik, helyreállítási jegyzékkel, így egy megszakadás – leállt adatfolyam, kihúzott mikrofon vagy kényszerített kilépés – után is biztonságosan lezárul, és a megbeszélés továbbra is átírható. A megszakadt munkamenetek automatikusan helyreállnak, amikor a felvételi várólista legközelebb folytatódik.</li>
+          <li>A leállítás után a sávok külön-külön íródnak át a készüléken, az eredmények pedig közös idővonalon fésülődnek össze: a mikrofonod neve <strong>Te</strong>, az alkalmazás sávja pedig távoli beszélőként van megjelölve. A választható beszélőazonosítás több távoli hangot is szét tud választani.</li>
+          <li>A két sáv lejátszható keveréke marad meg a felvétel hangjaként, a kész átirat pedig a Route-odat, a Hozzáadás a piszkozathoz vagy az Azonnali küldés beállítást és a vágólap-beállításokat követi, mint bármely más felvétel.</li>
+        </ul>
+
+        <h3 id="mac-keybinds">Globális billentyűparancsok</h3>
+        <p>Lépésenkénti beállítás: <a href="/hu/blog/dictation-on-mac/">diktálás Macen, privát módon, helyi lehetőséggel</a>.</p>
+        <p>A Beállítások → Globális billentyűparancsok menüpontban billentyűparancsot rendelhetsz ezekhez: <strong>Átírás a vágólapra</strong>, <strong>Kiválasztott Route</strong>vagy bármelyik bekapcsolt Route. A billentyűparancsok alapértelmezés szerint ki vannak kapcsolva, kell hozzájuk egy nem módosító billentyű, valamint a Control, az Option vagy a Command, a Shift is szerepelhet bennük, és az ütközőket az alkalmazás elutasítja. A felvétel leállításához nyomd meg újra az aktív billentyűparancsot.</p>
+        <div class="docs-callout docs-callout-neutral">
+          <p><strong>Átírás a vágólapra</strong> nem hoz létre jegyzetet vagy Könyvtár-elemet, és nem őriz meg hangot. Gyors diktáláshoz készült, bármely Mac-alkalmazásba.</p>
+        </div>
+
+        <h3 id="mac-menu-bar">A menüsor és az alkalmazás láthatósága</h3>
+        <ul>
+          <li>A láthatósági lehetőségek: <strong>Dock + menüsor</strong> (alapértelmezett), <strong>Csak menüsor</strong>, <strong>Csak Dock</strong>és <strong>Rejtett</strong>.</li>
+          <li>A menüsor a felvétel, az átírás és az exportálás állapotát mutatja.</li>
+          <li>A menüműveletek: Felvétel indítása, Leállítás + átírás, Hang importálása…, Utolsó átirat másolása, Utolsó exportálás megjelenítése, Route-választás, Capture megjelenítése, Könyvtár megjelenítése, Adatmappa megjelenítése és Kilépés a Vox.md-ből.</li>
+          <li>A Mac-alkalmazásban nyomd meg a Control-B billentyűket, hogy billentyűtippek jelenjenek meg a kattintható vezérlők fölött.</li>
+        </ul>
+
+        <h3 id="mac-history">Előzmények és modellek a Macen</h3>
+        <p>Keress a helyi előzményekben, töltsd újra, ürítsd, másold vagy töröld őket; nyisd meg a letisztított és a nyers átirat részleteit; és jeleníts meg egy kézbesített jegyzetet a Finderben. A Modellek képernyőn Whisper- vagy Parakeet-modelleket tölthetsz le, választhatsz ki és törölhetsz, és módosíthatod az átírás nyelvét. A Whisper Metal-gyorsítást használ a támogatott Maceken.</p>
+      </section>
+
+      <section class="docs-section" id="history-settings">
+        <div class="docs-section-label">09 / Könyvtár, beállítások és adatvédelem</div>
+        <h2>Állítsd helyre a munkádat, felügyeld a helyi adatokat, és oldd fel a korlátlan használatot</h2>
+
+        <h3 id="history">Egységes Könyvtár iOS-en</h3>
+        <ul>
+          <li>A Könyvtár egyetlen kereshető listában egyesíti a helyi hangátiratokat és a Capture kézbesítési bejegyzéseit.</li>
+          <li>Keress a nyers szövegben, a letisztított szövegben, a címekben, a címkékben és a kategóriákban; a frissítéshez húzd le a listát.</li>
+          <li>Másold ki a letisztított vagy a nyers átiratszöveget, szerkeszd az átirat metaadatait és szövegét, vagy exportálj Markdown-másolatot a megosztási menüből.</li>
+          <li>Törölj egyetlen átiratot, vagy ürítsd az összes helyi előzményt. Az előzmények törlése nem törli a célhelyedre már kiírt Markdown-jegyzeteket és mellékleteket.</li>
+          <li>Próbáld újra a várólistán lévő rögzítéseket, és nézd meg az összesített adatokat: forrás, Route, célhely, jegyzetútvonal, mellékletek száma, időpont, eredmény és hibakategória.</li>
+          <li>Az átirat szerkesztésekor módosítható a Cím, a Címkék, a Kategória, a Letisztított szöveg és a Nyers átirat.</li>
+        </ul>
+
+        <h3 id="stats">Privát tevékenységstatisztika</h3>
+        <p>Nyisd meg a Beállítások → Tevékenység → Statisztika menüpontot a használatod teljes áttekintéséhez: az összes felvétel és rögzítés száma, a felvett időtartam és a mellékletek száma, valamint az utolsó hét nap diagramja és annak bontása, honnan származtak a rögzítések (alkalmazás, billentyűzet, megosztási menü, widgetek, Parancsok, Apple Watch, Mac, mélyhivatkozások, fájlimportálás és hang).</p>
+        <ul>
+          <li>A statisztika csak a kézbesített rögzítéseket számolja; új tevékenység után húzd le a frissítéshez.</li>
+          <li>A nyilvántartás a készülékeden marad, és nem tárol rögzített tartalmat, fájlneveket vagy célhelyeket.</li>
+        </ul>
+
+        <h3 id="settings-map">A beállítások térképe</h3>
+        <div class="docs-table-wrap">
+          <table class="docs-table">
+            <thead><tr><th>Szakasz</th><th>Vezérlők</th></tr></thead>
+            <tbody>
+              <tr><td>Vox.md Korlátlan</td><td>Csomag állapota, vásárlási lehetőségek és Vásárlás visszaállítása.</td></tr>
+              <tr><td>Testreszabás</td><td>Modellek; Route-ok; a rögzítősáv műveleteinek láthatósága és sorrendje.</td></tr>
+              <tr><td>Billentyűzet</td><td>Haptikus visszajelzés.</td></tr>
+              <tr><td>Zárolási képernyő</td><td>Live Activity-figyelő és Felvétel gomb a zárolási képernyőn.</td></tr>
+              <tr><td>Névjegy</td><td>Alapértelmezett átírás, Whisper, Parakeet, készüléken belüli feldolgozás, adatvédelem, alkalmazásverzió és az Apple Intelligence elérhetősége.</td></tr>
+              <tr><td>Visszajelzés</td><td>Csatlakozz az Isolated Tech Discordhoz, vagy írj diagnosztikai adatokat tartalmazó visszajelző e-mailt.</td></tr>
+              <tr><td>Hibakeresés</td><td>A helyi hibakeresési napló megtekintése.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Frissítés után megjelenhetnek kiadási megjegyzések, amelyek az aktuális funkciókat ismertetik, például a Watch-szinkronizálást, a globális Mac-billentyűparancsokat, a Route-ikonokat, a zárolási képernyő vezérlőit, a Route-útválasztást, a hangszabályokat és az utófeldolgozást.</p>
+
+        <h3 id="pricing-limits">Csomagok és árak</h3>
+        <ul>
+          <li>iPhone-on és iPaden egy új telepítés 3 jegyzetet menthet ingyen (az alkalmazásban készült hangos, gépelt vagy megosztott jegyzetet), mielőtt csomagot kellene választani. A billentyűzethez, az Apple Watchhoz és a Mac-alkalmazáshoz kezdettől fogva Vox.md Korlátlan kell, és a lejárt próbaidőszak vagy előfizetés után nem járnak ingyenes jegyzetek. Csomag nélkül is megtekintheted, keresheted, másolhatod és exportálhatod a meglévő előzményeidet.</li>
+          <li>Válassz heti vagy éves előfizetést, mindkettőt 7 napos ingyenes próbaidőszakkal a jogosult fiókoknak, vagy egyszeri, élethosszig tartó vásárlást. Az előfizetések automatikusan megújulnak, amíg le nem mondod őket az Apple-fiókod beállításaiban. Az Élethosszig tartó vásárláshoz nincs próbaidőszak és megújítás.</li>
+          <li>Az Egyéni csomagok az Apple-fiókodra érvényesek. A Családi csomagok az Apple Családi megosztását használják, az egyéni Élethosszig tartó vásárlás tulajdonosai pedig Családira válthatnak.</li>
+          <li>Az App Store helyi ára az irányadó. Az egyesült államokbeli árak Egyéni csomagnál heti 2,99 USD, évi 29,99 USD vagy 49,99 USD élethosszig, Családi csomagnál heti 4,99 USD, évi 49,99 USD vagy 99,99 USD élethosszig. A Családi bővítés ára 49,99 USD. A többi országban vásárlóerőhöz igazított árak érvényesek.</li>
+          <li>Androidon az első 3 Vox.md-jegyzeted ingyenes, csak utána kell csomag. Ezután választhatsz heti (2,99 USD) vagy éves (29,99 USD) előfizetést, a jogosult fiókoknak 7 napos ingyenes próbaidőszakkal, vagy élethosszig tartó vásárlást (49,99 USD). A hangos, a gépelt és a megosztott jegyzetek egyenként egyet használnak el; a jegyzethez adott fotók és fájlok, a sikertelen mentések és az újrapróbálkozások nem. Az ingyenes jegyzetek bevezetése előtti telepítések megtartják a 15 perc helyi átírást és a 10 sikeres Capture-kézbesítést.</li>
+          <li>A Vásárlás visszaállítása visszahozza a jogosult vásárlást. A feltételeknek megfelelő régebbi fizetős változatok felhasználói megtartják a korlátlan használatot.</li>
+        </ul>
+
+        <h3 id="privacy-data">Ami helyben marad</h3>
+        <div class="docs-feature-grid docs-feature-grid-three">
+          <div><strong>Rögzített tartalom</strong><p>A piszkozatok, a szöveg, a hivatkozások, a sablonok, a Route-ok, a mellékletek, a hang, az OCR és az átiratok nem kerülnek a Vox.md szervereire.</p></div>
+          <div><strong>Feldolgozás</strong><p>Az Apple Speech, a Whisper, a Parakeet, a Vision OCR és a támogatott Apple Intelligence-feldolgozás a készüléken fut.</p></div>
+          <div><strong>A te célhelyed</strong><p>A kész fájlok csak az általad választott mappába kerülnek. Egy külső fájlszolgáltató a saját feltételei szerint szinkronizálhatja őket.</p></div>
+        </div>
+        <ul>
+          <li>Sikeres kézbesítés után a helyreállítható Capture-kérésekből tartalom nélküli nyugták lesznek, a Watch-várólista befejezett elemei pedig csak az összesített végső kézbesítési mezőket őrzik meg. Egyik sem őriz meg koordinátákat, címkéket, szolgáltatói URL-eket, helysablonokat vagy a Route tartalmát.</li>
+          <li>A befejezett Capture-előzmények kézbesítési metaadatokat tárolnak, nem pedig jegyzetszöveget, URL-eket, koordinátákat, helycímkéket vagy helysablonokat, könyvjelzőket, abszolút útvonalakat vagy mellékletfájlneveket.</li>
+          <li>A függő és a sikertelen elemek csak azt őrzik meg, ami a helyi helyreállításhoz kell; ebbe beletartozhat egy Route-pillanatkép és annak adatvédelmi szempontból már beállított helye vagy a nem elérhető eredmény.</li>
+          <li>Az alkalmazások csak névtelen beállítási számlálásokat küldenek, azonosítók nélkül, és ezt a Beállításokban kikapcsolhatod. Az alkalmazás nem tartalmaz külső elemző SDK-t, hirdetési hálózatot vagy alkalmazások közötti nyomkövetőt.</li>
+          <li>A szerkesztő inspiráló idézeteket kér le és gyorsítótáraz a ZenQuotes szolgáltatásból, piszkozattartalom vagy azonosítók küldése nélkül.</li>
+        </ul>
+        <p>Az adatkezelés, a megőrzés és a külső szolgáltatások teljes részletei: <a href="/hu/privacy">Adatvédelmi irányelvek</a>.</p>
+      </section>
+
+      <section class="docs-section" id="troubleshooting">
+        <div class="docs-section-label">10 / Hibaelhárítás</div>
+        <h2>Gyakori beállítási és kézbesítési problémák</h2>
+        <div class="docs-troubleshooting">
+          <details open>
+            <summary>Egy rögzítést nem lehet elküldeni</summary>
+            <p>Nyisd meg a Célhely vezérlőt, és állítsd be a kiválasztott Route-ot. Ha a mappát áthelyezték, vagy lejárt a hozzáférés, válaszd ki újra a tárolót/mappát. A várólistán lévő munka továbbra is elérhető a Könyvtárban.</p>
+          </details>
+          <details>
+            <summary>A billentyűzet a Teljes hozzáférés bekapcsolását kéri</summary>
+            <p>Nyisd meg az iOS Beállítások → Általános → Billentyűzet → Billentyűzetek → Vox.md menüpontot, és kapcsold be a Teljes hozzáférés engedélyezését. Térj vissza egyszer az alkalmazásba, hogy a Vox.md folytathassa a megosztott figyelési munkafolyamatot.</p>
+          </details>
+          <details>
+            <summary>Az Automatikus mód nem érhető el</summary>
+            <p>Az Apple Speech Automatikus módjához támogatott iOS 26-os készülék és nyelv kell. Válassz és tölts le egy Whisper- vagy Parakeet-modellt, majd válaszd ki kifejezetten, vagy térj vissza az Automatikus módra, hogy az általad jóváhagyott tartalékként szolgálhasson.</p>
+          </details>
+          <details>
+            <summary>Az átírás sikertelen</summary>
+            <p>Ellenőrizd, hogy a kiválasztott modell teljesen letöltődött, és megfelelő a nyelv. A Vox.md lehetőség szerint megőrzi a helyreállítható forráshangot, így másik modellt választhatsz, és újrapróbálhatod.</p>
+          </details>
+          <details>
+            <summary>A címsoros Route nem működik</summary>
+            <p>Szerkeszd a Route célhelyét, és ellenőrizd a címsor szövegét és szintjét. Válaszd a Címsor létrehozása lehetőséget, ha a kézbesítés leállás helyett hozza létre a hiányzó címsort.</p>
+          </details>
+          <details>
+            <summary>Egy Watch-felvétel várólistán van</summary>
+            <p>Nyisd meg a Vox.md-t iPhone-on, majd nyisd meg a Watch-felvételeket. Frissíts vagy próbáld újra, válassz érvényes Route-ot, ha az alkalmazás kéri, és hagyd telepítve és elérhetően az alkalmazást a háttérbeli átadáshoz. A kényszerített kilépés az újbóli megnyitásig megakadályozza a háttérbeli kézbesítést.</p>
+          </details>
+          <details>
+            <summary><code>{location}</code> üresen jelenik meg</summary>
+            <p>Kapcsold be az Aktuális hely használata beállítást a kézbesítő Route-nál; a felismert bejegyzés-előtagoknál, -utótagoknál és újrahasznosítható Bejegyzéssablonoknál a szerkesztő egykoppintásos javítása ezt a metaadatok bekapcsolása nélkül megteszi. A tárolóban lévő élő sablonfájlokhoz kézzel kell beállítani a Route-ot. Ha az engedély nem elérhető, vagy a rögzítés hely nélkül folytatódik, a token szándékosan üresen jelenik meg. Lásd: <a href="/hu/docs/location/">teljes helyadat-útmutató</a>.</p>
+          </details>
+          <details>
+            <summary>A Route helye nem érhető el</summary>
+            <p>Az Újra lehetőséget csak addig használd, amíg még az eredeti interaktív Küldést rendezed. Helyette megszakíthatod, egyszer elküldheted hely nélkül, vagy ennél a Route-nál mindig hely nélkül küldhetsz. A mentett választást a Route helybeállításaiban állíthatod vissza. A várólistán lévő, felügyelet nélküli kérés megtartja az eredeti, nem elérhető eredményt, és nem kér le újabb helyet.</p>
+          </details>
+        </div>
+        <div class="docs-callout docs-support-callout">
+          <strong>Még mindig elakadtál?</strong>
+          <p>Nyisd meg a Beállítások → Hibakeresési napló megtekintése menüpontot, majd használd a Visszajelzés küldése lehetőséget, hogy az alkalmazás verziója, a platform, az operációs rendszer és a készülék adatai is szerepeljenek benne. Ide is csatlakozhatsz: <a href="https://discord.gg/RaQYS4t6gn">Isolated Tech Discord-szerver</a>.</p>
+        </div>
+      </section>
+    </article>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/developers">Fejlesztőknek</a></li>
+        <li><a href="/hu/about">Névjegy</a></li>
+        <li><a href="/hu/contact">Kapcsolat</a></li>
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/" aria-current="page">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Blog</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="/llms.txt">llms.txt</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_60877eba17c1">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Teljes funkciódokumentáció · Helyi működésű rögzítés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/docs/" lang="en" hreflang="en">English</a></li><li><a href="/ar/docs/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/docs/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/docs/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/docs/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/docs/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/docs/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/docs/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/docs/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/docs/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/docs/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/docs/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/docs/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/docs/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/docs/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/docs/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/docs/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/docs/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/docs/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/docs/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/docs/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/docs/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/docs/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/docs/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/docs/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/docs/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/docs/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/docs/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/docs/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+
+<script src="/site.js" defer></script>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  function checkAnalyticsGate() {
+    fetch('https://img-host.costream.workers.dev/analytics-gate', {
+      cache: 'no-store',
+      priority: 'low',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then(function (response) {
+        return response.ok ? response.json() : { track: false };
+      })
+      .then(function (gate) {
+        if (gate && gate.track) {
+          loadCloudflareBeacon();
+        }
+      })
+      .catch(function () {
+        // Fail closed so excluded IPs are not accidentally tracked.
+      });
+  }
+
+  // Analytics must not compete with the content visitors came to read.
+  function scheduleAnalytics() {
+    requestAnimationFrame(function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(checkAnalyticsGate, { timeout: 2000 });
+      } else {
+        setTimeout(checkAnalyticsGate, 0);
+      }
+    });
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adatvédelmi irányelvek — Vox.md</title>
+  <meta name="description" content="Hogyan kezeli a Vox.md a helyi rögzítési piszkozatokat, a Markdown-célhelyeket, a mellékleteket, az egyszeri helyadatot, a billentyűzetbevitelt és a készüléken belüli hangátírást.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/privacy">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Adatvédelmi irányelvek — Vox.md">
+  <meta property="og:description" content="Adatvédelmi részletek a gyorsrögzítésről, az egyszeri helyadatról, a helyi Markdown-fájlokról, a mellékletekről, a rendszerbővítményekről és a készüléken belüli hangátírásról.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/privacy">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/geist.css">
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json" title="A Vox.md nyilvános információs API-ja">
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/privacy">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/privacy">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/privacy">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/privacy">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/privacy">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/privacy">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/privacy">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/privacy">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/privacy">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/privacy">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/privacy">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/privacy">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/privacy">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/privacy">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/privacy">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/privacy">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/privacy">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/privacy">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/privacy">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/privacy">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/privacy">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/privacy">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/privacy">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/privacy">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/privacy">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/privacy">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/privacy">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/privacy">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/privacy">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/privacy">
+<meta name="twitter:title" content="Adatvédelmi irányelvek — Vox.md">
+<meta name="twitter:description" content="Hogyan kezeli a Vox.md a helyi rögzítési piszkozatokat, a Markdown-célhelyeket, a mellékleteket, az egyszeri helyadatot, a billentyűzetbevitelt és a készüléken belüli hangátírást.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Adatvédelmi irányelvek — Vox.md",
+  "description": "Hogyan kezeli a Vox.md a helyi rögzítési piszkozatokat, a Markdown-célhelyeket, a mellékleteket, az egyszeri helyadatot, a billentyűzetbevitelt és a készüléken belüli hangátírást.",
+  "url": "https://vox.isolated.tech/hu/privacy",
+  "inLanguage": "hu"
+}
+</script>
+</head>
+<body>
+
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Blog</a></li>
+    </ul>
+    <div class="legal-tabs" aria-label="Jogi dokumentumok">
+      <a href="/hu/privacy" aria-current="page">Adatvédelem</a>
+      <a href="/hu/terms">Feltételek</a>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/privacy" lang="en" hreflang="en">English</a></li><li><a href="/ar/privacy" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/privacy" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/privacy" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/privacy" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/privacy" lang="es" hreflang="es">Español</a></li><li><a href="/fi/privacy" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/privacy" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/privacy" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/privacy" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/privacy" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/privacy" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/privacy" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/privacy" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/privacy" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/privacy" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/privacy" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/privacy" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/privacy" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/privacy" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/privacy" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/privacy" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/privacy" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/privacy" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/privacy" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/privacy" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/privacy" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/privacy" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/privacy" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+<main><p class="translation-notice">Ez a fordítás kizárólag a kényelmedet szolgálja. Bármilyen eltérés esetén az angol változat az irányadó. <a href="/privacy" lang="en" hreflang="en">English</a></p>
+<div class="page-layout">
+  <nav class="side-nav" aria-label="Szakaszok">
+    <div class="side-nav-title">Szakaszok</div>
+    <ol>
+      <li><a href="#overview">Áttekintés</a></li>
+      <li><a href="#information-we-do-not-collect">Milyen adatokat nem gyűjtünk</a></li>
+      <li><a href="#app-setup-counts">Névtelen beállítási számlálások</a></li>
+      <li><a href="#app-analytics">Alkalmazáselemzés és korábbi verziók</a></li>
+      <li><a href="#on-device-processing">Feldolgozás a készüléken</a></li>
+      <li><a href="#keyboard-extension">Billentyűzetbővítmény</a></li>
+      <li><a href="#microphone-usage">Mikrofonhasználat</a></li>
+      <li><a href="#location-usage">Helyhasználat</a></li>
+      <li><a href="#speech-models">Beszédmodellek</a></li>
+      <li><a href="#third-party-services">Külső szolgáltatások</a></li>
+      <li><a href="#data-storage-deletion">Adattárolás és -törlés</a></li>
+      <li><a href="#url-delivery">Választható URL-kézbesítés</a></li>
+      <li><a href="#childrens-privacy">Gyermekek adatainak védelme</a></li>
+      <li><a href="#changes-to-this-policy">Az irányelvek módosításai</a></li>
+      <li><a href="#contact">Kapcsolat</a></li>
+    </ol>
+  </nav>
+
+  <article class="legal-content">
+    <div class="page-eyebrow">Jogi információk · Adatvédelem</div>
+    <h1 class="page-title">Adatvédelmi irányelvek</h1>
+    <p class="page-meta">Hatályos: 2026. február 9. · Utolsó frissítés: 2026. december 30.</p>
+
+    <div class="callout" role="note" aria-label="Röviden">
+      <span class="callout-label">Röviden</span>
+      <p>A Vox.md a készülékeden tartja a rögzítési piszkozatokat, a mellékleteket, az átiratokat és a jegyzet-Route-okat. A kész fájlokat csak az általad választott célhelyekre küldi, és soha nem küld rögzített tartalmat a Vox.md szervereire. Az iPhone-, iPad-, Mac- és Android-alkalmazások csak névtelen beállítási számlálásokat küldenek, amelyeket kikapcsolhatsz, és nem végeznek hirdetési attribúciót.</p>
+    </div>
+
+    <h2 id="overview">Áttekintés</h2>
+    <p>Ezek az adatvédelmi irányelvek azt írják le, hogyan kezeli az információkat a Vox.md („mi”, „a mi” vagy „az alkalmazás”), amikor az iPhone-ra, iPadre, Macre és Apple Watchra készült alkalmazásainkat, az Android- és Wear OS-alkalmazásainkat, valamint ezek billentyűzeteit, widgetjeit, csempéit és egyéb bővítményeit használod. A hang, az átiratok, a billentyűleütések, a rögzítési piszkozatok, a mellékletek, az exportált fájlok tartalma és a felhasználó által beírt szöveg kezelése helyben történik. A fájlok csak az általad kiválasztott helyekre íródnak; az általad választott tárhelyszolgáltató a saját feltételei szerint szinkronizálhatja ezeket a fájlokat.</p>
+
+    <h2 id="information-we-do-not-collect">Milyen adatokat nem gyűjtünk</h2>
+    <p>A Vox.md az alábbiak egyikét sem gyűjti a fejlesztő részére, elemzéshez, hirdetéshez vagy nyomon követéshez. Az alkalmazások által küldött egyetlen használati adat az alább leírt névtelen beállítási számlálás. A rögzített tartalom csak egy általad választott funkción keresztül hagyja el a készüléket, például szinkronizált mappába íráskor vagy egy térképszolgáltatói hivatkozás megnyitásakor, az alább leírtak szerint.</p>
+    <ul>
+      <li>Hangfelvételek vagy hangadatok</li>
+      <li>Átírt szöveg vagy átírási előzmények</li>
+      <li>Billentyűleütések, begépelt szöveg vagy billentyűzetbevitel</li>
+      <li>Személyes adatok, például a neved, e-mail-címed vagy telefonszámod</li>
+      <li>Helyadatok a fejlesztő részére, elemzéshez, hirdetéshez vagy nyomon követéshez</li>
+      <li>Fotók, beolvasások, vázlatok, hanganyagok és fájlok, amelyeket kifejezetten helyi rögzítéshez választasz ki</li>
+      <li>Fájlnevek, mappaútvonalak, sablonszöveg, exportált jegyzettartalom vagy modellfájl-útvonalak</li>
+      <li>Hirdetési azonosítók, nyers IP-címek tárolása vagy külső nyomkövetési azonosítók</li>
+    </ul>
+
+    <h2 id="app-setup-counts">Névtelen beállítási számlálások</h2>
+    <p>Az iPhone-, iPad-, Mac- és Android-alkalmazások névtelen beállítási számlálásokat küldhetnek a vox.isolated.tech címre, hogy lássuk, mely beállítási lépésekig jutnak el az emberek: a bevezető oldalak, a mappa kiválasztásának ténye, a fizetési képernyő megtekintései és a csomagokra koppintások, a vásárlások, visszaállítások és próbaidőszakok, a Mac első indításkori beállítása, a mikrofonhozzáférés megadásának ténye és az első mentett rögzítés. Telepítésenként minden lépés legfeljebb egyszer számít.</p>
+    <p>Egy számlálás csak a lépést, a hozzájárulás alapját, a platformot és az alkalmazás verzióját tartalmazza. Soha nem tartalmaz hangot, átiratokat, begépelt szöveget, jegyzettartalmat, fájl-, mappa-, tároló- vagy modellneveket, árakat, fiók-, készülék- vagy telepítési azonosítókat vagy időbélyegeket. A szolgáltatás országonkénti napi összesítéseket tárol 400 napig; az országot a Cloudflare a kapcsolatból állapítja meg, IP-címek és user agent adatok nélkül.</p>
+    <p>Az Európai Gazdasági Térségben, az Egyesült Királyságban és Svájcban, valamint mindenhol, ahol a régió nem állapítható meg, semmi sem kerül elküldésre, amíg az első bevezető képernyőn az Engedélyezés lehetőséget nem választod, vagy a Beállításokban be nem kapcsolod a kapcsolót. Máshol a számlálások alapértelmezés szerint be vannak kapcsolva, és ezt az első bevezető képernyő jelzi. Bármikor kikapcsolhatod őket a Beállításokban a Névtelen beállítási számlálások megosztása kapcsolóval; a kikapcsolás törli a még el nem küldött számlálásokat. A billentyűzetek, a megosztási bővítmény, a widgetek, a Gyorsbeállítások-csempe, valamint az Apple Watch- és a Wear OS-alkalmazások nem küldenek ilyet.</p>
+
+    <h2 id="app-analytics">Alkalmazáselemzés és korábbi verziók</h2>
+    <p><strong>A jelenlegi verziók</strong> (az iOS és az iPadOS 3.0-s és újabb, a macOS 3.0.4-es és újabb verziója, valamint a jelenlegi Android-alkalmazás) nem hoznak létre elemzési telepítésazonosítót, nem küldenek telepítéshez kötött bevezetési vagy vásárlási eseményeket, és nem végeznek alkalmazáshirdetési attribúciót. Frissítéskor eltávolítják a megszüntetett helyi elemzési azonosítókat és az el nem küldött eseménysorokat. A vásárlások és az alapvető szolgáltatások továbbra is működnek.</p>
+    <p><strong>A korábbi verziók</strong> telepítéshez kötött bevezetési és vásárlási eseményeket küldhettek, például a bevezetés lépéseit, az engedélyek és a modellbeállítás állapotát, a fizetési képernyő megtekintéseit, valamint a vásárlás vagy a visszaállítás eredményét. Ezek álnevesített rekordok voltak, nem névtelen számlálások, és soha nem tartalmaztak hangot, átiratokat, billentyűleütéseket, fájlútvonalakat vagy más, általad bevitt tartalmat. Az alkalmazás frissítése vagy törlése nem törli a szolgáltatás által már megkapott rekordokat. A megőrzött rekordokkal kapcsolatban írj nekünk.</p>
+
+    <h2 id="on-device-processing">Feldolgozás a készüléken</h2>
+    <p>Minden hang–szöveg átírás teljes egészében a készülékeden történik. Támogatott iOS 26-os készülékeken az Automatikus mód az Apple rendszerszinten kezelt Speech keretrendszerét használja. Helyi Whisper- vagy Parakeet-modellek letöltését is választhatod. Androidon az átírás az alkalmazáshoz mellékelt Whisper Small modellt használja, vagy egy másik beszédmodellt, amelynek letöltését te választod. A mikrofonnal rögzített hangot a kiválasztott, készüléken belüli motor dolgozza fel, és soha nem kerül továbbításra hálózati kapcsolaton keresztül.</p>
+    <p>Ha egy Route-nál kifejezetten bekapcsolod a Capture-szöveg feldolgozását, az arra alkalmas gépelt szöveg, a készüléken belüli OCR és a hangátiratok helyben letisztíthatók vagy formázhatók az Apple Intelligence segítségével, Androidon pedig egy választható, a készülékre letöltött nyelvi modellel. Ha a készüléken belüli intelligencia nem érhető el, a feldolgozás determinisztikus formázásra vagy az eredeti szövegre vált vissza. A Vox.md nem küld rögzített szöveget a szervereire vagy külső MI-API-khoz.</p>
+    <p>Az átírási eredmények, a rögzítési piszkozatok és az újrapróbálási kérések helyben, az alkalmazás elszigetelt tárolójában és a megosztott App Groupban tárolódnak. Ezekhez az adatokhoz csak az aláírt Vox.md-alkalmazásösszetevők férnek hozzá, például az alkalmazás, a billentyűzet, a widgetek és a megosztási bővítmény. Semmilyen Vox.md-szolgáltatás vagy -szerver nem férhet hozzájuk.</p>
+
+    <h2 id="keyboard-extension">Billentyűzetbővítmény</h2>
+    <p>A Vox.md egyéni billentyűzetbővítményt tartalmaz, amely a készüléked összes alkalmazásában lehetővé teszi a hang–szöveg bevitelt. Androidon ez egy választható beviteli mód, amelyet a rendszerbeállításokban kapcsolsz be. Az Apple előírja, hogy a billentyűzetbővítményekről az alábbiakat közöljük:</p>
+    <ul>
+      <li><strong>A jelenlegi billentyűzetes munkafolyamathoz szükséges a Teljes hozzáférés engedélyezése.</strong> Ez teszi lehetővé, hogy a billentyűzet használja a megosztott App Group állapotát, és összehangolja a felvételt a fő Vox.md-alkalmazással.</li>
+      <li>A Vox.md a Teljes hozzáférést nem használja billentyűleütések, diktált szöveg, átiratok vagy mikrofonhang feltöltésére, értékesítésére vagy elemzésére. A billentyűzet nem továbbítja ezt a tartalmat a Vox.md-nek vagy külső szervereknek.</li>
+      <li>A billentyűzetbővítmény a készüléken lévő megosztott App Group-tárolón keresztül kommunikál az aláírt Vox.md-alkalmazásösszetevőkkel.</li>
+    </ul>
+
+    <h2 id="microphone-usage">Mikrofonhasználat</h2>
+    <p>A Vox.md mikrofonhozzáférést kér, hogy hangot rögzítsen a hangátíráshoz. A mikrofon hangját:</p>
+    <ul>
+      <li>helyben dolgozza fel az Apple Speech, az Android-alkalmazáshoz mellékelt Whisper Small modell vagy egy választható, letöltött beszédmodell</li>
+      <li>csak akkor írjuk ki ideiglenesen, ha a helyi átíráshoz fájl kell</li>
+      <li>soha nem továbbítjuk semmilyen szerverre, API-hoz vagy külső szolgáltatáshoz</li>
+      <li>az átírás után eltávolítjuk, kivéve, ha kifejezetten úgy állítasz be egy Route-ot, hogy megőrizze a hangot, vagy hangfelvételt szúrsz be egy rögzítési piszkozatba</li>
+    </ul>
+
+    <h2 id="location-usage">Helyhasználat</h2>
+    <p>A Vox.md-nek két kifejezett helyfunkciója van. A rögzítősáv önálló Aktuális hely művelete egyetlen helyet kér le, és Google Maps-hivatkozást szúr be a helyi piszkozatodba. Ettől külön az Aktuális hely alapértelmezés szerint ki van kapcsolva, és Route-onként bekapcsolható az iOS/iPadOS rendszeren, a megosztási menüben, a Parancsokban és az intentekben, a hangfelvételeknél és a billentyűzetről indított Route-felvételeknél, a widgeteknél és a vezérlőknél, a Markdownba továbbított Apple Watch-rögzítéseknél és a Macen. A Route ezt az egyetlen pillanatképet felhasználhatja egy <code>{location}</code> bejegyzéssablon-hivatkozáshoz, további metaadatok írása nélkül; a Helymetaadatok írása külön engedélyezhető. A Watch Csak felvétel módja továbbra is nyers hanganyag exportálása a Fájlokba, Markdown-helyfelület nélkül, és nem kér le helyet.</p>
+    <p>A bekapcsolt Route egyetlen, a rögzítés pillanatához tartozó helyet kér le a Küldéskor, a meghíváskor vagy a felvétel leállásakor, a rögzítés forrásától függően. A Pontos az alapértelmezett. A Város pontosság két tizedesjegyre kerekíti a szélességet és a hosszúságot, és eltávolítja az érdekespont-címkéket, mielőtt az eredmény megőrzésre kerül; minden származtatott mező, sablonhivatkozás és szolgáltatói hivatkozás ugyanazokat az adatvédelmi szempontból beállított koordinátákat használja. A Vox.md nem figyeli folyamatosan a helyedet, nem futtat helykövetést a háttérben, nem foglalja bele a helyet az elemzésekbe vagy a naplókba, és nem küldi el Vox.md-szerverre.</p>
+    <p>Ha a bekapcsolt metaadatokhoz hely, város, régió vagy ország kell, a Vox.md a rendszer fordított geokódolóját használja: Apple-eszközökön az Apple-ét, Androidon pedig azt, amelyet a készüléked biztosít, ez gyakran a Google Play-szolgáltatások. A csak tokenes Aktuális hely kihagyja ezt a lekérdezést. A szolgáltatás ingyenes, és nem igényel API-kulcsot, de hálózati kérést küldhet az Apple-nek vagy az Android-geokódoló szolgáltatójának, azok feltételei szerint. A fordított geokódolás hibája nem akadályozza a Capture működését; a csak koordinátákat tartalmazó metaadatok továbbra is elérhetők. A Vox.md az említett szolgáltatók megkeresése nélkül tud hivatkozásokat formázni az Apple Mapshez, a Google Mapshez és az OpenStreetMaphez. Csak a hivatkozás megnyitása adja át a pontos vagy kerekített koordinátákat az adott szolgáltatónak.</p>
+    <p>Ha a hely nem érhető el, az interaktív felületeken újrapróbálhatod, megszakíthatod, egyszer elküldheted hely nélkül, vagy az adott Route-hoz elmentheted a Küldés mindig hely nélkül lehetőséget; a mentett működés a Route beállításaiban állítható vissza. A felügyelet nélküli, Rákérdezés módú kérések későbbi döntéshez megőrzik a kiinduláskor nem elérhető eredményt, és újrapróbálkozáskor soha nem kérnek le újabb helyet. A függő és a sikertelen kérések megőrizhetik a helyi helyreállításhoz szükséges, adatvédelmi szempontból már beállított eredményt. A Markdownba írt koordináták az általad választott jegyzet részévé válnak, és a kiválasztott fájlszinkronizálási szolgáltatód a saját feltételei szerint dolgozhatja fel ezt a fájlt.</p>
+    <p>Beállítási példák és a rögzítési források működése: <a href="/hu/docs/location/">Aktuális hely, <code>{location}</code>és metaadatok</a>.</p>
+
+    <h2 id="speech-models">Beszédmodellek</h2>
+    <p>Az Apple-alkalmazások nem tartalmaznak beszédmodellsúlyokat. Az Android-alkalmazás tartalmazza a Whisper Small modellt. Az Apple támogatott nyelvi csomagjait az iOS kezeli. A választható beszéd-, hangszünet- és szövegletisztító modellek letöltése csak azután kezdődik el, hogy te kiválasztottad őket, és helyben, a készülékeden tárolódnak. Egy modell előkészítéséhez vagy letöltéséhez nem kell fiók vagy személyes adat.</p>
+
+    <h2 id="third-party-services">Külső szolgáltatások</h2>
+    <p>A Vox.md nem épít be külső elemző SDK-kat, hirdetési hálózatokat, összeomlás-jelentő SDK-kat vagy alkalmazások közötti nyomkövető szolgáltatásokat. A felhasználó által indított modell-letöltések a Hugging Face által üzemeltetett modellterjesztő infrastruktúrához kapcsolódnak, közvetlenül vagy a FluidAudio közvetítésével, Androidon pedig a Vosk beszédmodellek esetén az Alpha Cepheihez. A modellkérések soha nem tartalmaznak rögzítési piszkozatokat, begépelt szöveget, hangot, átiratokat, mellékleteket, fájlútvonalakat vagy helyadatot, de a szolgáltató a saját feltételei szerint megkaphatja a szokásos HTTPS-kapcsolati adatokat és a kért modell azonosítóját.</p>
+    <p>A Capture szerkesztője inspiráló idézeteket kér le csomagokban innen: <a href="https://zenquotes.io/">ZenQuotes API</a>, és a készüléken lévő gyorsítótárból váltogatja őket. Ezek a kérések soha nem tartalmaznak rögzítési piszkozatokat, begépelt szöveget, hangot, mellékleteket, fájlútvonalakat, helyadatot, telepítési azonosítókat vagy elemzési adatokat. Mint bármely HTTPS-szolgáltatás, a ZenQuotes is megkaphat műszaki kapcsolati adatokat, például IP-címet és user agentet, a saját feltételei szerint. A megszüntetett alkalmazáselemzési szolgáltatás független ezektől a működéshez szükséges kérésektől.</p>
+    <p>Ez a webhely, az alkalmazásoktól függetlenül, a Cloudflare Web Analytics szolgáltatással számolja az oldalmegtekintéseket. Ehhez nem helyez el cookie-kat, és nem követ téged más webhelyeken; a Cloudflare a saját feltételei szerint dolgozza fel a látogatási adatokat.</p>
+
+    <h2 id="url-delivery">Választható URL-kézbesítés</h2>
+    <p>Ha egy Route-nál bekapcsolod az URL-kézbesítést, a Vox.md egy rögzítés elküldésekor JSON-adatcsomagot küld az általad választott végpontra. A beállításaidtól függően ez tartalmazhat rögzített szöveget, átiratot, letisztított szöveget, dátumokat és beállított metaadatokat. Bizalmas tartalom küldése előtt ellenőrizd a célhelyet; a címzett adatvédelmi, megőrzési és biztonsági feltételei érvényesek. Az URL-kézbesítés alapértelmezés szerint ki van kapcsolva, és független a helyi átírástól.</p>
+    <p>A végpontok hitelesítő adatait Apple-eszközökön a készülék Kulcskarikája őrzi, Androidon pedig az Android Keystore titkosítja. A sikertelen kézbesítések a készüléken maradnak, amíg az URL-kézbesítések között újra nem próbálod vagy el nem veted őket. A titkosítatlan HTTP csak az általad kifejezetten engedélyezett, megbízható helyi végpontokhoz való; távoli végpontokhoz használj HTTPS-t.</p>
+
+    <h2 id="data-storage-deletion">Adattárolás és -törlés</h2>
+    <p>A rögzített tartalom és a helyi alkalmazásadatok – beleértve az átírási előzményeket, a rögzítési piszkozatokat, az előkészített mellékleteket, a letöltött modelleket, a sablonokat, a beállításokat és az ingyenes használat nyilvántartását – helyben, a készülékeden vagy egy általad kifejezetten választott fájlcélhelyen tárolódnak. A sikeres Capture-kézbesítések tartalom nélküli nyilvántartása csak a darabszámot és legfeljebb tíz sikeres kérés véletlenszerű azonosítóját tartalmazza; ezek megakadályozzák, hogy az újrapróbálkozások kétszer számítsanak bele a keretbe, amíg a helyi alkalmazásadatok megvannak. Nem tartalmaz rögzített szöveget, fájlneveket, célhelyeket vagy mellékletmetaadatokat, soha nem tárolódik a rendszer Kulcskarikájában, és soha nem kerül elküldésre a Vox.md-nek.</p>
+    <p>Az irányelvek e módosítása előtt kiadott verziók hátrahagyhattak egy inaktív, tartalom nélküli, az ingyenes használatra vonatkozó elemet a rendszer Kulcskarikájában. A jelenlegi verziók nem férnek hozzá ehhez az elemhez; a Kulcskarika-hozzáférés alkalmazással eltávolítható anélkül, hogy ez érintené a rögzítéseket, az átiratokat vagy a vásárlásokat.</p>
+    <p>A legutóbbi rögzítések helyi listája csak kézbesítési metaadatokat tartalmaz: eredmény, forrás, a Route azonosítója és megjelenített neve, a célhely azonosítója és megjelenített neve, a jegyzet relatív útvonala, a mellékletek száma, időbélyegek és egy összesített hibakategória. Soha nem másolja le a jegyzet szövegét, a hivatkozásokat, a koordinátákat, a helycímkéket vagy helysablonokat, a könyvjelzőket, az abszolút útvonalakat vagy a mellékletek fájlnevét. A függő és a sikertelen rögzítések csak a helyi helyreállításhoz szükséges tartalmat őrzik meg, amibe beletartozhat egy adatvédelmi szempontból már beállított helypillanatkép vagy a tartósan nem elérhető eredmény. Sikeres kézbesítés után a helyreállítható Capture-kérést azonnal egy csak azonosítót és időbélyeget tartalmazó bejegyzés váltja fel; a Watch-várólista befejezett elemei ugyanígy megtisztulnak, a frissítések pedig a régi befejezett kéréseket is megtisztítják.</p>
+    <p>A helyben tárolt felhasználói tartalmat és beállításokat így törölheted:</p>
+    <ul>
+      <li>Törölj egyes átírásokat, vagy ürítsd a legutóbbi rögzítések metaadatait az alkalmazás előzménynézeteiben</li>
+      <li>Távolítsd el a letöltött modelleket a Beállításokban</li>
+      <li>Távolítsd el a Vox.md-t és a helyi alkalmazásadatait. Ez törli a helyi másolatot; a vásárlás visszaállítása nem állítja helyre a törölt tartalmat. Nem mondja le az előfizetést, és nem állítja vissza a bevezető ajánlatra való jogosultságot, amelyről az Apple és a Google Play dönt. Androidon az ingyenes használati keretet is visszaállítja. A jogosult vásárlások továbbra is visszaállíthatók az Apple-től vagy a Google Playről.</li>
+    </ul>
+
+    <h2 id="childrens-privacy">Gyermekek adatainak védelme</h2>
+    <p>A Vox.md tudatosan senkitől nem gyűjt személyes adatokat, a 13 éven aluli gyermekektől sem. Az alkalmazások a névtelen beállítási számlálásokon kívül semmilyen használati adatot nem küldenek. Írj nekünk, ha úgy gondolod, hogy egy gyermek személyes adatokat adott meg egy általunk felügyelt szolgáltatásnak.</p>
+
+    <h2 id="changes-to-this-policy">Az irányelvek módosításai</h2>
+    <p>Időről időre frissíthetjük ezeket az adatvédelmi irányelveket. Minden módosítás megjelenik ezen az oldalon, frissített „Utolsó frissítés” dátummal.</p>
+
+    <h2 id="contact">Kapcsolat</h2>
+    <p>Ha kérdésed vagy aggályod van ezekkel az adatvédelmi irányelvekkel kapcsolatban, írj nekünk ide:</p>
+    <p><strong>E-mail:</strong> <a href="mailto:codybontecou@gmail.com">codybontecou@gmail.com</a></p>
+
+  </article>
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/developers">Fejlesztőknek</a></li>
+        <li><a href="/hu/about">Névjegy</a></li>
+        <li><a href="/hu/contact">Kapcsolat</a></li>
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Blog</a></li>
+        <li><a href="/hu/privacy" aria-current="page">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · <a href="https://isolated.tech/">Isolated Tech</a></div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/privacy" lang="en" hreflang="en">English</a></li><li><a href="/ar/privacy" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/privacy" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/privacy" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/privacy" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/privacy" lang="es" hreflang="es">Español</a></li><li><a href="/fi/privacy" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/privacy" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/privacy" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/privacy" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/privacy" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/privacy" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/privacy" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/privacy" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/privacy" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/privacy" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/privacy" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/privacy" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/privacy" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/privacy" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/privacy" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/privacy" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/privacy" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/privacy" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/privacy" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/privacy" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/privacy" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/privacy" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/privacy" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<script src="/site.js" defer></script>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  function checkAnalyticsGate() {
+    fetch('https://img-host.costream.workers.dev/analytics-gate', {
+      cache: 'no-store',
+      priority: 'low',
+      mode: 'cors',
+      credentials: 'omit'
+    })
+      .then(function (response) {
+        return response.ok ? response.json() : { track: false };
+      })
+      .then(function (gate) {
+        if (gate && gate.track) {
+          loadCloudflareBeacon();
+        }
+      })
+      .catch(function () {
+        // Fail closed so excluded IPs are not accidentally tracked.
+      });
+  }
+
+  // Analytics must not compete with the content visitors came to read.
+  function scheduleAnalytics() {
+    requestAnimationFrame(function () {
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(checkAnalyticsGate, { timeout: 2000 });
+      } else {
+        setTimeout(checkAnalyticsGate, 0);
+      }
+    });
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>

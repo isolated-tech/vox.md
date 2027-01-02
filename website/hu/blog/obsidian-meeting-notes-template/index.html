@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr" data-search-section="Szakasz" data-search-guide="Útmutató" data-search-empty="Nincs találat erre: „{query}”">
+<head>
+  <meta charset="UTF-8">
+  <meta name="is-agentic-site-type" content="business">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian megbeszélésjegyzetsablon-generátor | Vox.md</title>
+  <meta name="description" content="Készíts Obsidian megbeszélésjegyzet-sablont a böngésződben. Válassz tulajdonságokat és szakaszokat, a teendőket feladatként is, és másold ki az alap Templates vagy a Templater bővítményhez, illetve egyszerű Markdown-formátumban.">
+  <link rel="canonical" href="https://vox.isolated.tech/hu/blog/obsidian-meeting-notes-template/">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="A Vox.md dokumentációja nyelvi modellek számára">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Vox.md">
+  <meta property="og:title" content="Obsidian-megbeszélésjegyzetsablon-generátor">
+  <meta property="og:description" content="Készíts Obsidian megbeszélésjegyzet-sablont a böngésződben. Válassz tulajdonságokat és szakaszokat, a teendőket feladatként is, és másold ki az alap Templates vagy a Templater bővítményhez, illetve egyszerű Markdown-formátumban.">
+  <meta property="og:url" content="https://vox.isolated.tech/hu/blog/obsidian-meeting-notes-template/">
+  <meta property="og:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+  <meta property="article:published_time" content="2026-11-19">
+  <meta property="article:author" content="Cody Bontecou">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Obsidian-megbeszélésjegyzetsablon-generátor">
+  <meta name="twitter:description" content="Készíts Obsidian megbeszélésjegyzet-sablont a böngésződben. Válassz tulajdonságokat és szakaszokat, a teendőket feladatként is, és másold ki az alap Templates vagy a Templater bővítményhez, illetve egyszerű Markdown-formátumban.">
+  <meta name="twitter:image" content="https://vox.isolated.tech/screenshots/00-capture-light.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/BricolageGrotesque-Variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="/geist.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Obsidian-megbeszélésjegyzetsablon-generátor",
+  "description": "Készíts Obsidian megbeszélésjegyzet-sablont a böngésződben. Válassz tulajdonságokat és szakaszokat, a teendőket feladatként is, és másold ki az alap Templates vagy a Templater bővítményhez, illetve egyszerű Markdown-formátumban.",
+  "image": "https://vox.isolated.tech/screenshots/00-capture-light.png",
+  "datePublished": "2026-11-19",
+  "dateModified": "2026-11-19",
+  "mainEntityOfPage": "https://vox.isolated.tech/hu/blog/obsidian-meeting-notes-template/",
+  "author": {
+    "@type": "Person",
+    "name": "Cody Bontecou",
+    "url": "https://codybontecou.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Isolated Tech",
+    "url": "https://isolated.tech/"
+  },
+  "inLanguage": "hu",
+  "name": "Obsidian megbeszélésjegyzetsablon-generátor | Vox.md"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Vox.md",
+      "item": "https://vox.isolated.tech/hu/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Útmutatók",
+      "item": "https://vox.isolated.tech/hu/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Obsidian-megbeszélésjegyzetsablon-generátor",
+      "item": "https://vox.isolated.tech/hu/blog/obsidian-meeting-notes-template/"
+    }
+  ],
+  "inLanguage": "hu",
+  "name": "Obsidian megbeszélésjegyzetsablon-generátor | Vox.md",
+  "description": "Készíts Obsidian megbeszélésjegyzet-sablont a böngésződben. Válassz tulajdonságokat és szakaszokat, a teendőket feladatként is, és másold ki az alap Templates vagy a Templater bővítményhez, illetve egyszerű Markdown-formátumban."
+}
+</script>
+
+<link rel="alternate" hreflang="en" href="https://vox.isolated.tech/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ar" href="https://vox.isolated.tech/ar/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="bn" href="https://vox.isolated.tech/bn/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="da" href="https://vox.isolated.tech/da/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="de" href="https://vox.isolated.tech/de/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="es" href="https://vox.isolated.tech/es/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="fi" href="https://vox.isolated.tech/fi/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="fr" href="https://vox.isolated.tech/fr/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="he" href="https://vox.isolated.tech/he/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="hi" href="https://vox.isolated.tech/hi/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="hu" href="https://vox.isolated.tech/hu/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="id" href="https://vox.isolated.tech/id/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="it" href="https://vox.isolated.tech/it/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ja" href="https://vox.isolated.tech/ja/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ko" href="https://vox.isolated.tech/ko/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="nb" href="https://vox.isolated.tech/nb/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="nl" href="https://vox.isolated.tech/nl/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="pl" href="https://vox.isolated.tech/pl/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="pt-BR" href="https://vox.isolated.tech/pt-br/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ru" href="https://vox.isolated.tech/ru/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="sv" href="https://vox.isolated.tech/sv/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ta" href="https://vox.isolated.tech/ta/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="th" href="https://vox.isolated.tech/th/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="tr" href="https://vox.isolated.tech/tr/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="uk" href="https://vox.isolated.tech/uk/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="ur" href="https://vox.isolated.tech/ur/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="vi" href="https://vox.isolated.tech/vi/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="zh-Hans" href="https://vox.isolated.tech/zh-hans/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="zh-Hant" href="https://vox.isolated.tech/zh-hant/blog/obsidian-meeting-notes-template/">
+<link rel="alternate" hreflang="x-default" href="https://vox.isolated.tech/blog/obsidian-meeting-notes-template/">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Ugrás az útmutatóhoz</a>
+<nav aria-label="Elsődleges navigáció">
+  <div class="nav-inner">
+    <a href="/hu/" class="logo" aria-label="Vox.md kezdőlap">
+      <span class="logo-mark" aria-hidden="true">md</span>
+      <span>Vox.md</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/hu/#how">Hogyan működik</a></li>
+      <li><a href="/hu/docs/">Dokumentáció</a></li>
+      <li><a href="/hu/blog/">Útmutatók</a></li>
+      <li><a href="/hu/compare/">Összehasonlítás</a></li>
+      <li><a href="/hu/privacy">Adatvédelem</a></li>
+      <li><a href="/hu/terms">Feltételek</a></li>
+    </ul>
+    <a href="https://apps.apple.com/us/app/voxboard/id6758967337" class="nav-cta" target="_blank" rel="noopener" data-download-campaign="seo_hu_f599543e8b13">A Vox.md letöltése</a>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-meeting-notes-template/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-meeting-notes-template/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-meeting-notes-template/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-meeting-notes-template/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-meeting-notes-template/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-meeting-notes-template/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-meeting-notes-template/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-meeting-notes-template/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-meeting-notes-template/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-meeting-notes-template/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-meeting-notes-template/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-meeting-notes-template/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-meeting-notes-template/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-meeting-notes-template/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-meeting-notes-template/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-meeting-notes-template/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-meeting-notes-template/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-meeting-notes-template/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-meeting-notes-template/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-meeting-notes-template/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-meeting-notes-template/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-meeting-notes-template/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-meeting-notes-template/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-meeting-notes-template/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-meeting-notes-template/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-meeting-notes-template/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-meeting-notes-template/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-meeting-notes-template/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-meeting-notes-template/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</nav>
+
+
+<main id="main-content" class="voice-guide">
+  <header class="hero">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="container"><div class="hero-inner">
+      <div>
+        <div class="eyebrow">Ingyenes eszköz</div>
+        <h1 class="hero-title">Obsidian-megbeszélésjegyzetsablon-generátor</h1>
+        <p class="hero-subtitle">Válaszd ki a kívánt tulajdonságokat és szakaszokat, majd másolj ki vagy tölts le egy sablont, amely az általad használt sablonrendszer szintaxisával készült.</p>
+      </div>
+      <aside class="meta-card" aria-label="Erről az útmutatóról">
+        <dl>
+          <div><dt>Szerző:</dt><dd><a href="https://codybontecou.com/">Cody Bontecou</a></dd></div>
+          <div><dt>Frissítve</dt><dd><time datetime="2026-11-19">2026. november 19.</time></dd></div>
+          <div><dt>Szükséges</dt><dd>Obsidian (bármilyen platformon). Nem kötelező: Vox.md iPhone-ra, iPadre vagy Macre a jegyzetek felvételből való kitöltéséhez.</dd></div>
+        </dl>
+      </aside>
+    </div></div>
+  </header>
+  <article aria-label="Obsidian-megbeszélésjegyzetsablon-generátor">
+    <div class="article-container article-body">
+<div class="answer-box" id="short-answer"><div class="label">A rövid válasz</div>
+        <p>Mentsd ezt <code>Meeting.md</code> néven a sablonmappádba, majd szúrd be egy új jegyzetbe a Templates bővítménnyel. Az alap Templates bővítmény szintaxisát használja, így a dátum és a cím a beszúráskor töltődik ki.</p>
+      </div>
+      <pre class="guide-code" id="default-template"><code>---
+date: {{date:YYYY-MM-DD}}
+type: meeting
+attendees: []
+tags:
+  - meeting
+---
+# {{title}}
+
+## Agenda
+-&#32;
+
+## Notes
+
+
+## Decisions
+-&#32;
+
+## Action Items
+- [ ]&#32;
+</code></pre>
+      <p>Templatert használsz, vagy más szakaszokat szeretnél? A lenti generátor ugyanezt a szerkezetet írja meg az alap Templates bővítményhez, a Templaterhez vagy egyszerű Markdown-formátumban a Vox.md-hez. Teljes egészében ezen az oldalon fut: semmi sem kerül elküldésre abból, amit választasz.</p>
+      <nav class="toc" aria-label="Ebben az útmutatóban"><div class="toc-title">Ebben az útmutatóban</div><ol>
+        <li><a href="#generator">Készítsd el a sablonodat</a></li>
+        <li><a href="#install">Add hozzá a sablont az Obsidianhoz</a></li>
+        <li><a href="#one-note-per-meeting">Megbeszélésenként egy jegyzet</a></li>
+        <li><a href="#action-items">Teendők és utókövetés</a></li>
+        <li><a href="#fill-automatically">Töltsd ki a jegyzetet egy felvételből</a></li>
+        <li><a href="#faq">Kérdések</a></li>
+      </ol></nav>
+
+      <h2 id="generator">1. Készítsd el a sablonodat</h2>
+      <p class="mt-nojs" id="mt-nojs">A generátorhoz JavaScript kell. Nélküle a fenti és a lenti alapértelmezett sablon úgy használható, ahogy van.</p>
+      <form class="mt-tool" id="mt-tool" aria-label="Megbeszélésjegyzetsablon-generátor">
+        <fieldset class="mt-group">
+          <legend>Sablonrendszer</legend>
+          <label class="mt-option"><input type="radio" name="system" value="core" checked> <span>Az Obsidian alap Templates bővítménye</span></label>
+          <label class="mt-option"><input type="radio" name="system" value="templater"> <span>Templater közösségi bővítmény</span></label>
+          <label class="mt-option"><input type="radio" name="system" value="plain"> <span>Egyszerű Markdown a Vox.md-hez vagy bármely alkalmazáshoz</span></label>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>Tulajdonságok (YAML-frontmatter)</legend>
+          <label class="mt-option"><input type="checkbox" name="prop" value="date" checked> <span>Dátum</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="time"> <span>Idő</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="type" checked> <span><code>type: meeting</code></span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="attendees" checked> <span>Résztvevők (lista)</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="project"> <span>Projekt (hivatkozás egy jegyzetre)</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="tags" checked> <span>Címkék</span></label>
+          <label class="mt-option"><input type="checkbox" name="prop" value="status"> <span>Állapot</span></label>
+          <label class="mt-field" for="mt-tag">Címke neve <input type="text" id="mt-tag" name="tag" value="meeting" autocomplete="off" spellcheck="false"></label>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>Szakaszok</legend>
+          <p class="mt-hint" id="mt-order-hint">A sorrendet a Fel és Le gombokkal módosíthatod.</p>
+          <ol class="mt-sections" id="mt-sections" aria-describedby="mt-order-hint">
+            <li data-section="agenda"><label class="mt-option"><input type="checkbox" name="section" value="agenda" checked> <span>Napirend</span></label></li>
+            <li data-section="attendees"><label class="mt-option"><input type="checkbox" name="section" value="attendees"> <span>Résztvevők</span></label></li>
+            <li data-section="notes"><label class="mt-option"><input type="checkbox" name="section" value="notes" checked> <span>Jegyzetek</span></label></li>
+            <li data-section="decisions"><label class="mt-option"><input type="checkbox" name="section" value="decisions" checked> <span>Döntések</span></label></li>
+            <li data-section="actions"><label class="mt-option"><input type="checkbox" name="section" value="actions" checked> <span>Teendők feladatként</span></label></li>
+            <li data-section="questions"><label class="mt-option"><input type="checkbox" name="section" value="questions"> <span>Kérdések és utókövetés</span></label></li>
+            <li data-section="daily"><label class="mt-option"><input type="checkbox" name="section" value="daily"> <span>Hivatkozás a napi jegyzetre</span></label></li>
+            <li data-section="transcript"><label class="mt-option"><input type="checkbox" name="section" value="transcript"> <span>Átirat (üres címsor egy felvételhez)</span></label></li>
+          </ol>
+        </fieldset>
+        <fieldset class="mt-group">
+          <legend>A teendők stílusa</legend>
+          <label class="mt-option"><input type="radio" name="actions" value="plain" checked> <span>Egyszerű feladat</span></label>
+          <label class="mt-option"><input type="radio" name="actions" value="owner"> <span>Felelős, feladat és a Tasks bővítmény határideje (nem kötelező)</span></label>
+        </fieldset>
+      </form>
+      <div class="mt-output-head">
+        <h3 id="mt-output-title">A sablonod</h3>
+        <div class="mt-actions" id="mt-actions" hidden>
+          <button type="button" class="btn-primary" id="mt-copy">Másolás</button>
+          <button type="button" class="btn-secondary" id="mt-download">.md letöltése</button>
+          <button type="button" class="btn-secondary" id="mt-reset">Visszaállítás</button>
+        </div>
+      </div>
+      <p class="mt-status" id="mt-status" role="status"></p>
+      <pre class="guide-code" id="mt-output" aria-labelledby="mt-output-title" aria-live="polite" tabindex="0"><code id="mt-output-code">---
+date: {{date:YYYY-MM-DD}}
+type: meeting
+attendees: []
+tags:
+  - meeting
+---
+# {{title}}
+
+## Agenda
+-&#32;
+
+## Notes
+
+
+## Decisions
+-&#32;
+
+## Action Items
+- [ ]&#32;
+</code></pre>
+      <div class="mt-notes">
+        <p data-system-note="core"><strong>Alap Templates bővítmény:</strong> mentsd a fájlt a sablonmappádba, és szúrd be ezzel: <code>Templates: Insert template</code>. <code>{{title}}</code> helyére a jegyzet neve kerül, a dátumok pedig a kapcsos zárójelben megadott Moment.js-formátumot használják.</p>
+        <p data-system-note="templater" hidden><strong>Templater bővítmény:</strong> mentsd a fájlt a Templater sablonmappájába, és szúrd be ezzel: <code>Templater: Open insert template modal</code>, vagy használd mappasablonként. Az alap Templates bővítmény nem futtatja az ilyen <code>&lt;% %&gt;</code> parancsokat.</p>
+        <p data-system-note="plain" hidden><strong>Egyszerű Markdown:</strong> címsorok és mezők egyszeres kapcsos zárójelbe tett Vox.md-tokenekkel. Az Obsidian úgy hagyja ezeket a tokeneket, ahogy be vannak írva. A Vox.md akkor tölti ki őket, ha egy Route ezt a fájlt használja tárolósablonként; lásd: <a href="#fill-automatically">a jegyzet kitöltése felvételből</a>.</p>
+        <p>A címsorok és a tulajdonságnevek angolul maradnak, hogy egyezzenek az oldalon lévő példákkal. Beillesztés után nevezd át őket.</p>
+      </div>
+      <dl class="mt-filenames">
+        <div><dt>Javasolt fájlnév az Obsidianban</dt><dd><code>Meetings/YYYY-MM-DD HHmm Title.md</code></dd></div>
+        <div><dt>Vox.md Új jegyzet útvonala</dt><dd><code>Meetings/{date}-{hour}{minute}.md</code></dd></div>
+      </dl>
+      <div hidden id="mt-messages">
+        <span data-message="copied">A sablon a vágólapra másolva.</span>
+        <span data-message="copy-failed">A másolás nem sikerült. Jelöld ki a sablont, és másold ki kézzel.</span>
+        <span data-message="downloaded">Letöltve: meeting-template.md.</span>
+        <span data-message="reset">A választásaid visszaálltak az alapértelmezett sablonra.</span>
+        <span data-message="moved-up">Feljebb helyezve: {section}.</span>
+        <span data-message="moved-down">Lejjebb helyezve: {section}.</span>
+        <span data-message="up">{section} feljebb helyezése</span>
+        <span data-message="down">{section} lejjebb helyezése</span>
+        <span data-message="up-text">Fel</span>
+        <span data-message="down-text">Le</span>
+      </div>
+
+      <h2 id="install">2. Add hozzá a sablont az Obsidianhoz</h2>
+      <p><strong>Alap Templates bővítmény.</strong> Kapcsold be a Templates bővítményt a Beállítások → Alapbővítmények részben, majd állítsd be ezt: <code>Template folder location</code>, például <code>Templates</code>. Mentsd oda a sablont <code>.md</code> fájlként. Egy új jegyzetben futtasd a parancspalettáról ezt: <code>Templates: Insert template</code>, és válaszd ki. Az Obsidian a sablon beszúrásakor behelyettesíti ezeket: <code>{{title}}</code>, <code>{{date}}</code> és <code>{{time}}</code>. A kettőspont utáni formátum, például <code>{{date:YYYY-MM-DD}}</code>, Moment.js-tokeneket használ. Lásd: <a href="https://obsidian.md/help/plugins/templates" target="_blank" rel="noopener">a Templates bővítmény súgója</a> és <a href="https://momentjs.com/docs/#/displaying/format/" target="_blank" rel="noopener">Moment.js-formátumtokenek</a>.</p>
+      <p><strong>Templater bővítmény.</strong> Telepítsd a Templatert a Közösségi bővítmények közül, és állítsd be ezt: <code>Template folder location</code>. A sablont ezzel szúrhatod be: <code>Templater: Open insert template modal</code>. Ha azt szeretnéd, hogy ebben a mappában minden új jegyzet: <code>Meetings/</code> ezt a sablont kapja, kapcsold be ezt: <code>Trigger Templater on new file creation</code>, állítsd a <code>Template matching mode</code> beállítást mappasablonokra, és rendeld a <code>Meetings</code> mappát a fájlhoz. A <a href="https://silentvoid13.github.io/Templater/settings.html" target="_blank" rel="noopener">Templater beállításainak dokumentációja</a> ismerteti a mappasablonokat, a <a href="https://silentvoid13.github.io/Templater/internal-functions/internal-modules/date-module.html" target="_blank" rel="noopener">dátummodul</a> ezt dokumentálja: <code>tp.date.now</code>. A szintaxishoz és további példákhoz lásd: <a href="/hu/blog/obsidian-templater/">Obsidian Templater puskalap</a>.</p>
+      <p><strong>Tulajdonságok.</strong> A két <code>---</code> sor közötti frontmatterből a jegyzet tulajdonságai lesznek. A tulajdonságban lévő hivatkozást idézőjelbe kell tenni, ezért így szerepel a projektmező: <code>"[[Project name]]"</code>. Lásd: <a href="https://obsidian.md/help/properties" target="_blank" rel="noopener">Tulajdonságok</a> az Obsidian súgójában. A már meglévő frontmatter ellenőrzéséhez használd ezt: <a href="/hu/blog/obsidian-properties-generator/">tulajdonságok generátora és ellenőrzője</a>. Ha a jegyzeteknek már vannak tulajdonságaik, lekérdezheted őket egy base-zel: az <a href="/hu/blog/obsidian-bases-generator/">Obsidian Bases-generátor</a> elkészíti a szűrőket és a nézeteket.</p>
+
+      <h2 id="one-note-per-meeting">3. Megbeszélésenként egy jegyzet</h2>
+      <p>Tartsd a megbeszéléseket egyetlen mappában, például <code>Meetings/</code>, és írd a dátumot meg a kezdési időpontot a fájlnévbe: <code>Meetings/2026-11-19 1430 Design review.md</code>. Az ilyen sorrendű nevek dátum szerint rendeződnek, és ugyanazon a napon két megbeszélés sem kerül soha egy fájlba.</p>
+      <p>Kapcsold be ezt: <strong>Hivatkozás a napi jegyzetre</strong> (a generátorban), hogy bekerüljön egy <code>Daily note:</code> sor, amely az aznapi jegyzetre hivatkozik. A hivatkozás ezt használja: <code>YYYY-MM-DD</code>; ha a napi jegyzeteid más dátumformátumot használnak, igazítsd hozzá; a <a href="/hu/blog/obsidian-daily-note-template/">napijegyzetsablon-generátor</a> előre megmutatja, milyen fájlnevet ad egy formátum. Ha a napi jegyzetben is listáznád az aznapi megbeszéléseket, hivatkozz rájuk onnan; <a href="/hu/blog/append-to-obsidian-daily-note-iphone/">hozzáfűzés egy Obsidian napi jegyzethez</a> : itt láthatod, hogyan tud a Vox.md bejegyzéseket hozzáadni.</p>
+
+      <h2 id="action-items">4. Teendők és utókövetés</h2>
+      <p>Minden teendőt Obsidian-feladatként írj le, <code>- [ ] Send the release notes</code>, és amikor kész, így pipáld ki: <code>- [x]</code> ; lásd: <a href="https://obsidian.md/help/syntax" target="_blank" rel="noopener">Alapvető formázási szintaxis</a>. A felelős kerüljön előre, hogy minden sorból kiderüljön, ki mit csinál.</p>
+      <p>Ha az összes megbeszélésjegyzet nyitott teendőit egyetlen listába gyűjtenéd, készíts lekérdezést ezzel: <a href="/hu/blog/obsidian-tasks-query-builder/">Obsidian Tasks-lekérdezéskészítő</a>.</p>
+      <p>Ha a teendőid már egyszerű listában vannak, a <a href="/hu/blog/markdown-checklist-maker/">Markdown-ellenőrzőlista-készítő</a> feladatokká alakítja őket, és határidőt is hozzáad Tasks-, Dataview- vagy Reminder-formátumban.</p>
+      <p>Ha feladatlista helyett a döntések és a felelősök táblázatára van szükséged, illeszd be a táblázatkezelő sorait ide: <a href="/hu/blog/markdown-table-maker/">Markdown-táblázatkészítő</a>, és másold az eredményt a jegyzetbe.</p>
+      <p>Emelj ki egy összefoglalót vagy figyelmeztetést a jegyzetben callouttal: az <a href="/hu/blog/obsidian-callout-generator/">Obsidian calloutgenerátor</a> megírja azt a <code>&gt; [!type]</code> szintaxist, igény szerint összecsukással.</p>
+      <p>A választható stílus egy közösségi bővítmény formátumában ad hozzá határidőt: <a href="https://publish.obsidian.md/tasks/Getting+Started/Dates" target="_blank" rel="noopener">Tasks bővítmény</a>: <code>📅</code>, a jel után pedig ez áll: <code>YYYY-MM-DD</code>. A generátor a megbeszélés dátumát írja be; cseréld le a tényleges határidőre. A Tasks bővítmény nélkül az emoji és a dátum egyszerű szöveg, a feladat pedig így is működik.</p>
+      <p>Ha minden megbeszélés nyitott tételeit egy helyre gyűjtenéd, adj Tasks-lekérdezést egy jegyzethez:</p>
+      <pre class="guide-code"><code>```tasks
+not done
+path includes Meetings
+```</code></pre>
+      <p>A lekérdezés azoknak a jegyzeteknek a befejezetlen feladatait listázza, amelyek útvonala tartalmazza ezt: <code>Meetings</code>. A Dataview is tud hasonló listákat készíteni, ha már használod: lásd: <a href="/hu/blog/obsidian-dataview-query-builder/">Obsidian Dataview-lekérdezéskészítő</a>.</p>
+
+      <h2 id="fill-automatically">5. Töltsd ki a jegyzetet egy felvételből</h2>
+      <p>A sablon adja a címsorokat. Magát a jegyzetet a Vox.md is megírhatja: felveszi a megbeszélést, átírja a készülékeden, és egy Route-on keresztül Markdown-fájlt ment a tárolódba.</p>
+      <ol>
+        <li><strong>Vedd fel.</strong> Macen a Vox.md külön sávra tudja felvenni egy hívásalkalmazás hangját és a mikrofonodat; kövesd ezt: <a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések helyi átírása az Obsidianba</a>; ha a Granoláról váltanál, lásd: <a href="/hu/compare/granola-alternative/">a Granola alternatívája</a> című összehasonlítást. Személyes megbeszélésnél az iPhone vagy az iPad mikrofonjával vedd fel; lásd: <a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a>.</li>
+        <li><strong>Válaszd ki a célhelyet.</strong> A Route-ban válaszd ki a tárolódat, válaszd ezt: <strong>Új jegyzet</strong>, és adj meg egy ilyen útvonalat: <code>Meetings/{date}-{hour}{minute}.md</code>. <code>{date}</code> így íródik ki: <code>2026-11-19</code> és <code>{hour}{minute}</code>, így: <code>1430</code>. Ezek Vox.md-tokenek, nem Moment.js-formátumok. Lásd: <a href="/hu/blog/obsidian-capture-templates/">Obsidian-rögzítési sablonok</a> : itt további útvonalrecepteket találsz.</li>
+        <li><strong>Válaszd ki a módot.</strong> A Route feldolgozási módját állítsd erre: <strong>Megbeszélésjegyzet</strong>. Ebből lesz egy <code>## Notes</code> szakasz, és ha az átirat teendőket tartalmaz, egy <code>## Action Items</code> ellenőrzőlista. Kompatibilis hardveren, macOS 26 vagy iOS 26 rendszeren az Apple Intelligence funkciót használja; egyébként egy determinisztikus formázó építi fel a szerkezetet.</li>
+      </ol>
+      <p>A Megbeszélésjegyzet mód nem tölti ki helyetted a napirendet, a résztvevőket vagy a döntéseket. Ha szeretnéd ezeket a címsorokat a jegyzetek fölött, válaszd az <strong>Egyszerű Markdown</strong> lehetőséget a generátorban, vedd ki a pipát a Jegyzetek és a Teendők mellől, és mentsd az eredményt a tárolódba. Ezután válaszd ki ezt a fájlt a Route tárolósablonjaként. A Vox.md kitölti a sablonban az egyszeres kapcsos zárójeles tokenjeit, és alá írja a feldolgozott átiratot. Mielőtt erre az elrendezésre építenél, ellenőrizd az első jegyzetet; a <a href="/hu/docs/#presets">Route-ok dokumentációja</a> tárgyalja a célhelyeket és a sablonokat.</p>
+      <p>Ha a megbeszélés Zoomon vagy Teamsen zajlott, és .srt- vagy .vtt-fájlként letöltötted az átiratát, alakítsd át beszélőnként tagolt Markdown-szöveggé ezzel: <a href="/hu/blog/srt-vtt-to-text-markdown/">SRT- és VTT-átalakító</a>, majd illeszd be a sablon ezen címsora alá: <code>## Transcript</code>.</p>
+      <p>Mondd el a megbeszélés minden résztvevőjének, hogy felvételt és átiratot készítesz, és előbb kérd a beleegyezésüket. A szabályok helyenként és munkahelyenként eltérnek; lásd: <a href="/hu/blog/transcribe-meetings-mac-obsidian/#consent">szólj az embereknek, hogy felveszed őket</a>.</p>
+
+      <h2 id="faq">6. Kérdések</h2>
+      <h3>Az alap Templates bővítményt vagy a Templatert használjam?</h3>
+      <p>Az alap Templates az Obsidian része, és kezeli a címet, a dátumot és az időt. A Templater közösségi bővítmény, amely szkripteket, dátumeltolást és mappasablonokat ad hozzá, így az ebben a mappában létrehozott új jegyzet: <code>Meetings/</code> automatikusan megkaphatja a sablont. Ha csak az ezen az oldalon lévő mezők kellenek, elég az alap Templates.</p>
+      <h3>Miért nem változik meg később a <code>{{date}}</code> értéke?</h3>
+      <p>Az Obsidian egyszer, a sablon beszúrásakor helyettesíti be a sablonváltozókat. A jegyzetben ezután egyszerű szöveg áll, például <code>2026-11-19</code>, és az ott is marad. Egy megbeszélés feljegyzésénél pontosan erre van szükség.</p>
+      <h3>Használhatja a Vox.md az Obsidian-sablonomat?</h3>
+      <p>Részben. Egy Route használhat sablonként egy Markdown-fájlt a tárolódból. A Vox.md a saját, egyszeres kapcsos zárójeles tokenjeit tölti ki, például <code>{date}</code>, valamint ezeket a Templater-dátumparancsokat: <code>tp.date.now</code> és <code>tp.file.creation_date</code>. Más Templater-parancsokat nem futtat, például ezt: <code>tp.file.title</code>, és az alap Templates változóit sem helyettesíti be, például ezt: <code>{{title}}</code>, ezért ezeket ne tedd egy Route sablonjába. Egy Vox.md Route-hoz az Egyszerű Markdown kimenetet használd.</p>
+      <h3>Elküldi valahová a generátor a választásaimat?</h3>
+      <p>Nem. A sablont egy ezen az oldalon lévő szkript készíti el. A legutóbbi választásaidat a böngésződ helyi tárhelyére menti, így legközelebb is ott lesznek; a Visszaállítás törli őket.</p>
+
+      <section class="cta" aria-labelledby="guide-cta">
+        <h2 id="guide-cta">Hagyd ki a gépelést.</h2>
+        <p>Vedd fel a megbeszélést, és hagyd, hogy a Vox.md megírja a jegyzetet a tárolódba.</p>
+        <p><a class="btn-primary" href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_f599543e8b13">A Vox.md ingyenes letöltése</a></p>
+        <p>7 napos ingyenes próbaidőszak · nem kell fiók. Hívást vennél fel Macen? Kövesd ezt: <a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések útmutatója</a>.</p>
+      </section>
+      <nav class="toc" aria-label="Kapcsolódó útmutatók" id="related"><div class="toc-title">Folytasd a beállítást</div><ul>
+        <li><a href="/hu/blog/transcribe-meetings-mac-obsidian/">Mac-megbeszélések helyi átírása az Obsidianba</a></li>
+        <li><a href="/hu/blog/obsidian-capture-templates/">Útvonal- és sablonreceptek</a></li>
+        <li><a href="/hu/blog/voice-notes-to-obsidian-iphone/">iPhone-os hangjegyzetek mentése az Obsidianba</a></li>
+        <li><a href="/hu/blog/append-to-obsidian-daily-note-iphone/">Hozzáfűzés egy Obsidian napi jegyzethez</a></li>
+        <li><a href="/hu/docs/#presets">Route-referencia</a></li>
+        <li><a href="/hu/docs/#mac">A Mac-alkalmazás referenciája</a></li>
+      </ul></nav>
+<script>
+/* Meeting notes template generator. Runs locally: no network requests. */
+(function () {
+  var form = document.getElementById('mt-tool');
+  if (!form) return;
+  var STORAGE_KEY = 'vox-meeting-template-v1';
+  var list = document.getElementById('mt-sections');
+  var code = document.getElementById('mt-output-code');
+  var status = document.getElementById('mt-status');
+  var tagInput = document.getElementById('mt-tag');
+  var defaultOrder = Array.prototype.map.call(list.children, function (li) { return li.getAttribute('data-section'); });
+  var defaults = snapshot();
+
+  var SYNTAX = {
+    core: { date: '{{date:YYYY-MM-DD}}', time: '{{time:HH:mm}}', title: '# {{title}}' },
+    templater: { date: '<% tp.date.now("YYYY-MM-DD") %>', time: "<% tp.date.now('HH:mm') %>", title: '# <% tp.file.title %>' },
+    plain: { date: '{date}', time: '{hour}:{minute}', title: '# Meeting {date}' }
+  };
+  var HEADINGS = {
+    agenda: ['## Agenda', '- '],
+    attendees: ['## Attendees', '- '],
+    notes: ['## Notes', ''],
+    decisions: ['## Decisions', '- '],
+    questions: ['## Questions and Follow-ups', '- '],
+    transcript: ['## Transcript', '']
+  };
+
+  function message(name, section) {
+    var el = document.querySelector('#mt-messages [data-message="' + name + '"]');
+    var text = el ? el.textContent : '';
+    return section === undefined ? text : text.split('{section}').join(section);
+  }
+  function sectionName(li) { return li.querySelector('label span').textContent; }
+  function checked(name) {
+    return Array.prototype.filter.call(form.elements[name], function (i) { return i.checked; }).map(function (i) { return i.value; });
+  }
+  function radio(name) { return checked(name)[0]; }
+  function cleanTag(value) {
+    var tag = value.trim().replace(/^#+/, '').replace(/\s+/g, '-').replace(/[^\w\/-]/g, '');
+    return tag || 'meeting';
+  }
+
+  function build(state) {
+    var s = SYNTAX[state.system];
+    var lines = [];
+    var props = state.props;
+    if (props.length) {
+      lines.push('---');
+      props.forEach(function (p) {
+        if (p === 'date') lines.push('date: ' + s.date);
+        if (p === 'time') lines.push('time: "' + s.time + '"');
+        if (p === 'type') lines.push('type: meeting');
+        if (p === 'attendees') lines.push('attendees: []');
+        if (p === 'project') lines.push('project: "[[Project name]]"');
+        if (p === 'tags') { lines.push('tags:'); lines.push('  - ' + cleanTag(state.tag)); }
+        if (p === 'status') lines.push('status: open');
+      });
+      lines.push('---');
+    }
+    lines.push(s.title);
+    state.order.forEach(function (id) {
+      if (state.sections.indexOf(id) === -1) return;
+      lines.push('');
+      if (id === 'daily') { lines.push('Daily note: [[' + s.date + ']]'); return; }
+      if (id === 'actions') {
+        lines.push('## Action Items');
+        lines.push(state.actions === 'owner' ? '- [ ] Owner — task 📅 ' + s.date : '- [ ] ');
+        return;
+      }
+      lines.push(HEADINGS[id][0]);
+      lines.push(HEADINGS[id][1]);
+    });
+    while (lines.length && lines[lines.length - 1] === '') lines.pop();
+    return lines.join('\n') + '\n';
+  }
+
+  function snapshot() {
+    return {
+      system: radio('system'), props: checked('prop'), tag: tagInput.value,
+      sections: checked('section'), actions: radio('actions'),
+      order: Array.prototype.map.call(list.children, function (li) { return li.getAttribute('data-section'); })
+    };
+  }
+  function apply(state) {
+    Array.prototype.forEach.call(form.elements.system, function (i) { i.checked = i.value === state.system; });
+    Array.prototype.forEach.call(form.elements.actions, function (i) { i.checked = i.value === state.actions; });
+    Array.prototype.forEach.call(form.elements.prop, function (i) { i.checked = state.props.indexOf(i.value) !== -1; });
+    Array.prototype.forEach.call(form.elements.section, function (i) { i.checked = state.sections.indexOf(i.value) !== -1; });
+    tagInput.value = state.tag;
+    state.order.forEach(function (id) {
+      var li = list.querySelector('[data-section="' + id + '"]');
+      if (li) list.appendChild(li);
+    });
+  }
+  function valid(state) {
+    return state && SYNTAX[state.system] && (state.actions === 'plain' || state.actions === 'owner') &&
+      Array.isArray(state.props) && Array.isArray(state.sections) && typeof state.tag === 'string' &&
+      Array.isArray(state.order) && state.order.length === defaultOrder.length &&
+      defaultOrder.every(function (id) { return state.order.indexOf(id) !== -1; });
+  }
+  function save(state) {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) { /* storage unavailable */ }
+  }
+
+  function update(store) {
+    var state = snapshot();
+    code.textContent = build(state);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-system-note]'), function (p) {
+      p.hidden = p.getAttribute('data-system-note') !== state.system;
+    });
+    Array.prototype.forEach.call(list.children, function (li, index) {
+      var name = sectionName(li);
+      var up = li.querySelector('.mt-up');
+      var down = li.querySelector('.mt-down');
+      up.setAttribute('aria-label', message('up', name));
+      down.setAttribute('aria-label', message('down', name));
+      up.disabled = index === 0;
+      down.disabled = index === list.children.length - 1;
+    });
+    if (store) save(state);
+  }
+  function say(text) {
+    status.textContent = '';
+    window.setTimeout(function () { status.textContent = text; }, 30);
+  }
+
+  Array.prototype.forEach.call(list.children, function (li) {
+    var controls = document.createElement('span');
+    controls.className = 'mt-move';
+    [['mt-up', 'up-text', -1], ['mt-down', 'down-text', 1]].forEach(function (spec) {
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'mt-move-button ' + spec[0];
+      button.textContent = message(spec[1]);
+      button.addEventListener('click', function () {
+        var sibling = spec[2] < 0 ? li.previousElementSibling : li.nextElementSibling;
+        if (!sibling) return;
+        list.insertBefore(li, spec[2] < 0 ? sibling : sibling.nextElementSibling);
+        update(true);
+        var target = button.disabled ? li.querySelector(spec[2] < 0 ? '.mt-down' : '.mt-up') : button;
+        target.focus();
+        say(message(spec[2] < 0 ? 'moved-up' : 'moved-down', sectionName(li)));
+      });
+      controls.appendChild(button);
+    });
+    li.appendChild(controls);
+  });
+
+  try {
+    var stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    if (valid(stored)) apply(stored);
+  } catch (e) { /* ignore unreadable saved choices */ }
+
+  form.addEventListener('change', function () { update(true); });
+  form.addEventListener('input', function () { update(true); });
+  form.addEventListener('submit', function (event) { event.preventDefault(); });
+
+  document.getElementById('mt-copy').addEventListener('click', function () {
+    var text = code.textContent;
+    function fallback() {
+      var range = document.createRange();
+      range.selectNodeContents(code);
+      var selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      say(message(ok ? 'copied' : 'copy-failed'));
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say(message('copied')); }, fallback);
+    } else {
+      fallback();
+    }
+  });
+  document.getElementById('mt-download').addEventListener('click', function () {
+    var blob = new Blob([code.textContent], { type: 'text/markdown;charset=utf-8' });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement('a');
+    link.href = url;
+    link.download = 'meeting-template.md';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    say(message('downloaded'));
+  });
+  document.getElementById('mt-reset').addEventListener('click', function () {
+    apply(defaults);
+    try { localStorage.removeItem(STORAGE_KEY); } catch (e) { /* storage unavailable */ }
+    update(false);
+    say(message('reset'));
+  });
+
+  document.getElementById('mt-nojs').hidden = true;
+  document.getElementById('mt-actions').hidden = false;
+  form.classList.add('is-ready');
+  update(false);
+})();
+</script>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <ul class="footer-links">
+        <li><a href="/hu/">Kezdőlap</a></li>
+        <li><a href="/hu/docs/">Dokumentáció</a></li>
+        <li><a href="/hu/blog/">Útmutatók</a></li>
+        <li><a href="/hu/compare/">Összehasonlítás</a></li>
+        <li><a href="/hu/privacy">Adatvédelem</a></li>
+        <li><a href="/hu/terms">Feltételek</a></li>
+        <li><a href="mailto:codybontecou@gmail.com">Támogatás</a></li>
+        <li><a href="https://apps.apple.com/us/app/voxboard/id6758967337" target="_blank" rel="noopener" data-download-campaign="seo_hu_f599543e8b13">App Store</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=md.vox.android" target="_blank" rel="noopener">Google Play</a></li>
+      </ul>
+      <div class="footer-copy">© 2026 Vox.md · Gyorsrögzítés helyi jegyzetekhez · Nincs tartalomfeltöltés.</div>
+    </div>
+  <details class="language-switcher"><summary>Nyelv</summary><ul><li><a href="/blog/obsidian-meeting-notes-template/" lang="en" hreflang="en">English</a></li><li><a href="/ar/blog/obsidian-meeting-notes-template/" lang="ar" hreflang="ar">العربية</a></li><li><a href="/bn/blog/obsidian-meeting-notes-template/" lang="bn" hreflang="bn">বাংলা</a></li><li><a href="/da/blog/obsidian-meeting-notes-template/" lang="da" hreflang="da">Dansk</a></li><li><a href="/de/blog/obsidian-meeting-notes-template/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/es/blog/obsidian-meeting-notes-template/" lang="es" hreflang="es">Español</a></li><li><a href="/fi/blog/obsidian-meeting-notes-template/" lang="fi" hreflang="fi">Suomi</a></li><li><a href="/fr/blog/obsidian-meeting-notes-template/" lang="fr" hreflang="fr">Français</a></li><li><a href="/he/blog/obsidian-meeting-notes-template/" lang="he" hreflang="he">עברית</a></li><li><a href="/hi/blog/obsidian-meeting-notes-template/" lang="hi" hreflang="hi">हिन्दी</a></li><li><a href="/hu/blog/obsidian-meeting-notes-template/" lang="hu" hreflang="hu" aria-current="page">Magyar</a></li><li><a href="/id/blog/obsidian-meeting-notes-template/" lang="id" hreflang="id">Bahasa Indonesia</a></li><li><a href="/it/blog/obsidian-meeting-notes-template/" lang="it" hreflang="it">Italiano</a></li><li><a href="/ja/blog/obsidian-meeting-notes-template/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/blog/obsidian-meeting-notes-template/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/nb/blog/obsidian-meeting-notes-template/" lang="nb" hreflang="nb">Norsk bokmål</a></li><li><a href="/nl/blog/obsidian-meeting-notes-template/" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="/pl/blog/obsidian-meeting-notes-template/" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-br/blog/obsidian-meeting-notes-template/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ru/blog/obsidian-meeting-notes-template/" lang="ru" hreflang="ru">Русский</a></li><li><a href="/sv/blog/obsidian-meeting-notes-template/" lang="sv" hreflang="sv">Svenska</a></li><li><a href="/ta/blog/obsidian-meeting-notes-template/" lang="ta" hreflang="ta">தமிழ்</a></li><li><a href="/th/blog/obsidian-meeting-notes-template/" lang="th" hreflang="th">ไทย</a></li><li><a href="/tr/blog/obsidian-meeting-notes-template/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/uk/blog/obsidian-meeting-notes-template/" lang="uk" hreflang="uk">Українська</a></li><li><a href="/ur/blog/obsidian-meeting-notes-template/" lang="ur" hreflang="ur">اردو</a></li><li><a href="/vi/blog/obsidian-meeting-notes-template/" lang="vi" hreflang="vi">Tiếng Việt</a></li><li><a href="/zh-hans/blog/obsidian-meeting-notes-template/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/blog/obsidian-meeting-notes-template/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul></details></div>
+</footer>
+<!-- Cloudflare Web Analytics -->
+<script>
+(function () {
+  var productionHosts = {
+    'instareply.isolated.tech': true,
+    'vox.isolated.tech': true,
+    'healthmd.isolated.tech': true,
+    'isome.isolated.tech': true,
+    'gitsyncmd.isolated.tech': true,
+    'timemd.isolated.tech': true,
+    'imghost.isolated.tech': true
+  };
+
+  if (!productionHosts[window.location.hostname]) {
+    return;
+  }
+
+  function loadCloudflareBeacon() {
+    if (document.querySelector('script[src="https://static.cloudflareinsights.com/beacon.min.js"]')) {
+      return;
+    }
+
+    var script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', '{"token":"090f363070334cddad5c5cc1509b8807"}');
+    document.head.appendChild(script);
+  }
+
+  fetch('https://img-host.costream.workers.dev/analytics-gate', {
+    cache: 'no-store',
+    mode: 'cors',
+    credentials: 'omit'
+  })
+    .then(function (response) {
+      return response.ok ? response.json() : { track: false };
+    })
+    .then(function (gate) {
+      if (gate && gate.track) {
+        loadCloudflareBeacon();
+      }
+    })
+    .catch(function () {
+      // Fail closed so excluded IPs are not accidentally tracked.
+    });
+})();
+</script>
+<!-- End Cloudflare Web Analytics -->
+</body>
+</html>
