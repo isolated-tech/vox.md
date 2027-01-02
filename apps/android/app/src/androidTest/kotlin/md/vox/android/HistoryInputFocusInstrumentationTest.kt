@@ -6,7 +6,9 @@ import android.view.MotionEvent
 import android.view.View
 import androidx.compose.runtime.SideEffect
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.*
+import androidx.compose.ui.test.junit4.ComposeTestRule
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.test.platform.app.InstrumentationRegistry
 import md.vox.android.ui.VoxTheme
@@ -34,8 +36,18 @@ class HistoryInputFocusInstrumentationTest {
         val search = compose.onNode(hasSetTextAction() and hasText("Search words, routes, files"))
         injectSearchPointer(search, root, stylus)
         search.assertIsFocused()
-        InstrumentationRegistry.getInstrumentation().sendStringSync("qa")
-        search.assertTextContains("qa")
+        typeAndAwaitText(compose, search, "qa")
+    }
+}
+
+/**
+ * Sends real key events and waits for the field to show them. sendStringSync only waits for the
+ * key events to be handled; the keyboard may commit the text to the field later.
+ */
+internal fun typeAndAwaitText(compose: ComposeTestRule, field: SemanticsNodeInteraction, text: String) {
+    InstrumentationRegistry.getInstrumentation().sendStringSync(text)
+    compose.waitUntil("the field shows the typed \"$text\"", 5_000) {
+        field.fetchSemanticsNode().config[SemanticsProperties.EditableText].text == text
     }
 }
 
